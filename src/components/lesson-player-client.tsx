@@ -2,7 +2,8 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
+import type { SpeakingEvaluation } from '@/lib/audio/speaking-evaluator';
 import { playReferenceAudio, stopReferenceAudio } from '@/lib/audio/speech';
 import { getCharacterPersona } from '@/lib/content/characters';
 import { checkTypedAnswer } from '@/lib/content/normalize';
@@ -15,6 +16,7 @@ import {
 import type { Exercise, Unit } from '@/lib/content/schema';
 import type { SkillKey } from '@/lib/db/dexie';
 import { useAppState } from './providers/app-provider';
+import { SpeakingExerciseCard } from './speaking-exercise-card';
 
 const SKILL_META: Array<{ key: SkillKey; emoji: string; shortRu: string }> = [
   { key: 'writing', emoji: '✍️', shortRu: 'Письмо' },
@@ -98,10 +100,17 @@ export function LessonPlayerClient({
   const [matchedPairs, setMatchedPairs] = useState<Array<{ left: number; right: number }>>([]);
   const [readingAnswers, setReadingAnswers] = useState<Record<number, number>>({});
 
-  // Local-only microphone recording state for speak_repeat
-  const [isRecording, setIsRecording] = useState(false);
-  const [recordedAudioUrl, setRecordedAudioUrl] = useState<string | null>(null);
-  const mediaRecorderRef = useRef<MediaRecorder | null>(null);
+  // Verified client-side speaking state (Web Audio VAD + Web Speech API >= 75% match)
+  const [speakingPassed, setSpeakingPassed] = useState(false);
+  const [speakingEvaluation, setSpeakingEvaluation] = useState<SpeakingEvaluation | null>(null);
+
+  const handleSpeakingPassedChange = useCallback(
+    (passed: boolean, evaluation: SpeakingEvaluation | null) => {
+      setSpeakingPassed(passed);
+      setSpeakingEvaluation(evaluation);
+    },
+    [],
+  );
 
   // Feedback banner state
   const [feedback, setFeedback] = useState<{
@@ -148,47 +157,14 @@ export function LessonPlayerClient({
     );
   }
 
-  const handleToggleRecording = async () => {
-    if (isRecording) {
-      mediaRecorderRef.current?.stop();
-      setIsRecording(false);
-      return;
-    }
-
-    if (typeof navigator === 'undefined' || !navigator.mediaDevices?.getUserMedia) {
-      return;
-    }
-
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const recorder = new MediaRecorder(stream);
-      const chunks: BlobPart[] = [];
-
-      recorder.ondataavailable = (e) => {
-        if (e.data.size > 0) chunks.push(e.data);
-      };
-      recorder.onstop = () => {
-        const blob = new Blob(chunks, { type: 'audio/webm' });
-        const url = URL.createObjectURL(blob);
-        setRecordedAudioUrl(url);
-        for (const track of stream.getTracks()) track.stop();
-      };
-
-      mediaRecorderRef.current = recorder;
-      recorder.start();
-      setIsRecording(true);
-    } catch {
-      // User declined microphone permission; speaking still works via self-evaluation
-    }
-  };
-
   const canCheck = (() => {
     if (!currentExercise || feedback) return false;
     switch (currentExercise.type) {
       case 'word_card':
-      case 'speak_repeat':
       case 'order_items':
         return true;
+      case 'speak_repeat':
+        return speakingPassed;
       case 'multiple_choice':
       case 'listen_choose':
       case 'odd_one_out':
@@ -214,9 +190,16 @@ export function LessonPlayerClient({
     let detail: string | null = null;
 
     switch (ex.type) {
-      case 'word_card':
-      case 'speak_repeat': {
+      case 'word_card': {
         status = 'correct';
+        break;
+      }
+      case 'speak_repeat': {
+        if (!speakingPassed) return;
+        status = 'correct';
+        if (speakingEvaluation) {
+          detail = `Совпадение: ${Math.round(speakingEvaluation.matchRatio * 100)}%`;
+        }
         break;
       }
       case 'multiple_choice':
@@ -333,8 +316,8 @@ export function LessonPlayerClient({
       stopReferenceAudio();
       setReadingAnswers({});
       setFeedback(null);
-      setRecordedAudioUrl(null);
-      setIsRecording(false);
+      setSpeakingPassed(false);
+      setSpeakingEvaluation(null);
       setOrderedList(nextExercise?.type === 'order_items' ? [...nextExercise.items_shuffled] : []);
       setCurrentIndex(nextIdx);
       return;
@@ -357,6 +340,11 @@ export function LessonPlayerClient({
     });
 
     setFinished(true);
+  };
+
+  const handleSkipSpeaking = () => {
+    setCombo(0);
+    void handleNext();
   };
 
   const handleSubmitReport = async (e: React.FormEvent) => {
@@ -619,56 +607,17 @@ export function LessonPlayerClient({
 
           {/* 2. speak_repeat */}
           {ex.type === 'speak_repeat' && (
-            <div className="space-y-4">
-              <div className="rounded-2xl bg-gradient-to-br from-rose-50 via-orange-50/70 to-amber-50 p-5 text-center dark:from-rose-950/40 dark:via-slate-900 dark:to-amber-950/30">
-                <div
-                  lang={unit.course}
-                  className="text-2xl font-black tracking-tight text-slate-900 sm:text-3xl dark:text-white"
-                >
-                  {ex.target_text}
-                </div>
-                {ex.translation_ru && (
-                  <div className="mt-1.5 text-sm font-bold text-slate-500 dark:text-slate-400">
-                    {ex.translation_ru}
-                  </div>
-                )}
-
-                <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      void playReferenceAudio({
-                        text: ex.target_text,
-                        course: unit.course,
-                        audioRelPath: ex.audio,
-                        rate: speechRate,
-                      })
-                    }
-                    className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-sky-700 bg-sky-500 px-5 py-2.5 text-sm font-black text-white shadow-md shadow-sky-500/20 hover:bg-sky-600"
-                  >
-                    <span>🔊</span>
-                    <span>Слушать</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => void handleToggleRecording()}
-                    className={`btn-3d inline-flex items-center gap-2 rounded-2xl border-2 border-b-4 px-4 py-2.5 text-sm font-black ${
-                      isRecording
-                        ? 'border-rose-700 bg-rose-500 text-white'
-                        : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100'
-                    }`}
-                  >
-                    <span>{isRecording ? '⏹' : '🎙'}</span>
-                    <span>{isRecording ? 'Стоп' : 'Запись'}</span>
-                  </button>
-                </div>
-
-                {recordedAudioUrl && (
-                  <audio controls src={recordedAudioUrl} className="mt-4 h-9 w-full" />
-                )}
-              </div>
-            </div>
+            <SpeakingExerciseCard
+              key={ex.id}
+              course={unit.course}
+              targetText={ex.target_text}
+              translationRu={ex.translation_ru}
+              audioRelPath={ex.audio}
+              speechRate={speechRate}
+              disabled={Boolean(feedback)}
+              onPassedChange={handleSpeakingPassedChange}
+              onSkip={handleSkipSpeaking}
+            />
           )}
 
           {/* 3. listen_choose & multiple_choice */}
