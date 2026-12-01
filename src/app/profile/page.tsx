@@ -1,11 +1,31 @@
 'use client';
 
+import type { LucideIcon } from 'lucide-react';
+import {
+  Award,
+  Calendar,
+  Check,
+  CheckCircle2,
+  Cloud,
+  Flame,
+  Gem,
+  Lock,
+  RefreshCw,
+  Settings,
+  Sprout,
+  Star,
+  Trophy,
+  User,
+  Zap,
+} from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
 import { CHARACTERS_MAP, getCharacterPersona } from '@/lib/content/characters';
 import { toLocalDayString } from '@/lib/sync/merge';
+
+const WEEKDAY_SHORT_RU = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
 
 export default function ProfilePage() {
   const {
@@ -34,61 +54,76 @@ export default function ProfilePage() {
   const totalXp = dailyActivities.reduce((acc, d) => acc + d.xp, 0);
   const totalLessons = dailyActivities.reduce((acc, d) => acc + d.lessons, 0);
 
-  // Build 28-day calendar heatmap anchored at today's date string
+  // Build 28-day habit calendar aligned to Monday..Sunday rows
   const activityByDay = new Map(dailyActivities.map((d) => [d.day, d]));
   const todayStr = toLocalDayString();
   const [ty, tm, td] = todayStr.split('-').map((n) => Number.parseInt(n, 10));
+  const todayDate = new Date(ty!, tm! - 1, td!);
+  // JS getDay(): 0=Sun..6=Sat -> Monday=0..Sunday=6
+  const todayMondayIdx = (todayDate.getDay() + 6) % 7;
+  // End of current week (Sunday) so the 4-week grid aligns cleanly under Пн..Вс
+  const endOffsetFromToday = 6 - todayMondayIdx;
   const calendarDays = Array.from({ length: 28 }, (_, idx) => {
-    const offset = 27 - idx;
-    const dt = new Date(ty!, tm! - 1, td! - offset);
+    const offsetFromToday = endOffsetFromToday - (27 - idx);
+    const dt = new Date(ty!, tm! - 1, td! + offsetFromToday);
     const dayStr = toLocalDayString(dt);
     const act = activityByDay.get(dayStr);
     return {
       dayStr,
       dayNum: dt.getDate(),
+      monthShort: dt.toLocaleDateString('ru-RU', { month: 'short' }),
       xp: act?.xp ?? 0,
+      lessons: act?.lessons ?? 0,
+      isToday: dayStr === todayStr,
+      isFuture: offsetFromToday > 0,
     };
   });
 
-  const badges = [
+  const badges: Array<{
+    id: string;
+    icon: LucideIcon;
+    title: string;
+    desc: string;
+    earned: boolean;
+  }> = [
     {
       id: 'first-lesson',
-      icon: '🌱',
+      icon: Sprout,
       title: 'Первый шаг',
       desc: 'Пройти хотя бы 1 мини-игру',
       earned: totalLessons >= 1 || totalXp > 0,
     },
     {
       id: 'streak-3',
-      icon: '🔥',
+      icon: Flame,
       title: 'Серия 3 дня',
       desc: 'Заниматься 3 дня подряд',
       earned: streakDays >= 3,
     },
     {
       id: 'streak-7',
-      icon: '⚡',
+      icon: Zap,
       title: 'Серия 7 дней',
       desc: 'Целая неделя без пропусков',
       earned: streakDays >= 7,
     },
     {
       id: 'streak-14',
-      icon: '🌟',
+      icon: Star,
       title: 'Серия 14 дней',
       desc: 'Две недели стабильной практики',
       earned: streakDays >= 14,
     },
     {
       id: 'unit-master',
-      icon: '🏆',
+      icon: Trophy,
       title: 'Первый юнит',
       desc: 'Закрыть все 4 навыка юнита',
       earned: completedUnitsCount >= 1,
     },
     {
       id: 'xp-100',
-      icon: '💎',
+      icon: Gem,
       title: '100 XP',
       desc: 'Набрать 100 очков опыта',
       earned: totalXp >= 100,
@@ -103,25 +138,39 @@ export default function ProfilePage() {
   };
 
   return (
-    <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-8">
+    <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-6 sm:py-8">
       {/* Profile header card */}
-      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+      <section className="surface-card rounded-3xl p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <Image
-              src={persona.avatar}
-              alt={persona.name_ru}
-              width={68}
-              height={68}
-              className="rounded-full"
-            />
+            <div className="rounded-full border-2 border-[#E6DDD0] bg-[#FAF6F0] p-1 dark:border-[#36414D] dark:bg-[#242D37]">
+              <Image
+                src={persona.avatar}
+                alt={persona.name_ru}
+                width={64}
+                height={64}
+                className="rounded-full"
+              />
+            </div>
             <div>
-              <span className="inline-block rounded-full bg-sky-100 px-2.5 py-0.5 text-xs font-bold text-sky-900 dark:bg-sky-950 dark:text-sky-200">
-                {profile.userId ? '☁️ Облачный профиль' : '👤 Гостевой профиль (локально)'}
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0D7C7B]/12 px-2.5 py-0.5 text-xs font-bold text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+                {profile.userId ? (
+                  <>
+                    <Cloud className="h-3.5 w-3.5" strokeWidth={2.2} />
+                    <span>Облачный профиль</span>
+                  </>
+                ) : (
+                  <>
+                    <User className="h-3.5 w-3.5" strokeWidth={2.2} />
+                    <span>Гостевой профиль</span>
+                  </>
+                )}
               </span>
-              <h1 className="mt-1.5 text-2xl font-extrabold">{profile.displayName}</h1>
+              <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+                {profile.displayName}
+              </h1>
               {profile.email && (
-                <p className="text-xs text-slate-500 dark:text-slate-400">{profile.email}</p>
+                <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">{profile.email}</p>
               )}
             </div>
           </div>
@@ -130,160 +179,274 @@ export default function ProfilePage() {
             <button
               type="button"
               onClick={() => void triggerSync()}
-              className="rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+              className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
             >
-              🔄 Синхронизировать ({syncStatus.pendingCount})
+              <RefreshCw
+                className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#4DD0CE]"
+                strokeWidth={2.2}
+              />
+              <span>Синхронизировать ({syncStatus.pendingCount})</span>
             </button>
             <Link
               href="/settings"
-              className="rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+              className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
             >
-              ⚙️ Все настройки
+              <Settings
+                className="h-3.5 w-3.5 text-[#5C636B] dark:text-[#A8B0B8]"
+                strokeWidth={2.2}
+              />
+              <span>Настройки</span>
             </Link>
             {profile.userId ? (
               <button
                 type="button"
                 onClick={() => void signOut()}
-                className="rounded-xl border border-slate-300 px-3.5 py-2 text-xs font-bold hover:bg-slate-100 dark:border-slate-700"
+                className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
               >
                 Выйти
               </button>
             ) : (
               <Link
                 href="/auth"
-                className="rounded-xl bg-sky-600 px-4 py-2 text-xs font-bold text-white hover:bg-sky-700"
+                className="btn-3d rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
               >
-                Войти / Сохранить в облако
+                Войти / Облако
               </Link>
             )}
           </div>
         </div>
 
+        {/* Stat tiles — clean numbers, no awkward wrapping */}
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <div className="rounded-2xl bg-amber-50/70 p-4 dark:bg-amber-950/30">
-            <div className="text-xs font-semibold text-amber-800 dark:text-amber-300">
-              Серия дней
+          <div className="rounded-2xl border border-[#E06D3B]/25 bg-[#E06D3B]/8 p-4 dark:border-[#EB8558]/25 dark:bg-[#EB8558]/10">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#C45526] dark:text-[#F09A72]">
+              <Flame className="h-3.5 w-3.5" strokeWidth={2.3} />
+              <span>Серия дней</span>
             </div>
-            <div className="mt-1 text-2xl font-black">🔥 {streakDays} дн.</div>
-          </div>
-          <div className="rounded-2xl bg-emerald-50/70 p-4 dark:bg-emerald-950/30">
-            <div className="text-xs font-semibold text-emerald-800 dark:text-emerald-300">
-              Сегодня XP
-            </div>
-            <div className="mt-1 text-2xl font-black">
-              ⚡ {todayXp} / {profile.dailyGoalXp}
+            <div className="mt-2 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
+              {streakDays}{' '}
+              <span className="text-base font-bold text-[#5C636B] dark:text-[#A8B0B8]">дн.</span>
             </div>
           </div>
-          <div className="rounded-2xl bg-sky-50/70 p-4 dark:bg-sky-950/30">
-            <div className="text-xs font-semibold text-sky-800 dark:text-sky-300">Всего XP</div>
-            <div className="mt-1 text-2xl font-black">🏆 {totalXp}</div>
-          </div>
-          <div className="rounded-2xl bg-violet-50/70 p-4 dark:bg-violet-950/30">
-            <div className="text-xs font-semibold text-violet-800 dark:text-violet-300">
-              Пройдено юнитов
+
+          <div className="rounded-2xl border border-[#2E9E6B]/25 bg-[#2E9E6B]/8 p-4 dark:border-[#44B983]/25 dark:bg-[#44B983]/10">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#217C52] dark:text-[#6CD1A2]">
+              <Zap className="h-3.5 w-3.5" strokeWidth={2.3} />
+              <span>Сегодня XP</span>
             </div>
-            <div className="mt-1 text-2xl font-black">
-              ✅ {completedUnitsCount} (повтор: {dueReviews.length})
+            <div className="mt-2 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
+              {todayXp}{' '}
+              <span className="text-base font-bold text-[#5C636B] dark:text-[#A8B0B8]">
+                / {profile.dailyGoalXp}
+              </span>
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-[#0D7C7B]/25 bg-[#0D7C7B]/8 p-4 dark:border-[#2BB3B1]/25 dark:bg-[#2BB3B1]/10">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#0D7C7B] dark:text-[#4DD0CE]">
+              <Trophy className="h-3.5 w-3.5" strokeWidth={2.3} />
+              <span>Всего XP</span>
+            </div>
+            <div className="mt-2 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
+              {totalXp}
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-[#E6DDD0] bg-[#FAF6F0] p-4 dark:border-[#2D3640] dark:bg-[#242D37]/60">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-[#5C636B] dark:text-[#A8B0B8]">
+              <CheckCircle2
+                className="h-3.5 w-3.5 text-[#2E9E6B] dark:text-[#44B983]"
+                strokeWidth={2.3}
+              />
+              <span>Пройдено юнитов</span>
+            </div>
+            <div className="mt-2 flex items-baseline justify-between gap-2">
+              <span className="font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
+                {completedUnitsCount}
+              </span>
+              <span className="text-[11px] font-bold text-[#5C636B] dark:text-[#A8B0B8]">
+                повтор: {dueReviews.length}
+              </span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 28-Day Streak Calendar */}
-      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+      {/* 28-Day Habit Tracker Calendar */}
+      <section className="surface-card rounded-3xl p-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 className="text-lg font-extrabold">📅 Календарь серии (последние 28 дней)</h2>
-            <p className="text-xs text-slate-500">
-              Зелёным отмечены дни, когда вы практиковали турецкий или английский
-            </p>
+          <div className="flex items-center gap-2.5">
+            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#2E9E6B]/12 text-[#217C52] dark:bg-[#44B983]/15 dark:text-[#6CD1A2]">
+              <Calendar className="h-4 w-4" strokeWidth={2.2} />
+            </span>
+            <div>
+              <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+                Трекер практики (4 недели)
+              </h2>
+              <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">
+                Наведите на день, чтобы увидеть подробности. Сегодняшний день выделен рамкой.
+              </p>
+            </div>
           </div>
-          <span className="text-xs font-bold text-slate-500">Уроков пройдено: {totalLessons}</span>
+          <span className="rounded-xl bg-[#FAF6F0] px-3 py-1.5 text-xs font-bold text-[#5C636B] dark:bg-[#242D37] dark:text-[#A8B0B8]">
+            Уроков пройдено:{' '}
+            <strong className="text-[#1E242B] dark:text-[#F1ECE4]">{totalLessons}</strong>
+          </span>
         </div>
 
-        <div className="mt-4 grid grid-cols-7 gap-2 sm:gap-2.5">
+        {/* Weekday header */}
+        <div className="mt-5 grid grid-cols-7 gap-2 text-center text-[11px] font-extrabold uppercase tracking-wider text-[#838A92] dark:text-[#7D8792]">
+          {WEEKDAY_SHORT_RU.map((d) => (
+            <div key={d}>{d}</div>
+          ))}
+        </div>
+
+        <div className="mt-2 grid grid-cols-7 gap-2 sm:gap-2.5">
           {calendarDays.map((item) => {
             const active = item.xp > 0;
             const goalMet = item.xp >= profile.dailyGoalXp;
             return (
               <div
                 key={item.dayStr}
-                title={`${item.dayStr}: ${item.xp} XP`}
-                className={`flex flex-col items-center justify-center rounded-xl border py-2 text-xs font-bold ${
-                  goalMet
-                    ? 'border-emerald-500 bg-emerald-500 text-white'
-                    : active
-                      ? 'border-emerald-300 bg-emerald-100 text-emerald-950 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200'
-                      : 'border-slate-200 bg-slate-50 text-slate-400 dark:border-slate-800 dark:bg-slate-800/40'
+                title={`${item.dayNum} ${item.monthShort} (${item.dayStr}): ${item.xp} XP, уроков: ${item.lessons}`}
+                className={`relative flex flex-col items-center justify-center rounded-2xl border py-2.5 text-xs font-bold transition ${
+                  item.isFuture
+                    ? 'border-dashed border-[#E6DDD0]/70 bg-transparent text-[#B8AFA3] dark:border-[#2D3640]/60 dark:text-[#4E5863]'
+                    : goalMet
+                      ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] shadow-xs dark:border-[#399F70] dark:bg-[#2E9E6B]'
+                      : active
+                        ? 'border-[#2E9E6B]/40 bg-[#2E9E6B]/16 text-[#1E5C3F] dark:border-[#44B983]/35 dark:bg-[#44B983]/18 dark:text-[#8EE0B9]'
+                        : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#7D776E] dark:border-[#2D3640] dark:bg-[#14191F]/70 dark:text-[#7D8792]'
+                } ${
+                  item.isToday
+                    ? 'ring-2 ring-[#E06D3B] ring-offset-2 ring-offset-[#FFFDF9] dark:ring-[#EB8558] dark:ring-offset-[#1C232B]'
+                    : ''
                 }`}
               >
-                <span>{item.dayNum}</span>
-                <span className="text-[10px] opacity-80">{item.xp > 0 ? `${item.xp}XP` : '·'}</span>
+                <span className="tabular-nums">{item.dayNum}</span>
+                <span className="mt-0.5 text-[10px] font-extrabold opacity-85">
+                  {item.isFuture
+                    ? ''
+                    : item.xp > 0
+                      ? `${item.xp} XP`
+                      : item.isToday
+                        ? 'сегодня'
+                        : '·'}
+                </span>
               </div>
             );
           })}
         </div>
       </section>
 
-      {/* Soft Gamification Badges */}
-      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-extrabold">🏅 Значки достижений</h2>
+      {/* Achievement Badges — crisp unlocked vs locked depth */}
+      <section className="surface-card rounded-3xl p-6">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#E06D3B]/12 text-[#C45526] dark:bg-[#EB8558]/16 dark:text-[#F09A72]">
+              <Award className="h-4 w-4" strokeWidth={2.2} />
+            </span>
+            <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+              Значки достижений
+            </h2>
+          </div>
+          <span className="text-xs font-bold text-[#5C636B] dark:text-[#A8B0B8]">
+            Открыто {badges.filter((b) => b.earned).length} из {badges.length}
+          </span>
+        </div>
+
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
-          {badges.map((b) => (
-            <div
-              key={b.id}
-              className={`flex items-center gap-3 rounded-2xl border p-3.5 ${
-                b.earned
-                  ? 'border-amber-300 bg-amber-50/70 dark:border-amber-800 dark:bg-amber-950/40'
-                  : 'border-slate-200 opacity-50 dark:border-slate-800'
-              }`}
-            >
-              <span className="text-2xl">{b.icon}</span>
-              <div>
-                <div className="text-sm font-extrabold">{b.title}</div>
-                <div className="text-xs text-slate-500">{b.desc}</div>
+          {badges.map((b) => {
+            const BadgeIcon = b.icon;
+            return (
+              <div
+                key={b.id}
+                className={`relative flex items-center gap-3.5 rounded-2xl border p-4 transition ${
+                  b.earned
+                    ? 'border-[#E06D3B]/45 border-b-4 bg-gradient-to-b from-[#FFFDF9] to-[#FDF4EB] shadow-xs dark:border-[#EB8558]/40 dark:from-[#242B33] dark:to-[#1F252C]'
+                    : 'border-dashed border-[#DDD2C3] bg-[#FAF6F0]/60 dark:border-[#2D3640] dark:bg-[#14191F]/40'
+                }`}
+              >
+                <div
+                  className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl ${
+                    b.earned
+                      ? 'bg-[#E06D3B] text-[#FFFDF9] shadow-xs dark:bg-[#EB8558] dark:text-[#14191F]'
+                      : 'bg-[#EDE6DA] text-[#8E867B] dark:bg-[#242D37] dark:text-[#66707B]'
+                  }`}
+                >
+                  <BadgeIcon className="h-5 w-5" strokeWidth={2.2} />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-1.5">
+                    <span
+                      className={`truncate font-display text-sm font-extrabold ${
+                        b.earned
+                          ? 'text-[#1E242B] dark:text-[#F1ECE4]'
+                          : 'text-[#6C737B] dark:text-[#8F98A3]'
+                      }`}
+                    >
+                      {b.title}
+                    </span>
+                    {b.earned ? (
+                      <Check className="h-3.5 w-3.5 shrink-0 text-[#2E9E6B]" strokeWidth={2.8} />
+                    ) : (
+                      <Lock
+                        className="h-3 w-3 shrink-0 text-[#9B9388] dark:text-[#66707B]"
+                        strokeWidth={2.2}
+                      />
+                    )}
+                  </div>
+                  <div className="mt-0.5 text-xs leading-snug text-[#5C636B] dark:text-[#8F98A3]">
+                    {b.desc}
+                  </div>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
       {/* Avatar & Name Quick Editor */}
-      <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-extrabold">Персонаж и имя профиля</h2>
+      <section className="surface-card rounded-3xl p-6">
+        <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+          Персонаж и имя профиля
+        </h2>
 
-        <div className="mt-3 flex flex-wrap gap-3">
-          {Object.values(CHARACTERS_MAP).map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              onClick={() => void setAvatarKey(c.id)}
-              className={`flex items-center gap-2 rounded-2xl border px-3 py-2 text-xs font-bold ${
-                profile.avatarKey === c.id
-                  ? 'border-sky-600 bg-sky-50 dark:border-sky-400 dark:bg-sky-950'
-                  : 'border-slate-200 dark:border-slate-800'
-              }`}
-            >
-              <Image
-                src={c.avatar}
-                alt={c.name_ru}
-                width={28}
-                height={28}
-                className="rounded-full"
-              />
-              <span>{c.name_ru}</span>
-            </button>
-          ))}
+        <div className="mt-3 flex flex-wrap gap-2.5">
+          {Object.values(CHARACTERS_MAP).map((c) => {
+            const active = profile.avatarKey === c.id;
+            return (
+              <button
+                key={c.id}
+                type="button"
+                onClick={() => void setAvatarKey(c.id)}
+                className={`btn-3d flex items-center gap-2 rounded-2xl border border-b-3 px-3.5 py-2 text-xs font-bold transition ${
+                  active
+                    ? 'border-[#0D7C7B] bg-[#0D7C7B]/10 text-[#0D7C7B] dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]'
+                    : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#1E242B] hover:border-[#D5C7B4] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#E5E0D8]'
+                }`}
+              >
+                <Image
+                  src={c.avatar}
+                  alt={c.name_ru}
+                  width={28}
+                  height={28}
+                  className="rounded-full"
+                />
+                <span>{c.name_ru}</span>
+              </button>
+            );
+          })}
         </div>
 
         <form
           onSubmit={(e) => void handleSaveName(e)}
           className="mt-4 flex flex-wrap items-end gap-3"
         >
-          <div className="flex-1">
+          <div className="min-w-52 flex-1">
             <label
               htmlFor="profileName"
-              className="block text-xs font-bold uppercase text-slate-500"
+              className="block text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]"
             >
               Отображаемое имя
             </label>
@@ -292,19 +455,21 @@ export default function ProfilePage() {
               type="text"
               value={nameInput}
               onChange={(e) => setNameOverride(e.target.value)}
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm dark:border-slate-700 dark:bg-slate-950"
+              className="mt-1.5 w-full rounded-xl border border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2.5 text-sm font-semibold text-[#1E242B] focus:border-[#0D7C7B] focus:bg-[#FFFDF9] dark:border-[#36414D] dark:bg-[#14191F] dark:text-[#F1ECE4] dark:focus:border-[#2BB3B1]"
             />
           </div>
           <button
             type="submit"
-            className="rounded-xl bg-sky-600 px-4 py-2 text-sm font-bold text-white hover:bg-sky-700"
+            className="btn-3d rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-5 py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
           >
-            Сохранить имя
+            Сохранить
           </button>
         </form>
 
         {statusMessage && (
-          <p className="mt-2 text-xs font-bold text-emerald-600">{statusMessage}</p>
+          <p role="status" className="mt-2.5 text-xs font-bold text-[#2E9E6B] dark:text-[#44B983]">
+            {statusMessage}
+          </p>
         )}
       </section>
     </main>

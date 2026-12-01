@@ -1,7 +1,25 @@
 'use client';
 
+import {
+  AlertTriangle,
+  ArrowLeftRight,
+  Cloud,
+  CloudOff,
+  Flame,
+  Map as MapIcon,
+  Monitor,
+  Moon,
+  RefreshCw,
+  RotateCw,
+  Settings,
+  Sun,
+  Target,
+  User,
+  Zap,
+} from 'lucide-react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
+import { BrandLogoMark } from './icons/brand-logo';
 import { useAppState } from './providers/app-provider';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -35,16 +53,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const syncIcon = !isOnline
-    ? '📡'
-    : syncStatus.state === 'syncing'
-      ? '🔄'
-      : syncStatus.state === 'synced'
-        ? '☁️'
-        : syncStatus.state === 'error'
-          ? '⚠️'
-          : '👤';
-
   const syncTitle = !isOnline
     ? 'Офлайн-режим'
     : syncStatus.state === 'syncing'
@@ -60,7 +68,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     const next = currentTheme === 'light' ? 'dark' : currentTheme === 'dark' ? 'system' : 'light';
     void setTheme(next);
   };
-  const themeIcon = currentTheme === 'dark' ? '🌙' : currentTheme === 'light' ? '☀️' : '🌓';
 
   const isHomeActive = pathname === '/';
   const isMapActive = pathname?.startsWith('/tr') || pathname?.startsWith('/en');
@@ -72,116 +79,98 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     pathname === '/about' ||
     pathname === '/privacy';
 
+  const navLinkClass = (active: boolean) =>
+    `inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+      active
+        ? 'bg-[#0D7C7B]/12 text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]'
+        : 'text-[#5C636B] hover:bg-[#F3ECE1] hover:text-[#1E242B] dark:text-[#A8B0B8] dark:hover:bg-[#242D37] dark:hover:text-[#F1ECE4]'
+    }`;
+
+  const mobileLinkClass = (active: boolean) =>
+    `relative flex flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-bold transition ${
+      active
+        ? 'text-[#0D7C7B] dark:text-[#4DD0CE]'
+        : 'text-[#6C737B] hover:text-[#1E242B] dark:text-[#8F98A3] dark:hover:text-[#F1ECE4]'
+    }`;
+
   return (
-    <div className="flex min-h-screen flex-col bg-[#f4f7fb] text-slate-900 dark:bg-[#0b1020] dark:text-slate-100">
+    <div className="flex min-h-screen flex-col bg-[#FAF6F0] text-[#1E242B] dark:bg-[#14191F] dark:text-[#F1ECE4]">
       {!isPlayerRoute && (
-        <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/90 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0f1629]/90">
-          <div className="mx-auto flex h-13 max-w-5xl flex-nowrap items-center justify-between gap-2 px-3 sm:px-4">
-            {/* Left: Compact Brand + 1-tap Course Switcher */}
-            <div className="flex shrink-0 items-center gap-2">
+        <header className="sticky top-0 z-30 border-b border-[#E6DDD0]/90 bg-[#FFFDF9]/92 backdrop-blur-md dark:border-[#2D3640]/90 dark:bg-[#1C232B]/92">
+          <div className="mx-auto flex h-14 max-w-5xl flex-nowrap items-center justify-between gap-2 px-3 sm:px-5">
+            {/* Left: Cohesive Brand + Calm Course Switcher */}
+            <div className="flex shrink-0 items-center gap-2.5">
               <Link
                 href="/"
                 aria-label="Konuş! Главная"
-                className="flex items-center gap-1.5 font-black tracking-tight text-sky-600 dark:text-sky-400"
+                className="flex items-center gap-2 font-display text-[#0D7C7B] transition hover:opacity-90 dark:text-[#2BB3B1]"
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 text-xs font-black text-white shadow-sm">
-                  K!
+                <BrandLogoMark className="h-8 w-8 shrink-0" />
+                <span className="hidden text-lg font-extrabold tracking-tight text-[#1E242B] sm:inline dark:text-[#F1ECE4]">
+                  Konuş!
                 </span>
-                <span className="hidden text-base sm:inline">Konuş!</span>
               </Link>
 
               <button
                 type="button"
                 onClick={handleToggleCourse}
                 title="Переключить язык курса (Турецкий / Английский)"
-                className={`btn-3d inline-flex items-center gap-1 rounded-xl border border-b-2 px-2.5 py-1 text-xs font-extrabold ${
-                  activeCourse === 'tr'
-                    ? 'border-rose-200 border-b-rose-300 bg-rose-50 text-rose-800 hover:bg-rose-100 dark:border-rose-800/70 dark:border-b-rose-950 dark:bg-rose-950/50 dark:text-rose-200'
-                    : 'border-indigo-200 border-b-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100 dark:border-indigo-800/70 dark:border-b-indigo-950 dark:bg-indigo-950/50 dark:text-indigo-200'
-                }`}
+                className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-2.5 py-1 text-xs font-extrabold text-[#1E242B] hover:border-[#0D7C7B]/50 hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4] dark:hover:border-[#2BB3B1]/60"
               >
-                <span className="text-sm leading-none">{activeCourse === 'tr' ? '🇹🇷' : '🇬🇧'}</span>
+                <span className="h-2 w-2 rounded-full bg-[#0D7C7B] dark:bg-[#2BB3B1]" />
                 <span>{activeCourse === 'tr' ? 'TR' : 'EN'}</span>
-                <span className="text-[10px] opacity-60">⇄</span>
+                <ArrowLeftRight className="h-3 w-3 opacity-60" strokeWidth={2.2} />
               </button>
             </div>
 
-            {/* Center: Desktop-only sleek single-row navigation */}
+            {/* Center: Unified Desktop Navigation */}
             <nav className="hidden items-center gap-1 md:flex" aria-label="Основная навигация">
-              <Link
-                href="/"
-                className={`rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
-                  isHomeActive
-                    ? 'bg-sky-100 text-sky-900 dark:bg-sky-950/80 dark:text-sky-200'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'
-                }`}
-              >
-                🎯 Урок
+              <Link href="/" className={navLinkClass(isHomeActive)}>
+                <Target className="h-4 w-4" strokeWidth={2.2} />
+                <span>Урок</span>
               </Link>
-              <Link
-                href={`/${activeCourse}`}
-                className={`rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
-                  isMapActive
-                    ? 'bg-sky-100 text-sky-900 dark:bg-sky-950/80 dark:text-sky-200'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'
-                }`}
-              >
-                🗺 Карта
+              <Link href={`/${activeCourse}`} className={navLinkClass(isMapActive)}>
+                <MapIcon className="h-4 w-4" strokeWidth={2.2} />
+                <span>Карта</span>
               </Link>
-              <Link
-                href="/review"
-                className={`inline-flex items-center gap-1 rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
-                  isReviewActive
-                    ? 'bg-amber-100 text-amber-950 dark:bg-amber-950/80 dark:text-amber-200'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'
-                }`}
-              >
-                <span>🔁 Повтор</span>
+              <Link href="/review" className={navLinkClass(isReviewActive)}>
+                <RotateCw className="h-4 w-4" strokeWidth={2.2} />
+                <span>Повтор</span>
                 {dueReviews.length > 0 && (
-                  <span className="rounded-full bg-amber-500 px-1.5 text-[10px] font-black text-white">
+                  <span className="rounded-full bg-[#E06D3B] px-1.5 py-0.5 text-[10px] font-extrabold leading-none text-white">
                     {dueReviews.length}
                   </span>
                 )}
               </Link>
-              <Link
-                href="/profile"
-                className={`rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
-                  isProfileActive
-                    ? 'bg-slate-200 text-slate-900 dark:bg-slate-800 dark:text-white'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'
-                }`}
-              >
-                👤 Профиль
+              <Link href="/profile" className={navLinkClass(isProfileActive)}>
+                <User className="h-4 w-4" strokeWidth={2.2} />
+                <span>Профиль</span>
               </Link>
               <Link
                 href="/settings"
                 aria-label="Настройки"
-                className={`rounded-xl px-2.5 py-1.5 text-xs font-extrabold transition ${
-                  isSettingsActive
-                    ? 'bg-slate-200 text-slate-900 dark:bg-slate-800 dark:text-white'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'
-                }`}
+                className={navLinkClass(isSettingsActive)}
               >
-                ⚙️
+                <Settings className="h-4 w-4" strokeWidth={2.2} />
               </Link>
             </nav>
 
-            {/* Right: Ultra-compact status pills */}
+            {/* Right: Compact Streak, XP, Sync & Theme Controls */}
             <div className="flex shrink-0 items-center gap-1.5 text-xs">
               <span
                 title="Серия дней подряд"
-                className="inline-flex items-center gap-1 rounded-full bg-amber-100/90 px-2 py-1 font-black text-amber-800 dark:bg-amber-950/80 dark:text-amber-300"
+                className="inline-flex items-center gap-1 rounded-full bg-[#E06D3B]/12 px-2.5 py-1 font-extrabold text-[#C45526] dark:bg-[#EB8558]/16 dark:text-[#F09A72]"
               >
-                <span>🔥</span>
-                <span>{streakDays}</span>
+                <Flame className="h-3.5 w-3.5" strokeWidth={2.3} />
+                <span className="tabular-nums">{streakDays}</span>
               </span>
 
               <span
                 title="Дневная цель XP"
-                className="inline-flex items-center gap-1 rounded-full bg-emerald-100/90 px-2 py-1 font-black text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300"
+                className="inline-flex items-center gap-1 rounded-full bg-[#2E9E6B]/12 px-2.5 py-1 font-extrabold text-[#217C52] dark:bg-[#44B983]/16 dark:text-[#6CD1A2]"
               >
-                <span>⚡</span>
-                <span>
+                <Zap className="h-3.5 w-3.5" strokeWidth={2.3} />
+                <span className="tabular-nums">
                   {todayXp}/{profile.dailyGoalXp}
                 </span>
               </span>
@@ -191,11 +180,24 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 onClick={() => void triggerSync()}
                 title={syncTitle}
                 aria-label={syncTitle}
-                className="relative flex h-8 w-8 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-sm hover:bg-slate-100 dark:border-slate-700/80 dark:bg-slate-800/80 dark:hover:bg-slate-800"
+                className="relative flex h-8 w-8 items-center justify-center rounded-xl border border-[#E6DDD0] bg-[#FAF6F0] text-[#5C636B] transition hover:border-[#D5C7B4] hover:text-[#1E242B] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#A8B0B8] dark:hover:text-[#F1ECE4]"
               >
-                <span>{syncIcon}</span>
+                {!isOnline ? (
+                  <CloudOff className="h-4 w-4" strokeWidth={2.1} />
+                ) : syncStatus.state === 'syncing' ? (
+                  <RefreshCw
+                    className="h-4 w-4 animate-spin text-[#0D7C7B] dark:text-[#2BB3B1]"
+                    strokeWidth={2.1}
+                  />
+                ) : syncStatus.state === 'synced' ? (
+                  <Cloud className="h-4 w-4 text-[#2E9E6B] dark:text-[#44B983]" strokeWidth={2.1} />
+                ) : syncStatus.state === 'error' ? (
+                  <AlertTriangle className="h-4 w-4 text-[#E06D3B]" strokeWidth={2.1} />
+                ) : (
+                  <User className="h-4 w-4" strokeWidth={2.1} />
+                )}
                 {syncStatus.pendingCount > 0 && (
-                  <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-sky-500 px-1 text-[10px] font-black text-white">
+                  <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#0D7C7B] px-1 text-[10px] font-black text-white dark:bg-[#2BB3B1] dark:text-[#14191F]">
                     {syncStatus.pendingCount}
                   </span>
                 )}
@@ -206,92 +208,72 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 onClick={cycleTheme}
                 aria-label="Переключить тему оформления"
                 title={`Тема: ${currentTheme}`}
-                className="flex h-8 w-8 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-sm hover:bg-slate-100 dark:border-slate-700/80 dark:bg-slate-800/80 dark:hover:bg-slate-800"
+                className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#E6DDD0] bg-[#FAF6F0] text-[#5C636B] transition hover:border-[#D5C7B4] hover:text-[#1E242B] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#A8B0B8] dark:hover:text-[#F1ECE4]"
               >
-                {themeIcon}
+                {currentTheme === 'dark' ? (
+                  <Moon className="h-4 w-4" strokeWidth={2.1} />
+                ) : currentTheme === 'light' ? (
+                  <Sun className="h-4 w-4" strokeWidth={2.1} />
+                ) : (
+                  <Monitor className="h-4 w-4" strokeWidth={2.1} />
+                )}
               </button>
             </div>
           </div>
         </header>
       )}
 
-      <div className={`flex-1 ${!isPlayerRoute ? 'pb-20 md:pb-6' : ''}`}>{children}</div>
+      <div className={`flex-1 ${!isPlayerRoute ? 'pb-20 md:pb-8' : ''}`}>{children}</div>
 
       {/* Mobile Bottom Navigation Bar */}
       {!isPlayerRoute && (
         <nav
           aria-label="Мобильная навигация"
-          className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-slate-200/80 bg-white/95 backdrop-blur-md md:hidden dark:border-slate-800/80 dark:bg-[#0f1629]/95"
+          className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-[#E6DDD0]/95 bg-[#FFFDF9]/95 backdrop-blur-md md:hidden dark:border-[#2D3640]/95 dark:bg-[#1C232B]/95"
         >
-          <div className="mx-auto grid max-w-lg grid-cols-5 px-1 pt-1.5">
-            <Link
-              href="/"
-              className={`flex flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-extrabold transition ${
-                isHomeActive
-                  ? 'text-sky-600 dark:text-sky-400'
-                  : 'text-slate-500 dark:text-slate-400'
-              }`}
-            >
-              <span className={`text-lg leading-none ${isHomeActive ? 'scale-110' : ''}`}>🎯</span>
+          <div className="mx-auto grid max-w-lg grid-cols-5 px-1.5 pt-1.5">
+            <Link href="/" className={mobileLinkClass(isHomeActive)}>
+              <Target
+                className={`h-5 w-5 transition-transform ${isHomeActive ? 'scale-105' : ''}`}
+                strokeWidth={isHomeActive ? 2.4 : 2}
+              />
               <span>Урок</span>
             </Link>
 
-            <Link
-              href={`/${activeCourse}`}
-              className={`flex flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-extrabold transition ${
-                isMapActive
-                  ? 'text-sky-600 dark:text-sky-400'
-                  : 'text-slate-500 dark:text-slate-400'
-              }`}
-            >
-              <span className={`text-lg leading-none ${isMapActive ? 'scale-110' : ''}`}>🗺</span>
+            <Link href={`/${activeCourse}`} className={mobileLinkClass(isMapActive)}>
+              <MapIcon
+                className={`h-5 w-5 transition-transform ${isMapActive ? 'scale-105' : ''}`}
+                strokeWidth={isMapActive ? 2.4 : 2}
+              />
               <span>Карта</span>
             </Link>
 
-            <Link
-              href="/review"
-              className={`relative flex flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-extrabold transition ${
-                isReviewActive
-                  ? 'text-amber-600 dark:text-amber-400'
-                  : 'text-slate-500 dark:text-slate-400'
-              }`}
-            >
-              <span className={`text-lg leading-none ${isReviewActive ? 'scale-110' : ''}`}>
-                🔁
-              </span>
+            <Link href="/review" className={mobileLinkClass(isReviewActive)}>
+              <RotateCw
+                className={`h-5 w-5 transition-transform ${isReviewActive ? 'scale-105' : ''}`}
+                strokeWidth={isReviewActive ? 2.4 : 2}
+              />
               <span>Повтор</span>
               {dueReviews.length > 0 && (
-                <span className="absolute right-3 top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-amber-500 px-1 text-[9px] font-black text-white">
+                <span className="absolute right-2.5 top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#E06D3B] px-1 text-[9px] font-black text-white">
                   {dueReviews.length}
                 </span>
               )}
             </Link>
 
-            <Link
-              href="/profile"
-              className={`flex flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-extrabold transition ${
-                isProfileActive
-                  ? 'text-sky-600 dark:text-sky-400'
-                  : 'text-slate-500 dark:text-slate-400'
-              }`}
-            >
-              <span className={`text-lg leading-none ${isProfileActive ? 'scale-110' : ''}`}>
-                👤
-              </span>
+            <Link href="/profile" className={mobileLinkClass(isProfileActive)}>
+              <User
+                className={`h-5 w-5 transition-transform ${isProfileActive ? 'scale-105' : ''}`}
+                strokeWidth={isProfileActive ? 2.4 : 2}
+              />
               <span>Профиль</span>
             </Link>
 
-            <Link
-              href="/settings"
-              className={`flex flex-col items-center gap-0.5 rounded-xl py-1 text-[10px] font-extrabold transition ${
-                isSettingsActive
-                  ? 'text-sky-600 dark:text-sky-400'
-                  : 'text-slate-500 dark:text-slate-400'
-              }`}
-            >
-              <span className={`text-lg leading-none ${isSettingsActive ? 'scale-110' : ''}`}>
-                ⚙️
-              </span>
+            <Link href="/settings" className={mobileLinkClass(isSettingsActive)}>
+              <Settings
+                className={`h-5 w-5 transition-transform ${isSettingsActive ? 'scale-105' : ''}`}
+                strokeWidth={isSettingsActive ? 2.4 : 2}
+              />
               <span>Ещё</span>
             </Link>
           </div>

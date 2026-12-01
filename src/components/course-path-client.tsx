@@ -1,11 +1,13 @@
 'use client';
 
+import { Check, CheckCircle2, Compass, Download, Loader2, Sparkles, Trophy } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import { CHARACTERS_MAP } from '@/lib/content/characters';
 import type { Course } from '@/lib/content/schema';
 import { downloadSectionForOffline } from '@/lib/pwa/offline';
+import { getUnitIcon } from './icons/unit-icon';
 import { useAppState } from './providers/app-provider';
 
 export interface CourseUnitSummary {
@@ -21,35 +23,45 @@ export interface CourseUnitSummary {
 
 const SECTION_THEMES = [
   {
-    banner: 'from-sky-500 via-cyan-500 to-teal-500 shadow-sky-500/20',
-    nodeActive: 'border-sky-700 bg-gradient-to-b from-sky-400 to-sky-500 text-white',
-    ring: 'ring-sky-400/50',
+    bannerBg: 'bg-[#0D7C7B] dark:bg-[#115E5E]',
+    bannerBorder: 'border-[#095E5D] dark:border-[#1E7C7B]',
+    badgeBg: 'bg-[#FFFDF9]/18 text-[#FFFDF9]',
+    nodeActive:
+      'border-[#085453] bg-[#0D7C7B] text-[#FFFDF9] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]',
+    ring: 'ring-[#0D7C7B]/25 dark:ring-[#2BB3B1]/30',
     mascot: 'elif',
   },
   {
-    banner: 'from-orange-500 via-rose-500 to-pink-500 shadow-rose-500/20',
-    nodeActive: 'border-rose-700 bg-gradient-to-b from-orange-400 to-rose-500 text-white',
-    ring: 'ring-rose-400/50',
+    bannerBg: 'bg-[#C85C32] dark:bg-[#9C4422]',
+    bannerBorder: 'border-[#9F4523] dark:border-[#BD5B35]',
+    badgeBg: 'bg-[#FFFDF9]/18 text-[#FFFDF9]',
+    nodeActive:
+      'border-[#9F4523] bg-[#E06D3B] text-[#FFFDF9] dark:border-[#B6532A] dark:bg-[#EB8558] dark:text-[#14191F]',
+    ring: 'ring-[#E06D3B]/25 dark:ring-[#EB8558]/30',
     mascot: 'kemal',
   },
   {
-    banner: 'from-indigo-500 via-violet-500 to-fuchsia-500 shadow-violet-500/20',
-    nodeActive: 'border-violet-700 bg-gradient-to-b from-indigo-400 to-violet-500 text-white',
-    ring: 'ring-violet-400/50',
+    bannerBg: 'bg-[#2B6E57] dark:bg-[#215543]',
+    bannerBorder: 'border-[#1E503F] dark:border-[#2F755D]',
+    badgeBg: 'bg-[#FFFDF9]/18 text-[#FFFDF9]',
+    nodeActive:
+      'border-[#1E503F] bg-[#2E9E6B] text-[#FFFDF9] dark:border-[#247D55] dark:bg-[#44B983] dark:text-[#14191F]',
+    ring: 'ring-[#2E9E6B]/25 dark:ring-[#44B983]/30',
     mascot: 'zeynep',
   },
   {
-    banner: 'from-emerald-500 via-teal-500 to-cyan-500 shadow-emerald-500/20',
-    nodeActive: 'border-emerald-700 bg-gradient-to-b from-emerald-400 to-teal-500 text-white',
-    ring: 'ring-emerald-400/50',
+    bannerBg: 'bg-[#3A5A6E] dark:bg-[#2A4252]',
+    bannerBorder: 'border-[#294252] dark:border-[#3D5E73]',
+    badgeBg: 'bg-[#FFFDF9]/18 text-[#FFFDF9]',
+    nodeActive:
+      'border-[#294252] bg-[#3A5A6E] text-[#FFFDF9] dark:border-[#496F87] dark:bg-[#5B8AA6] dark:text-[#14191F]',
+    ring: 'ring-[#3A5A6E]/25 dark:ring-[#5B8AA6]/30',
     mascot: 'emre',
   },
 ];
 
 // Winding sine-wave horizontal offsets (px) for the stepping-stone path
-const PATH_OFFSETS = [0, 48, 72, 48, 0, -48, -72, -48];
-
-const UNIT_EMOJIS = ['☕', '👋', '🏠', '🚌', '🛍', '🍽', '🎵', '🌍', '💬', '⚡', '🧭', '🎯'];
+const PATH_OFFSETS = [0, 44, 68, 44, 0, -44, -68, -44];
 
 export function CoursePathClient({
   course,
@@ -89,12 +101,12 @@ export function CoursePathClient({
     setDownloadingSection(null);
     setDownloadProgress((prev) => ({
       ...prev,
-      [sectionNum]: result.quotaExceeded ? 'Память заполнена' : '✓ Офлайн',
+      [sectionNum]: result.quotaExceeded ? 'Память заполнена' : 'Сохранено',
     }));
   };
 
   return (
-    <main className="mx-auto flex max-w-xl flex-col gap-8 px-3 py-4 sm:px-4 sm:py-6">
+    <main className="mx-auto flex max-w-xl flex-col gap-10 px-3 py-5 sm:px-4 sm:py-7">
       {course.sections.map((sec, secIdx) => {
         const theme = SECTION_THEMES[secIdx % SECTION_THEMES.length]!;
         const mascot = CHARACTERS_MAP[theme.mascot] ?? CHARACTERS_MAP.elif!;
@@ -105,22 +117,30 @@ export function CoursePathClient({
         const completedCount = sectionUnits.filter((u) =>
           Boolean(unitProgressMap[u.id]?.completedAt),
         ).length;
+        const sectionPct =
+          sectionUnits.length > 0 ? Math.round((completedCount / sectionUnits.length) * 100) : 0;
 
         return (
-          <section key={sec.section} className="space-y-6">
-            {/* Vibrant Section Banner — minimal text, maximum energy */}
+          <section key={sec.section} className="space-y-7">
+            {/* Warm Editorial Section Banner */}
             <div
-              className={`rounded-3xl bg-gradient-to-r p-4 text-white shadow-lg sm:p-5 ${theme.banner}`}
+              className={`rounded-3xl border border-b-4 p-5 text-[#FFFDF9] shadow-sm ${theme.bannerBg} ${theme.bannerBorder}`}
             >
-              <div className="flex items-center justify-between gap-3">
-                <div className="min-w-0">
-                  <div className="flex items-center gap-2 text-[11px] font-black uppercase tracking-wider text-white/85">
-                    <span className="rounded-full bg-white/20 px-2 py-0.5">{sec.cefr}</span>
-                    <span>
-                      {completedCount}/{sectionUnits.length} пройдено
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
+                    <span
+                      className={`rounded-lg px-2.5 py-0.5 uppercase tracking-wide ${theme.badgeBg}`}
+                    >
+                      {sec.cefr}
+                    </span>
+                    <span className="tabular-nums text-[#FFFDF9]/90">
+                      {completedCount} из {sectionUnits.length} пройдено
                     </span>
                   </div>
-                  <h2 className="mt-1 truncate text-lg font-black sm:text-xl">{sec.title_ru}</h2>
+                  <h2 className="mt-2 font-display text-xl font-extrabold leading-snug text-[#FFFDF9] sm:text-2xl">
+                    {sec.title_ru}
+                  </h2>
                 </div>
 
                 {sectionUnits.length > 0 && (
@@ -129,25 +149,54 @@ export function CoursePathClient({
                     disabled={downloadingSection !== null}
                     onClick={() => void handleDownloadSection(sec.section, sectionUnits)}
                     title="Скачать секцию для офлайна"
-                    className="btn-3d shrink-0 rounded-2xl border-b-2 border-black/20 bg-white/20 px-3 py-2 text-xs font-black text-white backdrop-blur-xs hover:bg-white/30 disabled:opacity-50"
+                    className="btn-3d inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[#FFFDF9] px-3 py-2 text-xs font-extrabold text-[#1E242B] shadow-xs hover:bg-[#FAF6F0] disabled:opacity-60 dark:border-white/15 dark:bg-[#1C232B] dark:text-[#F1ECE4] dark:hover:bg-[#242D37]"
                   >
-                    {downloadingSection === sec.section
-                      ? `⏳ ${downloadProgress[sec.section] ?? ''}`
-                      : (downloadProgress[sec.section] ?? '📥 Офлайн')}
+                    {downloadingSection === sec.section ? (
+                      <Loader2
+                        className="h-3.5 w-3.5 animate-spin text-[#0D7C7B]"
+                        strokeWidth={2.4}
+                      />
+                    ) : downloadProgress[sec.section] === 'Сохранено' ? (
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.4} />
+                    ) : (
+                      <Download
+                        className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#2BB3B1]"
+                        strokeWidth={2.3}
+                      />
+                    )}
+                    <span>
+                      {downloadingSection === sec.section
+                        ? (downloadProgress[sec.section] ?? '')
+                        : (downloadProgress[sec.section] ?? 'Офлайн')}
+                    </span>
                   </button>
                 )}
               </div>
+
+              {sectionUnits.length > 0 && (
+                <div className="mt-4 h-2 w-full overflow-hidden rounded-full bg-black/20">
+                  <div
+                    className="h-full rounded-full bg-[#FFFDF9]/90 transition-all duration-500"
+                    style={{ width: `${Math.max(sectionPct > 0 ? 4 : 0, sectionPct)}%` }}
+                  />
+                </div>
+              )}
             </div>
 
             {/* Winding Stepping-Stone Path */}
             {sectionUnits.length > 0 ? (
-              <div className="relative flex flex-col items-center gap-6 py-2">
+              <div className="relative flex flex-col items-center gap-7 py-2">
                 {sectionUnits.map((u, idx) => {
                   const prog = unitProgressMap[u.id];
                   const isRecommended = u.id === recommendedUnitId;
                   const isCompleted = Boolean(prog?.completedAt);
                   const offsetX = PATH_OFFSETS[idx % PATH_OFFSETS.length]!;
-                  const emoji = u.boss ? '🏆' : UNIT_EMOJIS[idx % UNIT_EMOJIS.length]!;
+                  const nextUnit = sectionUnits[idx + 1];
+                  const nextOffsetX =
+                    nextUnit !== undefined
+                      ? PATH_OFFSETS[(idx + 1) % PATH_OFFSETS.length]!
+                      : offsetX;
+                  const UnitIcon = getUnitIcon(u.slug, u.title_ru, u.boss);
                   const showMascotHere = idx === 2 || (isRecommended && idx > 0);
 
                   return (
@@ -156,21 +205,47 @@ export function CoursePathClient({
                       className="relative flex flex-col items-center"
                       style={{ transform: `translateX(${offsetX}px)` }}
                     >
-                      {/* Floating START bubble on recommended unit */}
+                      {/* Connecting path segment to next node */}
+                      {nextUnit && (
+                        <svg
+                          aria-hidden="true"
+                          width="140"
+                          height="56"
+                          viewBox="-70 0 140 56"
+                          className="pointer-events-none absolute top-[68px] -z-10 overflow-visible"
+                        >
+                          <path
+                            d={`M 0 0 C 0 28, ${nextOffsetX - offsetX} 28, ${nextOffsetX - offsetX} 56`}
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="4"
+                            strokeLinecap="round"
+                            strokeDasharray={isCompleted ? undefined : '6 7'}
+                            className={
+                              isCompleted
+                                ? 'text-[#2E9E6B]/75 dark:text-[#44B983]/75'
+                                : 'text-[#DDD2C3] dark:text-[#2F3944]'
+                            }
+                          />
+                        </svg>
+                      )}
+
+                      {/* Floating START badge on recommended unit */}
                       {isRecommended && (
-                        <div className="animate-float mb-2 rounded-2xl border-2 border-sky-200 bg-white px-3.5 py-1 text-xs font-black uppercase tracking-wide text-sky-600 shadow-md dark:border-sky-700 dark:bg-[#131b2e] dark:text-sky-300">
-                          СТАРТ!
+                        <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[#0D7C7B]/30 bg-[#FFFDF9] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#0D7C7B] shadow-xs dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#4DD0CE]">
+                          <Sparkles className="h-3 w-3" strokeWidth={2.4} />
+                          <span>Старт</span>
                         </div>
                       )}
 
-                      {/* Mascot cheering alongside the path */}
+                      {/* Mascot cheering alongside the path (no harsh delay) */}
                       {showMascotHere && (
                         <div
                           className={`pointer-events-none absolute top-1 hidden sm:block ${
                             offsetX >= 0 ? '-left-28' : '-right-28'
                           }`}
                         >
-                          <div className="animate-float rounded-full bg-white/90 p-1.5 shadow-md dark:bg-[#131b2e]">
+                          <div className="rounded-full border border-[#E6DDD0] bg-[#FFFDF9] p-1.5 shadow-sm dark:border-[#2D3640] dark:bg-[#1C232B]">
                             <Image
                               src={mascot.avatar}
                               alt={mascot.name_ru}
@@ -185,24 +260,38 @@ export function CoursePathClient({
                       {/* Chunky 3D Circular Unit Node */}
                       <Link
                         href={`/${course.id}/units/${u.slug}`}
-                        className={`btn-3d relative flex h-18 w-18 items-center justify-center rounded-full border-b-[6px] text-2xl font-black shadow-md transition ${
+                        className={`btn-3d relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-2 border-b-[6px] shadow-sm transition ${
                           isRecommended
                             ? `${theme.nodeActive} animate-pulse-halo ring-4 ${theme.ring}`
                             : u.boss
-                              ? 'border-amber-700 bg-gradient-to-b from-amber-300 to-amber-500 text-white shadow-amber-500/25'
+                              ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9] dark:border-[#9E4520] dark:bg-[#EB8558] dark:text-[#14191F]'
                               : isCompleted
-                                ? 'border-emerald-700 bg-gradient-to-b from-emerald-400 to-emerald-500 text-white shadow-emerald-500/20'
-                                : 'border-slate-300 bg-white text-slate-700 hover:brightness-98 dark:border-slate-800 dark:bg-[#19233b] dark:text-slate-200'
+                                ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] dark:border-[#247D55] dark:bg-[#44B983] dark:text-[#14191F]'
+                                : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#4C545D] hover:border-[#0D7C7B]/60 hover:text-[#0D7C7B] dark:border-[#34404C] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#B4BCC4] dark:hover:border-[#2BB3B1]/60 dark:hover:text-[#4DD0CE]'
                         }`}
                       >
-                        <span>{isCompleted && !isRecommended ? '⭐' : emoji}</span>
-                        <span className="absolute -bottom-1 -right-1 flex h-6 min-w-6 items-center justify-center rounded-full bg-slate-900/85 px-1.5 text-[10px] font-black text-white dark:bg-white dark:text-slate-900">
-                          {u.boss ? '★' : `${u.section}.${u.order}`}
+                        {isCompleted && !isRecommended ? (
+                          <Check className="h-7 w-7" strokeWidth={2.8} />
+                        ) : (
+                          <UnitIcon className="h-7 w-7" strokeWidth={2.1} />
+                        )}
+                        <span
+                          className={`absolute -bottom-1 -right-1 flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 text-[10px] font-extrabold tabular-nums ${
+                            isRecommended || isCompleted || u.boss
+                              ? 'border-[#FFFDF9] bg-[#1E242B] text-[#FFFDF9] dark:border-[#14191F] dark:bg-[#F1ECE4] dark:text-[#14191F]'
+                              : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#5C636B] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#CBD2D9]'
+                          }`}
+                        >
+                          {u.boss ? (
+                            <Trophy className="h-3 w-3" strokeWidth={2.4} />
+                          ) : (
+                            `${u.section}.${u.order}`
+                          )}
                         </span>
                       </Link>
 
                       {/* Crisp Short Title Below Node */}
-                      <span className="mt-2 max-w-36 text-center text-xs font-extrabold leading-tight text-slate-700 dark:text-slate-200">
+                      <span className="mt-2.5 max-w-40 text-center text-xs font-bold leading-snug text-[#1E242B] dark:text-[#E5E0D8]">
                         {u.title_ru}
                       </span>
                     </div>
@@ -210,8 +299,9 @@ export function CoursePathClient({
                 })}
               </div>
             ) : (
-              <div className="rounded-2xl border-2 border-dashed border-slate-200 p-5 text-center text-xs font-bold text-slate-400 dark:border-slate-800">
-                🚀 Скоро откроются новые темы ({sec.planned_topics?.length ?? 0})
+              <div className="flex items-center justify-center gap-2 rounded-2xl border border-dashed border-[#DDD2C3] bg-[#FFFDF9]/60 p-5 text-center text-xs font-bold text-[#6C737B] dark:border-[#2D3640] dark:bg-[#1C232B]/40 dark:text-[#8F98A3]">
+                <Compass className="h-4 w-4 text-[#0D7C7B] dark:text-[#2BB3B1]" strokeWidth={2.1} />
+                <span>Скоро откроются новые темы ({sec.planned_topics?.length ?? 0})</span>
               </div>
             )}
           </section>
