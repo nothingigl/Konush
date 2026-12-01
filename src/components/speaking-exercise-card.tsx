@@ -1,5 +1,6 @@
 'use client';
 
+import { AlertCircle, ArrowRight, Mic, Square, Volume2 } from 'lucide-react';
 import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import {
   computeRms,
@@ -477,11 +478,11 @@ export function SpeakingExerciseCard({
 
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl bg-gradient-to-br from-rose-50 via-orange-50/70 to-amber-50 p-5 text-center dark:from-rose-950/40 dark:via-slate-900 dark:to-amber-950/30">
+      <div className="rounded-2xl border border-[#E6DDD0] bg-[#FAF6F0] p-5 text-center dark:border-[#2D3640] dark:bg-[#14191F]/70">
         {/* Reference phrase with Duolingo-style word-by-word highlight after attempt */}
         <div
           lang={course}
-          className="text-2xl font-black tracking-tight text-slate-900 sm:text-3xl dark:text-white"
+          className="font-display text-2xl font-extrabold tracking-tight text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]"
         >
           {evaluation ? (
             <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
@@ -490,8 +491,8 @@ export function SpeakingExerciseCard({
                   key={`${word.display}-${idx}`}
                   className={
                     word.matched
-                      ? 'text-emerald-600 dark:text-emerald-400'
-                      : 'text-rose-500 underline decoration-rose-400/70 decoration-2 underline-offset-4 dark:text-rose-400'
+                      ? 'text-[#2E9E6B] dark:text-[#44B983]'
+                      : 'text-[#D14949] underline decoration-[#D14949]/60 decoration-2 underline-offset-4 dark:text-[#E46B6B]'
                   }
                 >
                   {word.display}
@@ -504,7 +505,7 @@ export function SpeakingExerciseCard({
         </div>
 
         {translationRu && (
-          <div className="mt-1.5 text-sm font-bold text-slate-500 dark:text-slate-400">
+          <div className="mt-1.5 text-sm font-semibold text-[#5C636B] dark:text-[#A8B0B8]">
             {translationRu}
           </div>
         )}
@@ -522,9 +523,9 @@ export function SpeakingExerciseCard({
                 rate: speechRate,
               })
             }
-            className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-sky-700 bg-sky-500 px-5 py-2.5 text-sm font-black text-white shadow-md shadow-sky-500/20 hover:bg-sky-600 disabled:opacity-50"
+            className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] disabled:opacity-50 dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
           >
-            <span>🔊</span>
+            <Volume2 className="h-4 w-4" strokeWidth={2.3} />
             <span>Слушать</span>
           </button>
 
@@ -533,13 +534,17 @@ export function SpeakingExerciseCard({
               type="button"
               disabled={disabled || speechSupported === null}
               onClick={() => void handleStartSpeaking()}
-              className={`btn-3d inline-flex items-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2.5 text-sm font-black transition ${
+              className={`btn-3d inline-flex items-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2.5 text-sm font-extrabold transition ${
                 isListening
-                  ? 'border-rose-700 bg-rose-500 text-white shadow-md shadow-rose-500/30'
-                  : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-sky-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100'
+                  ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9]'
+                  : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#F1ECE4]'
               }`}
             >
-              <span>{isListening ? '⏹' : '🎙'}</span>
+              {isListening ? (
+                <Square className="h-4 w-4 fill-current" strokeWidth={2.2} />
+              ) : (
+                <Mic className="h-4 w-4 text-[#E06D3B] dark:text-[#EB8558]" strokeWidth={2.3} />
+              )}
               <span>{isListening ? 'Стоп' : evaluation ? 'Повторить' : 'Говорить'}</span>
             </button>
           )}
@@ -549,15 +554,15 @@ export function SpeakingExerciseCard({
         {isListening && (
           <div className="mt-4 space-y-2">
             <div
-              className="mx-auto flex h-3 max-w-xs items-center overflow-hidden rounded-full bg-slate-200/80 p-0.5 dark:bg-slate-800"
+              className="mx-auto flex h-3 max-w-xs items-center overflow-hidden rounded-full bg-[#E6DDD0] p-0.5 dark:bg-[#242D37]"
               aria-label="Уровень голоса"
             >
               <div
-                className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-sky-500 to-rose-500 transition-all duration-75"
+                className="h-full rounded-full bg-gradient-to-r from-[#2E9E6B] via-[#0D7C7B] to-[#E06D3B] transition-all duration-75"
                 style={{ width: `${Math.max(6, voiceLevel)}%` }}
               />
             </div>
-            <div className="text-xs font-bold text-slate-500 dark:text-slate-400">
+            <div className="text-xs font-semibold text-[#5C636B] dark:text-[#A8B0B8]">
               {interimTranscript ? (
                 <span lang={course}>«{interimTranscript}»</span>
               ) : (
@@ -569,18 +574,18 @@ export function SpeakingExerciseCard({
 
         {/* Evaluation summary */}
         {!isListening && evaluation && (
-          <div className="mt-4 space-y-1 rounded-xl bg-white/80 px-3.5 py-2.5 text-xs font-bold dark:bg-slate-900/70">
-            <div className="text-slate-600 dark:text-slate-300">
+          <div className="mt-4 space-y-1 rounded-xl border border-[#E6DDD0] bg-[#FFFDF9] px-3.5 py-2.5 text-xs font-bold dark:border-[#2D3640] dark:bg-[#1C232B]">
+            <div className="text-[#5C636B] dark:text-[#A8B0B8]">
               Распознано:{' '}
-              <span lang={course} className="font-extrabold text-slate-900 dark:text-white">
+              <span lang={course} className="font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
                 «{evaluation.bestTranscript}»
               </span>
             </div>
             <div
               className={
                 evaluation.passed
-                  ? 'text-emerald-600 dark:text-emerald-400'
-                  : 'text-rose-600 dark:text-rose-400'
+                  ? 'text-[#2E9E6B] dark:text-[#44B983]'
+                  : 'text-[#D14949] dark:text-[#E46B6B]'
               }
             >
               Совпадение: {Math.round(evaluation.matchRatio * 100)}% ({evaluation.matchedWords} из{' '}
@@ -593,9 +598,10 @@ export function SpeakingExerciseCard({
         {!isListening && errorMessage && (
           <div
             role="alert"
-            className="mt-4 rounded-xl border border-rose-300 bg-rose-50 px-3.5 py-2.5 text-xs font-extrabold text-rose-700 dark:border-rose-800 dark:bg-rose-950/60 dark:text-rose-300"
+            className="animate-shake mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-[#D14949]/35 bg-[#D14949]/10 px-3.5 py-2.5 text-xs font-bold text-[#B83B3B] dark:border-[#E46B6B]/35 dark:bg-[#E46B6B]/15 dark:text-[#F09A9A]"
           >
-            {errorMessage}
+            <AlertCircle className="h-4 w-4 shrink-0" strokeWidth={2.2} />
+            <span>{errorMessage}</span>
           </div>
         )}
       </div>
@@ -604,9 +610,9 @@ export function SpeakingExerciseCard({
       {speechSupported === false && (
         <div
           role="status"
-          className="space-y-3 rounded-2xl border-2 border-amber-300 bg-amber-50/90 p-4 text-center dark:border-amber-700/80 dark:bg-amber-950/50"
+          className="space-y-3 rounded-2xl border border-[#E06D3B]/40 bg-[#E06D3B]/10 p-4 text-center dark:border-[#EB8558]/35 dark:bg-[#EB8558]/12"
         >
-          <p className="text-xs font-bold leading-relaxed text-amber-900 dark:text-amber-200">
+          <p className="text-xs font-bold leading-relaxed text-[#9C4422] dark:text-[#F09A72]">
             Распознавание речи не поддерживается в этом браузере/режиме PWA, откройте в Chrome или
             Safari
           </p>
@@ -614,9 +620,10 @@ export function SpeakingExerciseCard({
             type="button"
             disabled={disabled}
             onClick={onSkip}
-            className="btn-3d rounded-xl border-2 border-b-4 border-amber-400 bg-white px-4 py-2 text-xs font-black text-amber-900 hover:bg-amber-100 dark:border-amber-700 dark:bg-slate-900 dark:text-amber-200"
+            className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-3 border-[#E06D3B]/50 bg-[#FFFDF9] px-4 py-2 text-xs font-extrabold text-[#9C4422] hover:bg-[#FAF6F0] dark:border-[#EB8558]/40 dark:bg-[#1C232B] dark:text-[#F09A72]"
           >
-            Пропустить упражнение →
+            <span>Пропустить упражнение</span>
+            <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
           </button>
         </div>
       )}

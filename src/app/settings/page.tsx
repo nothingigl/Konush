@@ -1,5 +1,17 @@
 'use client';
 
+import {
+  Gauge,
+  HardDrive,
+  Monitor,
+  Moon,
+  Settings,
+  Shield,
+  Sliders,
+  Sun,
+  Volume2,
+  Zap,
+} from 'lucide-react';
 import Link from 'next/link';
 import React, { useEffect, useState } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
@@ -60,11 +72,25 @@ export default function SettingsPage() {
     setStatusMessage('Офлайн-кэш и локальные данные очищены.');
   };
 
+  const optionBtnClass = (active: boolean) =>
+    `btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-3 px-4 py-2 text-sm font-bold transition ${
+      active
+        ? 'border-[#0D7C7B] bg-[#0D7C7B]/12 text-[#0A5352] dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]'
+        : 'border-[#DDD2C3] bg-[#FAF6F0] text-[#1E242B] hover:border-[#0D7C7B]/50 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#E5E0D8]'
+    }`;
+
   return (
-    <main className="mx-auto flex max-w-3xl flex-col gap-6 px-4 py-8">
-      <header className="space-y-1">
-        <h1 className="text-2xl font-extrabold sm:text-3xl">⚙️ Настройки</h1>
-        <p className="text-sm text-slate-600 dark:text-slate-400">
+    <main className="mx-auto flex max-w-3xl flex-col gap-6 px-4 py-6 sm:py-8">
+      <header className="space-y-1.5">
+        <div className="flex items-center gap-2.5">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0D7C7B]/12 text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+            <Settings className="h-5 w-5" strokeWidth={2.2} />
+          </span>
+          <h1 className="font-display text-2xl font-extrabold text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]">
+            Настройки
+          </h1>
+        </div>
+        <p className="text-sm text-[#5C636B] dark:text-[#A8B0B8]">
           Управляйте дневной целью, темой оформления, скоростью озвучки, размером шрифта и
           офлайн-памятью.
         </p>
@@ -73,19 +99,22 @@ export default function SettingsPage() {
       {statusMessage && (
         <div
           role="status"
-          className="rounded-2xl border border-emerald-300 bg-emerald-50 px-4 py-3 text-xs font-bold text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200"
+          className="animate-pop rounded-2xl border border-[#2E9E6B]/35 bg-[#2E9E6B]/12 px-4 py-3 text-xs font-bold text-[#1D6342] dark:border-[#44B983]/35 dark:bg-[#44B983]/15 dark:text-[#8EE0B9]"
         >
           {statusMessage}
         </div>
       )}
 
       {/* 1. Daily Goal */}
-      <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-bold">1. Цель дня (XP)</h2>
-        <p className="mt-1 text-xs text-slate-500">
+      <section className="surface-card rounded-3xl p-6">
+        <div className="flex items-center gap-2">
+          <Zap className="h-4 w-4 text-[#2E9E6B] dark:text-[#44B983]" strokeWidth={2.3} />
+          <h2 className="font-display text-lg font-extrabold">1. Цель дня (XP)</h2>
+        </div>
+        <p className="mt-1 text-xs text-[#5C636B] dark:text-[#A8B0B8]">
           Мягкая мотивация без штрафов и без сгорания «сердец»:
         </p>
-        <div className="mt-3 flex flex-wrap gap-2.5">
+        <div className="mt-3.5 flex flex-wrap gap-2.5">
           {([10, 20, 30] as DailyGoalXp[]).map((goal) => (
             <button
               key={goal}
@@ -94,50 +123,54 @@ export default function SettingsPage() {
                 void setDailyGoalXp(goal);
                 setStatusMessage(`Дневная цель изменена на ${goal} XP.`);
               }}
-              className={`rounded-xl border px-4 py-2.5 text-sm font-bold transition ${
-                profile.dailyGoalXp === goal
-                  ? 'border-sky-600 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950 dark:text-sky-200'
-                  : 'border-slate-300 hover:bg-slate-50 dark:border-slate-700'
-              }`}
+              className={optionBtnClass(profile.dailyGoalXp === goal)}
             >
-              ⚡ {goal} XP в день
+              <Zap className="h-3.5 w-3.5 text-[#2E9E6B] dark:text-[#44B983]" strokeWidth={2.3} />
+              <span>{goal} XP в день</span>
             </button>
           ))}
         </div>
       </section>
 
       {/* 2. Theme & Font scale */}
-      <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-bold">2. Внешний вид и доступность</h2>
+      <section className="surface-card rounded-3xl p-6">
+        <div className="flex items-center gap-2">
+          <Sliders className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
+          <h2 className="font-display text-lg font-extrabold">2. Внешний вид и доступность</h2>
+        </div>
 
         <div className="mt-4">
-          <div className="text-xs font-bold uppercase text-slate-500">Тема оформления</div>
+          <div className="text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]">
+            Тема оформления
+          </div>
           <div className="mt-2 flex flex-wrap gap-2.5">
             {(
               [
-                { key: 'light' as ThemePreference, label: '☀️ Светлая' },
-                { key: 'dark' as ThemePreference, label: '🌙 Тёмная' },
-                { key: 'system' as ThemePreference, label: '🌓 Системная' },
+                { key: 'light' as ThemePreference, label: 'Светлая', icon: Sun },
+                { key: 'dark' as ThemePreference, label: 'Тёмная', icon: Moon },
+                { key: 'system' as ThemePreference, label: 'Системная', icon: Monitor },
               ] as const
-            ).map((t) => (
-              <button
-                key={t.key}
-                type="button"
-                onClick={() => void setTheme(t.key)}
-                className={`rounded-xl border px-4 py-2 text-sm font-bold ${
-                  (profile.theme ?? 'system') === t.key
-                    ? 'border-sky-600 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950 dark:text-sky-200'
-                    : 'border-slate-300 dark:border-slate-700'
-                }`}
-              >
-                {t.label}
-              </button>
-            ))}
+            ).map((t) => {
+              const Icon = t.icon;
+              return (
+                <button
+                  key={t.key}
+                  type="button"
+                  onClick={() => void setTheme(t.key)}
+                  className={optionBtnClass((profile.theme ?? 'system') === t.key)}
+                >
+                  <Icon className="h-4 w-4" strokeWidth={2.2} />
+                  <span>{t.label}</span>
+                </button>
+              );
+            })}
           </div>
         </div>
 
         <div className="mt-5">
-          <div className="text-xs font-bold uppercase text-slate-500">Масштаб шрифта</div>
+          <div className="text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]">
+            Масштаб шрифта
+          </div>
           <div className="mt-2 flex flex-wrap gap-2.5">
             {(
               [
@@ -150,11 +183,7 @@ export default function SettingsPage() {
                 key={f.key}
                 type="button"
                 onClick={() => void setFontScale(f.key)}
-                className={`rounded-xl border px-4 py-2 text-sm font-bold ${
-                  (profile.fontScale ?? 'normal') === f.key
-                    ? 'border-sky-600 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950 dark:text-sky-200'
-                    : 'border-slate-300 dark:border-slate-700'
-                }`}
+                className={optionBtnClass((profile.fontScale ?? 'normal') === f.key)}
               >
                 {f.label}
               </button>
@@ -163,38 +192,45 @@ export default function SettingsPage() {
         </div>
 
         <div className="mt-5">
-          <div className="text-xs font-bold uppercase text-slate-500">Скорость озвучки</div>
+          <div className="text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]">
+            Скорость озвучки
+          </div>
           <div className="mt-2 flex flex-wrap gap-2.5">
             {(
               [
-                { rate: 0.75 as SpeechRatePreference, label: '🐢 0.75x (Медленно)' },
-                { rate: 1.0 as SpeechRatePreference, label: '🔊 1.0x (Нормально)' },
-                { rate: 1.15 as SpeechRatePreference, label: '⚡ 1.15x (Быстро)' },
+                { rate: 0.75 as SpeechRatePreference, label: '0.75x (Медленно)', icon: Gauge },
+                { rate: 1.0 as SpeechRatePreference, label: '1.0x (Нормально)', icon: Volume2 },
+                { rate: 1.15 as SpeechRatePreference, label: '1.15x (Быстро)', icon: Zap },
               ] as const
-            ).map((s) => (
-              <button
-                key={s.rate}
-                type="button"
-                onClick={() => void setSpeechRate(s.rate)}
-                className={`rounded-xl border px-4 py-2 text-sm font-bold ${
-                  (profile.speechRate ?? 1.0) === s.rate
-                    ? 'border-sky-600 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950 dark:text-sky-200'
-                    : 'border-slate-300 dark:border-slate-700'
-                }`}
-              >
-                {s.label}
-              </button>
-            ))}
+            ).map((s) => {
+              const Icon = s.icon;
+              return (
+                <button
+                  key={s.rate}
+                  type="button"
+                  onClick={() => void setSpeechRate(s.rate)}
+                  className={optionBtnClass((profile.speechRate ?? 1.0) === s.rate)}
+                >
+                  <Icon className="h-4 w-4" strokeWidth={2.2} />
+                  <span>{s.label}</span>
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>
 
       {/* 3. Offline storage */}
-      <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-bold">3. Офлайн-данные и память устройства</h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+      <section className="surface-card rounded-3xl p-6">
+        <div className="flex items-center gap-2">
+          <HardDrive className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
+          <h2 className="font-display text-lg font-extrabold">
+            3. Офлайн-данные и память устройства
+          </h2>
+        </div>
+        <p className="mt-1.5 text-sm text-[#5C636B] dark:text-[#A8B0B8]">
           Занято в хранилище браузера:{' '}
-          <strong>
+          <strong className="text-[#1E242B] dark:text-[#F1ECE4]">
             {storageInfo === null
               ? 'Вычисляется…'
               : storageInfo.quotaMb > 0
@@ -203,7 +239,7 @@ export default function SettingsPage() {
           </strong>
         </p>
         {storageInfo && (
-          <p className="mt-1 text-xs text-slate-500">
+          <p className="mt-1 text-xs text-[#5C636B] dark:text-[#A8B0B8]">
             В офлайн-кэше: страниц — <strong>{storageInfo.contentEntries}</strong>, аудиоклипов —{' '}
             <strong>{storageInfo.audioEntries}</strong>.
           </p>
@@ -211,13 +247,13 @@ export default function SettingsPage() {
         {storageInfo?.quotaLow && (
           <div
             role="alert"
-            className="mt-3 rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2.5 text-xs font-semibold text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-200"
+            className="mt-3 rounded-xl border border-[#E06D3B]/40 bg-[#E06D3B]/10 px-3.5 py-2.5 text-xs font-semibold text-[#963E1B] dark:border-[#EB8558]/40 dark:bg-[#EB8558]/12 dark:text-[#FAD0BC]"
           >
             Свободное место в хранилище браузера почти закончилось. Вы можете очистить офлайн-кэш
             кнопкой ниже — ваш прогресс при этом сохранится.
           </div>
         )}
-        <div className="mt-4 flex flex-wrap gap-3">
+        <div className="mt-4 flex flex-wrap gap-2.5">
           <button
             type="button"
             onClick={() => {
@@ -233,7 +269,7 @@ export default function SettingsPage() {
                   );
               }
             }}
-            className="rounded-xl border border-slate-300 px-4 py-2 text-xs font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+            className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-4 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
           >
             Запросить постоянное хранение (persist)
           </button>
@@ -241,7 +277,7 @@ export default function SettingsPage() {
           <button
             type="button"
             onClick={() => void handleClearMediaCacheOnly()}
-            className="rounded-xl border border-sky-300 bg-sky-50 px-4 py-2 text-xs font-bold text-sky-900 hover:bg-sky-100 dark:border-sky-800 dark:bg-sky-950 dark:text-sky-200"
+            className="btn-3d rounded-xl border border-b-2 border-[#0D7C7B]/35 bg-[#0D7C7B]/10 px-4 py-2 text-xs font-bold text-[#0A5352] hover:bg-[#0D7C7B]/15 dark:border-[#2BB3B1]/35 dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]"
           >
             Очистить офлайн-кэш (сохранить прогресс)
           </button>
@@ -249,7 +285,7 @@ export default function SettingsPage() {
           <button
             type="button"
             onClick={() => void handleClearAllOfflineData()}
-            className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-2 text-xs font-bold text-amber-900 hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-200"
+            className="btn-3d rounded-xl border border-b-2 border-[#E06D3B]/35 bg-[#E06D3B]/10 px-4 py-2 text-xs font-bold text-[#963E1B] hover:bg-[#E06D3B]/15 dark:border-[#EB8558]/35 dark:bg-[#EB8558]/15 dark:text-[#FAD0BC]"
           >
             Очистить все локальные данные
           </button>
@@ -257,11 +293,14 @@ export default function SettingsPage() {
       </section>
 
       {/* 4. Account & Deletion */}
-      <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-bold">4. Аккаунт и конфиденциальность</h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+      <section className="surface-card rounded-3xl p-6">
+        <div className="flex items-center gap-2">
+          <Shield className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
+          <h2 className="font-display text-lg font-extrabold">4. Аккаунт и конфиденциальность</h2>
+        </div>
+        <p className="mt-1.5 text-sm text-[#5C636B] dark:text-[#A8B0B8]">
           Статус:{' '}
-          <strong>
+          <strong className="text-[#1E242B] dark:text-[#F1ECE4]">
             {profile.userId
               ? `Авторизован (${profile.email ?? profile.displayName})`
               : 'Гостевой режим (без регистрации)'}
@@ -272,7 +311,7 @@ export default function SettingsPage() {
           {!profile.userId ? (
             <Link
               href="/auth"
-              className="rounded-xl bg-sky-600 px-4 py-2 text-xs font-bold text-white hover:bg-sky-700"
+              className="btn-3d rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
             >
               Войти или создать облачный профиль
             </Link>
@@ -281,7 +320,7 @@ export default function SettingsPage() {
               <button
                 type="button"
                 onClick={() => void signOut()}
-                className="rounded-xl border border-slate-300 px-4 py-2 text-xs font-bold hover:bg-slate-100 dark:border-slate-700"
+                className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-4 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
               >
                 Выйти из аккаунта
               </button>
@@ -290,7 +329,7 @@ export default function SettingsPage() {
                 <button
                   type="button"
                   onClick={() => setConfirmDelete(true)}
-                  className="rounded-xl border border-rose-300 bg-rose-50 px-4 py-2 text-xs font-bold text-rose-900 hover:bg-rose-100 dark:border-rose-800 dark:bg-rose-950 dark:text-rose-200"
+                  className="btn-3d rounded-xl border border-b-2 border-[#D14949]/40 bg-[#D14949]/10 px-4 py-2 text-xs font-bold text-[#9E2F2F] hover:bg-[#D14949]/15 dark:border-[#E46B6B]/40 dark:bg-[#E46B6B]/15 dark:text-[#F4A6A6]"
                 >
                   Удалить аккаунт навсегда
                 </button>
@@ -304,14 +343,14 @@ export default function SettingsPage() {
                         setStatusMessage('Ваш аккаунт и все данные полностью удалены.');
                       });
                     }}
-                    className="rounded-xl bg-rose-600 px-4 py-2 text-xs font-bold text-white hover:bg-rose-700"
+                    className="btn-3d rounded-xl border-b-3 border-[#A53232] bg-[#D14949] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#BC3D3D]"
                   >
                     Да, удалить аккаунт (delete_my_account)
                   </button>
                   <button
                     type="button"
                     onClick={() => setConfirmDelete(false)}
-                    className="text-xs text-slate-500 underline"
+                    className="text-xs font-bold text-[#5C636B] underline dark:text-[#A8B0B8]"
                   >
                     Отмена
                   </button>

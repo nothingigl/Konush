@@ -1,10 +1,25 @@
 import type { Metadata, Viewport } from 'next';
+import { Nunito, Onest } from 'next/font/google';
 import { AppShell } from '@/components/app-shell';
 import { AppProvider } from '@/components/providers/app-provider';
 import { PwaRegister } from '@/components/pwa-register';
 import { getSiteUrl, SITE_NAME, SITE_TAGLINE_RU } from '@/lib/seo/site';
 import messages from '../../messages/ru.json';
 import './globals.css';
+
+const onest = Onest({
+  subsets: ['latin', 'latin-ext', 'cyrillic'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-sans',
+  display: 'swap',
+});
+
+const nunito = Nunito({
+  subsets: ['latin', 'latin-ext', 'cyrillic'],
+  weight: ['600', '700', '800', '900'],
+  variable: '--font-display',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -33,7 +48,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#0284c7',
+  themeColor: '#0D7C7B',
   width: 'device-width',
   initialScale: 1,
 };
@@ -44,8 +59,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ru">
-      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <html lang="ru" className={`${onest.variable} ${nunito.variable}`}>
+      <body className="min-h-screen bg-[#FAF6F0] font-sans text-[#1E242B] antialiased dark:bg-[#14191F] dark:text-[#F1ECE4]">
         <AppProvider>
           <AppShell>{children}</AppShell>
           <PwaRegister />

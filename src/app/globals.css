@@ -2,28 +2,40 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme inline {
+  --font-sans: var(--font-sans), 'Onest', system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display), 'Nunito', var(--font-sans), system-ui, sans-serif;
+}
+
 :root {
-  --bg-primary: #f4f7fb;
-  --bg-surface: #ffffff;
-  --bg-elevated: #eef2f8;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --border-default: #e2e8f0;
-  --accent-primary: #0ea5e9;
-  --accent-coral: #ff6b4a;
-  --accent-gold: #ffb800;
+  --bg-primary: #faf6f0;
+  --bg-surface: #fffdf9;
+  --bg-elevated: #f3ece1;
+  --text-primary: #1e242b;
+  --text-secondary: #5c636b;
+  --border-default: #e6ddd0;
+  --border-strong: #d5c7b4;
+  --accent-primary: #0d7c7b;
+  --accent-primary-hover: #0a6766;
+  --accent-terracotta: #e06d3b;
+  --accent-olive: #2e9e6b;
+  --accent-danger: #d14949;
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dark {
-  --bg-primary: #0b1020;
-  --bg-surface: #131b2e;
-  --bg-elevated: #1c2742;
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --border-default: #24304d;
-  --accent-primary: #38bdf8;
-  --accent-coral: #ff7a5c;
-  --accent-gold: #fbbf24;
+  --bg-primary: #14191f;
+  --bg-surface: #1c232b;
+  --bg-elevated: #242d37;
+  --text-primary: #f1ece4;
+  --text-secondary: #a8b0b8;
+  --border-default: #2d3640;
+  --border-strong: #3d4854;
+  --accent-primary: #2bb3b1;
+  --accent-primary-hover: #38c5c3;
+  --accent-terracotta: #eb8558;
+  --accent-olive: #44b983;
+  --accent-danger: #e46b6b;
 }
 
 html[data-font-scale='normal'] {
@@ -38,22 +50,55 @@ html[data-font-scale='xlarge'] {
   font-size: 125%;
 }
 
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display), 'Nunito', var(--font-sans), system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
 :focus-visible {
   outline: 3px solid var(--accent-primary);
   outline-offset: 2px;
 }
 
-/* Tactile 3D pressable button utility */
+/* Tactile 3D pressable button physics */
 .btn-3d {
   transition:
-    transform 100ms cubic-bezier(0.2, 0.8, 0.2, 1),
-    box-shadow 100ms cubic-bezier(0.2, 0.8, 0.2, 1),
-    border-color 120ms ease,
-    background-color 120ms ease;
+    transform 130ms var(--ease-spring),
+    box-shadow 130ms var(--ease-spring),
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.btn-3d:hover:not(:disabled) {
+  transform: translateY(-1px);
 }
 
 .btn-3d:active:not(:disabled) {
-  transform: translateY(3px);
+  transform: translateY(2px);
+}
+
+/* Warm tactile card surface */
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1.5px solid var(--border-default);
+  box-shadow:
+    0 1px 0 rgba(30, 36, 43, 0.03),
+    0 8px 24px -12px rgba(45, 35, 22, 0.12);
+}
+
+.dark .surface-card {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.03),
+    0 10px 28px -12px rgba(0, 0, 0, 0.45);
 }
 
 @keyframes float-gentle {
@@ -62,14 +107,18 @@ html[data-font-scale='xlarge'] {
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-5px);
+    transform: translateY(-4px);
   }
 }
 
-@keyframes pop-in {
+@keyframes tile-spring {
   0% {
     opacity: 0;
-    transform: scale(0.94) translateY(8px);
+    transform: scale(0.86) translateY(8px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-1px);
   }
   100% {
     opacity: 1;
@@ -77,26 +126,114 @@ html[data-font-scale='xlarge'] {
   }
 }
 
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes gentle-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-5px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+}
+
+@keyframes success-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(46, 158, 107, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 14px rgba(46, 158, 107, 0);
+  }
+}
+
 @keyframes pulse-halo {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.45);
+    box-shadow: 0 0 0 0 rgba(13, 124, 123, 0.38);
   }
   50% {
-    box-shadow: 0 0 0 12px rgba(14, 165, 233, 0);
+    box-shadow: 0 0 0 13px rgba(13, 124, 123, 0);
+  }
+}
+
+.dark .animate-pulse-halo {
+  animation: pulse-halo-dark 2.4s var(--ease-spring) infinite;
+}
+
+@keyframes pulse-halo-dark {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(43, 179, 177, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 13px rgba(43, 179, 177, 0);
+  }
+}
+
+@keyframes progress-shimmer {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(260%);
   }
 }
 
 .animate-float {
-  animation: float-gentle 2.8s ease-in-out infinite;
+  animation: float-gentle 3s ease-in-out infinite;
 }
 
 .animate-pop {
-  animation: pop-in 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: pop-in 240ms var(--ease-spring) forwards;
+}
+
+.animate-tile-spring {
+  animation: tile-spring 260ms var(--ease-spring) forwards;
+}
+
+.animate-shake {
+  animation: gentle-shake 360ms var(--ease-spring);
+}
+
+.animate-success-pulse {
+  animation: success-pulse 520ms var(--ease-spring);
 }
 
 .animate-pulse-halo {
-  animation: pulse-halo 2.2s ease-in-out infinite;
+  animation: pulse-halo 2.4s var(--ease-spring) infinite;
+}
+
+.progress-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
+  animation: progress-shimmer 2.2s var(--ease-spring) infinite;
 }
 
 /* Safe area bottom padding for mobile PWA bottom nav */

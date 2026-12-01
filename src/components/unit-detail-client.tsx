@@ -1,5 +1,19 @@
 'use client';
 
+import type { LucideIcon } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  Check,
+  CheckCircle2,
+  Download,
+  Headphones,
+  Mic,
+  PenLine,
+  Share2,
+  Volume2,
+} from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
@@ -12,38 +26,38 @@ import { useAppState } from './providers/app-provider';
 
 const SKILL_META: Array<{
   key: SkillKey;
-  emoji: string;
+  icon: LucideIcon;
   title_ru: string;
   desc_ru: string;
-  accentClass: string;
+  iconBgClass: string;
 }> = [
   {
     key: 'speaking',
-    emoji: '🗣',
+    icon: Mic,
     title_ru: 'Говорение',
-    desc_ru: 'Произношение вслух, быстрая подача слов и фраз с самопроверкой',
-    accentClass: 'border-rose-200 dark:border-rose-900/60',
+    desc_ru: 'Произношение вслух с проверкой голоса и подсветкой слов',
+    iconBgClass: 'bg-[#E06D3B]/12 text-[#C45526] dark:bg-[#EB8558]/16 dark:text-[#F09A72]',
   },
   {
     key: 'listening',
-    emoji: '🎧',
+    icon: Headphones,
     title_ru: 'Слушание',
-    desc_ru: 'Понимание скриптов и реплик на слух',
-    accentClass: 'border-sky-200 dark:border-sky-900/60',
+    desc_ru: 'Понимание реплик и диалогов на слух',
+    iconBgClass: 'bg-[#0D7C7B]/12 text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]',
   },
   {
     key: 'writing',
-    emoji: '✍️',
+    icon: PenLine,
     title_ru: 'Письмо',
-    desc_ru: 'Кубики, исправление багов, пары и правописание окончаний',
-    accentClass: 'border-violet-200 dark:border-violet-900/60',
+    desc_ru: 'Кубики, исправление ошибок, пары и правописание окончаний',
+    iconBgClass: 'bg-[#3A5A6E]/12 text-[#3A5A6E] dark:bg-[#6A99B5]/15 dark:text-[#98C1DA]',
   },
   {
     key: 'reading',
-    emoji: '📖',
+    icon: BookOpen,
     title_ru: 'Чтение',
-    desc_ru: 'Чтение мини-историй и диалогов с ответами на вопросы',
-    accentClass: 'border-emerald-200 dark:border-emerald-900/60',
+    desc_ru: 'Мини-истории и диалоги с вопросами на понимание',
+    iconBgClass: 'bg-[#2E9E6B]/12 text-[#217C52] dark:bg-[#44B983]/15 dark:text-[#6CD1A2]',
   },
 ];
 
@@ -114,30 +128,40 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
     null;
 
   return (
-    <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-8">
+    <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-6 sm:py-8">
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
         <Link
           href={`/${unit.course}`}
-          className="font-bold text-sky-600 hover:underline dark:text-sky-400"
+          className="inline-flex items-center gap-1.5 font-bold text-[#0D7C7B] hover:underline dark:text-[#4DD0CE]"
         >
-          ← Карта курса ({unit.course === 'tr' ? 'Турецкий' : 'Английский'})
+          <ArrowLeft className="h-4 w-4" strokeWidth={2.3} />
+          <span>Карта курса ({unit.course === 'tr' ? 'Турецкий' : 'Английский'})</span>
         </Link>
 
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={() => void handleOfflineDownload()}
-            className="rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900"
+            className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
           >
-            {offlineSaved ? '✓ Доступен офлайн' : '📥 Скачать для офлайна'}
+            {offlineSaved ? (
+              <Check className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.6} />
+            ) : (
+              <Download
+                className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#4DD0CE]"
+                strokeWidth={2.2}
+              />
+            )}
+            <span>{offlineSaved ? 'Доступен офлайн' : 'Скачать для офлайна'}</span>
           </button>
 
           <button
             type="button"
             onClick={() => void handleShare()}
-            className="rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900"
+            className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
           >
-            🔗 Поделиться
+            <Share2 className="h-3.5 w-3.5 text-[#5C636B] dark:text-[#A8B0B8]" strokeWidth={2.2} />
+            <span>Поделиться</span>
           </button>
         </div>
       </div>
@@ -145,37 +169,41 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       {shareMsg && (
         <div
           role="status"
-          className="rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-xs font-bold text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200"
+          className="animate-pop rounded-xl border border-[#2E9E6B]/35 bg-[#2E9E6B]/12 px-4 py-2.5 text-xs font-bold text-[#1D6342] dark:border-[#44B983]/35 dark:bg-[#44B983]/15 dark:text-[#8EE0B9]"
         >
           {shareMsg}
         </div>
       )}
 
       {/* Unit Header with Character Guide */}
-      <header className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+      <header className="surface-card rounded-3xl p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <Image
-              src={persona.avatar}
-              alt={persona.name_ru}
-              width={64}
-              height={64}
-              className="rounded-full"
-            />
+            <div className="rounded-full border-2 border-[#E6DDD0] bg-[#FAF6F0] p-1 dark:border-[#36414D] dark:bg-[#242D37]">
+              <Image
+                src={persona.avatar}
+                alt={persona.name_ru}
+                width={60}
+                height={60}
+                className="rounded-full"
+              />
+            </div>
             <div>
-              <span className="rounded-full bg-sky-100 px-3 py-0.5 text-xs font-extrabold text-sky-900 dark:bg-sky-950 dark:text-sky-200">
-                {unit.course === 'tr' ? '🇹🇷 Турецкий' : '🇬🇧 Английский'} · Секция {unit.section} ·{' '}
+              <span className="inline-block rounded-full bg-[#0D7C7B]/12 px-3 py-0.5 text-xs font-extrabold text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+                {unit.course === 'tr' ? 'Турецкий' : 'Английский'} · Секция {unit.section} ·{' '}
                 {unit.boss ? 'Босс' : `Юнит ${unit.section}.${unit.order}`}
               </span>
-              <h1 className="mt-1.5 text-2xl font-black sm:text-3xl">{unit.title_ru}</h1>
-              <p className="text-xs text-slate-500">
+              <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]">
+                {unit.title_ru}
+              </h1>
+              <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">
                 Ведёт урок: <strong>{persona.name_ru}</strong> — {persona.role_ru}
               </p>
             </div>
           </div>
 
           {review && (
-            <div className="rounded-2xl border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs text-amber-900 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-200">
+            <div className="rounded-2xl border border-[#E06D3B]/35 bg-[#E06D3B]/10 px-4 py-2.5 text-xs text-[#963E1B] dark:border-[#EB8558]/35 dark:bg-[#EB8558]/12 dark:text-[#FAD0BC]">
               <div className="font-extrabold">Повторение 1/3/7/14 дн.: шаг {review.step}/4</div>
               <div>Следующее: {new Date(review.dueAt).toLocaleDateString('ru-RU')}</div>
             </div>
@@ -185,13 +213,13 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
 
       {/* 12 Words Section */}
       {!unit.boss && unit.words.length > 0 && (
-        <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+        <section className="surface-card rounded-3xl p-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="text-xl font-extrabold">
+              <h2 className="font-display text-xl font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
                 1. Слова юнита ({unit.words.length}) — 2 минуты
               </h2>
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">
                 Прочитайте список вслух два раза. Нажмите на карточку, чтобы прослушать произношение
                 (скорость {speechRate}x).
               </p>
@@ -200,15 +228,18 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             <button
               type="button"
               onClick={() => void markWordsDone(unit.id, unit.course)}
-              className={`rounded-xl px-4 py-2 text-xs font-extrabold transition ${
+              className={`btn-3d inline-flex items-center gap-1.5 rounded-xl border-b-3 px-4 py-2 text-xs font-extrabold transition ${
                 progress?.wordsDone
-                  ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'
-                  : 'bg-sky-600 text-white hover:bg-sky-700'
+                  ? 'border-[#2E9E6B]/30 bg-[#2E9E6B]/14 text-[#1D6342] dark:bg-[#44B983]/16 dark:text-[#8EE0B9]'
+                  : 'border-[#085453] bg-[#0D7C7B] text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]'
               }`}
             >
-              {progress?.wordsDone
-                ? '✅ Слова прочитаны вслух'
-                : 'Отметить слова прочитанными (2 раза)'}
+              {progress?.wordsDone && <CheckCircle2 className="h-4 w-4" strokeWidth={2.4} />}
+              <span>
+                {progress?.wordsDone
+                  ? 'Слова прочитаны вслух'
+                  : 'Отметить слова прочитанными (2 раза)'}
+              </span>
             </button>
           </div>
 
@@ -226,17 +257,22 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                     rate: speechRate,
                   })
                 }
-                className="flex items-center justify-between rounded-2xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-left transition hover:border-sky-400 hover:bg-sky-50/50 dark:border-slate-800 dark:bg-slate-800/50 dark:hover:border-sky-600"
+                className="btn-3d flex items-center justify-between rounded-2xl border border-b-3 border-[#E6DDD0] bg-[#FAF6F0] px-3.5 py-2.5 text-left transition hover:border-[#0D7C7B]/60 hover:bg-[#FFFDF9] dark:border-[#2D3640] dark:bg-[#14191F]/60 dark:hover:border-[#2BB3B1]/60"
               >
                 <div>
-                  <div lang={unit.course} className="font-extrabold text-slate-900 dark:text-white">
+                  <div
+                    lang={unit.course}
+                    className="font-extrabold text-[#1E242B] dark:text-[#F1ECE4]"
+                  >
                     {word.text}
                   </div>
-                  <div className="text-xs text-slate-600 dark:text-slate-400">{word.ru}</div>
+                  <div className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">{word.ru}</div>
                 </div>
-                <span aria-hidden="true" className="text-base text-sky-600 dark:text-sky-400">
-                  🔊
-                </span>
+                <Volume2
+                  aria-hidden="true"
+                  className="h-4 w-4 shrink-0 text-[#0D7C7B] dark:text-[#4DD0CE]"
+                  strokeWidth={2.2}
+                />
               </button>
             ))}
           </div>
@@ -245,50 +281,63 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
 
       {/* 4 Skills Grid */}
       <section className="space-y-3" aria-label="Навыки юнита">
-        <h2 className="text-xl font-extrabold">2. Четыре навыка (по 2–3 минуты на игру)</h2>
+        <h2 className="font-display text-xl font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+          2. Четыре навыка (по 2–3 минуты на игру)
+        </h2>
 
         <div className="grid gap-4 sm:grid-cols-2">
           {SKILL_META.map((sk) => {
             const exercises = unit.skills[sk.key].exercises;
             const best = getBestScore(sk.key);
             const hasExercises = exercises.length > 0;
+            const SkillIcon = sk.icon;
 
             return (
               <div
                 key={sk.key}
-                className={`flex flex-col justify-between rounded-3xl border-2 bg-white p-5 shadow-xs dark:bg-slate-900 ${sk.accentClass}`}
+                className="surface-card flex flex-col justify-between rounded-3xl p-5"
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <span className="text-2xl">{sk.emoji}</span>
+                    <span
+                      className={`flex h-11 w-11 items-center justify-center rounded-2xl ${sk.iconBgClass}`}
+                    >
+                      <SkillIcon className="h-5 w-5" strokeWidth={2.2} />
+                    </span>
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${
                         best !== null
-                          ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'
-                          : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
+                          ? 'bg-[#2E9E6B]/14 text-[#1D6342] dark:bg-[#44B983]/16 dark:text-[#8EE0B9]'
+                          : 'bg-[#FAF6F0] text-[#6C737B] dark:bg-[#242D37] dark:text-[#8F98A3]'
                       }`}
                     >
                       {best !== null ? `Лучший: ${best}%` : 'Не начато'}
                     </span>
                   </div>
-                  <h3 className="mt-2 text-lg font-extrabold">{sk.title_ru}</h3>
-                  <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{sk.desc_ru}</p>
+                  <h3 className="mt-3 font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+                    {sk.title_ru}
+                  </h3>
+                  <p className="mt-1 text-xs leading-relaxed text-[#5C636B] dark:text-[#A8B0B8]">
+                    {sk.desc_ru}
+                  </p>
                 </div>
 
                 <div className="mt-5">
                   {hasExercises ? (
                     <Link
                       href={`/${unit.course}/units/${unit.slug}/play/${sk.key}`}
-                      className="block w-full rounded-2xl bg-sky-600 py-2.5 text-center text-sm font-extrabold text-white hover:bg-sky-700"
+                      className="btn-3d inline-flex w-full items-center justify-center gap-1.5 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
                     >
-                      {best !== null
-                        ? `Повторить (${exercises.length} упр.)`
-                        : `Начать без регистрации (${exercises.length} упр.)`}{' '}
-                      →
+                      <span>
+                        {best !== null
+                          ? `Повторить (${exercises.length} упр.)`
+                          : `Начать без регистрации (${exercises.length} упр.)`}
+                      </span>
+                      <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
                     </Link>
                   ) : (
-                    <div className="rounded-2xl border border-dashed border-slate-300 py-2.5 text-center text-xs text-slate-500 dark:border-slate-700">
-                      Упражнения наполняются на Этапе 4
+                    <div className="rounded-2xl border border-dashed border-[#DDD2C3] py-2.5 text-center text-xs text-[#6C737B] dark:border-[#2D3640]">
+                      Упражнения скоро появятся
                     </div>
                   )}
                 </div>
@@ -300,23 +349,26 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
 
       {/* Public SEO Example Exercise Preview */}
       {sampleExercise && (
-        <section className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-          <div className="flex flex-wrap items-center justify-between gap-2">
+        <section className="surface-card rounded-3xl p-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <span className="text-xs font-bold uppercase text-sky-600 dark:text-sky-400">
+              <span className="text-xs font-extrabold uppercase tracking-wide text-[#0D7C7B] dark:text-[#4DD0CE]">
                 Пример задания из этого юнита
               </span>
-              <h2 className="mt-1 text-lg font-extrabold">{sampleExercise.prompt_ru}</h2>
+              <h2 className="mt-1 font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+                {sampleExercise.prompt_ru}
+              </h2>
             </div>
             <Link
               href={`/${unit.course}/units/${unit.slug}/play/speaking`}
-              className="rounded-xl bg-emerald-600 px-4 py-2 text-xs font-extrabold text-white hover:bg-emerald-700"
+              className="btn-3d inline-flex items-center gap-1.5 rounded-xl border-b-3 border-[#217C52] bg-[#2E9E6B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#26875B]"
             >
-              Начать практику →
+              <span>Начать практику</span>
+              <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.4} />
             </Link>
           </div>
           {sampleExercise.explain_ru && (
-            <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">
+            <p className="mt-2 text-xs text-[#5C636B] dark:text-[#A8B0B8]">
               Подсказка: {sampleExercise.explain_ru}
             </p>
           )}
