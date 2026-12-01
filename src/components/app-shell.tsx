@@ -69,9 +69,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     void setTheme(next);
   };
 
-  const isHomeActive = pathname === '/';
-  const isMapActive = pathname?.startsWith('/tr') || pathname?.startsWith('/en');
+  const isMapActive =
+    pathname === '/' || pathname?.startsWith('/tr') || pathname?.startsWith('/en');
+  const isLessonActive = pathname === '/lesson';
   const isReviewActive = pathname === '/review';
+  const isStreakActive = pathname === '/streak';
+  const isGoalActive = pathname === '/goal';
   const isProfileActive = pathname === '/profile' || pathname === '/auth';
   const isSettingsActive =
     pathname === '/settings' ||
@@ -102,7 +105,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <div className="flex shrink-0 items-center gap-2.5">
               <Link
                 href="/"
-                aria-label="Konuş! Главная"
+                aria-label="Konuş! Карта уроков"
                 className="flex items-center gap-2 font-display text-[#0D7C7B] transition hover:opacity-90 dark:text-[#2BB3B1]"
               >
                 <BrandLogoMark className="h-8 w-8 shrink-0" />
@@ -125,13 +128,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
             {/* Center: Unified Desktop Navigation */}
             <nav className="hidden items-center gap-1 md:flex" aria-label="Основная навигация">
-              <Link href="/" className={navLinkClass(isHomeActive)}>
-                <Target className="h-4 w-4" strokeWidth={2.2} />
-                <span>Урок</span>
-              </Link>
-              <Link href={`/${activeCourse}`} className={navLinkClass(isMapActive)}>
+              <Link href="/" className={navLinkClass(isMapActive)}>
                 <MapIcon className="h-4 w-4" strokeWidth={2.2} />
                 <span>Карта</span>
+              </Link>
+              <Link href="/lesson" className={navLinkClass(isLessonActive)}>
+                <Target className="h-4 w-4" strokeWidth={2.2} />
+                <span>Урок</span>
               </Link>
               <Link href="/review" className={navLinkClass(isReviewActive)}>
                 <RotateCw className="h-4 w-4" strokeWidth={2.2} />
@@ -155,25 +158,37 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
             </nav>
 
-            {/* Right: Compact Streak, XP, Sync & Theme Controls */}
+            {/* Right: Interactive Streak, Daily Goal, Sync & Theme Controls */}
             <div className="flex shrink-0 items-center gap-1.5 text-xs">
-              <span
-                title="Серия дней подряд"
-                className="inline-flex items-center gap-1 rounded-full bg-[#E06D3B]/12 px-2.5 py-1 font-extrabold text-[#C45526] dark:bg-[#EB8558]/16 dark:text-[#F09A72]"
+              <Link
+                href="/streak"
+                title="Серия дней подряд — открыть календарь"
+                aria-label={`Серия дней: ${streakDays}`}
+                className={`btn-3d inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-extrabold transition ${
+                  isStreakActive
+                    ? 'bg-[#E06D3B] text-[#FFFDF9] ring-2 ring-[#E06D3B]/35'
+                    : 'bg-[#E06D3B]/12 text-[#C45526] hover:bg-[#E06D3B]/20 dark:bg-[#EB8558]/16 dark:text-[#F09A72] dark:hover:bg-[#EB8558]/25'
+                }`}
               >
                 <Flame className="h-3.5 w-3.5" strokeWidth={2.3} />
                 <span className="tabular-nums">{streakDays}</span>
-              </span>
+              </Link>
 
-              <span
-                title="Дневная цель XP"
-                className="inline-flex items-center gap-1 rounded-full bg-[#2E9E6B]/12 px-2.5 py-1 font-extrabold text-[#217C52] dark:bg-[#44B983]/16 dark:text-[#6CD1A2]"
+              <Link
+                href="/goal"
+                title="Дневная цель XP — открыть прогресс и задачи"
+                aria-label={`Цель дня: ${todayXp} из ${profile.dailyGoalXp} XP`}
+                className={`btn-3d inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-extrabold transition ${
+                  isGoalActive
+                    ? 'bg-[#2E9E6B] text-[#FFFDF9] ring-2 ring-[#2E9E6B]/35'
+                    : 'bg-[#2E9E6B]/12 text-[#217C52] hover:bg-[#2E9E6B]/20 dark:bg-[#44B983]/16 dark:text-[#6CD1A2] dark:hover:bg-[#44B983]/25'
+                }`}
               >
                 <Zap className="h-3.5 w-3.5" strokeWidth={2.3} />
                 <span className="tabular-nums">
                   {todayXp}/{profile.dailyGoalXp}
                 </span>
-              </span>
+              </Link>
 
               <button
                 type="button"
@@ -232,20 +247,20 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-[#E6DDD0]/95 bg-[#FFFDF9]/95 backdrop-blur-md md:hidden dark:border-[#2D3640]/95 dark:bg-[#1C232B]/95"
         >
           <div className="mx-auto grid max-w-lg grid-cols-5 px-1.5 pt-1.5">
-            <Link href="/" className={mobileLinkClass(isHomeActive)}>
-              <Target
-                className={`h-5 w-5 transition-transform ${isHomeActive ? 'scale-105' : ''}`}
-                strokeWidth={isHomeActive ? 2.4 : 2}
-              />
-              <span>Урок</span>
-            </Link>
-
-            <Link href={`/${activeCourse}`} className={mobileLinkClass(isMapActive)}>
+            <Link href="/" className={mobileLinkClass(isMapActive)}>
               <MapIcon
                 className={`h-5 w-5 transition-transform ${isMapActive ? 'scale-105' : ''}`}
                 strokeWidth={isMapActive ? 2.4 : 2}
               />
               <span>Карта</span>
+            </Link>
+
+            <Link href="/lesson" className={mobileLinkClass(isLessonActive)}>
+              <Target
+                className={`h-5 w-5 transition-transform ${isLessonActive ? 'scale-105' : ''}`}
+                strokeWidth={isLessonActive ? 2.4 : 2}
+              />
+              <span>Урок</span>
             </Link>
 
             <Link href="/review" className={mobileLinkClass(isReviewActive)}>
