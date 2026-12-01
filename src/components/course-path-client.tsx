@@ -1,6 +1,15 @@
 'use client';
 
-import { Check, CheckCircle2, Compass, Download, Loader2, Sparkles, Trophy } from 'lucide-react';
+import {
+  Check,
+  CheckCircle2,
+  Compass,
+  Download,
+  Loader2,
+  Play,
+  Sparkles,
+  Trophy,
+} from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
@@ -60,8 +69,8 @@ const SECTION_THEMES = [
   },
 ];
 
-// Winding sine-wave horizontal offsets (px) for the stepping-stone path
-const PATH_OFFSETS = [0, 44, 68, 44, 0, -44, -68, -44];
+// Mobile-safe winding sine-wave horizontal offsets (px) for the stepping-stone path
+const PATH_OFFSETS = [0, 34, 52, 34, 0, -34, -52, -34];
 
 export function CoursePathClient({
   course,
@@ -75,9 +84,9 @@ export function CoursePathClient({
   const [downloadProgress, setDownloadProgress] = useState<Record<number, string>>({});
   const unitById = new Map(units.map((u) => [u.id, u]));
 
-  const recommendedUnitId =
-    units.find((u) => u.exerciseCount > 0 && !unitProgressMap[u.id]?.completedAt)?.id ??
-    units[0]?.id;
+  const recommendedUnit =
+    units.find((u) => u.exerciseCount > 0 && !unitProgressMap[u.id]?.completedAt) ?? units[0];
+  const recommendedUnitId = recommendedUnit?.id;
 
   const handleDownloadSection = async (sectionNum: number, sectionUnits: CourseUnitSummary[]) => {
     if (downloadingSection !== null || sectionUnits.length === 0) return;
@@ -106,7 +115,31 @@ export function CoursePathClient({
   };
 
   return (
-    <main className="mx-auto flex max-w-xl flex-col gap-10 px-3 py-5 sm:px-4 sm:py-7">
+    <main className="mx-auto flex max-w-xl flex-col gap-7 overflow-x-hidden px-3.5 py-4 sm:gap-9 sm:px-4 sm:py-6">
+      {/* Compact 1-tap Continue bar for mobile PWA users */}
+      {recommendedUnit && (
+        <div className="surface-card flex items-center justify-between gap-3 rounded-2xl px-4 py-3">
+          <div className="min-w-0 flex-1">
+            <div className="text-[11px] font-extrabold uppercase tracking-wide text-[#0D7C7B] dark:text-[#4DD0CE]">
+              Текущий урок ·{' '}
+              {recommendedUnit.boss
+                ? 'Босс'
+                : `${recommendedUnit.section}.${recommendedUnit.order}`}
+            </div>
+            <div className="truncate font-display text-sm font-extrabold text-[#1E242B] sm:text-base dark:text-[#F1ECE4]">
+              {recommendedUnit.title_ru}
+            </div>
+          </div>
+          <Link
+            href={`/${course.id}/units/${recommendedUnit.slug}`}
+            className="btn-3d inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+          >
+            <Play className="h-3.5 w-3.5 fill-current" strokeWidth={2.3} />
+            <span>Продолжить</span>
+          </Link>
+        </div>
+      )}
+
       {course.sections.map((sec, secIdx) => {
         const theme = SECTION_THEMES[secIdx % SECTION_THEMES.length]!;
         const mascot = CHARACTERS_MAP[theme.mascot] ?? CHARACTERS_MAP.elif!;

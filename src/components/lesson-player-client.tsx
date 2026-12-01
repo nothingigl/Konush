@@ -475,14 +475,18 @@ export function LessonPlayerClient({
 
   return (
     <main
-      className={`mx-auto flex w-full max-w-2xl flex-col px-3 sm:px-5 ${
-        embeddedOnHome ? 'py-4 sm:py-6' : 'min-h-screen justify-center py-4 sm:py-8'
+      className={`mx-auto flex w-full max-w-2xl flex-col sm:px-5 ${
+        embeddedOnHome
+          ? 'min-h-[calc(100dvh-7.5rem)] sm:min-h-0 sm:py-6'
+          : 'min-h-dvh sm:justify-center sm:py-8'
       }`}
     >
-      {/* Unified Tactile Lesson Stage Container */}
-      <div className="surface-card flex flex-col overflow-hidden rounded-3xl">
+      {/* Unified Tactile Lesson Stage Container (full-bleed app screen on mobile, card on desktop) */}
+      <div className="flex flex-1 flex-col bg-[#FFFDF9] sm:surface-card sm:flex-initial sm:overflow-hidden sm:rounded-3xl dark:bg-[#1C232B]">
         {/* Top compact progress & skill bar */}
-        <header className="space-y-3 border-b border-[#E6DDD0]/80 bg-[#FAF6F0]/60 px-4 py-3.5 sm:px-6 dark:border-[#2D3640]/80 dark:bg-[#14191F]/50">
+        <header
+          className={`${!embeddedOnHome ? 'pt-safe' : ''} sticky top-0 z-20 space-y-3 border-b border-[#E6DDD0]/85 bg-[#FAF6F0]/95 px-4 py-3 backdrop-blur-md sm:static sm:px-6 sm:py-3.5 dark:border-[#2D3640]/85 dark:bg-[#14191F]/95`}
+        >
           {embeddedOnHome ? (
             <div className="flex items-center justify-between gap-2">
               <Link
@@ -1196,7 +1200,7 @@ export function LessonPlayerClient({
                                 onClick={() =>
                                   setReadingAnswers((prev) => ({ ...prev, [qIdx]: origIdx }))
                                 }
-                                className={`btn-3d rounded-xl border-2 border-b-4 px-3.5 py-2.5 text-left text-xs font-bold transition ${
+                                className={`btn-3d min-h-11 rounded-xl border-2 border-b-4 px-3.5 py-2.5 text-left text-sm font-bold transition ${
                                   readingAnswers[qIdx] === origIdx
                                     ? 'border-[#0D7C7B] border-b-[#085453] bg-[#0D7C7B]/10 text-[#0A5352] dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15 dark:text-[#E5FAF9]'
                                     : 'border-[#E6DDD0] border-b-[#D5C7B4] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B]/50 dark:border-[#2D3640] dark:border-b-[#1F2730] dark:bg-[#202831] dark:text-[#E5E0D8]'
@@ -1216,16 +1220,18 @@ export function LessonPlayerClient({
           </div>
         </section>
 
-        {/* Attached Bottom Action Dock */}
+        {/* Attached Bottom Action Dock — pinned in thumb zone on mobile */}
         <footer
-          className={`space-y-3 border-t px-4 py-4 sm:px-6 ${
+          className={`sticky bottom-0 z-20 space-y-3 border-t px-4 pt-3.5 backdrop-blur-md sm:static sm:px-6 sm:py-4 ${
+            !embeddedOnHome ? 'pb-safe-dock' : 'pb-4'
+          } ${
             feedback?.status === 'correct'
-              ? 'border-[#2E9E6B]/30 bg-[#2E9E6B]/10 dark:border-[#44B983]/30 dark:bg-[#44B983]/12'
+              ? 'border-[#2E9E6B]/30 bg-[#EDF8F2]/96 dark:border-[#44B983]/30 dark:bg-[#182B24]/96'
               : feedback?.status === 'almost_correct'
-                ? 'border-[#E06D3B]/30 bg-[#E06D3B]/10 dark:border-[#EB8558]/30 dark:bg-[#EB8558]/12'
+                ? 'border-[#E06D3B]/30 bg-[#FDF2EC]/96 dark:border-[#EB8558]/30 dark:bg-[#2B1F1B]/96'
                 : feedback?.status === 'incorrect'
-                  ? 'border-[#D14949]/30 bg-[#D14949]/10 dark:border-[#E46B6B]/30 dark:bg-[#E46B6B]/12'
-                  : 'border-[#E6DDD0]/80 bg-[#FAF6F0]/70 dark:border-[#2D3640]/80 dark:bg-[#14191F]/50'
+                  ? 'border-[#D14949]/30 bg-[#FBEFEF]/96 dark:border-[#E46B6B]/30 dark:bg-[#2B1B1D]/96'
+                  : 'border-[#E6DDD0]/90 bg-[#FAF6F0]/96 dark:border-[#2D3640]/90 dark:bg-[#14191F]/96'
           }`}
         >
           {feedback && (
