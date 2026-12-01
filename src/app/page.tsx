@@ -1,23 +1,35 @@
-import { HomeTrainerClient } from '@/components/home-trainer-client';
-import { getAllUnitsForCourse, getUnitById } from '@/lib/content/loader';
-import type { CourseId, Unit } from '@/lib/content/schema';
+import type { CourseUnitSummary } from '@/components/course-path-client';
+import { HomeMapClient } from '@/components/home-map-client';
+import { getAllUnitsForCourse, getCourseData } from '@/lib/content/loader';
+import type { Course, CourseId } from '@/lib/content/schema';
+
+function buildUnitSummaries(courseId: CourseId): CourseUnitSummary[] {
+  return getAllUnitsForCourse(courseId).map((u) => ({
+    id: u.id,
+    section: u.section,
+    order: u.order,
+    slug: u.slug,
+    title_ru: u.title_ru,
+    boss: u.boss,
+    wordCount: u.words.length,
+    exerciseCount:
+      u.skills.speaking.exercises.length +
+      u.skills.listening.exercises.length +
+      u.skills.writing.exercises.length +
+      u.skills.reading.exercises.length,
+  }));
+}
 
 export default function HomePage() {
-  const trStarter = getUnitById('tr', 'tr-1-1');
-  const enStarter = getUnitById('en', 'en-1-1');
-
-  const trUnits = getAllUnitsForCourse('tr');
-  const enUnits = getAllUnitsForCourse('en');
-
-  const starterUnits: Record<CourseId, Unit> = {
-    tr: trStarter ?? trUnits[0]!,
-    en: enStarter ?? enUnits[0]!,
+  const courses: Record<CourseId, Course> = {
+    tr: getCourseData('tr'),
+    en: getCourseData('en'),
   };
 
-  const courseUnitOrder: Record<CourseId, string[]> = {
-    tr: trUnits.map((u) => u.id),
-    en: enUnits.map((u) => u.id),
+  const unitsByCourse: Record<CourseId, CourseUnitSummary[]> = {
+    tr: buildUnitSummaries('tr'),
+    en: buildUnitSummaries('en'),
   };
 
-  return <HomeTrainerClient starterUnits={starterUnits} courseUnitOrder={courseUnitOrder} />;
+  return <HomeMapClient courses={courses} unitsByCourse={unitsByCourse} />;
 }
