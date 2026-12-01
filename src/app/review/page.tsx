@@ -98,8 +98,8 @@ export default function ReviewPage() {
     activeCourse === 'tr' ? '/tr/units/1-1-food-and-drinks' : '/en/units/1-1-learn-basic-phrases';
 
   return (
-    <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-6 sm:py-8">
-      <header className="surface-card rounded-3xl p-6 sm:p-7">
+    <main className="mx-auto flex max-w-4xl flex-col gap-4 px-3.5 py-4 sm:gap-6 sm:px-4 sm:py-8">
+      <header className="surface-card rounded-3xl p-4 sm:p-7">
         <div className="inline-flex items-center gap-1.5 rounded-full bg-[#E06D3B]/12 px-3 py-1 text-xs font-extrabold text-[#C45526] dark:bg-[#EB8558]/16 dark:text-[#F09A72]">
           <RotateCw className="h-3.5 w-3.5" strokeWidth={2.3} />
           <span>Интервальное повторение 1 → 3 → 7 → 14 дней</span>

@@ -138,9 +138,9 @@ export default function ProfilePage() {
   };
 
   return (
-    <main className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-6 sm:py-8">
+    <main className="mx-auto flex max-w-4xl flex-col gap-4 px-3.5 py-4 sm:gap-6 sm:px-4 sm:py-8">
       {/* Profile header card */}
-      <section className="surface-card rounded-3xl p-6">
+      <section className="surface-card rounded-3xl p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
             <div className="rounded-full border-2 border-[#E6DDD0] bg-[#FAF6F0] p-1 dark:border-[#36414D] dark:bg-[#242D37]">
@@ -455,7 +455,7 @@ export default function ProfilePage() {
               type="text"
               value={nameInput}
               onChange={(e) => setNameOverride(e.target.value)}
-              className="mt-1.5 w-full rounded-xl border border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2.5 text-sm font-semibold text-[#1E242B] focus:border-[#0D7C7B] focus:bg-[#FFFDF9] dark:border-[#36414D] dark:bg-[#14191F] dark:text-[#F1ECE4] dark:focus:border-[#2BB3B1]"
+              className="mt-1.5 min-h-11 w-full rounded-xl border border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2.5 text-base font-semibold text-[#1E242B] focus:border-[#0D7C7B] focus:bg-[#FFFDF9] dark:border-[#36414D] dark:bg-[#14191F] dark:text-[#F1ECE4] dark:focus:border-[#2BB3B1]"
             />
           </div>
           <button

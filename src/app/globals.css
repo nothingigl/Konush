@@ -50,9 +50,19 @@ html[data-font-scale='xlarge'] {
   font-size: 125%;
 }
 
+html,
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
+  overscroll-behavior-y: none;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+[role='button'] {
+  touch-action: manipulation;
 }
 
 h1,
@@ -236,9 +246,17 @@ h3,
   animation: progress-shimmer 2.2s var(--ease-spring) infinite;
 }
 
-/* Safe area bottom padding for mobile PWA bottom nav */
+/* Safe area padding for notch / Dynamic Island and mobile PWA bottom bar */
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
 .pb-safe {
   padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pb-safe-dock {
+  padding-bottom: max(0.875rem, env(safe-area-inset-bottom));
 }
 
 @media (prefers-reduced-motion: reduce) {

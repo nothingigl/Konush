@@ -29,6 +29,16 @@ export const metadata: Metadata = {
   },
   description: messages.app.subtitle,
   manifest: '/manifest.webmanifest',
+  applicationName: SITE_NAME,
+  appleWebApp: {
+    capable: true,
+    title: SITE_NAME,
+    statusBarStyle: 'default',
+  },
+  icons: {
+    icon: '/icons/icon-192.svg',
+    apple: '/icons/icon-192.svg',
+  },
   alternates: {
     canonical: '/',
   },
@@ -48,9 +58,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#0D7C7B',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#FAF6F0' },
+    { media: '(prefers-color-scheme: dark)', color: '#14191F' },
+  ],
   width: 'device-width',
   initialScale: 1,
+  viewportFit: 'cover',
 };
 
 export default function RootLayout({
@@ -60,7 +74,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ru" className={`${onest.variable} ${nunito.variable}`}>
-      <body className="min-h-screen bg-[#FAF6F0] font-sans text-[#1E242B] antialiased dark:bg-[#14191F] dark:text-[#F1ECE4]">
+      <body className="min-h-dvh bg-[#FAF6F0] font-sans text-[#1E242B] antialiased dark:bg-[#14191F] dark:text-[#F1ECE4]">
         <AppProvider>
           <AppShell>{children}</AppShell>
           <PwaRegister />
