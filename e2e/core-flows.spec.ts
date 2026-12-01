@@ -27,9 +27,8 @@ test.describe('Konuş! Core MVP E2E Flows', () => {
     await expect(page).toHaveURL(/\/tr\/units\/1-1-food-and-drinks\/play\/speaking/);
 
     for (let step = 0; step < 8; step++) {
-      await page.getByRole('button', { name: /Получилось/i }).click();
       await page.getByRole('button', { name: /Проверить/i }).click();
-      const nextBtn = page.getByRole('button', { name: /Далее|Завершить урок/i });
+      const nextBtn = page.getByRole('button', { name: /Дальше|Забрать \+10 XP/i });
       await nextBtn.click();
     }
 

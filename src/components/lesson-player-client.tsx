@@ -6,6 +6,12 @@ import React, { useEffect, useRef, useState } from 'react';
 import { playReferenceAudio, stopReferenceAudio } from '@/lib/audio/speech';
 import { getCharacterPersona } from '@/lib/content/characters';
 import { checkTypedAnswer } from '@/lib/content/normalize';
+import {
+  cleanOptionLabels,
+  createDerangedOrder,
+  createSeededOrder,
+  stripTranslationHint,
+} from '@/lib/content/options';
 import type { Exercise, Unit } from '@/lib/content/schema';
 import type { SkillKey } from '@/lib/db/dexie';
 import { useAppState } from './providers/app-provider';
@@ -67,7 +73,6 @@ export function LessonPlayerClient({
   });
   const [matchedLeftIndex, setMatchedLeftIndex] = useState<number | null>(null);
   const [completedPairs, setCompletedPairs] = useState<number[]>([]);
-  const [speakSelfGrade, setSpeakSelfGrade] = useState<'ok' | 'retry' | null>(null);
   const [readingAnswers, setReadingAnswers] = useState<Record<number, number>>({});
 
   // Local-only microphone recording state for speak_repeat
@@ -158,10 +163,9 @@ export function LessonPlayerClient({
     if (!currentExercise || feedback) return false;
     switch (currentExercise.type) {
       case 'word_card':
+      case 'speak_repeat':
       case 'order_items':
         return true;
-      case 'speak_repeat':
-        return speakSelfGrade !== null;
       case 'multiple_choice':
       case 'listen_choose':
       case 'odd_one_out':
@@ -187,13 +191,9 @@ export function LessonPlayerClient({
     let detail: string | null = null;
 
     switch (ex.type) {
-      case 'word_card': {
-        status = 'correct';
-        break;
-      }
+      case 'word_card':
       case 'speak_repeat': {
-        status = speakSelfGrade === 'retry' ? 'almost_correct' : 'correct';
-        detail = speakSelfGrade === 'retry' ? 'Отличная практика — повтори ещё раз вслух!' : null;
+        status = 'correct';
         break;
       }
       case 'multiple_choice':
@@ -201,7 +201,8 @@ export function LessonPlayerClient({
         if (selectedChoice === null) return;
         status = selectedChoice === ex.correct_index ? 'correct' : 'incorrect';
         if (status === 'incorrect') {
-          detail = `Правильно: ${ex.options[ex.correct_index]}`;
+          const cleanedOptions = cleanOptionLabels(ex.options);
+          detail = `Правильно: ${cleanedOptions[ex.correct_index]}`;
         }
         break;
       }
@@ -209,7 +210,8 @@ export function LessonPlayerClient({
         if (selectedChoice === null) return;
         status = selectedChoice === ex.odd_index ? 'correct' : 'incorrect';
         if (status === 'incorrect') {
-          detail = `Лишнее: ${ex.items[ex.odd_index]}`;
+          const cleanedItems = cleanOptionLabels(ex.items);
+          detail = `Лишнее: ${cleanedItems[ex.odd_index]}`;
         }
         break;
       }
@@ -263,7 +265,7 @@ export function LessonPlayerClient({
         );
         status = allCorrect ? 'correct' : 'incorrect';
         if (!allCorrect) {
-          detail = `Ключ: ${ex.questions.map((q) => q.accepted[0]).join('; ')}`;
+          detail = `Ключ: ${ex.questions.map((q) => stripTranslationHint(q.accepted[0]!)).join('; ')}`;
         }
         break;
       }
@@ -296,7 +298,6 @@ export function LessonPlayerClient({
       setSelectedTiles([]);
       setMatchedLeftIndex(null);
       setCompletedPairs([]);
-      setSpeakSelfGrade(null);
       stopReferenceAudio();
       setReadingAnswers({});
       setFeedback(null);
@@ -635,195 +636,187 @@ export function LessonPlayerClient({
                   <audio controls src={recordedAudioUrl} className="mt-4 h-9 w-full" />
                 )}
               </div>
-
-              <div className="grid grid-cols-2 gap-3">
-                <button
-                  type="button"
-                  disabled={Boolean(feedback)}
-                  onClick={() => setSpeakSelfGrade('ok')}
-                  className={`btn-3d rounded-2xl border-2 border-b-4 py-3 text-sm font-black ${
-                    speakSelfGrade === 'ok'
-                      ? 'border-emerald-600 bg-emerald-500 text-white shadow-md shadow-emerald-500/20'
-                      : 'border-slate-200 border-b-slate-300 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-200'
-                  }`}
-                >
-                  👍 Получилось
-                </button>
-                <button
-                  type="button"
-                  disabled={Boolean(feedback)}
-                  onClick={() => setSpeakSelfGrade('retry')}
-                  className={`btn-3d rounded-2xl border-2 border-b-4 py-3 text-sm font-black ${
-                    speakSelfGrade === 'retry'
-                      ? 'border-amber-600 bg-amber-500 text-white shadow-md shadow-amber-500/20'
-                      : 'border-slate-200 border-b-slate-300 bg-slate-50 text-slate-700 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-200'
-                  }`}
-                >
-                  🔁 Ещё раз
-                </button>
-              </div>
             </div>
           )}
 
           {/* 3. listen_choose & multiple_choice */}
-          {(ex.type === 'listen_choose' || ex.type === 'multiple_choice') && (
-            <div className="space-y-4">
-              {ex.type === 'listen_choose' ? (
-                <div className="flex items-center justify-center gap-3 py-2">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      void playReferenceAudio({
-                        text: ex.transcript,
-                        course: unit.course,
-                        audioRelPath: ex.audio,
-                        rate: speechRate,
-                      })
-                    }
-                    className="btn-3d flex h-16 items-center gap-2.5 rounded-2xl border-b-4 border-sky-700 bg-gradient-to-b from-sky-400 to-sky-500 px-6 text-base font-black text-white shadow-lg shadow-sky-500/30 hover:brightness-105"
-                  >
-                    <span className="text-2xl">🔊</span>
-                    <span>Слушать</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      void playReferenceAudio({
-                        text: ex.transcript,
-                        course: unit.course,
-                        audioRelPath: ex.audio,
-                        rate: 0.75,
-                      })
-                    }
-                    title="Медленно"
-                    className="btn-3d flex h-16 w-16 items-center justify-center rounded-2xl border-2 border-b-4 border-slate-200 bg-slate-50 text-2xl hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800"
-                  >
-                    🐢
-                  </button>
-                </div>
-              ) : (
-                ex.question_text && (
-                  <div
-                    lang={unit.course}
-                    className="rounded-2xl bg-slate-100/90 px-4 py-3.5 text-center text-xl font-black text-slate-900 dark:bg-slate-800/80 dark:text-white"
-                  >
-                    {ex.question_text}
-                  </div>
-                )
-              )}
-
-              <div className="grid gap-2.5">
-                {ex.options.map((opt, idx) => {
-                  const isSelected = selectedChoice === idx;
-                  return (
-                    <button
-                      key={opt}
-                      type="button"
-                      disabled={Boolean(feedback)}
-                      onClick={() => setSelectedChoice(idx)}
-                      className={`btn-3d flex items-center gap-3 rounded-2xl border-2 border-b-4 px-3.5 py-3 text-left text-sm font-extrabold transition ${
-                        isSelected
-                          ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-950 dark:bg-sky-950/70 dark:text-sky-100'
-                          : 'border-slate-200 border-b-slate-300 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700/80 dark:border-b-slate-900 dark:bg-slate-800/60 dark:hover:bg-slate-800'
-                      }`}
-                    >
-                      <span
-                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-black ${
-                          isSelected
-                            ? 'bg-sky-500 text-white'
-                            : 'bg-slate-100 text-slate-500 dark:bg-slate-700 dark:text-slate-300'
-                        }`}
+          {(ex.type === 'listen_choose' || ex.type === 'multiple_choice') &&
+            (() => {
+              const cleanedOptions = cleanOptionLabels(ex.options);
+              const optionOrder = createSeededOrder(ex.options.length, `${ex.id}:options`);
+              return (
+                <div className="space-y-4">
+                  {ex.type === 'listen_choose' ? (
+                    <div className="flex items-center justify-center gap-3 py-2">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          void playReferenceAudio({
+                            text: ex.transcript,
+                            course: unit.course,
+                            audioRelPath: ex.audio,
+                            rate: speechRate,
+                          })
+                        }
+                        className="btn-3d flex h-16 items-center gap-2.5 rounded-2xl border-b-4 border-sky-700 bg-gradient-to-b from-sky-400 to-sky-500 px-6 text-base font-black text-white shadow-lg shadow-sky-500/30 hover:brightness-105"
                       >
-                        {CHOICE_LETTERS[idx] ?? idx + 1}
-                      </span>
-                      <span className="leading-snug">{opt}</span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          )}
+                        <span className="text-2xl">🔊</span>
+                        <span>Слушать</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          void playReferenceAudio({
+                            text: ex.transcript,
+                            course: unit.course,
+                            audioRelPath: ex.audio,
+                            rate: 0.75,
+                          })
+                        }
+                        title="Медленно"
+                        className="btn-3d flex h-16 w-16 items-center justify-center rounded-2xl border-2 border-b-4 border-slate-200 bg-slate-50 text-2xl hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800"
+                      >
+                        🐢
+                      </button>
+                    </div>
+                  ) : (
+                    ex.question_text && (
+                      <div
+                        lang={unit.course}
+                        className="rounded-2xl bg-slate-100/90 px-4 py-3.5 text-center text-xl font-black text-slate-900 dark:bg-slate-800/80 dark:text-white"
+                      >
+                        {ex.question_text}
+                      </div>
+                    )
+                  )}
+
+                  <div className="grid gap-2.5">
+                    {optionOrder.map((origIdx, displayIdx) => {
+                      const label = cleanedOptions[origIdx]!;
+                      const isSelected = selectedChoice === origIdx;
+                      return (
+                        <button
+                          key={`${origIdx}-${label}`}
+                          type="button"
+                          disabled={Boolean(feedback)}
+                          onClick={() => setSelectedChoice(origIdx)}
+                          className={`btn-3d flex items-center gap-3 rounded-2xl border-2 border-b-4 px-3.5 py-3 text-left text-sm font-extrabold transition ${
+                            isSelected
+                              ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-950 dark:bg-sky-950/70 dark:text-sky-100'
+                              : 'border-slate-200 border-b-slate-300 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700/80 dark:border-b-slate-900 dark:bg-slate-800/60 dark:hover:bg-slate-800'
+                          }`}
+                        >
+                          <span
+                            className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-black ${
+                              isSelected
+                                ? 'bg-sky-500 text-white'
+                                : 'bg-slate-100 text-slate-500 dark:bg-slate-700 dark:text-slate-300'
+                            }`}
+                          >
+                            {CHOICE_LETTERS[displayIdx] ?? displayIdx + 1}
+                          </span>
+                          <span className="leading-snug">{label}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
 
           {/* 4. odd_one_out */}
-          {ex.type === 'odd_one_out' && (
-            <div className="grid grid-cols-2 gap-3">
-              {ex.items.map((item, idx) => {
-                const isSelected = selectedChoice === idx;
-                return (
-                  <button
-                    key={item}
-                    type="button"
-                    disabled={Boolean(feedback)}
-                    onClick={() => setSelectedChoice(idx)}
-                    lang={unit.course}
-                    className={`btn-3d rounded-2xl border-2 border-b-4 p-4 text-center text-base font-black transition ${
-                      isSelected
-                        ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-950 dark:bg-sky-950/70 dark:text-sky-100'
-                        : 'border-slate-200 border-b-slate-300 bg-white hover:bg-slate-50 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/60'
-                    }`}
-                  >
-                    {item}
-                  </button>
-                );
-              })}
-            </div>
-          )}
-
-          {/* 5. build_sentence ("Кубики") */}
-          {ex.type === 'build_sentence' && (
-            <div className="space-y-4">
-              {ex.source_text && (
-                <div className="rounded-2xl bg-gradient-to-r from-sky-50 to-indigo-50 px-4 py-3 text-center text-base font-black text-slate-800 dark:from-sky-950/50 dark:to-indigo-950/50 dark:text-slate-100">
-                  {ex.source_text}
-                </div>
-              )}
-
-              <div className="min-h-16 rounded-2xl border-2 border-dashed border-sky-300/80 bg-slate-50/80 p-3 dark:border-sky-800/70 dark:bg-slate-900/60">
-                {selectedTiles.length === 0 ? (
-                  <div className="flex h-10 items-center justify-center text-xs font-bold text-slate-400">
-                    Нажимай на слова ниже ✨
-                  </div>
-                ) : (
-                  <div className="flex flex-wrap gap-2">
-                    {selectedTiles.map((bankIdx, pos) => (
+          {ex.type === 'odd_one_out' &&
+            (() => {
+              const cleanedItems = cleanOptionLabels(ex.items);
+              const itemOrder = createSeededOrder(ex.items.length, `${ex.id}:odd`);
+              return (
+                <div className="grid grid-cols-2 gap-3">
+                  {itemOrder.map((origIdx) => {
+                    const item = cleanedItems[origIdx]!;
+                    const isSelected = selectedChoice === origIdx;
+                    return (
                       <button
-                        key={`${bankIdx}-${pos}`}
+                        key={`${origIdx}-${item}`}
                         type="button"
                         disabled={Boolean(feedback)}
-                        onClick={() => setSelectedTiles((prev) => prev.filter((_, i) => i !== pos))}
+                        onClick={() => setSelectedChoice(origIdx)}
                         lang={unit.course}
-                        className="btn-3d animate-pop rounded-xl border-b-4 border-sky-700 bg-sky-500 px-3.5 py-2 text-sm font-black text-white shadow-xs"
+                        className={`btn-3d rounded-2xl border-2 border-b-4 p-4 text-center text-base font-black transition ${
+                          isSelected
+                            ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-950 dark:bg-sky-950/70 dark:text-sky-100'
+                            : 'border-slate-200 border-b-slate-300 bg-white hover:bg-slate-50 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/60'
+                        }`}
                       >
-                        {ex.bank[bankIdx]}
+                        {item}
                       </button>
-                    ))}
-                  </div>
-                )}
-              </div>
+                    );
+                  })}
+                </div>
+              );
+            })()}
 
-              <div className="flex flex-wrap justify-center gap-2 pt-1">
-                {ex.bank.map((word, idx) => {
-                  const used = selectedTiles.includes(idx);
-                  return (
-                    <button
-                      key={`${word}-${idx}`}
-                      type="button"
-                      disabled={used || Boolean(feedback)}
-                      onClick={() => setSelectedTiles((prev) => [...prev, idx])}
-                      lang={unit.course}
-                      className={`btn-3d rounded-xl border-2 border-b-4 px-4 py-2 text-sm font-extrabold transition ${
-                        used
-                          ? 'border-slate-200 bg-slate-100 text-transparent dark:border-slate-800 dark:bg-slate-800/50'
-                          : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-sky-400 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800 dark:text-slate-100'
-                      }`}
-                    >
-                      {word}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          )}
+          {/* 5. build_sentence ("Кубики") */}
+          {ex.type === 'build_sentence' &&
+            (() => {
+              const bankOrder = createSeededOrder(ex.bank.length, `${ex.id}:bank`);
+              return (
+                <div className="space-y-4">
+                  {ex.source_text && (
+                    <div className="rounded-2xl bg-gradient-to-r from-sky-50 to-indigo-50 px-4 py-3 text-center text-base font-black text-slate-800 dark:from-sky-950/50 dark:to-indigo-950/50 dark:text-slate-100">
+                      {ex.source_text}
+                    </div>
+                  )}
+
+                  <div className="min-h-16 rounded-2xl border-2 border-dashed border-sky-300/80 bg-slate-50/80 p-3 dark:border-sky-800/70 dark:bg-slate-900/60">
+                    {selectedTiles.length === 0 ? (
+                      <div className="flex h-10 items-center justify-center text-xs font-bold text-slate-400">
+                        Нажимай на слова ниже ✨
+                      </div>
+                    ) : (
+                      <div className="flex flex-wrap gap-2">
+                        {selectedTiles.map((bankIdx, pos) => (
+                          <button
+                            key={`${bankIdx}-${pos}`}
+                            type="button"
+                            disabled={Boolean(feedback)}
+                            onClick={() =>
+                              setSelectedTiles((prev) => prev.filter((_, i) => i !== pos))
+                            }
+                            lang={unit.course}
+                            className="btn-3d animate-pop rounded-xl border-b-4 border-sky-700 bg-sky-500 px-3.5 py-2 text-sm font-black text-white shadow-xs"
+                          >
+                            {ex.bank[bankIdx]}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="flex flex-wrap justify-center gap-2 pt-1">
+                    {bankOrder.map((origIdx) => {
+                      const word = ex.bank[origIdx]!;
+                      const used = selectedTiles.includes(origIdx);
+                      return (
+                        <button
+                          key={`${word}-${origIdx}`}
+                          type="button"
+                          disabled={used || Boolean(feedback)}
+                          onClick={() => setSelectedTiles((prev) => [...prev, origIdx])}
+                          lang={unit.course}
+                          className={`btn-3d rounded-xl border-2 border-b-4 px-4 py-2 text-sm font-extrabold transition ${
+                            used
+                              ? 'border-slate-200 bg-slate-100 text-transparent dark:border-slate-800 dark:bg-slate-800/50'
+                              : 'border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-sky-400 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800 dark:text-slate-100'
+                          }`}
+                        >
+                          {word}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
 
           {/* 6. type_answer, listen_type, fix_bug */}
           {(ex.type === 'type_answer' || ex.type === 'listen_type' || ex.type === 'fix_bug') && (
@@ -893,62 +886,72 @@ export function LessonPlayerClient({
           )}
 
           {/* 7. match_pairs */}
-          {ex.type === 'match_pairs' && (
-            <div className="grid grid-cols-2 gap-3">
-              <div className="space-y-2.5">
-                {ex.pairs.map((p, idx) => {
-                  const done = completedPairs.includes(idx);
-                  const active = matchedLeftIndex === idx;
-                  return (
-                    <button
-                      key={`left-${p.left}-${idx}`}
-                      type="button"
-                      disabled={done || Boolean(feedback)}
-                      onClick={() => setMatchedLeftIndex(idx)}
-                      lang={unit.course}
-                      className={`btn-3d w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-black transition ${
-                        done
-                          ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-55 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
-                          : active
-                            ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-900 dark:bg-sky-950 dark:text-sky-200'
-                            : 'border-slate-200 border-b-slate-300 bg-white dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70'
-                      }`}
-                    >
-                      {done ? `✓ ${p.left}` : p.left}
-                    </button>
-                  );
-                })}
-              </div>
+          {ex.type === 'match_pairs' &&
+            (() => {
+              const cleanedLeft = cleanOptionLabels(ex.pairs.map((p) => p.left));
+              const cleanedRight = cleanOptionLabels(ex.pairs.map((p) => p.right));
+              const leftOrder = createSeededOrder(ex.pairs.length, `${ex.id}:left`);
+              const rightOrder = createDerangedOrder(leftOrder, `${ex.id}:right`);
 
-              <div className="space-y-2.5">
-                {ex.pairs.map((p, idx) => {
-                  const done = completedPairs.includes(idx);
-                  return (
-                    <button
-                      key={`right-${p.right}-${idx}`}
-                      type="button"
-                      disabled={done || Boolean(feedback)}
-                      onClick={() => {
-                        if (matchedLeftIndex === idx) {
-                          setCompletedPairs((prev) => [...prev, idx]);
-                          setMatchedLeftIndex(null);
-                        } else if (matchedLeftIndex !== null) {
-                          setMatchedLeftIndex(null);
-                        }
-                      }}
-                      className={`btn-3d w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-bold transition ${
-                        done
-                          ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-55 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
-                          : 'border-slate-200 border-b-slate-300 bg-white hover:border-sky-400 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70'
-                      }`}
-                    >
-                      {done ? `✓ ${p.right}` : p.right}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          )}
+              return (
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="space-y-2.5">
+                    {leftOrder.map((origIdx) => {
+                      const label = cleanedLeft[origIdx]!;
+                      const done = completedPairs.includes(origIdx);
+                      const active = matchedLeftIndex === origIdx;
+                      return (
+                        <button
+                          key={`left-${origIdx}-${label}`}
+                          type="button"
+                          disabled={done || Boolean(feedback)}
+                          onClick={() => setMatchedLeftIndex(origIdx)}
+                          lang={unit.course}
+                          className={`btn-3d w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-black transition ${
+                            done
+                              ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-55 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                              : active
+                                ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-900 dark:bg-sky-950 dark:text-sky-200'
+                                : 'border-slate-200 border-b-slate-300 bg-white dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70'
+                          }`}
+                        >
+                          {done ? `✓ ${label}` : label}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <div className="space-y-2.5">
+                    {rightOrder.map((origIdx) => {
+                      const label = cleanedRight[origIdx]!;
+                      const done = completedPairs.includes(origIdx);
+                      return (
+                        <button
+                          key={`right-${origIdx}-${label}`}
+                          type="button"
+                          disabled={done || Boolean(feedback)}
+                          onClick={() => {
+                            if (matchedLeftIndex === origIdx) {
+                              setCompletedPairs((prev) => [...prev, origIdx]);
+                              setMatchedLeftIndex(null);
+                            } else if (matchedLeftIndex !== null) {
+                              setMatchedLeftIndex(null);
+                            }
+                          }}
+                          className={`btn-3d w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-bold transition ${
+                            done
+                              ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-55 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                              : 'border-slate-200 border-b-slate-300 bg-white hover:border-sky-400 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70'
+                          }`}
+                        >
+                          {done ? `✓ ${label}` : label}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
 
           {/* 8. order_items */}
           {ex.type === 'order_items' && (
@@ -1029,30 +1032,41 @@ export function LessonPlayerClient({
                 </button>
               </div>
 
-              {ex.questions.map((q, qIdx) => (
-                <div key={q.question_ru} className="space-y-2">
-                  <div className="text-sm font-extrabold">{q.question_ru}</div>
-                  {q.options && (
-                    <div className="grid gap-2 sm:grid-cols-2">
-                      {q.options.map((opt, optIdx) => (
-                        <button
-                          key={opt}
-                          type="button"
-                          disabled={Boolean(feedback)}
-                          onClick={() => setReadingAnswers((prev) => ({ ...prev, [qIdx]: optIdx }))}
-                          className={`btn-3d rounded-xl border-2 border-b-4 px-3.5 py-2.5 text-left text-xs font-extrabold ${
-                            readingAnswers[qIdx] === optIdx
-                              ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-950 dark:bg-sky-950 dark:text-sky-100'
-                              : 'border-slate-200 border-b-slate-300 bg-white dark:border-slate-700 dark:bg-slate-800/70'
-                          }`}
-                        >
-                          {opt}
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              ))}
+              {ex.questions.map((q, qIdx) => {
+                const cleanedOptions = q.options ? cleanOptionLabels(q.options) : null;
+                const optionOrder = q.options
+                  ? createSeededOrder(q.options.length, `${ex.id}:q${qIdx}`)
+                  : null;
+                return (
+                  <div key={q.question_ru} className="space-y-2">
+                    <div className="text-sm font-extrabold">{q.question_ru}</div>
+                    {cleanedOptions && optionOrder && (
+                      <div className="grid gap-2 sm:grid-cols-2">
+                        {optionOrder.map((origIdx) => {
+                          const label = cleanedOptions[origIdx]!;
+                          return (
+                            <button
+                              key={`${origIdx}-${label}`}
+                              type="button"
+                              disabled={Boolean(feedback)}
+                              onClick={() =>
+                                setReadingAnswers((prev) => ({ ...prev, [qIdx]: origIdx }))
+                              }
+                              className={`btn-3d rounded-xl border-2 border-b-4 px-3.5 py-2.5 text-left text-xs font-extrabold ${
+                                readingAnswers[qIdx] === origIdx
+                                  ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-950 dark:bg-sky-950 dark:text-sky-100'
+                                  : 'border-slate-200 border-b-slate-300 bg-white dark:border-slate-700 dark:bg-slate-800/70'
+                              }`}
+                            >
+                              {label}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
             </div>
           )}
         </div>
