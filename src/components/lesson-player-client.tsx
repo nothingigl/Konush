@@ -32,6 +32,28 @@ const SKILL_TITLES: Record<SkillKey, string> = {
 
 const CHOICE_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
+const PAIR_CARD_STYLES = [
+  'border-sky-400 border-b-sky-500 bg-sky-50 text-sky-950 dark:border-sky-500/80 dark:border-b-sky-600 dark:bg-sky-950/60 dark:text-sky-100',
+  'border-violet-400 border-b-violet-500 bg-violet-50 text-violet-950 dark:border-violet-500/80 dark:border-b-violet-600 dark:bg-violet-950/60 dark:text-violet-100',
+  'border-amber-400 border-b-amber-500 bg-amber-50 text-amber-950 dark:border-amber-500/80 dark:border-b-amber-600 dark:bg-amber-950/60 dark:text-amber-100',
+  'border-teal-400 border-b-teal-500 bg-teal-50 text-teal-950 dark:border-teal-500/80 dark:border-b-teal-600 dark:bg-teal-950/60 dark:text-teal-100',
+  'border-fuchsia-400 border-b-fuchsia-500 bg-fuchsia-50 text-fuchsia-950 dark:border-fuchsia-500/80 dark:border-b-fuchsia-600 dark:bg-fuchsia-950/60 dark:text-fuchsia-100',
+  'border-lime-500 border-b-lime-600 bg-lime-50 text-lime-950 dark:border-lime-500/80 dark:border-b-lime-600 dark:bg-lime-950/60 dark:text-lime-100',
+  'border-orange-400 border-b-orange-500 bg-orange-50 text-orange-950 dark:border-orange-500/80 dark:border-b-orange-600 dark:bg-orange-950/60 dark:text-orange-100',
+  'border-cyan-400 border-b-cyan-500 bg-cyan-50 text-cyan-950 dark:border-cyan-500/80 dark:border-b-cyan-600 dark:bg-cyan-950/60 dark:text-cyan-100',
+];
+
+const PAIR_PILL_STYLES = [
+  'bg-sky-500 text-white',
+  'bg-violet-500 text-white',
+  'bg-amber-500 text-white',
+  'bg-teal-500 text-white',
+  'bg-fuchsia-500 text-white',
+  'bg-lime-600 text-white',
+  'bg-orange-500 text-white',
+  'bg-cyan-500 text-white',
+];
+
 export function LessonPlayerClient({
   unit,
   skill,
@@ -71,8 +93,9 @@ export function LessonPlayerClient({
     const first = exercises[0];
     return first?.type === 'order_items' ? [...first.items_shuffled] : [];
   });
-  const [matchedLeftIndex, setMatchedLeftIndex] = useState<number | null>(null);
-  const [completedPairs, setCompletedPairs] = useState<number[]>([]);
+  const [selectedMatchLeft, setSelectedMatchLeft] = useState<number | null>(null);
+  const [selectedMatchRight, setSelectedMatchRight] = useState<number | null>(null);
+  const [matchedPairs, setMatchedPairs] = useState<Array<{ left: number; right: number }>>([]);
   const [readingAnswers, setReadingAnswers] = useState<Record<number, number>>({});
 
   // Local-only microphone recording state for speak_repeat
@@ -171,7 +194,7 @@ export function LessonPlayerClient({
       case 'odd_one_out':
         return selectedChoice !== null;
       case 'match_pairs':
-        return completedPairs.length >= currentExercise.pairs.length;
+        return matchedPairs.length >= currentExercise.pairs.length;
       case 'build_sentence':
         return selectedTiles.length > 0;
       case 'type_answer':
@@ -216,8 +239,16 @@ export function LessonPlayerClient({
         break;
       }
       case 'match_pairs': {
-        if (completedPairs.length < ex.pairs.length) return;
-        status = 'correct';
+        if (matchedPairs.length < ex.pairs.length) return;
+        const allCorrect =
+          matchedPairs.length === ex.pairs.length &&
+          matchedPairs.every((pair) => pair.left === pair.right);
+        status = allCorrect ? 'correct' : 'incorrect';
+        if (!allCorrect) {
+          const cleanedLeft = cleanOptionLabels(ex.pairs.map((p) => p.left));
+          const cleanedRight = cleanOptionLabels(ex.pairs.map((p) => p.right));
+          detail = `Правильно: ${cleanedLeft.map((l, i) => `${l} — ${cleanedRight[i]}`).join(', ')}`;
+        }
         break;
       }
       case 'build_sentence': {
@@ -296,8 +327,9 @@ export function LessonPlayerClient({
       setTextInput('');
       setSelectedChoice(null);
       setSelectedTiles([]);
-      setMatchedLeftIndex(null);
-      setCompletedPairs([]);
+      setSelectedMatchLeft(null);
+      setSelectedMatchRight(null);
+      setMatchedPairs([]);
       stopReferenceAudio();
       setReadingAnswers({});
       setFeedback(null);
@@ -893,29 +925,89 @@ export function LessonPlayerClient({
               const leftOrder = createSeededOrder(ex.pairs.length, `${ex.id}:left`);
               const rightOrder = createDerangedOrder(leftOrder, `${ex.id}:right`);
 
+              const connectPair = (leftIdx: number, rightIdx: number) => {
+                setMatchedPairs((prev) => [
+                  ...prev.filter((p) => p.left !== leftIdx && p.right !== rightIdx),
+                  { left: leftIdx, right: rightIdx },
+                ]);
+                setSelectedMatchLeft(null);
+                setSelectedMatchRight(null);
+              };
+
+              const handleLeftClick = (leftIdx: number) => {
+                if (feedback) return;
+                const existingIdx = matchedPairs.findIndex((p) => p.left === leftIdx);
+                if (existingIdx !== -1 && selectedMatchRight === null) {
+                  setMatchedPairs((prev) => prev.filter((p) => p.left !== leftIdx));
+                  return;
+                }
+                if (selectedMatchRight !== null) {
+                  connectPair(leftIdx, selectedMatchRight);
+                  return;
+                }
+                setSelectedMatchLeft((prev) => (prev === leftIdx ? null : leftIdx));
+              };
+
+              const handleRightClick = (rightIdx: number) => {
+                if (feedback) return;
+                const existingIdx = matchedPairs.findIndex((p) => p.right === rightIdx);
+                if (existingIdx !== -1 && selectedMatchLeft === null) {
+                  setMatchedPairs((prev) => prev.filter((p) => p.right !== rightIdx));
+                  return;
+                }
+                if (selectedMatchLeft !== null) {
+                  connectPair(selectedMatchLeft, rightIdx);
+                  return;
+                }
+                setSelectedMatchRight((prev) => (prev === rightIdx ? null : rightIdx));
+              };
+
               return (
                 <div className="grid grid-cols-2 gap-3">
                   <div className="space-y-2.5">
                     {leftOrder.map((origIdx) => {
                       const label = cleanedLeft[origIdx]!;
-                      const done = completedPairs.includes(origIdx);
-                      const active = matchedLeftIndex === origIdx;
+                      const pairIdx = matchedPairs.findIndex((p) => p.left === origIdx);
+                      const pair = pairIdx !== -1 ? (matchedPairs[pairIdx] ?? null) : null;
+                      const active = selectedMatchLeft === origIdx;
+                      const isCorrectAfterCheck =
+                        Boolean(feedback) && pair !== null && pair.left === pair.right;
+                      const isWrongAfterCheck =
+                        Boolean(feedback) && pair !== null && pair.left !== pair.right;
+
+                      const cardClass = isCorrectAfterCheck
+                        ? 'border-emerald-400 border-b-emerald-500 bg-emerald-50 text-emerald-800 dark:border-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-200'
+                        : isWrongAfterCheck
+                          ? 'border-rose-400 border-b-rose-500 bg-rose-50 text-rose-800 dark:border-rose-700 dark:bg-rose-950/60 dark:text-rose-200'
+                          : active
+                            ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-900 ring-2 ring-sky-400/50 dark:bg-sky-950 dark:text-sky-100'
+                            : pairIdx !== -1
+                              ? PAIR_CARD_STYLES[pairIdx % PAIR_CARD_STYLES.length]!
+                              : 'border-slate-200 border-b-slate-300 bg-white dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70';
+
                       return (
                         <button
                           key={`left-${origIdx}-${label}`}
                           type="button"
-                          disabled={done || Boolean(feedback)}
-                          onClick={() => setMatchedLeftIndex(origIdx)}
+                          disabled={Boolean(feedback)}
+                          onClick={() => handleLeftClick(origIdx)}
                           lang={unit.course}
-                          className={`btn-3d w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-black transition ${
-                            done
-                              ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-55 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
-                              : active
-                                ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-900 dark:bg-sky-950 dark:text-sky-200'
-                                : 'border-slate-200 border-b-slate-300 bg-white dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70'
-                          }`}
+                          className={`btn-3d flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-black transition ${cardClass}`}
                         >
-                          {done ? `✓ ${label}` : label}
+                          {pairIdx !== -1 && (
+                            <span
+                              className={`inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md text-[11px] font-black ${
+                                isCorrectAfterCheck
+                                  ? 'bg-emerald-500 text-white'
+                                  : isWrongAfterCheck
+                                    ? 'bg-rose-500 text-white'
+                                    : PAIR_PILL_STYLES[pairIdx % PAIR_PILL_STYLES.length]!
+                              }`}
+                            >
+                              {isCorrectAfterCheck ? '✓' : isWrongAfterCheck ? '✕' : pairIdx + 1}
+                            </span>
+                          )}
+                          <span>{label}</span>
                         </button>
                       );
                     })}
@@ -924,27 +1016,46 @@ export function LessonPlayerClient({
                   <div className="space-y-2.5">
                     {rightOrder.map((origIdx) => {
                       const label = cleanedRight[origIdx]!;
-                      const done = completedPairs.includes(origIdx);
+                      const pairIdx = matchedPairs.findIndex((p) => p.right === origIdx);
+                      const pair = pairIdx !== -1 ? (matchedPairs[pairIdx] ?? null) : null;
+                      const active = selectedMatchRight === origIdx;
+                      const isCorrectAfterCheck =
+                        Boolean(feedback) && pair !== null && pair.left === pair.right;
+                      const isWrongAfterCheck =
+                        Boolean(feedback) && pair !== null && pair.left !== pair.right;
+
+                      const cardClass = isCorrectAfterCheck
+                        ? 'border-emerald-400 border-b-emerald-500 bg-emerald-50 text-emerald-800 dark:border-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-200'
+                        : isWrongAfterCheck
+                          ? 'border-rose-400 border-b-rose-500 bg-rose-50 text-rose-800 dark:border-rose-700 dark:bg-rose-950/60 dark:text-rose-200'
+                          : active
+                            ? 'border-sky-500 border-b-sky-600 bg-sky-50 text-sky-900 ring-2 ring-sky-400/50 dark:bg-sky-950 dark:text-sky-100'
+                            : pairIdx !== -1
+                              ? PAIR_CARD_STYLES[pairIdx % PAIR_CARD_STYLES.length]!
+                              : 'border-slate-200 border-b-slate-300 bg-white hover:border-sky-400 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70';
+
                       return (
                         <button
                           key={`right-${origIdx}-${label}`}
                           type="button"
-                          disabled={done || Boolean(feedback)}
-                          onClick={() => {
-                            if (matchedLeftIndex === origIdx) {
-                              setCompletedPairs((prev) => [...prev, origIdx]);
-                              setMatchedLeftIndex(null);
-                            } else if (matchedLeftIndex !== null) {
-                              setMatchedLeftIndex(null);
-                            }
-                          }}
-                          className={`btn-3d w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-bold transition ${
-                            done
-                              ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-55 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
-                              : 'border-slate-200 border-b-slate-300 bg-white hover:border-sky-400 dark:border-slate-700 dark:border-b-slate-900 dark:bg-slate-800/70'
-                          }`}
+                          disabled={Boolean(feedback)}
+                          onClick={() => handleRightClick(origIdx)}
+                          className={`btn-3d flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-3 py-3 text-center text-sm font-bold transition ${cardClass}`}
                         >
-                          {done ? `✓ ${label}` : label}
+                          {pairIdx !== -1 && (
+                            <span
+                              className={`inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md text-[11px] font-black ${
+                                isCorrectAfterCheck
+                                  ? 'bg-emerald-500 text-white'
+                                  : isWrongAfterCheck
+                                    ? 'bg-rose-500 text-white'
+                                    : PAIR_PILL_STYLES[pairIdx % PAIR_PILL_STYLES.length]!
+                              }`}
+                            >
+                              {isCorrectAfterCheck ? '✓' : isWrongAfterCheck ? '✕' : pairIdx + 1}
+                            </span>
+                          )}
+                          <span>{label}</span>
                         </button>
                       );
                     })}
