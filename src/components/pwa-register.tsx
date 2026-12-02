@@ -199,7 +199,7 @@ export function PwaRegister() {
               type="button"
               onClick={dismissInstallBanner}
               aria-label="Скрыть предложение установки"
-              className="flex h-7 w-7 items-center justify-center rounded-lg text-[#838A92] hover:bg-[#F3ECE1] dark:hover:bg-[#242D37]"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] hover:bg-[var(--bg-elevated)]"
             >
               <X className="h-4 w-4" strokeWidth={2.2} />
             </button>

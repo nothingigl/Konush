@@ -1,6 +1,14 @@
 'use client';
 
-import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
 import type { CourseId, Unit } from '@/lib/content/schema';
 import {
   getDefaultLocalProfile,
@@ -29,6 +37,37 @@ import {
 } from '@/lib/sync/engine';
 import { computeStreakDays, toLocalDayString } from '@/lib/sync/merge';
 
+const UI_PREFS_STORAGE_KEY = 'konush_ui_prefs_v1';
+
+interface CachedUiPrefs {
+  theme?: ThemePreference;
+  fontScale?: FontScalePreference;
+  preferredCourse?: CourseId;
+}
+
+function writeCachedUiPrefs(prefs: CachedUiPrefs): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const raw = window.localStorage.getItem(UI_PREFS_STORAGE_KEY);
+    const prev = raw ? (JSON.parse(raw) as CachedUiPrefs) : {};
+    window.localStorage.setItem(UI_PREFS_STORAGE_KEY, JSON.stringify({ ...prev, ...prefs }));
+  } catch {
+    // Ignore storage errors (private mode / quota)
+  }
+}
+
+export function readCachedPreferredCourse(): CourseId | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = window.localStorage.getItem(UI_PREFS_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as CachedUiPrefs;
+    return parsed.preferredCourse === 'en' ? 'en' : parsed.preferredCourse === 'tr' ? 'tr' : null;
+  } catch {
+    return null;
+  }
+}
+
 export interface AppContextValue {
   ready: boolean;
   isOnline: boolean;
@@ -53,6 +92,7 @@ export interface AppContextValue {
     dailyGoalXp: DailyGoalXp;
     displayName?: string;
     avatarKey?: string;
+    awardStarterXp?: boolean;
   }) => Promise<void>;
   markWordsDone: (unitId: string, courseId: CourseId) => Promise<void>;
   completeSkillSession: (params: {
@@ -83,7 +123,7 @@ const AppContext = createContext<AppContextValue | null>(null);
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
-  const [profile, setProfile] = useState<LocalProfileRecord>(getDefaultLocalProfile());
+  const [profile, setProfile] = useState<LocalProfileRecord>(() => getDefaultLocalProfile());
   const [unitProgressMap, setUnitProgressMap] = useState<Record<string, LocalUnitProgressRecord>>(
     {},
   );
@@ -98,6 +138,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   });
 
   const cloudSyncEnabled = isSupabaseConfigured();
+  const profileUserIdRef = useRef<string | null>(null);
+  const syncInFlightRef = useRef(false);
 
   // Apply theme (light/dark/system) and font-scale to document.documentElement
   useEffect(() => {
@@ -142,31 +184,65 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       db.syncQueue.count(),
     ]);
 
+    profileUserIdRef.current = prof.userId;
+    writeCachedUiPrefs({
+      theme: prof.theme ?? 'system',
+      fontScale: prof.fontScale ?? 'normal',
+      preferredCourse: prof.preferredCourse,
+    });
+
     const nowMs = Date.now();
     setProfile(prof);
     setUnitProgressMap(Object.fromEntries(units.map((u) => [u.unitId, u])));
     setReviewStateMap(Object.fromEntries(reviews.map((r) => [r.unitId, r])));
     setDueReviews(reviews.filter((r) => new Date(r.dueAt).getTime() <= nowMs));
     setDailyActivities(days);
-    setSyncStatus((prev) => ({ ...prev, pendingCount }));
+    setSyncStatus((prev) =>
+      prev.pendingCount === pendingCount ? prev : { ...prev, pendingCount },
+    );
   }, []);
 
-  const triggerSync = useCallback(async () => {
-    setSyncStatus((prev) => ({ ...prev, state: 'syncing' }));
-    const report = await synchronizeWithCloud();
-    setSyncStatus(report);
-    await reloadFromDexie();
-  }, [reloadFromDexie]);
+  const triggerSync = useCallback(
+    async (options?: { force?: boolean }) => {
+      if (syncInFlightRef.current) return;
+      // Avoid unnecessary full-tree re-renders in guest mode when cloud sync is inactive
+      if (!options?.force && (!cloudSyncEnabled || !profileUserIdRef.current)) {
+        return;
+      }
+
+      syncInFlightRef.current = true;
+      setSyncStatus((prev) => (prev.state === 'syncing' ? prev : { ...prev, state: 'syncing' }));
+      try {
+        const report = await synchronizeWithCloud();
+        setSyncStatus(report);
+        if (report.state === 'synced') {
+          await reloadFromDexie();
+        }
+      } finally {
+        syncInFlightRef.current = false;
+      }
+    },
+    [cloudSyncEnabled, reloadFromDexie],
+  );
+
+  const triggerSyncPublic = useCallback(async () => {
+    await triggerSync({ force: true });
+  }, [triggerSync]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
     const db = getLocalDb();
+    let disposed = false;
+
     const init = async () => {
       setIsOnline(navigator.onLine);
       await reloadFromDexie();
+      if (disposed) return;
       setReady(true);
-      await triggerSync();
+      if (cloudSyncEnabled && profileUserIdRef.current) {
+        await triggerSync({ force: true });
+      }
     };
 
     void init();
@@ -196,14 +272,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     }, 60_000);
 
     let unsubscribeAuth: (() => void) | null = null;
-    let disposed = false;
 
-    if (isSupabaseConfigured()) {
+    if (cloudSyncEnabled) {
       void getSupabaseBrowserClient().then((supabase) => {
         if (!supabase || disposed) return;
         const authSub = supabase.auth.onAuthStateChange((event) => {
           if (event === 'SIGNED_IN' || event === 'TOKEN_REFRESHED' || event === 'USER_UPDATED') {
-            void triggerSync();
+            void triggerSync({ force: true });
           } else if (event === 'SIGNED_OUT') {
             void (async () => {
               const current = await ensureLocalProfile(db);
@@ -229,68 +304,63 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       window.clearInterval(intervalId);
       unsubscribeAuth?.();
     };
-  }, [reloadFromDexie, triggerSync]);
+  }, [cloudSyncEnabled, reloadFromDexie, triggerSync]);
 
   const setPreferredCourse = useCallback(
     async (course: CourseId) => {
+      // Optimistic update for instant TR <-> EN switching
+      setProfile((prev) => ({ ...prev, preferredCourse: course }));
+      writeCachedUiPrefs({ preferredCourse: course });
       await updateLocalProfilePreferences({ preferredCourse: course });
-      await reloadFromDexie();
       void triggerSync();
     },
-    [reloadFromDexie, triggerSync],
+    [triggerSync],
   );
 
   const setDailyGoalXp = useCallback(
     async (goal: DailyGoalXp) => {
+      setProfile((prev) => ({ ...prev, dailyGoalXp: goal }));
       await updateLocalProfilePreferences({ dailyGoalXp: goal });
-      await reloadFromDexie();
       void triggerSync();
     },
-    [reloadFromDexie, triggerSync],
+    [triggerSync],
   );
 
   const setDisplayName = useCallback(
     async (name: string) => {
       const trimmed = name.trim().slice(0, 80) || 'Ученик';
+      setProfile((prev) => ({ ...prev, displayName: trimmed }));
       await updateLocalProfilePreferences({ displayName: trimmed });
-      await reloadFromDexie();
       void triggerSync();
     },
-    [reloadFromDexie, triggerSync],
+    [triggerSync],
   );
 
   const setAvatarKey = useCallback(
     async (avatarKey: string) => {
+      setProfile((prev) => ({ ...prev, avatarKey }));
       await updateLocalProfilePreferences({ avatarKey });
-      await reloadFromDexie();
       void triggerSync();
     },
-    [reloadFromDexie, triggerSync],
+    [triggerSync],
   );
 
-  const setTheme = useCallback(
-    async (theme: ThemePreference) => {
-      await updateLocalProfilePreferences({ theme });
-      await reloadFromDexie();
-    },
-    [reloadFromDexie],
-  );
+  const setTheme = useCallback(async (theme: ThemePreference) => {
+    setProfile((prev) => ({ ...prev, theme }));
+    writeCachedUiPrefs({ theme });
+    await updateLocalProfilePreferences({ theme });
+  }, []);
 
-  const setSpeechRate = useCallback(
-    async (speechRate: SpeechRatePreference) => {
-      await updateLocalProfilePreferences({ speechRate });
-      await reloadFromDexie();
-    },
-    [reloadFromDexie],
-  );
+  const setSpeechRate = useCallback(async (speechRate: SpeechRatePreference) => {
+    setProfile((prev) => ({ ...prev, speechRate }));
+    await updateLocalProfilePreferences({ speechRate });
+  }, []);
 
-  const setFontScale = useCallback(
-    async (fontScale: FontScalePreference) => {
-      await updateLocalProfilePreferences({ fontScale });
-      await reloadFromDexie();
-    },
-    [reloadFromDexie],
-  );
+  const setFontScale = useCallback(async (fontScale: FontScalePreference) => {
+    setProfile((prev) => ({ ...prev, fontScale }));
+    writeCachedUiPrefs({ fontScale });
+    await updateLocalProfilePreferences({ fontScale });
+  }, []);
 
   const completeOnboarding = useCallback(
     async (params: {
@@ -298,7 +368,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       dailyGoalXp: DailyGoalXp;
       displayName?: string;
       avatarKey?: string;
+      awardStarterXp?: boolean;
     }) => {
+      writeCachedUiPrefs({ preferredCourse: params.course });
       await updateLocalProfilePreferences({
         preferredCourse: params.course,
         dailyGoalXp: params.dailyGoalXp,
@@ -306,6 +378,21 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         ...(params.avatarKey ? { avatarKey: params.avatarKey } : {}),
         onboardingDone: true,
       });
+
+      if (params.awardStarterXp) {
+        const db = getLocalDb();
+        const today = toLocalDayString();
+        const existing = await db.dailyActivity.get(today);
+        const nowIso = new Date().toISOString();
+        await db.dailyActivity.put({
+          day: today,
+          xp: (existing?.xp ?? 0) + 10,
+          lessons: (existing?.lessons ?? 0) + 1,
+          seconds: (existing?.seconds ?? 0) + 30,
+          updatedAt: nowIso,
+        });
+      }
+
       await reloadFromDexie();
       void triggerSync();
     },
@@ -389,46 +476,82 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     await reloadFromDexie();
   }, [reloadFromDexie]);
 
-  const todayStr = toLocalDayString();
-  const todayXp = dailyActivities.find((d) => d.day === todayStr)?.xp ?? 0;
-  const streakDays = computeStreakDays(dailyActivities, todayStr);
+  // Hydration-safe: only compute local day stats after client mount (`ready`)
+  const { todayXp, streakDays } = useMemo(() => {
+    if (!ready || dailyActivities.length === 0) {
+      return { todayXp: 0, streakDays: 0 };
+    }
+    const todayStr = toLocalDayString();
+    return {
+      todayXp: dailyActivities.find((d) => d.day === todayStr)?.xp ?? 0,
+      streakDays: computeStreakDays(dailyActivities, todayStr),
+    };
+  }, [dailyActivities, ready]);
 
-  return (
-    <AppContext.Provider
-      value={{
-        ready,
-        isOnline,
-        cloudSyncEnabled,
-        profile,
-        unitProgressMap,
-        reviewStateMap,
-        dueReviews,
-        dailyActivities,
-        todayXp,
-        streakDays,
-        syncStatus,
-        setPreferredCourse,
-        setDailyGoalXp,
-        setDisplayName,
-        setAvatarKey,
-        setTheme,
-        setSpeechRate,
-        setFontScale,
-        completeOnboarding,
-        markWordsDone,
-        completeSkillSession,
-        submitFeedback,
-        cacheUnitOffline,
-        getCachedUnit,
-        triggerSync,
-        signOut,
-        clearLocalData,
-        deleteAccount,
-      }}
-    >
-      {children}
-    </AppContext.Provider>
+  const contextValue = useMemo<AppContextValue>(
+    () => ({
+      ready,
+      isOnline,
+      cloudSyncEnabled,
+      profile,
+      unitProgressMap,
+      reviewStateMap,
+      dueReviews,
+      dailyActivities,
+      todayXp,
+      streakDays,
+      syncStatus,
+      setPreferredCourse,
+      setDailyGoalXp,
+      setDisplayName,
+      setAvatarKey,
+      setTheme,
+      setSpeechRate,
+      setFontScale,
+      completeOnboarding,
+      markWordsDone,
+      completeSkillSession,
+      submitFeedback,
+      cacheUnitOffline,
+      getCachedUnit,
+      triggerSync: triggerSyncPublic,
+      signOut,
+      clearLocalData,
+      deleteAccount,
+    }),
+    [
+      ready,
+      isOnline,
+      cloudSyncEnabled,
+      profile,
+      unitProgressMap,
+      reviewStateMap,
+      dueReviews,
+      dailyActivities,
+      todayXp,
+      streakDays,
+      syncStatus,
+      setPreferredCourse,
+      setDailyGoalXp,
+      setDisplayName,
+      setAvatarKey,
+      setTheme,
+      setSpeechRate,
+      setFontScale,
+      completeOnboarding,
+      markWordsDone,
+      completeSkillSession,
+      submitFeedback,
+      cacheUnitOffline,
+      getCachedUnit,
+      triggerSyncPublic,
+      signOut,
+      clearLocalData,
+      deleteAccount,
+    ],
   );
+
+  return <AppContext.Provider value={contextValue}>{children}</AppContext.Provider>;
 }
 
 export function useAppState(): AppContextValue {

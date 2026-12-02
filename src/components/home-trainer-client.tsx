@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { Loader2 } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CourseId, Unit } from '@/lib/content/schema';
 import type { LocalUnitProgressRecord, SkillKey } from '@/lib/db/dexie';
 import { LessonPlayerClient } from './lesson-player-client';
@@ -24,13 +25,15 @@ export function HomeTrainerClient({
   starterUnits: Record<CourseId, Unit>;
   courseUnitOrder: Record<CourseId, string[]>;
 }) {
-  const { profile, unitProgressMap } = useAppState();
+  const { ready, profile, unitProgressMap, getCachedUnit, cacheUnitOffline } = useAppState();
   const activeCourse: CourseId = profile.preferredCourse === 'en' ? 'en' : 'tr';
 
   const [loadedUnits, setLoadedUnits] = useState<Record<string, Unit>>(() => ({
     [starterUnits.tr.id]: starterUnits.tr,
     [starterUnits.en.id]: starterUnits.en,
   }));
+  const [failedUnitIds, setFailedUnitIds] = useState<Record<string, boolean>>({});
+  const fetchedIdsRef = useRef<Set<string>>(new Set([starterUnits.tr.id, starterUnits.en.id]));
 
   const [manualSkill, setManualSkill] = useState<{
     course: CourseId;
@@ -46,24 +49,60 @@ export function HomeTrainerClient({
   }, [activeCourse, courseUnitOrder, starterUnits, unitProgressMap]);
 
   useEffect(() => {
-    if (loadedUnits[recommendedUnitId]) return;
+    if (!ready) return;
+    if (fetchedIdsRef.current.has(recommendedUnitId)) return;
+    fetchedIdsRef.current.add(recommendedUnitId);
 
     let cancelled = false;
-    fetch(`/api/units/${activeCourse}/${recommendedUnitId}`)
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: Unit | null) => {
-        if (!cancelled && data && data.id) {
-          setLoadedUnits((prev) => ({ ...prev, [data.id]: data }));
+    const loadUnit = async () => {
+      try {
+        const res = await fetch(`/api/units/${activeCourse}/${recommendedUnitId}`);
+        if (res.ok) {
+          const data = (await res.json()) as Unit | null;
+          if (!cancelled && data && data.id) {
+            setLoadedUnits((prev) => ({ ...prev, [data.id]: data }));
+            void cacheUnitOffline(data);
+            return;
+          }
         }
-      })
-      .catch(() => {
-        // Offline or network error — gracefully fall back to starter unit
-      });
+      } catch {
+        // Offline or network error — try Dexie cache below
+      }
+
+      const cached = await getCachedUnit(recommendedUnitId);
+      if (!cancelled && cached) {
+        setLoadedUnits((prev) => ({ ...prev, [cached.id]: cached }));
+        return;
+      }
+
+      if (!cancelled) {
+        setFailedUnitIds((prev) => ({ ...prev, [recommendedUnitId]: true }));
+      }
+    };
+
+    void loadUnit();
 
     return () => {
       cancelled = true;
     };
-  }, [activeCourse, loadedUnits, recommendedUnitId]);
+  }, [activeCourse, cacheUnitOffline, getCachedUnit, ready, recommendedUnitId]);
+
+  const isLoadingRecommended =
+    ready && !loadedUnits[recommendedUnitId] && !failedUnitIds[recommendedUnitId];
+
+  if (!ready || isLoadingRecommended) {
+    return (
+      <main className="mx-auto flex min-h-[50dvh] w-full max-w-2xl items-center justify-center px-4 py-12">
+        <div className="surface-card flex items-center gap-3 rounded-2xl px-5 py-4 text-sm font-bold text-[#5C636B] dark:text-[#A8B0B8]">
+          <Loader2
+            className="h-4 w-4 animate-spin text-[#0D7C7B] dark:text-[#4DD0CE]"
+            strokeWidth={2.4}
+          />
+          <span>Подготавливаем урок…</span>
+        </div>
+      </main>
+    );
+  }
 
   const activeUnit: Unit = loadedUnits[recommendedUnitId] ?? starterUnits[activeCourse];
 

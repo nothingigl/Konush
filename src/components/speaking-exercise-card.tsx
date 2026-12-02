@@ -1,6 +1,6 @@
 'use client';
 
-import { AlertCircle, ArrowRight, Mic, Square, Volume2 } from 'lucide-react';
+import { AlertCircle, ArrowRight, Loader2, Mic, Square, Volume2 } from 'lucide-react';
 import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import {
   computeRms,
@@ -9,7 +9,7 @@ import {
   VOICE_RMS_THRESHOLD,
   type SpeakingEvaluation,
 } from '@/lib/audio/speaking-evaluator';
-import { playReferenceAudio, stopReferenceAudio } from '@/lib/audio/speech';
+import { playReferenceAudio, stopReferenceAudio, useAudioPlaybackState } from '@/lib/audio/speech';
 import type { CourseId } from '@/lib/content/schema';
 
 interface SpeechRecognitionAlternativeLike {
@@ -94,11 +94,11 @@ function mapSpeechErrorRu(errorCode: string): string {
       return 'Не слышно голоса, попробуй ещё раз';
     case 'not-allowed':
     case 'service-not-allowed':
-      return 'Доступ к микрофону запрещён. Разреши микрофон в настройках браузера и попробуй снова.';
+      return 'Доступ к микрофону запрещён. Разреши микрофон в настройках браузера или пропусти это упражнение.';
     case 'network':
-      return 'Ошибка сети при распознавании речи. Проверь подключение и попробуй ещё раз.';
+      return 'Ошибка сети при распознавании речи. Проверь подключение или пропусти упражнение.';
     case 'audio-capture':
-      return 'Микрофон не найден. Проверь подключение микрофона и попробуй ещё раз.';
+      return 'Микрофон не найден. Проверь подключение микрофона или пропусти упражнение.';
     case 'aborted':
       return 'Запись прервана. Попробуй ещё раз.';
     default:
@@ -133,13 +133,23 @@ export function SpeakingExerciseCard({
     getClientSpeechSupported,
     getServerSpeechSupported,
   );
+  const audioState = useAudioPlaybackState();
+  const audioKey = `speak:${audioRelPath ?? targetText}`;
+  const isAudioLoading = audioState.status === 'loading' && audioState.key === audioKey;
+  const isAudioPlaying = audioState.status === 'playing' && audioState.key === audioKey;
+  const audioError =
+    audioState.status === 'error' && audioState.key === audioKey ? audioState.errorMessage : null;
+
+  const [isConnecting, setIsConnecting] = useState(false);
   const [isListening, setIsListening] = useState(false);
-  const [voiceLevel, setVoiceLevel] = useState(0);
   const [interimTranscript, setInterimTranscript] = useState('');
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [canSoftSkip, setCanSoftSkip] = useState(false);
   const [evaluation, setEvaluation] = useState<SpeakingEvaluation | null>(null);
 
   // Refs for Web Audio API + Web Speech API lifecycle & guaranteed cleanup
+  const isMountedRef = useRef(true);
+  const meterBarRef = useRef<HTMLDivElement | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const audioContextRef = useRef<AudioContext | null>(null);
   const analyserRef = useRef<AnalyserNode | null>(null);
@@ -190,16 +200,17 @@ export function SpeakingExerciseCard({
         });
       }
     }
-  }, []);
 
-  const releaseMediaResources = useCallback(() => {
-    releaseExternalMedia();
-    setVoiceLevel(0);
-  }, [releaseExternalMedia]);
+    if (meterBarRef.current) {
+      meterBarRef.current.style.transform = 'scaleX(0.06)';
+    }
+  }, []);
 
   // Always release microphone tracks, AudioContext, and SpeechRecognition on unmount
   useEffect(() => {
+    isMountedRef.current = true;
     return () => {
+      isMountedRef.current = false;
       finalizedRef.current = true;
       if (recognitionRef.current) {
         const rec = recognitionRef.current;
@@ -231,10 +242,12 @@ export function SpeakingExerciseCard({
     const wasNoMatch = noMatchRef.current;
 
     recognitionRef.current = null;
-    releaseMediaResources();
+    releaseExternalMedia();
+    if (!isMountedRef.current) return;
+    setIsConnecting(false);
     setIsListening(false);
 
-    // 1. If a hard permission/network/hardware error occurred, report it and never pass
+    // 1. If a hard permission/network/hardware error occurred, report it and offer soft skip
     if (
       speechErr &&
       (speechErr === 'not-allowed' ||
@@ -243,6 +256,7 @@ export function SpeakingExerciseCard({
         speechErr === 'audio-capture')
     ) {
       setErrorMessage(mapSpeechErrorRu(speechErr));
+      setCanSoftSkip(true);
       setEvaluation(null);
       onPassedChange(false, null);
       return;
@@ -278,12 +292,13 @@ export function SpeakingExerciseCard({
 
     if (result.passed) {
       setErrorMessage(null);
+      setCanSoftSkip(false);
       onPassedChange(true, result);
     } else {
       setErrorMessage('Почти! Попробуй произнести фразу ещё раз чётче.');
       onPassedChange(false, result);
     }
-  }, [course, onPassedChange, releaseMediaResources, targetText]);
+  }, [course, onPassedChange, releaseExternalMedia, targetText]);
 
   const handleStopSpeaking = useCallback(() => {
     if (!isListening) return;
@@ -306,7 +321,7 @@ export function SpeakingExerciseCard({
   }, [finalizeAttempt, isListening]);
 
   const handleStartSpeaking = async () => {
-    if (disabled) return;
+    if (disabled || isConnecting) return;
 
     if (isListening) {
       handleStopSpeaking();
@@ -320,12 +335,15 @@ export function SpeakingExerciseCard({
 
     if (typeof navigator === 'undefined' || !navigator.mediaDevices?.getUserMedia) {
       setErrorMessage('Микрофон недоступен в этом браузере.');
+      setCanSoftSkip(true);
       onPassedChange(false, null);
       return;
     }
 
     stopReferenceAudio();
+    setIsConnecting(true);
     setErrorMessage(null);
+    setCanSoftSkip(false);
     setInterimTranscript('');
     setEvaluation(null);
     onPassedChange(false, null);
@@ -343,13 +361,26 @@ export function SpeakingExerciseCard({
     // 1. Acquire microphone & wire Web Audio API AnalyserNode for RMS monitoring
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      // Guard against component unmount while browser permission dialog was open
+      if (!isMountedRef.current || finalizedRef.current) {
+        for (const track of stream.getTracks()) {
+          try {
+            track.stop();
+          } catch {
+            // Ignore
+          }
+        }
+        return;
+      }
       streamRef.current = stream;
 
       const win = window as WindowWithSpeech;
       const AudioCtx = win.AudioContext ?? win.webkitAudioContext;
       if (!AudioCtx) {
-        releaseMediaResources();
+        releaseExternalMedia();
+        setIsConnecting(false);
         setErrorMessage('Ваш браузер не поддерживает обработку звука (Web Audio API).');
+        setCanSoftSkip(true);
         return;
       }
 
@@ -359,6 +390,11 @@ export function SpeakingExerciseCard({
         await audioCtx.resume().catch(() => {
           // Ignore resume errors
         });
+      }
+
+      if (!isMountedRef.current || finalizedRef.current) {
+        releaseExternalMedia();
+        return;
       }
 
       const source = audioCtx.createMediaStreamSource(stream);
@@ -374,7 +410,7 @@ export function SpeakingExerciseCard({
 
       const sampleLoop = () => {
         const currentAnalyser = analyserRef.current;
-        if (!currentAnalyser || finalizedRef.current) return;
+        if (!currentAnalyser || finalizedRef.current || !isMountedRef.current) return;
 
         currentAnalyser.getFloatTimeDomainData(timeData);
         const rms = computeRms(timeData);
@@ -390,16 +426,21 @@ export function SpeakingExerciseCard({
           activeVoiceMsRef.current += deltaMs;
         }
 
-        // Map RMS [0..0.2] into a smooth visual meter [0..100]
-        const levelPct = Math.min(100, Math.round((rms / 0.18) * 100));
-        setVoiceLevel(levelPct);
+        // Direct GPU transform update — zero React re-renders at 60fps
+        const bar = meterBarRef.current;
+        if (bar) {
+          const scale = Math.min(1, Math.max(0.06, rms / 0.18));
+          bar.style.transform = `scaleX(${scale.toFixed(3)})`;
+        }
 
         rafIdRef.current = requestAnimationFrame(sampleLoop);
       };
 
       rafIdRef.current = requestAnimationFrame(sampleLoop);
     } catch (err) {
-      releaseMediaResources();
+      releaseExternalMedia();
+      if (!isMountedRef.current) return;
+      setIsConnecting(false);
       const errName = err instanceof Error ? err.name : '';
       if (errName === 'NotAllowedError' || errName === 'PermissionDeniedError') {
         setErrorMessage(mapSpeechErrorRu('not-allowed'));
@@ -408,6 +449,7 @@ export function SpeakingExerciseCard({
       } else {
         setErrorMessage('Не удалось подключиться к микрофону. Проверь разрешения браузера.');
       }
+      setCanSoftSkip(true);
       onPassedChange(false, null);
       return;
     }
@@ -466,12 +508,16 @@ export function SpeakingExerciseCard({
       };
 
       recognitionRef.current = recognition;
+      setIsConnecting(false);
       setIsListening(true);
       recognition.start();
     } catch {
-      releaseMediaResources();
+      releaseExternalMedia();
+      if (!isMountedRef.current) return;
+      setIsConnecting(false);
       setIsListening(false);
       setErrorMessage('Не удалось запустить распознавание речи. Попробуй ещё раз.');
+      setCanSoftSkip(true);
       onPassedChange(false, null);
     }
   };
@@ -479,7 +525,7 @@ export function SpeakingExerciseCard({
   return (
     <div className="space-y-4">
       <div className="rounded-2xl border border-[#E6DDD0] bg-[#FAF6F0] p-5 text-center dark:border-[#2D3640] dark:bg-[#14191F]/70">
-        {/* Reference phrase with Duolingo-style word-by-word highlight after attempt */}
+        {/* Reference phrase with word-by-word highlight after attempt */}
         <div
           lang={course}
           className="font-display text-2xl font-extrabold tracking-tight text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]"
@@ -514,43 +560,70 @@ export function SpeakingExerciseCard({
         <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
           <button
             type="button"
-            disabled={isListening}
+            disabled={isListening || isConnecting}
             onClick={() =>
               void playReferenceAudio({
                 text: targetText,
                 course,
                 audioRelPath,
                 rate: speechRate,
+                key: audioKey,
               })
             }
-            className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] disabled:opacity-50 dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+            className="btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] disabled:opacity-50 dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
           >
-            <Volume2 className="h-4 w-4" strokeWidth={2.3} />
-            <span>Слушать</span>
+            {isAudioLoading ? (
+              <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2.4} />
+            ) : (
+              <Volume2
+                className={`h-4 w-4 ${isAudioPlaying ? 'scale-110 transition-transform' : ''}`}
+                strokeWidth={2.3}
+              />
+            )}
+            <span>{isAudioLoading ? 'Загрузка…' : isAudioPlaying ? 'Звучит…' : 'Слушать'}</span>
           </button>
 
           {speechSupported !== false && (
             <button
               type="button"
-              disabled={disabled || speechSupported === null}
+              disabled={disabled || speechSupported === null || isConnecting}
               onClick={() => void handleStartSpeaking()}
-              className={`btn-3d inline-flex items-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2.5 text-sm font-extrabold transition ${
+              className={`btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2.5 text-sm font-extrabold transition ${
                 isListening
                   ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9]'
                   : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#F1ECE4]'
               }`}
             >
-              {isListening ? (
+              {isConnecting ? (
+                <Loader2 className="h-4 w-4 animate-spin text-[#E06D3B]" strokeWidth={2.3} />
+              ) : isListening ? (
                 <Square className="h-4 w-4 fill-current" strokeWidth={2.2} />
               ) : (
                 <Mic className="h-4 w-4 text-[#E06D3B] dark:text-[#EB8558]" strokeWidth={2.3} />
               )}
-              <span>{isListening ? 'Стоп' : evaluation ? 'Повторить' : 'Говорить'}</span>
+              <span>
+                {isConnecting
+                  ? 'Подключаем…'
+                  : isListening
+                    ? 'Стоп'
+                    : evaluation
+                      ? 'Повторить'
+                      : 'Говорить'}
+              </span>
             </button>
           )}
         </div>
 
-        {/* Live voice RMS meter & interim transcript while recording */}
+        {audioError && !isListening && (
+          <div
+            role="status"
+            className="mt-3 text-xs font-semibold text-[#C45526] dark:text-[#F09A72]"
+          >
+            {audioError}
+          </div>
+        )}
+
+        {/* Live GPU-accelerated voice RMS meter & interim transcript while recording */}
         {isListening && (
           <div className="mt-4 space-y-2">
             <div
@@ -558,8 +631,9 @@ export function SpeakingExerciseCard({
               aria-label="Уровень голоса"
             >
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#2E9E6B] via-[#0D7C7B] to-[#E06D3B] transition-all duration-75"
-                style={{ width: `${Math.max(6, voiceLevel)}%` }}
+                ref={meterBarRef}
+                className="h-full w-full origin-left rounded-full bg-gradient-to-r from-[#2E9E6B] via-[#0D7C7B] to-[#E06D3B] will-change-transform"
+                style={{ transform: 'scaleX(0.06)' }}
               />
             </div>
             <div className="text-xs font-semibold text-[#5C636B] dark:text-[#A8B0B8]">
@@ -594,14 +668,28 @@ export function SpeakingExerciseCard({
           </div>
         )}
 
-        {/* Error / silence feedback */}
+        {/* Error / silence feedback + soft fallback skip when mic is unavailable */}
         {!isListening && errorMessage && (
-          <div
-            role="alert"
-            className="animate-shake mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-[#D14949]/35 bg-[#D14949]/10 px-3.5 py-2.5 text-xs font-bold text-[#B83B3B] dark:border-[#E46B6B]/35 dark:bg-[#E46B6B]/15 dark:text-[#F09A9A]"
-          >
-            <AlertCircle className="h-4 w-4 shrink-0" strokeWidth={2.2} />
-            <span>{errorMessage}</span>
+          <div className="mt-4 flex flex-col items-center gap-2.5">
+            <div
+              role="alert"
+              className="animate-shake inline-flex items-center justify-center gap-2 rounded-xl border border-[#D14949]/35 bg-[#D14949]/10 px-3.5 py-2.5 text-xs font-bold text-[#B83B3B] dark:border-[#E46B6B]/35 dark:bg-[#E46B6B]/15 dark:text-[#F09A9A]"
+            >
+              <AlertCircle className="h-4 w-4 shrink-0" strokeWidth={2.2} />
+              <span>{errorMessage}</span>
+            </div>
+
+            {canSoftSkip && (
+              <button
+                type="button"
+                disabled={disabled}
+                onClick={onSkip}
+                className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[#E06D3B]/50 bg-[#FFFDF9] px-4 py-2 text-xs font-extrabold text-[#9C4422] hover:bg-[#FAF6F0] dark:border-[#EB8558]/40 dark:bg-[#1C232B] dark:text-[#F09A72]"
+              >
+                <span>Пропустить устное задание</span>
+                <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
+              </button>
+            )}
           </div>
         )}
       </div>
@@ -620,7 +708,7 @@ export function SpeakingExerciseCard({
             type="button"
             disabled={disabled}
             onClick={onSkip}
-            className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-3 border-[#E06D3B]/50 bg-[#FFFDF9] px-4 py-2 text-xs font-extrabold text-[#9C4422] hover:bg-[#FAF6F0] dark:border-[#EB8558]/40 dark:bg-[#1C232B] dark:text-[#F09A72]"
+            className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[#E06D3B]/50 bg-[#FFFDF9] px-4 py-2 text-xs font-extrabold text-[#9C4422] hover:bg-[#FAF6F0] dark:border-[#EB8558]/40 dark:bg-[#1C232B] dark:text-[#F09A72]"
           >
             <span>Пропустить упражнение</span>
             <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
