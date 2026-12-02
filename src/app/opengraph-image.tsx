@@ -14,59 +14,72 @@ export default function OpenGraphImage() {
         flexDirection: 'column',
         justifyContent: 'space-between',
         padding: '64px',
-        background: 'linear-gradient(135deg, #0c4a6e 0%, #0369a1 50%, #0284c7 100%)',
-        color: '#ffffff',
+        background: '#FAF6F0',
+        color: '#1E242B',
         fontFamily: 'system-ui, -apple-system, sans-serif',
       }}
     >
-      <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
-        <div
-          style={{
-            width: '84px',
-            height: '84px',
-            borderRadius: '24px',
-            background: '#ffffff',
-            color: '#0284c7',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            fontSize: '42px',
-            fontWeight: 900,
-          }}
-        >
-          K!
-        </div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '24px' }}>
+        <svg width="88" height="88" viewBox="0 0 100 100" fill="none">
+          <rect x="4" y="4" width="92" height="92" rx="26" fill="#0B816F" />
+          <path
+            d="M31.5 25 A28 28 0 0 0 31.5 67"
+            stroke="#F5F2E9"
+            strokeWidth="8.5"
+            strokeLinecap="round"
+          />
+          <path
+            d="M68.5 25 A28 28 0 0 1 68.5 67"
+            stroke="#F5F2E9"
+            strokeWidth="8.5"
+            strokeLinecap="round"
+          />
+          <path
+            d="M40.5 35.5 A14.5 14.5 0 0 0 40.5 56.5"
+            stroke="#F5F2E9"
+            strokeWidth="8.5"
+            strokeLinecap="round"
+          />
+          <path
+            d="M59.5 35.5 A14.5 14.5 0 0 1 59.5 56.5"
+            stroke="#F5F2E9"
+            strokeWidth="8.5"
+            strokeLinecap="round"
+          />
+          <circle cx="50" cy="70.5" r="7.2" fill="#DF7A57" />
+        </svg>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <span style={{ fontSize: '44px', fontWeight: 900, letterSpacing: '-0.02em' }}>
+          <span style={{ fontSize: '48px', fontWeight: 900, letterSpacing: '-0.02em' }}>
             Konuş!
           </span>
-          <span style={{ fontSize: '20px', color: '#bae6fd', fontWeight: 600 }}>
+          <span style={{ fontSize: '21px', color: '#0B816F', fontWeight: 700 }}>
             Бесплатный тренажёр турецкого и английского
           </span>
         </div>
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: '18px', maxWidth: '980px' }}>
-        <div style={{ fontSize: '58px', fontWeight: 900, lineHeight: 1.1 }}>
+        <div style={{ fontSize: '56px', fontWeight: 900, lineHeight: 1.1, color: '#1E242B' }}>
           133 юнита · 4 навыка · 0 ₽
         </div>
-        <div style={{ fontSize: '28px', color: '#e0f2fe', lineHeight: 1.35 }}>
+        <div style={{ fontSize: '27px', color: '#5C636B', lineHeight: 1.35 }}>
           Говорение, слушание, письмо и чтение с повторениями 1 → 3 → 7 → 14 дней и работой без
           интернета.
         </div>
       </div>
 
-      <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
+      <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
         {['Говорение', 'Слушание', 'Письмо', 'Чтение', 'Офлайн PWA'].map((badge) => (
           <div
             key={badge}
             style={{
               padding: '12px 24px',
               borderRadius: '999px',
-              background: 'rgba(255,255,255,0.16)',
-              border: '1px solid rgba(255,255,255,0.35)',
+              background: '#FFFDF9',
+              border: '2px solid #E6DDD0',
+              color: '#0B816F',
               fontSize: '22px',
-              fontWeight: 700,
+              fontWeight: 800,
             }}
           >
             {badge}

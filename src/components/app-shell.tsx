@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { BrandLogoMark } from './icons/brand-logo';
+import { BrandLogoMark, BrandLogoMono } from './icons/brand-logo';
 import { useAppState } from './providers/app-provider';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -255,7 +255,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {!isPlayerRoute && (
         <footer className="border-t border-[var(--border-default)]/80 bg-[var(--bg-primary)] pb-24 pt-5 md:pb-7">
           <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 text-xs text-[var(--text-muted)] sm:px-5">
-            <span className="font-semibold">Konuş! · Практика без рекламы и штрафов</span>
+            <span className="inline-flex items-center gap-1.5 font-semibold">
+              <BrandLogoMono className="h-4 w-4 text-[var(--text-secondary)]" />
+              <span>Konuş! · Практика без рекламы и штрафов</span>
+            </span>
             <div className="flex flex-wrap items-center gap-4 font-bold">
               <Link href="/about" className="transition hover:text-[var(--text-primary)]">
                 О проекте

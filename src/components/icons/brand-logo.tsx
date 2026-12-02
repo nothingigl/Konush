@@ -1,25 +1,86 @@
 import React from 'react';
 
+/**
+ * Primary color Konuş brand icon mark:
+ * Teal squircle with symmetrical warm-cream sound-wave arcs and terracotta accent dot.
+ */
 export function BrandLogoMark({ className = 'h-8 w-8' }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 36 36"
+      viewBox="0 0 100 100"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       aria-hidden="true"
     >
-      {/* Warm Mediterranean tile rounded square */}
-      <rect x="2" y="2" width="32" height="32" rx="10" fill="currentColor" />
-      {/* Speech bubble silhouette */}
+      <rect x="4" y="4" width="92" height="92" rx="26" fill="#0B816F" />
       <path
-        d="M10.5 12.5C10.5 10.8431 11.8431 9.5 13.5 9.5H22.5C24.1569 9.5 25.5 10.8431 25.5 12.5V19.5C25.5 21.1569 24.1569 22.5 22.5 22.5H16.2L12.1 25.7C11.45 26.2 10.5 25.74 10.5 24.92V12.5Z"
-        fill="#FFFDF9"
+        d="M31.5 25 A28 28 0 0 0 31.5 67"
+        stroke="#F5F2E9"
+        strokeWidth="8.5"
+        strokeLinecap="round"
       />
-      {/* Warm terracotta sound-wave accent dot & bar inside bubble */}
-      <circle cx="15" cy="16" r="1.75" fill="#E06D3B" />
-      <rect x="18.2" y="13.5" width="2.4" height="5" rx="1.2" fill="#0D7C7B" />
-      <rect x="21.7" y="14.7" width="2" height="2.6" rx="1" fill="#0D7C7B" opacity="0.7" />
+      <path
+        d="M68.5 25 A28 28 0 0 1 68.5 67"
+        stroke="#F5F2E9"
+        strokeWidth="8.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M40.5 35.5 A14.5 14.5 0 0 0 40.5 56.5"
+        stroke="#F5F2E9"
+        strokeWidth="8.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M59.5 35.5 A14.5 14.5 0 0 1 59.5 56.5"
+        stroke="#F5F2E9"
+        strokeWidth="8.5"
+        strokeLinecap="round"
+      />
+      <circle cx="50" cy="70.5" r="7.2" fill="#DF7A57" />
+    </svg>
+  );
+}
+
+/**
+ * Monochrome Konuş emblem (sound-wave arcs + dot in currentColor)
+ * for subtle surfaces such as footers or monochrome badges.
+ */
+export function BrandLogoMono({ className = 'h-5 w-5' }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M27.5 19 A35 35 0 0 0 27.5 73"
+        stroke="currentColor"
+        strokeWidth="10"
+        strokeLinecap="round"
+      />
+      <path
+        d="M72.5 19 A35 35 0 0 1 72.5 73"
+        stroke="currentColor"
+        strokeWidth="10"
+        strokeLinecap="round"
+      />
+      <path
+        d="M38.5 33 A18 18 0 0 0 38.5 59"
+        stroke="currentColor"
+        strokeWidth="10"
+        strokeLinecap="round"
+      />
+      <path
+        d="M61.5 33 A18 18 0 0 1 61.5 59"
+        stroke="currentColor"
+        strokeWidth="10"
+        strokeLinecap="round"
+      />
+      <circle cx="50" cy="77" r="9" fill="currentColor" />
     </svg>
   );
 }
