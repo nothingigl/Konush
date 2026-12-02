@@ -172,7 +172,7 @@
           "id": "tr-1-9-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Чей кошелёк? Прослушайте скрипт и выберите ответ:",
+          "prompt_ru": "Чей кошелёк? Прослушайте аудио и выберите ответ:",
           "transcript": "Bu kimin cüzdanı? Bu benim cüzdanım.",
           "options": [
             "говорящего («мой кошелёк» — benim cüzdanım)",

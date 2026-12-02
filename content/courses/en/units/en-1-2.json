@@ -172,7 +172,7 @@
           "id": "en-1-2-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Откуда они? (1/2). Прослушайте скрипт: кто из Турции?",
+          "prompt_ru": "Откуда они? (1/2). Прослушайте аудио: кто из Турции?",
           "transcript": "Anna is from Germany. Ali is from Turkey. I live in Russia.",
           "options": ["Али (Ali)", "Анна (Anna)", "Говорящий", "Том"],
           "correct_index": 0,

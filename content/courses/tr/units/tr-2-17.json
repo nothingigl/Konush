@@ -172,7 +172,7 @@
           "id": "tr-2-17-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Кто врач? Прослушайте скрипт и выберите ответ:",
+          "prompt_ru": "Кто врач? Прослушайте аудио и выберите ответ:",
           "transcript": "Anneannem İzmir'de yaşıyor. Dayım doktor. Teyzem öğretmen.",
           "options": [
             "дядя по маме (dayım)",

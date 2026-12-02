@@ -570,7 +570,7 @@ export function SpeakingExerciseCard({
                 key: audioKey,
               })
             }
-            className="btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] disabled:opacity-50 dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+            className="btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-b-4 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-5 py-2.5 text-sm font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)] disabled:opacity-50"
           >
             {isAudioLoading ? (
               <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2.4} />

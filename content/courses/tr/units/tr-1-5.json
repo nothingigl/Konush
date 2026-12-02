@@ -172,7 +172,7 @@
           "id": "tr-1-5-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Что делают? Прослушайте скрипт и выберите три предмета в винительном падеже:",
+          "prompt_ru": "Что делают? Прослушайте аудио и выберите три предмета в винительном падеже:",
           "transcript": "Kapıyı açıyorum. Telefonu görüyorum. Kitabı okuyorum.",
           "options": [
             "kapıyı, telefonu, kitabı",

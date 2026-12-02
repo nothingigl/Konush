@@ -172,7 +172,7 @@
           "id": "en-1-6-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Кто они? Прослушайте скрипт и ответьте: кто такой «he»?",
+          "prompt_ru": "Кто они? Прослушайте аудио и ответьте: кто такой «he»?",
           "transcript": "They are my friends. We are students. This is my neighbor. He is a nice man.",
           "options": [
             "сосед, приятный мужчина",

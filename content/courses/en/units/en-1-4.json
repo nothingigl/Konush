@@ -172,7 +172,7 @@
           "id": "en-1-4-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Кто это? (1/2). Прослушайте скрипт: как зовут сестру?",
+          "prompt_ru": "Кто это? (1/2). Прослушайте аудио: как зовут сестру?",
           "transcript": "My brother is Tom. My sister is Kate. My parents are Anna and Paul.",
           "options": ["Кейт (Kate)", "Том (Tom)", "Анна (Anna)", "Пол (Paul)"],
           "correct_index": 0,
