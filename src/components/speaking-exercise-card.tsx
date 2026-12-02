@@ -1,14 +1,8 @@
 'use client';
 
-import { AlertCircle, ArrowRight, Loader2, Mic, Square, Volume2 } from 'lucide-react';
+import { AlertCircle, ArrowRight, CheckCircle2, Loader2, Mic, Square, Volume2 } from 'lucide-react';
 import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import {
-  computeRms,
-  evaluateSpokenAttempt,
-  validateAudioActivity,
-  VOICE_RMS_THRESHOLD,
-  type SpeakingEvaluation,
-} from '@/lib/audio/speaking-evaluator';
+import { evaluateSpokenAttempt, type SpeakingEvaluation } from '@/lib/audio/speaking-evaluator';
 import { playReferenceAudio, stopReferenceAudio, useAudioPlaybackState } from '@/lib/audio/speech';
 import type { CourseId } from '@/lib/content/schema';
 
@@ -43,6 +37,9 @@ interface SpeechRecognitionInstance extends EventTarget {
   continuous: boolean;
   interimResults: boolean;
   maxAlternatives: number;
+  onaudiostart: ((event: Event) => void) | null;
+  onspeechstart: ((event: Event) => void) | null;
+  onspeechend: ((event: Event) => void) | null;
   onresult: ((event: SpeechRecognitionEventLike) => void) | null;
   onerror: ((event: SpeechRecognitionErrorEventLike) => void) | null;
   onnomatch: ((event: Event) => void) | null;
@@ -57,8 +54,6 @@ type SpeechRecognitionConstructor = new () => SpeechRecognitionInstance;
 interface WindowWithSpeech extends Window {
   SpeechRecognition?: SpeechRecognitionConstructor;
   webkitSpeechRecognition?: SpeechRecognitionConstructor;
-  AudioContext?: typeof AudioContext;
-  webkitAudioContext?: typeof AudioContext;
 }
 
 function getSpeechRecognitionCtor(): SpeechRecognitionConstructor | null {
@@ -91,16 +86,16 @@ function getServerSpeechSupported(): boolean | null {
 function mapSpeechErrorRu(errorCode: string): string {
   switch (errorCode) {
     case 'no-speech':
-      return 'Не слышно голоса, попробуй ещё раз';
+      return 'Не слышно голоса — поднеси микрофон ближе и произнеси фразу вслух.';
     case 'not-allowed':
     case 'service-not-allowed':
       return 'Доступ к микрофону запрещён. Разреши микрофон в настройках браузера или пропусти это упражнение.';
     case 'network':
-      return 'Ошибка сети при распознавании речи. Проверь подключение или пропусти упражнение.';
+      return 'Ошибка сети при распознавании речи. Проверь интернет или пропусти упражнение.';
     case 'audio-capture':
-      return 'Микрофон не найден. Проверь подключение микрофона или пропусти упражнение.';
+      return 'Микрофон не найден или занят другим приложением. Проверь микрофон или пропусти упражнение.';
     case 'aborted':
-      return 'Запись прервана. Попробуй ещё раз.';
+      return 'Запись остановлена. Попробуй ещё раз.';
     default:
       return 'Не удалось распознать речь, попробуй ещё раз.';
   }
@@ -116,6 +111,8 @@ export interface SpeakingExerciseCardProps {
   onPassedChange: (passed: boolean, evaluation: SpeakingEvaluation | null) => void;
   onSkip: () => void;
 }
+
+type ListenPhase = 'idle' | 'starting' | 'listening' | 'hearing';
 
 export function SpeakingExerciseCard({
   course,
@@ -140,81 +137,56 @@ export function SpeakingExerciseCard({
   const audioError =
     audioState.status === 'error' && audioState.key === audioKey ? audioState.errorMessage : null;
 
-  const [isConnecting, setIsConnecting] = useState(false);
-  const [isListening, setIsListening] = useState(false);
+  const [listenPhase, setListenPhase] = useState<ListenPhase>('idle');
   const [interimTranscript, setInterimTranscript] = useState('');
+  const [liveEvaluation, setLiveEvaluation] = useState<SpeakingEvaluation | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [canSoftSkip, setCanSoftSkip] = useState(false);
   const [evaluation, setEvaluation] = useState<SpeakingEvaluation | null>(null);
 
-  // Refs for Web Audio API + Web Speech API lifecycle & guaranteed cleanup
+  const isListening = listenPhase !== 'idle';
+
+  // Refs for Web Speech API lifecycle & guaranteed cleanup
   const isMountedRef = useRef(true);
-  const meterBarRef = useRef<HTMLDivElement | null>(null);
-  const streamRef = useRef<MediaStream | null>(null);
-  const audioContextRef = useRef<AudioContext | null>(null);
-  const analyserRef = useRef<AnalyserNode | null>(null);
-  const rafIdRef = useRef<number | null>(null);
   const recognitionRef = useRef<SpeechRecognitionInstance | null>(null);
   const stopFallbackTimerRef = useRef<number | null>(null);
+  const maxListenTimerRef = useRef<number | null>(null);
+  const autoPassTimerRef = useRef<number | null>(null);
 
-  // Per-attempt measurement refs
-  const startTimeRef = useRef<number>(0);
-  const lastFrameTimeRef = useRef<number>(0);
-  const activeVoiceMsRef = useRef<number>(0);
-  const peakRmsRef = useRef<number>(0);
+  // Per-attempt collection refs
   const collectedAlternativesRef = useRef<string[]>([]);
   const speechErrorRef = useRef<string | null>(null);
   const noMatchRef = useRef<boolean>(false);
   const finalizedRef = useRef<boolean>(false);
 
-  const releaseExternalMedia = useCallback(() => {
-    if (rafIdRef.current !== null) {
-      cancelAnimationFrame(rafIdRef.current);
-      rafIdRef.current = null;
-    }
-
+  const clearTimers = useCallback(() => {
     if (stopFallbackTimerRef.current !== null) {
       window.clearTimeout(stopFallbackTimerRef.current);
       stopFallbackTimerRef.current = null;
     }
-
-    if (streamRef.current) {
-      for (const track of streamRef.current.getTracks()) {
-        try {
-          track.stop();
-        } catch {
-          // Ignore track stop errors
-        }
-      }
-      streamRef.current = null;
+    if (maxListenTimerRef.current !== null) {
+      window.clearTimeout(maxListenTimerRef.current);
+      maxListenTimerRef.current = null;
     }
-
-    analyserRef.current = null;
-
-    if (audioContextRef.current) {
-      const ctx = audioContextRef.current;
-      audioContextRef.current = null;
-      if (ctx.state !== 'closed') {
-        void ctx.close().catch(() => {
-          // Ignore AudioContext close errors
-        });
-      }
-    }
-
-    if (meterBarRef.current) {
-      meterBarRef.current.style.transform = 'scaleX(0.06)';
+    if (autoPassTimerRef.current !== null) {
+      window.clearTimeout(autoPassTimerRef.current);
+      autoPassTimerRef.current = null;
     }
   }, []);
 
-  // Always release microphone tracks, AudioContext, and SpeechRecognition on unmount
+  // Always abort SpeechRecognition and clear timers on unmount
   useEffect(() => {
     isMountedRef.current = true;
     return () => {
       isMountedRef.current = false;
       finalizedRef.current = true;
+      clearTimers();
       if (recognitionRef.current) {
         const rec = recognitionRef.current;
         recognitionRef.current = null;
+        rec.onaudiostart = null;
+        rec.onspeechstart = null;
+        rec.onspeechend = null;
         rec.onresult = null;
         rec.onerror = null;
         rec.onnomatch = null;
@@ -225,29 +197,24 @@ export function SpeakingExerciseCard({
           // Ignore abort errors
         }
       }
-      releaseExternalMedia();
     };
-  }, [releaseExternalMedia]);
+  }, [clearTimers]);
 
   const finalizeAttempt = useCallback(() => {
     if (finalizedRef.current) return;
     finalizedRef.current = true;
+    clearTimers();
 
-    const now = performance.now();
-    const durationMs = startTimeRef.current > 0 ? now - startTimeRef.current : 0;
-    const activeVoiceMs = activeVoiceMsRef.current;
-    const peakRms = peakRmsRef.current;
     const alternatives = [...collectedAlternativesRef.current];
     const speechErr = speechErrorRef.current;
     const wasNoMatch = noMatchRef.current;
 
     recognitionRef.current = null;
-    releaseExternalMedia();
     if (!isMountedRef.current) return;
-    setIsConnecting(false);
-    setIsListening(false);
+    setListenPhase('idle');
+    setLiveEvaluation(null);
 
-    // 1. If a hard permission/network/hardware error occurred, report it and offer soft skip
+    // 1. Hard permission/network/hardware errors
     if (
       speechErr &&
       (speechErr === 'not-allowed' ||
@@ -262,46 +229,44 @@ export function SpeakingExerciseCard({
       return;
     }
 
-    // 2. Web Audio API anti-silence & minimum duration guard (>= 500ms + RMS > 0.02)
-    const audioCheck = validateAudioActivity({ durationMs, activeVoiceMs, peakRms });
-    if (!audioCheck.valid) {
-      setErrorMessage(audioCheck.reasonRu ?? 'Не слышно голоса, попробуй ещё раз');
-      setEvaluation(null);
-      onPassedChange(false, null);
+    // 2. If we have recognized speech alternatives, ALWAYS evaluate them even if
+    //    browser also emitted a trailing 'aborted' or 'no-speech' event on stop().
+    if (alternatives.length > 0) {
+      const result = evaluateSpokenAttempt(targetText, alternatives, course);
+      setEvaluation(result);
+
+      if (result.passed) {
+        setErrorMessage(null);
+        setCanSoftSkip(false);
+        onPassedChange(true, result);
+      } else {
+        setErrorMessage('Почти! Попробуй произнести фразу ещё раз чётче.');
+        onPassedChange(false, result);
+      }
       return;
     }
 
-    // 3. Reject speech errors or empty recognition results
+    // 3. No transcript captured
     if (speechErr) {
       setErrorMessage(mapSpeechErrorRu(speechErr));
+      if (speechErr === 'no-speech') {
+        setCanSoftSkip(true);
+      }
       setEvaluation(null);
       onPassedChange(false, null);
       return;
     }
 
     if (wasNoMatch || alternatives.length === 0) {
-      setErrorMessage('Не слышно голоса, попробуй ещё раз');
+      setErrorMessage('Не слышно голоса — попробуй сказать чуть громче и чётче.');
+      setCanSoftSkip(true);
       setEvaluation(null);
       onPassedChange(false, null);
-      return;
     }
-
-    // 4. Evaluate best alternative word-by-word against reference phrase (>= 75%)
-    const result = evaluateSpokenAttempt(targetText, alternatives, course);
-    setEvaluation(result);
-
-    if (result.passed) {
-      setErrorMessage(null);
-      setCanSoftSkip(false);
-      onPassedChange(true, result);
-    } else {
-      setErrorMessage('Почти! Попробуй произнести фразу ещё раз чётче.');
-      onPassedChange(false, result);
-    }
-  }, [course, onPassedChange, releaseExternalMedia, targetText]);
+  }, [clearTimers, course, onPassedChange, targetText]);
 
   const handleStopSpeaking = useCallback(() => {
-    if (!isListening) return;
+    if (listenPhase === 'idle') return;
 
     const rec = recognitionRef.current;
     if (rec) {
@@ -312,16 +277,19 @@ export function SpeakingExerciseCard({
         return;
       }
       // Safety net in case browser never fires onend after stop()
+      if (stopFallbackTimerRef.current !== null) {
+        window.clearTimeout(stopFallbackTimerRef.current);
+      }
       stopFallbackTimerRef.current = window.setTimeout(() => {
         finalizeAttempt();
       }, 900);
     } else {
       finalizeAttempt();
     }
-  }, [finalizeAttempt, isListening]);
+  }, [finalizeAttempt, listenPhase]);
 
-  const handleStartSpeaking = async () => {
-    if (disabled || isConnecting) return;
+  const handleStartSpeaking = () => {
+    if (disabled) return;
 
     if (isListening) {
       handleStopSpeaking();
@@ -333,138 +301,49 @@ export function SpeakingExerciseCard({
       return;
     }
 
-    if (typeof navigator === 'undefined' || !navigator.mediaDevices?.getUserMedia) {
-      setErrorMessage('Микрофон недоступен в этом браузере.');
-      setCanSoftSkip(true);
-      onPassedChange(false, null);
-      return;
-    }
-
+    // Stop any reference audio first so the mic never records our own playback
     stopReferenceAudio();
-    setIsConnecting(true);
+    clearTimers();
+
     setErrorMessage(null);
     setCanSoftSkip(false);
     setInterimTranscript('');
+    setLiveEvaluation(null);
     setEvaluation(null);
     onPassedChange(false, null);
 
-    // Reset per-attempt counters
-    startTimeRef.current = 0;
-    lastFrameTimeRef.current = 0;
-    activeVoiceMsRef.current = 0;
-    peakRmsRef.current = 0;
     collectedAlternativesRef.current = [];
     speechErrorRef.current = null;
     noMatchRef.current = false;
     finalizedRef.current = false;
 
-    // 1. Acquire microphone & wire Web Audio API AnalyserNode for RMS monitoring
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      // Guard against component unmount while browser permission dialog was open
-      if (!isMountedRef.current || finalizedRef.current) {
-        for (const track of stream.getTracks()) {
-          try {
-            track.stop();
-          } catch {
-            // Ignore
-          }
-        }
-        return;
-      }
-      streamRef.current = stream;
-
-      const win = window as WindowWithSpeech;
-      const AudioCtx = win.AudioContext ?? win.webkitAudioContext;
-      if (!AudioCtx) {
-        releaseExternalMedia();
-        setIsConnecting(false);
-        setErrorMessage('Ваш браузер не поддерживает обработку звука (Web Audio API).');
-        setCanSoftSkip(true);
-        return;
-      }
-
-      const audioCtx = new AudioCtx();
-      audioContextRef.current = audioCtx;
-      if (audioCtx.state === 'suspended') {
-        await audioCtx.resume().catch(() => {
-          // Ignore resume errors
-        });
-      }
-
-      if (!isMountedRef.current || finalizedRef.current) {
-        releaseExternalMedia();
-        return;
-      }
-
-      const source = audioCtx.createMediaStreamSource(stream);
-      const analyser = audioCtx.createAnalyser();
-      analyser.fftSize = 1024;
-      source.connect(analyser);
-      analyserRef.current = analyser;
-
-      const timeData = new Float32Array(analyser.fftSize);
-      const now = performance.now();
-      startTimeRef.current = now;
-      lastFrameTimeRef.current = now;
-
-      const sampleLoop = () => {
-        const currentAnalyser = analyserRef.current;
-        if (!currentAnalyser || finalizedRef.current || !isMountedRef.current) return;
-
-        currentAnalyser.getFloatTimeDomainData(timeData);
-        const rms = computeRms(timeData);
-
-        const frameNow = performance.now();
-        const deltaMs = Math.max(0, frameNow - lastFrameTimeRef.current);
-        lastFrameTimeRef.current = frameNow;
-
-        if (rms > peakRmsRef.current) {
-          peakRmsRef.current = rms;
-        }
-        if (rms > VOICE_RMS_THRESHOLD) {
-          activeVoiceMsRef.current += deltaMs;
-        }
-
-        // Direct GPU transform update — zero React re-renders at 60fps
-        const bar = meterBarRef.current;
-        if (bar) {
-          const scale = Math.min(1, Math.max(0.06, rms / 0.18));
-          bar.style.transform = `scaleX(${scale.toFixed(3)})`;
-        }
-
-        rafIdRef.current = requestAnimationFrame(sampleLoop);
-      };
-
-      rafIdRef.current = requestAnimationFrame(sampleLoop);
-    } catch (err) {
-      releaseExternalMedia();
-      if (!isMountedRef.current) return;
-      setIsConnecting(false);
-      const errName = err instanceof Error ? err.name : '';
-      if (errName === 'NotAllowedError' || errName === 'PermissionDeniedError') {
-        setErrorMessage(mapSpeechErrorRu('not-allowed'));
-      } else if (errName === 'NotFoundError' || errName === 'DevicesNotFoundError') {
-        setErrorMessage(mapSpeechErrorRu('audio-capture'));
-      } else {
-        setErrorMessage('Не удалось подключиться к микрофону. Проверь разрешения браузера.');
-      }
-      setCanSoftSkip(true);
-      onPassedChange(false, null);
-      return;
-    }
-
-    // 2. Start Web Speech API recognition
+    // IMPORTANT: Start SpeechRecognition SYNCHRONOUSLY inside the user click gesture
+    // WITHOUT calling getUserMedia() in parallel. On Android Chrome and iOS Safari,
+    // holding a simultaneous getUserMedia stream exclusively locks the hardware mic
+    // and prevents SpeechRecognition from receiving audio.
     try {
       const recognition = new SpeechRecognitionCtor();
       recognition.lang = course === 'tr' ? 'tr-TR' : 'en-US';
       recognition.continuous = false;
       recognition.interimResults = true;
-      recognition.maxAlternatives = 3;
+      recognition.maxAlternatives = 5;
+
+      recognition.onaudiostart = () => {
+        if (!isMountedRef.current || finalizedRef.current) return;
+        setListenPhase('listening');
+      };
+
+      recognition.onspeechstart = () => {
+        if (!isMountedRef.current || finalizedRef.current) return;
+        setListenPhase('hearing');
+      };
 
       recognition.onresult = (event) => {
+        if (!isMountedRef.current || finalizedRef.current) return;
+        setListenPhase('hearing');
+
         const interimParts: string[] = [];
-        const altBuckets: string[][] = [[], [], []];
+        const altBuckets: string[][] = [[], [], [], [], []];
 
         for (let i = 0; i < event.results.length; i++) {
           const result = event.results[i];
@@ -475,7 +354,7 @@ export function SpeakingExerciseCard({
             interimParts.push(topTranscript);
           }
 
-          for (let altIdx = 0; altIdx < 3; altIdx++) {
+          for (let altIdx = 0; altIdx < 5; altIdx++) {
             const alt = result[altIdx] ?? result[0];
             const text = alt?.transcript?.trim() ?? '';
             if (text) {
@@ -487,11 +366,32 @@ export function SpeakingExerciseCard({
         const liveText = interimParts.join(' ').trim();
         setInterimTranscript(liveText);
 
-        const mergedAlts = altBuckets
-          .map((parts) => parts.join(' ').trim())
-          .filter((s) => s.length > 0);
+        const mergedAlts = Array.from(
+          new Set(altBuckets.map((parts) => parts.join(' ').trim()).filter((s) => s.length > 0)),
+        );
+
         if (mergedAlts.length > 0) {
-          collectedAlternativesRef.current = Array.from(new Set(mergedAlts));
+          // Keep cumulative best alternatives so interim hits are never lost on end
+          const combined = Array.from(
+            new Set([...collectedAlternativesRef.current, ...mergedAlts]),
+          );
+          collectedAlternativesRef.current = combined;
+
+          // Live word-by-word match preview as the user speaks
+          const preview = evaluateSpokenAttempt(targetText, combined, course);
+          setLiveEvaluation(preview);
+
+          // If the user already nailed 100% of the phrase, gracefully finish after 350ms
+          if (preview.matchRatio >= 1 && autoPassTimerRef.current === null) {
+            autoPassTimerRef.current = window.setTimeout(() => {
+              autoPassTimerRef.current = null;
+              try {
+                recognition.stop();
+              } catch {
+                finalizeAttempt();
+              }
+            }, 350);
+          }
         }
       };
 
@@ -508,37 +408,46 @@ export function SpeakingExerciseCard({
       };
 
       recognitionRef.current = recognition;
-      setIsConnecting(false);
-      setIsListening(true);
+      setListenPhase('starting');
       recognition.start();
+
+      // Safety cap (12s) so a stalled browser recognizer never hangs forever
+      maxListenTimerRef.current = window.setTimeout(() => {
+        if (!finalizedRef.current) {
+          handleStopSpeaking();
+        }
+      }, 12_000);
     } catch {
-      releaseExternalMedia();
+      clearTimers();
       if (!isMountedRef.current) return;
-      setIsConnecting(false);
-      setIsListening(false);
+      setListenPhase('idle');
       setErrorMessage('Не удалось запустить распознавание речи. Попробуй ещё раз.');
       setCanSoftSkip(true);
       onPassedChange(false, null);
     }
   };
 
+  const activeWordHighlight = evaluation ?? liveEvaluation;
+
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl border border-[#E6DDD0] bg-[#FAF6F0] p-5 text-center dark:border-[#2D3640] dark:bg-[#14191F]/70">
-        {/* Reference phrase with word-by-word highlight after attempt */}
+      <div className="rounded-2xl border border-[var(--border-default)] bg-[var(--bg-subtle)] p-5 text-center">
+        {/* Reference phrase with live & final word-by-word match highlight */}
         <div
           lang={course}
-          className="font-display text-2xl font-extrabold tracking-tight text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]"
+          className="font-display text-2xl font-extrabold tracking-tight text-[var(--text-primary)] sm:text-3xl"
         >
-          {evaluation ? (
+          {activeWordHighlight ? (
             <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-              {evaluation.words.map((word, idx) => (
+              {activeWordHighlight.words.map((word, idx) => (
                 <span
                   key={`${word.display}-${idx}`}
                   className={
                     word.matched
-                      ? 'text-[#2E9E6B] dark:text-[#44B983]'
-                      : 'text-[#D14949] underline decoration-[#D14949]/60 decoration-2 underline-offset-4 dark:text-[#E46B6B]'
+                      ? 'text-[var(--accent-olive)] transition-colors'
+                      : evaluation
+                        ? 'text-[var(--accent-danger)] underline decoration-[var(--accent-danger)]/60 decoration-2 underline-offset-4'
+                        : 'text-[var(--text-primary)] transition-colors'
                   }
                 >
                   {word.display}
@@ -551,7 +460,7 @@ export function SpeakingExerciseCard({
         </div>
 
         {translationRu && (
-          <div className="mt-1.5 text-sm font-semibold text-[#5C636B] dark:text-[#A8B0B8]">
+          <div className="mt-1.5 text-sm font-semibold text-[var(--text-secondary)]">
             {translationRu}
           </div>
         )}
@@ -560,7 +469,7 @@ export function SpeakingExerciseCard({
         <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
           <button
             type="button"
-            disabled={isListening || isConnecting}
+            disabled={isListening}
             onClick={() =>
               void playReferenceAudio({
                 text: targetText,
@@ -586,24 +495,24 @@ export function SpeakingExerciseCard({
           {speechSupported !== false && (
             <button
               type="button"
-              disabled={disabled || speechSupported === null || isConnecting}
-              onClick={() => void handleStartSpeaking()}
+              disabled={disabled || speechSupported === null}
+              onClick={handleStartSpeaking}
               className={`btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-2.5 text-sm font-extrabold transition ${
                 isListening
-                  ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9]'
-                  : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#F1ECE4]'
+                  ? 'border-[var(--accent-terracotta-lip)] bg-[var(--accent-terracotta)] text-white'
+                  : 'border-[var(--border-strong)] border-b-[var(--border-tile-lip)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:bg-[var(--bg-elevated)]'
               }`}
             >
-              {isConnecting ? (
-                <Loader2 className="h-4 w-4 animate-spin text-[#E06D3B]" strokeWidth={2.3} />
+              {listenPhase === 'starting' ? (
+                <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2.3} />
               ) : isListening ? (
                 <Square className="h-4 w-4 fill-current" strokeWidth={2.2} />
               ) : (
-                <Mic className="h-4 w-4 text-[#E06D3B] dark:text-[#EB8558]" strokeWidth={2.3} />
+                <Mic className="h-4 w-4 text-[var(--accent-terracotta)]" strokeWidth={2.3} />
               )}
               <span>
-                {isConnecting
-                  ? 'Подключаем…'
+                {listenPhase === 'starting'
+                  ? 'Запуск…'
                   : isListening
                     ? 'Стоп'
                     : evaluation
@@ -617,63 +526,68 @@ export function SpeakingExerciseCard({
         {audioError && !isListening && (
           <div
             role="status"
-            className="mt-3 text-xs font-semibold text-[#C45526] dark:text-[#F09A72]"
+            className="mt-3 text-xs font-semibold text-[var(--accent-terracotta-text)]"
           >
             {audioError}
           </div>
         )}
 
-        {/* Live GPU-accelerated voice RMS meter & interim transcript while recording */}
+        {/* Live listening indicator & real-time transcript */}
         {isListening && (
           <div className="mt-4 space-y-2">
-            <div
-              className="mx-auto flex h-3 max-w-xs items-center overflow-hidden rounded-full bg-[#E6DDD0] p-0.5 dark:bg-[#242D37]"
-              aria-label="Уровень голоса"
-            >
-              <div
-                ref={meterBarRef}
-                className="h-full w-full origin-left rounded-full bg-gradient-to-r from-[#2E9E6B] via-[#0D7C7B] to-[#E06D3B] will-change-transform"
-                style={{ transform: 'scaleX(0.06)' }}
+            <div className="mx-auto inline-flex items-center gap-2 rounded-full bg-[var(--accent-terracotta-soft)] px-3.5 py-1.5 text-xs font-extrabold text-[var(--accent-terracotta-text)]">
+              <span
+                aria-hidden="true"
+                className="h-2.5 w-2.5 animate-pulse rounded-full bg-[var(--accent-terracotta)]"
               />
+              <span>
+                {listenPhase === 'starting'
+                  ? 'Подключаем микрофон…'
+                  : listenPhase === 'hearing'
+                    ? 'Слышу вас — продолжайте…'
+                    : 'Микрофон слушает — произнесите фразу вслух'}
+              </span>
             </div>
-            <div className="text-xs font-semibold text-[#5C636B] dark:text-[#A8B0B8]">
-              {interimTranscript ? (
-                <span lang={course}>«{interimTranscript}»</span>
-              ) : (
-                'Слушаю… произнеси фразу вслух'
-              )}
-            </div>
+
+            {interimTranscript && (
+              <div className="text-xs font-bold text-[var(--text-primary)]">
+                Распознаю: <span lang={course}>«{interimTranscript}»</span>
+              </div>
+            )}
           </div>
         )}
 
         {/* Evaluation summary */}
         {!isListening && evaluation && (
-          <div className="mt-4 space-y-1 rounded-xl border border-[#E6DDD0] bg-[#FFFDF9] px-3.5 py-2.5 text-xs font-bold dark:border-[#2D3640] dark:bg-[#1C232B]">
-            <div className="text-[#5C636B] dark:text-[#A8B0B8]">
+          <div className="mt-4 space-y-1 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] px-3.5 py-2.5 text-xs font-bold">
+            <div className="text-[var(--text-secondary)]">
               Распознано:{' '}
-              <span lang={course} className="font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+              <span lang={course} className="font-extrabold text-[var(--text-primary)]">
                 «{evaluation.bestTranscript}»
               </span>
             </div>
             <div
-              className={
+              className={`inline-flex items-center gap-1 ${
                 evaluation.passed
-                  ? 'text-[#2E9E6B] dark:text-[#44B983]'
-                  : 'text-[#D14949] dark:text-[#E46B6B]'
-              }
+                  ? 'text-[var(--accent-olive-text)]'
+                  : 'text-[var(--accent-danger-text)]'
+              }`}
             >
-              Совпадение: {Math.round(evaluation.matchRatio * 100)}% ({evaluation.matchedWords} из{' '}
-              {evaluation.totalWords}){evaluation.passed ? ' — Отлично! Нажми «Проверить»' : ''}
+              {evaluation.passed && <CheckCircle2 className="h-3.5 w-3.5" strokeWidth={2.5} />}
+              <span>
+                Совпадение: {Math.round(evaluation.matchRatio * 100)}% ({evaluation.matchedWords} из{' '}
+                {evaluation.totalWords}){evaluation.passed ? ' — Отлично! Нажми «Проверить»' : ''}
+              </span>
             </div>
           </div>
         )}
 
-        {/* Error / silence feedback + soft fallback skip when mic is unavailable */}
+        {/* Error / silence feedback + soft fallback skip */}
         {!isListening && errorMessage && (
           <div className="mt-4 flex flex-col items-center gap-2.5">
             <div
               role="alert"
-              className="animate-shake inline-flex items-center justify-center gap-2 rounded-xl border border-[#D14949]/35 bg-[#D14949]/10 px-3.5 py-2.5 text-xs font-bold text-[#B83B3B] dark:border-[#E46B6B]/35 dark:bg-[#E46B6B]/15 dark:text-[#F09A9A]"
+              className="animate-shake inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--accent-danger)]/35 bg-[var(--accent-danger-soft)] px-3.5 py-2.5 text-xs font-bold text-[var(--accent-danger-text)]"
             >
               <AlertCircle className="h-4 w-4 shrink-0" strokeWidth={2.2} />
               <span>{errorMessage}</span>
@@ -684,7 +598,7 @@ export function SpeakingExerciseCard({
                 type="button"
                 disabled={disabled}
                 onClick={onSkip}
-                className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[#E06D3B]/50 bg-[#FFFDF9] px-4 py-2 text-xs font-extrabold text-[#9C4422] hover:bg-[#FAF6F0] dark:border-[#EB8558]/40 dark:bg-[#1C232B] dark:text-[#F09A72]"
+                className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[var(--accent-terracotta)]/45 bg-[var(--bg-surface)] px-4 py-2 text-xs font-extrabold text-[var(--accent-terracotta-text)] hover:bg-[var(--bg-elevated)]"
               >
                 <span>Пропустить устное задание</span>
                 <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
@@ -698,9 +612,9 @@ export function SpeakingExerciseCard({
       {speechSupported === false && (
         <div
           role="status"
-          className="space-y-3 rounded-2xl border border-[#E06D3B]/40 bg-[#E06D3B]/10 p-4 text-center dark:border-[#EB8558]/35 dark:bg-[#EB8558]/12"
+          className="space-y-3 rounded-2xl border border-[var(--accent-terracotta)]/40 bg-[var(--accent-terracotta-soft)] p-4 text-center"
         >
-          <p className="text-xs font-bold leading-relaxed text-[#9C4422] dark:text-[#F09A72]">
+          <p className="text-xs font-bold leading-relaxed text-[var(--accent-terracotta-text)]">
             Распознавание речи не поддерживается в этом браузере/режиме PWA, откройте в Chrome или
             Safari
           </p>
@@ -708,7 +622,7 @@ export function SpeakingExerciseCard({
             type="button"
             disabled={disabled}
             onClick={onSkip}
-            className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[#E06D3B]/50 bg-[#FFFDF9] px-4 py-2 text-xs font-extrabold text-[#9C4422] hover:bg-[#FAF6F0] dark:border-[#EB8558]/40 dark:bg-[#1C232B] dark:text-[#F09A72]"
+            className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[var(--accent-terracotta)]/45 bg-[var(--bg-surface)] px-4 py-2 text-xs font-extrabold text-[var(--accent-terracotta-text)] hover:bg-[var(--bg-elevated)]"
           >
             <span>Пропустить упражнение</span>
             <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />

@@ -87,4 +87,26 @@ describe('evaluateSpokenAttempt', () => {
     expect(fail50.matchRatio).toBe(0.5);
     expect(fail50.passed).toBe(false);
   });
+
+  it('handles merged compound words, digits, contractions, and Turkish silent-g phonetics', () => {
+    const merged = evaluateSpokenAttempt('Hoş geldiniz!', ['hoşgeldiniz'], 'tr');
+    expect(merged.passed).toBe(true);
+    expect(merged.matchRatio).toBe(1);
+
+    const digitsTr = evaluateSpokenAttempt('Bir kahve lütfen', ['1 kahve lütfen'], 'tr');
+    expect(digitsTr.passed).toBe(true);
+    expect(digitsTr.matchRatio).toBe(1);
+
+    const contractionEn = evaluateSpokenAttempt(
+      "I'm fine thank you",
+      ['I am fine thank you'],
+      'en',
+    );
+    expect(contractionEn.passed).toBe(true);
+    expect(contractionEn.matchRatio).toBe(1);
+
+    const silentG = evaluateSpokenAttempt('Sorun değil', ['sorun deil'], 'tr');
+    expect(silentG.passed).toBe(true);
+    expect(silentG.matchRatio).toBe(1);
+  });
 });
