@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'konus-shell-v2';
+const SHELL_CACHE = 'konus-shell-v3';
 const CONTENT_CACHE = 'konus-content-v2';
 const AUDIO_CACHE = 'konus-audio-v2';
 const MAX_AUDIO_CACHE_ENTRIES = 800;
