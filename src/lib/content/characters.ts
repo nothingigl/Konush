@@ -96,7 +96,36 @@ export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
   },
 };
 
-export function getCharacterPersona(characterId: string): CharacterPersona {
+const EN_CHARACTERS_MAP: Record<string, CharacterPersona> = {
+  elif: {
+    ...CHARACTERS_MAP.elif!,
+    name_ru: 'Эмма (Emma)',
+    role_ru: 'Бариста и гид из Лондона',
+  },
+  kemal: {
+    ...CHARACTERS_MAP.kemal!,
+    name_ru: 'Лиам (Liam)',
+    role_ru: 'Преподаватель и путешественник',
+  },
+  zeynep: {
+    ...CHARACTERS_MAP.zeynep!,
+    name_ru: 'Хлоя (Chloe)',
+    role_ru: 'Журналистка и любительница кино',
+  },
+  emre: {
+    ...CHARACTERS_MAP.emre!,
+    name_ru: 'Ноа (Noah)',
+    role_ru: 'Спортсмен и шеф-повар',
+  },
+};
+
+export function getCharacterPersona(
+  characterId: string,
+  course: 'tr' | 'en' = 'tr',
+): CharacterPersona {
+  if (course === 'en') {
+    return EN_CHARACTERS_MAP[characterId] ?? EN_CHARACTERS_MAP.elif!;
+  }
   return CHARACTERS_MAP[characterId] ?? CHARACTERS_MAP.elif!;
 }
 
@@ -104,8 +133,13 @@ export function getCharacterReaction(
   characterId: string,
   kind: ReactionKind,
   seed: number,
+  course: 'tr' | 'en' = 'tr',
 ): string {
-  const persona = getCharacterPersona(characterId);
+  const persona = getCharacterPersona(characterId, course);
   const pool = CHARACTER_REACTIONS[persona.id][kind];
-  return pool[Math.abs(seed) % pool.length]!;
+  const line = pool[Math.abs(seed) % pool.length]!;
+  if (course === 'en') {
+    return line.replace('стамбульской кофейне', 'лондонской кофейне');
+  }
+  return line;
 }

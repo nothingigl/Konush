@@ -172,7 +172,7 @@
           "id": "tr-2-7-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Кто что? Прослушайте скрипт и выберите правильный перевод:",
+          "prompt_ru": "Кто что? Прослушайте аудио и выберите правильный перевод:",
           "transcript": "Ben müzik dinliyorum. Sen film izliyorsun. O arkadaşını bekliyor.",
           "options": [
             "Я слушаю музыку; ты смотришь фильм; он/она ждёт друга",

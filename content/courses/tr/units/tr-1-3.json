@@ -172,7 +172,7 @@
           "id": "tr-1-3-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Ловец слов. Прослушайте скрипт: какие три свойства прозвучали?",
+          "prompt_ru": "Ловец слов. Прослушайте аудио: какие три свойства прозвучали?",
           "transcript": "Bu ev büyük. Bu çanta ağır. Bu telefon pahalı.",
           "options": [
             "большой, тяжёлый, дорогой",

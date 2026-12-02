@@ -42,28 +42,28 @@ const SKILL_META: Array<{
     icon: Mic,
     title_ru: 'Говорение',
     desc_ru: 'Произношение вслух с проверкой голоса и подсветкой слов',
-    iconBgClass: 'bg-[#E06D3B]/12 text-[#C45526] dark:bg-[#EB8558]/16 dark:text-[#F09A72]',
+    iconBgClass: 'bg-[var(--accent-terracotta-soft)] text-[var(--accent-terracotta-text)]',
   },
   {
     key: 'listening',
     icon: Headphones,
     title_ru: 'Слушание',
     desc_ru: 'Понимание реплик и диалогов на слух',
-    iconBgClass: 'bg-[#0D7C7B]/12 text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]',
+    iconBgClass: 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]',
   },
   {
     key: 'writing',
     icon: PenLine,
     title_ru: 'Письмо',
     desc_ru: 'Кубики, исправление ошибок, пары и правописание окончаний',
-    iconBgClass: 'bg-[#3A5A6E]/12 text-[#3A5A6E] dark:bg-[#6A99B5]/15 dark:text-[#98C1DA]',
+    iconBgClass: 'bg-[var(--bg-elevated)] text-[var(--text-primary)]',
   },
   {
     key: 'reading',
     icon: BookOpen,
     title_ru: 'Чтение',
     desc_ru: 'Мини-истории и диалоги с вопросами на понимание',
-    iconBgClass: 'bg-[#2E9E6B]/12 text-[#217C52] dark:bg-[#44B983]/15 dark:text-[#6CD1A2]',
+    iconBgClass: 'bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]',
   },
 ];
 
@@ -78,8 +78,9 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
 
   const progress = unitProgressMap[unit.id];
   const review = reviewStateMap[unit.id];
-  const persona = getCharacterPersona(unit.character);
+  const persona = getCharacterPersona(unit.character, unit.course);
   const speechRate = profile.speechRate ?? 1.0;
+  const hasWordsSection = !unit.boss && unit.words.length > 0;
 
   const showNotice = (msg: string, ms = 3500) => {
     if (toastTimerRef.current !== null) {
@@ -170,7 +171,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
         <Link
           href={`/${unit.course}`}
-          className="inline-flex items-center gap-1.5 font-bold text-[#0D7C7B] hover:underline dark:text-[#4DD0CE]"
+          className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[var(--accent-primary)] hover:underline"
         >
           <ArrowLeft className="h-4 w-4" strokeWidth={2.3} />
           <span>Карта курса ({unit.course === 'tr' ? 'Турецкий' : 'Английский'})</span>
@@ -181,17 +182,17 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             type="button"
             disabled={downloadingOffline}
             onClick={() => void handleOfflineDownload()}
-            className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] disabled:opacity-60 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+            className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] disabled:opacity-60"
           >
             {downloadingOffline ? (
-              <Loader2 className="h-3.5 w-3.5 animate-spin text-[#0D7C7B]" strokeWidth={2.4} />
-            ) : offlineSaved ? (
-              <Check className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.6} />
-            ) : (
-              <Download
-                className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#4DD0CE]"
-                strokeWidth={2.2}
+              <Loader2
+                className="h-3.5 w-3.5 animate-spin text-[var(--accent-primary)]"
+                strokeWidth={2.4}
               />
+            ) : offlineSaved ? (
+              <Check className="h-3.5 w-3.5 text-[var(--accent-olive)]" strokeWidth={2.6} />
+            ) : (
+              <Download className="h-3.5 w-3.5 text-[var(--accent-primary)]" strokeWidth={2.2} />
             )}
             <span>
               {downloadingOffline
@@ -205,9 +206,9 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
           <button
             type="button"
             onClick={() => void handleShare()}
-            className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+            className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
           >
-            <Share2 className="h-3.5 w-3.5 text-[#5C636B] dark:text-[#A8B0B8]" strokeWidth={2.2} />
+            <Share2 className="h-3.5 w-3.5 text-[var(--text-secondary)]" strokeWidth={2.2} />
             <span>Поделиться</span>
           </button>
         </div>
@@ -216,17 +217,17 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       {shareMsg && (
         <div
           role="status"
-          className="animate-pop rounded-xl border border-[#2E9E6B]/35 bg-[#2E9E6B]/12 px-4 py-2.5 text-xs font-bold text-[#1D6342] dark:border-[#44B983]/35 dark:bg-[#44B983]/15 dark:text-[#8EE0B9]"
+          className="animate-pop rounded-xl border border-[var(--accent-olive)]/35 bg-[var(--accent-olive-soft)] px-4 py-2.5 text-xs font-bold text-[var(--accent-olive-text)]"
         >
           {shareMsg}
         </div>
       )}
 
-      {/* Unit Header with Character Guide */}
+      {/* Unit Header with Course-Appropriate Character Guide */}
       <header className="surface-card rounded-3xl p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="rounded-full border-2 border-[#E6DDD0] bg-[#FAF6F0] p-1 dark:border-[#36414D] dark:bg-[#242D37]">
+            <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
               <Image
                 src={persona.avatar}
                 alt={persona.name_ru}
@@ -236,21 +237,23 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
               />
             </div>
             <div>
-              <span className="inline-block rounded-full bg-[#0D7C7B]/12 px-3 py-0.5 text-xs font-extrabold text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+              <span className="inline-block rounded-full bg-[var(--accent-primary-soft)] px-3 py-0.5 text-xs font-extrabold text-[var(--accent-primary)]">
                 {unit.course === 'tr' ? 'Турецкий' : 'Английский'} · Секция {unit.section} ·{' '}
                 {unit.boss ? 'Босс' : `Юнит ${unit.section}.${unit.order}`}
               </span>
-              <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]">
+              <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
                 {unit.title_ru}
               </h1>
-              <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">
-                Ведёт урок: <strong>{persona.name_ru}</strong> — {persona.role_ru}
+              <p className="text-xs text-[var(--text-secondary)]">
+                Ведёт урок:{' '}
+                <strong className="text-[var(--text-primary)]">{persona.name_ru}</strong> —{' '}
+                {persona.role_ru}
               </p>
             </div>
           </div>
 
           {review && (
-            <div className="rounded-2xl border border-[#E06D3B]/35 bg-[#E06D3B]/10 px-4 py-2.5 text-xs text-[#963E1B] dark:border-[#EB8558]/35 dark:bg-[#EB8558]/12 dark:text-[#FAD0BC]">
+            <div className="rounded-2xl border border-[var(--accent-terracotta)]/35 bg-[var(--accent-terracotta-soft)] px-4 py-2.5 text-xs text-[var(--accent-terracotta-text)]">
               <div className="font-extrabold">Повторение 1/3/7/14 дн.: шаг {review.step}/4</div>
               <div>Следующее: {new Date(review.dueAt).toLocaleDateString('ru-RU')}</div>
             </div>
@@ -259,14 +262,14 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       </header>
 
       {/* 12 Words Section */}
-      {!unit.boss && unit.words.length > 0 && (
+      {hasWordsSection && (
         <section className="surface-card rounded-3xl p-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="font-display text-xl font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+              <h2 className="font-display text-xl font-extrabold text-[var(--text-primary)]">
                 1. Слова юнита ({unit.words.length}) — 2 минуты
               </h2>
-              <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">
+              <p className="text-xs text-[var(--text-secondary)]">
                 Прочитайте список вслух два раза. Нажмите на карточку, чтобы прослушать произношение
                 (скорость {speechRate}x).
               </p>
@@ -275,10 +278,10 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             <button
               type="button"
               onClick={() => void markWordsDone(unit.id, unit.course)}
-              className={`btn-3d inline-flex items-center gap-1.5 rounded-xl border-b-3 px-4 py-2 text-xs font-extrabold transition ${
+              className={`btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border-b-3 px-4 py-2 text-xs font-extrabold transition ${
                 progress?.wordsDone
-                  ? 'border-[#2E9E6B]/30 bg-[#2E9E6B]/14 text-[#1D6342] dark:bg-[#44B983]/16 dark:text-[#8EE0B9]'
-                  : 'border-[#085453] bg-[#0D7C7B] text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]'
+                  ? 'border-[var(--accent-olive)]/30 bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]'
+                  : 'border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]'
               }`}
             >
               {progress?.wordsDone && <CheckCircle2 className="h-4 w-4" strokeWidth={2.4} />}
@@ -309,31 +312,28 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                       key: wordKey,
                     })
                   }
-                  className={`btn-3d flex items-center justify-between rounded-2xl border border-b-3 px-3.5 py-2.5 text-left transition ${
+                  className={`btn-3d flex min-h-14 items-center justify-between rounded-2xl border border-b-3 px-3.5 py-2.5 text-left transition ${
                     isPlaying
-                      ? 'border-[#0D7C7B] bg-[#0D7C7B]/10 dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15'
-                      : 'border-[#E6DDD0] bg-[#FAF6F0] hover:border-[#0D7C7B]/60 hover:bg-[#FFFDF9] dark:border-[#2D3640] dark:bg-[#14191F]/60 dark:hover:border-[#2BB3B1]/60'
+                      ? 'border-[var(--accent-primary)] bg-[var(--accent-primary-soft)]'
+                      : 'border-[var(--border-default)] bg-[var(--bg-subtle)] hover:border-[var(--accent-primary)]/60 hover:bg-[var(--bg-elevated)]'
                   }`}
                 >
                   <div>
-                    <div
-                      lang={unit.course}
-                      className="font-extrabold text-[#1E242B] dark:text-[#F1ECE4]"
-                    >
+                    <div lang={unit.course} className="font-extrabold text-[var(--text-primary)]">
                       {word.text}
                     </div>
-                    <div className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">{word.ru}</div>
+                    <div className="text-xs text-[var(--text-secondary)]">{word.ru}</div>
                   </div>
                   {isLoading ? (
                     <Loader2
                       aria-hidden="true"
-                      className="h-4 w-4 shrink-0 animate-spin text-[#0D7C7B] dark:text-[#4DD0CE]"
+                      className="h-4 w-4 shrink-0 animate-spin text-[var(--accent-primary)]"
                       strokeWidth={2.3}
                     />
                   ) : (
                     <Volume2
                       aria-hidden="true"
-                      className={`h-4 w-4 shrink-0 text-[#0D7C7B] transition-transform dark:text-[#4DD0CE] ${
+                      className={`h-4 w-4 shrink-0 text-[var(--accent-primary)] transition-transform ${
                         isPlaying ? 'scale-115' : ''
                       }`}
                       strokeWidth={2.2}
@@ -346,10 +346,10 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
         </section>
       )}
 
-      {/* 4 Skills Grid */}
+      {/* 4 Skills Grid (dynamic section numbering: 1. when no words block, 2. otherwise) */}
       <section className="space-y-3" aria-label="Навыки юнита">
-        <h2 className="font-display text-xl font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-          2. Четыре навыка (по 2–3 минуты на игру)
+        <h2 className="font-display text-xl font-extrabold text-[var(--text-primary)]">
+          {hasWordsSection ? '2.' : '1.'} Четыре навыка (по 2–3 минуты на игру)
         </h2>
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -374,17 +374,17 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold ${
                         best !== null
-                          ? 'bg-[#2E9E6B]/14 text-[#1D6342] dark:bg-[#44B983]/16 dark:text-[#8EE0B9]'
-                          : 'bg-[#FAF6F0] text-[#6C737B] dark:bg-[#242D37] dark:text-[#8F98A3]'
+                          ? 'bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]'
+                          : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)]'
                       }`}
                     >
                       {best !== null ? `Лучший: ${best}%` : 'Не начато'}
                     </span>
                   </div>
-                  <h3 className="mt-3 font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+                  <h3 className="mt-3 font-display text-lg font-extrabold text-[var(--text-primary)]">
                     {sk.title_ru}
                   </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#5C636B] dark:text-[#A8B0B8]">
+                  <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
                     {sk.desc_ru}
                   </p>
                 </div>
@@ -393,7 +393,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                   {hasExercises ? (
                     <Link
                       href={`/${unit.course}/units/${unit.slug}/play/${sk.key}`}
-                      className="btn-3d inline-flex w-full items-center justify-center gap-1.5 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+                      className="btn-3d inline-flex min-h-11 w-full items-center justify-center gap-1.5 rounded-2xl border-b-4 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] py-2.5 text-sm font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
                     >
                       <span>
                         {best !== null
@@ -403,7 +403,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                       <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
                     </Link>
                   ) : (
-                    <div className="rounded-2xl border border-dashed border-[#DDD2C3] py-2.5 text-center text-xs text-[#6C737B] dark:border-[#2D3640]">
+                    <div className="rounded-2xl border border-dashed border-[var(--border-strong)] py-2.5 text-center text-xs text-[var(--text-secondary)]">
                       Упражнения скоро появятся
                     </div>
                   )}
@@ -419,23 +419,23 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
         <section className="surface-card rounded-3xl p-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <span className="text-xs font-extrabold uppercase tracking-wide text-[#0D7C7B] dark:text-[#4DD0CE]">
+              <span className="text-xs font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
                 Пример задания из этого юнита
               </span>
-              <h2 className="mt-1 font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+              <h2 className="mt-1 font-display text-lg font-extrabold text-[var(--text-primary)]">
                 {sampleExercise.prompt_ru}
               </h2>
             </div>
             <Link
               href={`/${unit.course}/units/${unit.slug}/play/speaking`}
-              className="btn-3d inline-flex items-center gap-1.5 rounded-xl border-b-3 border-[#217C52] bg-[#2E9E6B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#26875B]"
+              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border-b-3 border-[var(--accent-olive-lip)] bg-[var(--accent-olive)] px-4 py-2 text-xs font-extrabold text-white hover:opacity-95"
             >
               <span>Начать практику</span>
               <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.4} />
             </Link>
           </div>
           {sampleExercise.explain_ru && (
-            <p className="mt-2 text-xs text-[#5C636B] dark:text-[#A8B0B8]">
+            <p className="mt-2 text-xs text-[var(--text-secondary)]">
               Подсказка: {sampleExercise.explain_ru}
             </p>
           )}

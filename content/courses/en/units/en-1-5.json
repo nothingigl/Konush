@@ -172,7 +172,7 @@
           "id": "en-1-5-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Где что? (1/2). Прослушайте скрипт: какое место большое?",
+          "prompt_ru": "Где что? (1/2). Прослушайте аудио: какое место большое?",
           "transcript": "The park is big. The shop is small. The school is near the park.",
           "options": ["парк (the park)", "магазин (the shop)", "школа (the school)", "офис"],
           "correct_index": 0,

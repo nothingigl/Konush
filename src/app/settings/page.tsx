@@ -296,7 +296,7 @@ export default function SettingsPage() {
                 );
               }
             }}
-            className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-4 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] disabled:opacity-65 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+            className="btn-3d rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] disabled:opacity-65 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
           >
             {isPersisted === true
               ? 'Постоянное хранение активно'
@@ -349,7 +349,7 @@ export default function SettingsPage() {
               <button
                 type="button"
                 onClick={() => void signOut()}
-                className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-4 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+                className="btn-3d rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
               >
                 Выйти из аккаунта
               </button>

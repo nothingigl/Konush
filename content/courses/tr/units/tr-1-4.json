@@ -172,7 +172,7 @@
           "id": "tr-1-4-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Меню на слух. Прослушайте скрипт: что сегодня есть, а чего нет?",
+          "prompt_ru": "Меню на слух. Прослушайте аудио: что сегодня есть, а чего нет?",
           "transcript": "Bugün tavuk, pilav ve salata var. Balık yok.",
           "options": [
             "Есть курица, рис и салат; рыбы нет",

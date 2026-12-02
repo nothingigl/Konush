@@ -7,6 +7,7 @@ import {
   Compass,
   Download,
   Loader2,
+  Lock,
   Play,
   RotateCw,
   Sparkles,
@@ -15,7 +16,7 @@ import {
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { useMemo, useState, useSyncExternalStore } from 'react';
-import { CHARACTERS_MAP, type CharacterPersona } from '@/lib/content/characters';
+import { getCharacterPersona, type CharacterPersona } from '@/lib/content/characters';
 import type { Course, CourseId } from '@/lib/content/schema';
 import { downloadSectionForOffline, getPersistedOfflineSections } from '@/lib/pwa/offline';
 import { getUnitIcon } from './icons/unit-icon';
@@ -108,6 +109,8 @@ interface UnitPathNodeProps {
   hasNext: boolean;
   isRecommended: boolean;
   isCompleted: boolean;
+  isBossLocked: boolean;
+  onLockedBossClick?: (unit: CourseUnitSummary) => void;
   theme: SectionTheme;
   mascot: CharacterPersona;
 }
@@ -119,6 +122,8 @@ const UnitPathNode = React.memo(function UnitPathNode({
   hasNext,
   isRecommended,
   isCompleted,
+  isBossLocked,
+  onLockedBossClick,
   theme,
   mascot,
 }: UnitPathNodeProps) {
@@ -133,6 +138,49 @@ const UnitPathNode = React.memo(function UnitPathNode({
     [unit.boss, unit.slug, unit.title_ru],
   );
   const showMascotHere = idx === 2 || (isRecommended && idx > 0);
+
+  const nodeCircleClass = `btn-3d relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-2 border-b-[6px] shadow-sm transition ${
+    isRecommended
+      ? `${theme.nodeActive} animate-pulse-halo ring-4 ${theme.ring}`
+      : unit.boss && isBossLocked
+        ? 'border-[var(--border-default)] border-b-[var(--border-strong)] bg-[var(--bg-elevated)] text-[var(--text-muted)] opacity-80'
+        : unit.boss
+          ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9] dark:border-[#9E4520] dark:bg-[#EB8558] dark:text-[#14191F]'
+          : isCompleted
+            ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] dark:border-[#247D55] dark:bg-[#44B983] dark:text-[#14191F]'
+            : 'border-[var(--accent-primary)]/45 border-b-[var(--accent-primary)]/65 bg-[var(--bg-surface)] text-[var(--accent-primary)] hover:border-[var(--accent-primary)] hover:bg-[var(--accent-primary-soft)]'
+  }`;
+
+  const nodeInner = (
+    <>
+      {isCompleted && !isRecommended ? (
+        <Check className="h-7 w-7" strokeWidth={2.8} />
+      ) : unit.boss && isBossLocked ? (
+        <Lock className="h-6 w-6" strokeWidth={2.2} />
+      ) : (
+        iconNode
+      )}
+      <span
+        className={`absolute -bottom-1 -right-1 flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 text-[10px] font-extrabold tabular-nums ${
+          isRecommended || isCompleted || (unit.boss && !isBossLocked)
+            ? 'border-[var(--bg-surface)] bg-[var(--text-primary)] text-[var(--bg-surface)]'
+            : isBossLocked
+              ? 'border-[var(--border-default)] bg-[var(--bg-surface)] text-[var(--text-muted)]'
+              : 'border-[var(--accent-primary)]/35 bg-[var(--bg-surface)] text-[var(--accent-primary)]'
+        }`}
+      >
+        {unit.boss ? (
+          isBossLocked ? (
+            <Lock className="h-3 w-3" strokeWidth={2.4} />
+          ) : (
+            <Trophy className="h-3 w-3" strokeWidth={2.4} />
+          )
+        ) : (
+          `${unit.section}.${unit.order}`
+        )}
+      </span>
+    </>
+  );
 
   return (
     <div
@@ -156,9 +204,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
             strokeLinecap="round"
             strokeDasharray={isCompleted ? undefined : '6 7'}
             className={
-              isCompleted
-                ? 'text-[#2E9E6B]/75 dark:text-[#44B983]/75'
-                : 'text-[#DDD2C3] dark:text-[#2F3944]'
+              isCompleted ? 'text-[var(--accent-olive)]/75' : 'text-[var(--border-strong)]'
             }
           />
         </svg>
@@ -166,7 +212,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
 
       {/* Floating START badge on recommended unit */}
       {isRecommended && (
-        <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[#0D7C7B]/30 bg-[#FFFDF9] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#0D7C7B] shadow-xs dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#4DD0CE]">
+        <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[var(--accent-primary)]/35 bg-[var(--bg-surface)] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[var(--accent-primary)] shadow-xs">
           <Sparkles className="h-3 w-3" strokeWidth={2.4} />
           <span>Старт</span>
         </div>
@@ -179,7 +225,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
             offsetX >= 0 ? '-left-28' : '-right-28'
           }`}
         >
-          <div className="rounded-full border border-[#E6DDD0] bg-[#FFFDF9] p-1.5 shadow-sm dark:border-[#2D3640] dark:bg-[#1C232B]">
+          <div className="rounded-full border border-[var(--border-default)] bg-[var(--bg-surface)] p-1.5 shadow-sm">
             <Image
               src={mascot.avatar}
               alt={mascot.name_ru}
@@ -192,36 +238,27 @@ const UnitPathNode = React.memo(function UnitPathNode({
       )}
 
       {/* Chunky 3D Circular Unit Node */}
-      <Link
-        href={`/${courseId}/units/${unit.slug}`}
-        className={`btn-3d relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-2 border-b-[6px] shadow-sm transition ${
-          isRecommended
-            ? `${theme.nodeActive} animate-pulse-halo ring-4 ${theme.ring}`
-            : unit.boss
-              ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9] dark:border-[#9E4520] dark:bg-[#EB8558] dark:text-[#14191F]'
-              : isCompleted
-                ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] dark:border-[#247D55] dark:bg-[#44B983] dark:text-[#14191F]'
-                : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#4C545D] hover:border-[#0D7C7B]/60 hover:text-[#0D7C7B] dark:border-[#34404C] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#B4BCC4] dark:hover:border-[#2BB3B1]/60 dark:hover:text-[#4DD0CE]'
-        }`}
-      >
-        {isCompleted && !isRecommended ? <Check className="h-7 w-7" strokeWidth={2.8} /> : iconNode}
-        <span
-          className={`absolute -bottom-1 -right-1 flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 text-[10px] font-extrabold tabular-nums ${
-            isRecommended || isCompleted || unit.boss
-              ? 'border-[#FFFDF9] bg-[#1E242B] text-[#FFFDF9] dark:border-[#14191F] dark:bg-[#F1ECE4] dark:text-[#14191F]'
-              : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#5C636B] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#CBD2D9]'
-          }`}
+      {unit.boss && isBossLocked ? (
+        <button
+          type="button"
+          onClick={() => onLockedBossClick?.(unit)}
+          aria-label={`${unit.title_ru} — откроется после прохождения уроков секции`}
+          className={nodeCircleClass}
         >
-          {unit.boss ? (
-            <Trophy className="h-3 w-3" strokeWidth={2.4} />
-          ) : (
-            `${unit.section}.${unit.order}`
-          )}
-        </span>
-      </Link>
+          {nodeInner}
+        </button>
+      ) : (
+        <Link href={`/${courseId}/units/${unit.slug}`} className={nodeCircleClass}>
+          {nodeInner}
+        </Link>
+      )}
 
       {/* Crisp Short Title Below Node */}
-      <span className="mt-2.5 max-w-40 text-center text-xs font-bold leading-snug text-[#1E242B] dark:text-[#E5E0D8]">
+      <span
+        className={`mt-2.5 max-w-40 text-center text-xs font-bold leading-snug ${
+          isBossLocked ? 'text-[var(--text-muted)]' : 'text-[var(--text-primary)]'
+        }`}
+      >
         {unit.title_ru}
       </span>
     </div>
@@ -290,6 +327,7 @@ export function CoursePathClient({
   const { unitProgressMap, dueReviews, reviewStateMap } = useAppState();
   const [downloadingKey, setDownloadingKey] = useState<string | null>(null);
   const [downloadProgress, setDownloadProgress] = useState<Record<string, string>>({});
+  const [bossLockNotice, setBossLockNotice] = useState<string | null>(null);
   const persistedSections = useSyncExternalStore(
     noopSubscribe,
     getClientPersistedSections,
@@ -302,14 +340,14 @@ export function CoursePathClient({
     () =>
       course.sections.map((sec, secIdx) => {
         const theme = SECTION_THEMES[secIdx % SECTION_THEMES.length]!;
-        const mascot = CHARACTERS_MAP[theme.mascot] ?? CHARACTERS_MAP.elif!;
+        const mascot = getCharacterPersona(theme.mascot, course.id);
         const sectionUnits = sec.unit_ids
           .map((id) => unitById.get(id))
           .filter((u): u is CourseUnitSummary => Boolean(u));
         const chapters = splitIntoMicroChapters(sectionUnits);
         return { sec, theme, mascot, sectionUnits, chapters };
       }),
-    [course.sections, unitById],
+    [course.id, course.sections, unitById],
   );
 
   const recommendedUnit = useMemo(
@@ -443,9 +481,29 @@ export function CoursePathClient({
         </div>
       )}
 
+      {bossLockNotice && (
+        <div
+          role="status"
+          className="surface-card animate-pop flex items-center justify-between gap-3 rounded-2xl border border-[var(--accent-terracotta)]/35 bg-[var(--accent-terracotta-soft)] px-4 py-3 text-xs font-bold text-[var(--accent-terracotta-text)]"
+        >
+          <span>{bossLockNotice}</span>
+          <button
+            type="button"
+            onClick={() => setBossLockNotice(null)}
+            className="shrink-0 rounded-lg px-2 py-1 text-[11px] font-extrabold underline"
+          >
+            Понятно
+          </button>
+        </div>
+      )}
+
       {sectionsWithUnits.map(({ sec, theme, mascot, sectionUnits, chapters }) => {
         const sectionKey = `${course.id}:${sec.section}`;
         const completedCount = sectionUnits.filter((u) =>
+          Boolean(unitProgressMap[u.id]?.completedAt),
+        ).length;
+        const regularUnits = sectionUnits.filter((u) => !u.boss);
+        const regularCompletedCount = regularUnits.filter((u) =>
           Boolean(unitProgressMap[u.id]?.completedAt),
         ).length;
         const sectionPct =
@@ -484,18 +542,21 @@ export function CoursePathClient({
                     disabled={downloadingKey !== null}
                     onClick={() => void handleDownloadSection(sec.section, sectionUnits)}
                     title="Скачать секцию для офлайна"
-                    className="btn-3d inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[#FFFDF9] px-3 py-2 text-xs font-extrabold text-[#1E242B] shadow-xs hover:bg-[#FAF6F0] disabled:opacity-60 dark:border-white/15 dark:bg-[#1C232B] dark:text-[#F1ECE4] dark:hover:bg-[#242D37]"
+                    className="btn-3d inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[var(--bg-surface)] px-3 py-2 text-xs font-extrabold text-[var(--text-primary)] shadow-xs hover:bg-[var(--bg-elevated)] disabled:opacity-60"
                   >
                     {isDownloadingThis ? (
                       <Loader2
-                        className="h-3.5 w-3.5 animate-spin text-[#0D7C7B]"
+                        className="h-3.5 w-3.5 animate-spin text-[var(--accent-primary)]"
                         strokeWidth={2.4}
                       />
                     ) : statusText === 'Сохранено' ? (
-                      <CheckCircle2 className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.4} />
+                      <CheckCircle2
+                        className="h-3.5 w-3.5 text-[var(--accent-olive)]"
+                        strokeWidth={2.4}
+                      />
                     ) : (
                       <Download
-                        className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#2BB3B1]"
+                        className="h-3.5 w-3.5 text-[var(--accent-primary)]"
                         strokeWidth={2.3}
                       />
                     )}
@@ -562,6 +623,12 @@ export function CoursePathClient({
                       <div className="relative flex flex-col items-center gap-7 py-1">
                         {chapter.units.map((u, localIdx) => {
                           const globalIdx = chapter.startIdx + localIdx;
+                          const unitCompleted = Boolean(unitProgressMap[u.id]?.completedAt);
+                          const isBossLocked =
+                            u.boss &&
+                            !unitCompleted &&
+                            regularUnits.length > 0 &&
+                            regularCompletedCount < regularUnits.length;
                           return (
                             <UnitPathNode
                               key={u.id}
@@ -569,8 +636,14 @@ export function CoursePathClient({
                               unit={u}
                               idx={globalIdx}
                               hasNext={localIdx + 1 < chapter.units.length}
-                              isRecommended={u.id === recommendedUnitId}
-                              isCompleted={Boolean(unitProgressMap[u.id]?.completedAt)}
+                              isRecommended={u.id === recommendedUnitId && !isBossLocked}
+                              isCompleted={unitCompleted}
+                              isBossLocked={isBossLocked}
+                              onLockedBossClick={(lockedBoss) =>
+                                setBossLockNotice(
+                                  `«${lockedBoss.title_ru}» откроется после прохождения всех уроков секции (пройдено ${regularCompletedCount} из ${regularUnits.length}).`,
+                                )
+                              }
                               theme={theme}
                               mascot={mascot}
                             />

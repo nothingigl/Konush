@@ -172,7 +172,7 @@
           "id": "tr-2-18-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Кто здесь? Прослушайте скрипт и ответьте: есть ли кто-то в последней фразе?",
+          "prompt_ru": "Кто здесь? Прослушайте аудио и ответьте: есть ли кто-то в последней фразе?",
           "transcript": "Biz öğrenciyiz. Onlar öğretmen. Herkes burada. Kimse yok.",
           "options": [
             "никого нет (последняя фраза — Kimse yok)",

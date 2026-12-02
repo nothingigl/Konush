@@ -172,7 +172,7 @@
           "id": "tr-1-8-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Что что? Прослушайте скрипт: что открыто и что пусто?",
+          "prompt_ru": "Что что? Прослушайте аудио: что открыто и что пусто?",
           "transcript": "Çay sıcak. Su soğuk. Kapı açık. Bardak boş.",
           "options": [
             "открыта дверь (kapı); пуст стакан (bardak)",

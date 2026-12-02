@@ -142,13 +142,24 @@ export default function ProfilePage() {
     setStatusMessage('Профиль обновлён!');
   };
 
+  const [syncNotice, setSyncNotice] = useState<string | null>(null);
+
+  const handleSyncClick = () => {
+    if (!profile.userId) {
+      setSyncNotice('Войдите в аккаунт, чтобы синхронизировать прогресс с облаком.');
+      return;
+    }
+    setSyncNotice(null);
+    void triggerSync();
+  };
+
   return (
     <main className="mx-auto flex max-w-4xl flex-col gap-4 px-3.5 py-4 sm:gap-6 sm:px-4 sm:py-8">
       {/* Profile header card */}
       <section className="surface-card rounded-3xl p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="rounded-full border-2 border-[#E6DDD0] bg-[#FAF6F0] p-1 dark:border-[#36414D] dark:bg-[#242D37]">
+            <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
               <Image
                 src={persona.avatar}
                 alt={persona.name_ru}
@@ -158,7 +169,7 @@ export default function ProfilePage() {
               />
             </div>
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0D7C7B]/12 px-2.5 py-0.5 text-xs font-bold text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-primary-soft)] px-2.5 py-0.5 text-xs font-bold text-[var(--accent-primary)]">
                 {profile.userId ? (
                   <>
                     <Cloud className="h-3.5 w-3.5" strokeWidth={2.2} />
@@ -171,11 +182,11 @@ export default function ProfilePage() {
                   </>
                 )}
               </span>
-              <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+              <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[var(--text-primary)]">
                 {profile.displayName}
               </h1>
               {profile.email && (
-                <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">{profile.email}</p>
+                <p className="text-xs text-[var(--text-secondary)]">{profile.email}</p>
               )}
             </div>
           </div>
@@ -184,50 +195,60 @@ export default function ProfilePage() {
             <button
               type="button"
               onClick={() => setShareOpen(true)}
-              className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] px-3.5 py-2 text-xs font-extrabold text-[var(--accent-primary-text)] hover:opacity-90"
+              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] px-3.5 py-2 text-xs font-extrabold text-[var(--accent-primary-text)] hover:opacity-90"
             >
               <Share2 className="h-3.5 w-3.5" strokeWidth={2.3} />
               <span>Поделиться прогрессом</span>
             </button>
             <button
               type="button"
-              onClick={() => void triggerSync()}
-              className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+              onClick={handleSyncClick}
+              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
             >
-              <RefreshCw
-                className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#4DD0CE]"
-                strokeWidth={2.2}
-              />
-              <span>Синхронизировать ({syncStatus.pendingCount})</span>
+              <RefreshCw className="h-3.5 w-3.5 text-[var(--accent-primary)]" strokeWidth={2.2} />
+              <span>
+                {profile.userId
+                  ? `Синхронизировать (${syncStatus.pendingCount})`
+                  : 'Синхронизировать'}
+              </span>
             </button>
             <Link
               href="/settings"
-              className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
             >
-              <Settings
-                className="h-3.5 w-3.5 text-[#5C636B] dark:text-[#A8B0B8]"
-                strokeWidth={2.2}
-              />
+              <Settings className="h-3.5 w-3.5 text-[var(--text-secondary)]" strokeWidth={2.2} />
               <span>Настройки</span>
             </Link>
             {profile.userId ? (
               <button
                 type="button"
                 onClick={() => void signOut()}
-                className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+                className="btn-3d min-h-11 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
               >
                 Выйти
               </button>
             ) : (
               <Link
                 href="/auth"
-                className="btn-3d rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+                className="btn-3d inline-flex min-h-11 items-center rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
               >
                 Войти / Облако
               </Link>
             )}
           </div>
         </div>
+
+        {syncNotice && (
+          <div
+            role="status"
+            className="animate-pop mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[var(--accent-primary)]/30 bg-[var(--accent-primary-soft)] px-4 py-2.5 text-xs font-bold text-[var(--accent-primary-text)]"
+          >
+            <span>{syncNotice}</span>
+            <Link href="/auth" className="underline underline-offset-2 hover:opacity-80">
+              Войти →
+            </Link>
+          </div>
+        )}
 
         {/* Stat tiles — clean numbers, no awkward wrapping */}
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -493,7 +514,7 @@ export default function ProfilePage() {
           </div>
           <button
             type="submit"
-            className="btn-3d rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-5 py-2.5 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+            className="btn-3d min-h-11 rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-5 py-2.5 text-sm font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
             Сохранить
           </button>

@@ -172,7 +172,7 @@
           "id": "tr-1-6-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Кто это? Прослушайте скрипт: какое животное названо последним?",
+          "prompt_ru": "Кто это? Прослушайте аудио: какое животное названо последним?",
           "transcript": "Bu bir kedi. Bu bir köpek. Bu bir kuş.",
           "options": [
             "птица (kuş)",

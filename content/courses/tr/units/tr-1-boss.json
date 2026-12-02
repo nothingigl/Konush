@@ -59,7 +59,7 @@
           "id": "tr-1-boss-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Прослушайте скрипт: что нового у друга?",
+          "prompt_ru": "Прослушайте аудио: что нового у друга?",
           "transcript": "Merhaba! Bu benim arkadaşım. Onun gözlüğü yeni. Çok güzel!",
           "options": [
             "очки (gözlüğü)",

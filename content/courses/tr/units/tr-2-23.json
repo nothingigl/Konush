@@ -172,7 +172,7 @@
           "id": "tr-2-23-ls-01",
           "type": "listen_choose",
           "origin": "source",
-          "prompt_ru": "Чего нет? Прослушайте скрипт и выберите ответ:",
+          "prompt_ru": "Чего нет? Прослушайте аудио и выберите ответ:",
           "transcript": "Otel rezervasyonu var. Uçak bileti var. Ama pasaportum yok!",
           "options": [
             "паспорта (pasaportum yok)",

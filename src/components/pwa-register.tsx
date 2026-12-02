@@ -32,6 +32,23 @@ export function PwaRegister() {
   const [showIosInstallTip, setShowIosInstallTip] = useState(false);
   const waitingWorkerRef = useRef<ServiceWorker | null>(null);
 
+  const hasVisibleBanner = Boolean(updateAvailable || deferredPrompt || showIosInstallTip);
+
+  // Reserve bottom scroll clearance on documentElement whenever a PWA bar is shown
+  // so it never permanently covers chapter counters or lesson CTA buttons.
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    const root = document.documentElement;
+    if (hasVisibleBanner) {
+      root.style.setProperty('--pwa-banner-clearance', '5.5rem');
+    } else {
+      root.style.removeProperty('--pwa-banner-clearance');
+    }
+    return () => {
+      root.style.removeProperty('--pwa-banner-clearance');
+    };
+  }, [hasVisibleBanner]);
+
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
@@ -142,15 +159,15 @@ export function PwaRegister() {
 
   return (
     <>
-      {/* Update Available Toast — positioned above mobile bottom nav */}
+      {/* Update Available Toast — positioned cleanly with bottom clearance */}
       {updateAvailable && (
         <div
           role="status"
-          className="animate-pop fixed inset-x-3 bottom-20 z-50 mx-auto flex max-w-md items-center justify-between gap-3 rounded-2xl border border-[#0D7C7B]/35 bg-[#FFFDF9] px-4 py-3 text-xs font-bold text-[#1E242B] shadow-lg md:inset-x-auto md:right-5 md:bottom-5 dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+          className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-sm items-center justify-between gap-3 rounded-2xl border border-[var(--accent-primary)]/40 bg-[var(--bg-surface)] px-4 py-2.5 text-xs font-bold text-[var(--text-primary)] shadow-lg md:inset-x-auto md:bottom-4 md:left-4"
         >
           <span className="inline-flex items-center gap-2">
             <RefreshCw
-              className="h-4 w-4 shrink-0 text-[#0D7C7B] dark:text-[#4DD0CE]"
+              className="h-4 w-4 shrink-0 text-[var(--accent-primary)]"
               strokeWidth={2.3}
             />
             <span>Доступна новая версия Konuş!</span>
@@ -158,39 +175,39 @@ export function PwaRegister() {
           <button
             type="button"
             onClick={handleApplyUpdate}
-            className="btn-3d shrink-0 rounded-xl border-b-2 border-[#085453] bg-[#0D7C7B] px-3 py-1.5 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766]"
+            className="btn-3d min-h-10 shrink-0 rounded-xl border-b-2 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
             Обновить
           </button>
         </div>
       )}
 
-      {/* Install PWA Banner (Android / Chrome) */}
+      {/* Compact Non-Blocking Install PWA Bar (left-anchored on desktop so right-side badges & CTAs stay clear) */}
       {!updateAvailable && deferredPrompt && (
         <div
           role="region"
           aria-label="Установить приложение Konuş!"
-          className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-md items-center justify-between gap-2.5 rounded-2xl border border-[#E6DDD0] bg-[#FFFDF9]/98 px-3.5 py-3 shadow-lg backdrop-blur-md md:inset-x-auto md:right-5 md:bottom-5 dark:border-[#2D3640] dark:bg-[#1C232B]/98"
+          className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-sm items-center justify-between gap-2.5 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)]/96 px-3.5 py-2.5 shadow-lg backdrop-blur-md md:inset-x-auto md:bottom-4 md:left-4"
         >
           <div className="flex min-w-0 items-center gap-2.5">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0D7C7B]/12 text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]">
               <Smartphone className="h-4 w-4" strokeWidth={2.3} />
             </span>
             <div className="min-w-0">
-              <div className="truncate font-display text-xs font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
+              <div className="truncate font-display text-xs font-extrabold text-[var(--text-primary)]">
                 Установите Konuş!
               </div>
-              <div className="truncate text-[11px] text-[#5C636B] dark:text-[#A8B0B8]">
-                Быстрый запуск и уроки офлайн
+              <div className="truncate text-[11px] text-[var(--text-secondary)]">
+                Быстрый запуск и офлайн
               </div>
             </div>
           </div>
 
-          <div className="flex shrink-0 items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-1">
             <button
               type="button"
               onClick={() => void handleInstallClick()}
-              className="btn-3d inline-flex items-center gap-1 rounded-xl border-b-2 border-[#085453] bg-[#0D7C7B] px-3 py-1.5 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766]"
+              className="btn-3d inline-flex min-h-10 items-center gap-1 rounded-xl border-b-2 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
             >
               <Download className="h-3.5 w-3.5" strokeWidth={2.3} />
               <span>Установить</span>
@@ -199,7 +216,7 @@ export function PwaRegister() {
               type="button"
               onClick={dismissInstallBanner}
               aria-label="Скрыть предложение установки"
-              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] hover:bg-[var(--bg-elevated)]"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
             >
               <X className="h-4 w-4" strokeWidth={2.2} />
             </button>
@@ -212,13 +229,13 @@ export function PwaRegister() {
         <div
           role="region"
           aria-label="Установка на iPhone"
-          className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-md items-center justify-between gap-2.5 rounded-2xl border border-[#E6DDD0] bg-[#FFFDF9]/98 px-3.5 py-3 shadow-lg backdrop-blur-md md:hidden dark:border-[#2D3640] dark:bg-[#1C232B]/98"
+          className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-sm items-center justify-between gap-2.5 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)]/96 px-3.5 py-2.5 shadow-lg backdrop-blur-md md:hidden"
         >
           <div className="flex min-w-0 items-center gap-2.5">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0D7C7B]/12 text-[#0D7C7B] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]">
               <Share className="h-4 w-4" strokeWidth={2.3} />
             </span>
-            <p className="text-[11px] font-semibold leading-snug text-[#1E242B] dark:text-[#F1ECE4]">
+            <p className="text-[11px] font-semibold leading-snug text-[var(--text-primary)]">
               Установите <strong>Konuş!</strong> как приложение: нажмите <strong>Поделиться</strong>{' '}
               → <strong>На экран «Домой»</strong>
             </p>
@@ -227,7 +244,7 @@ export function PwaRegister() {
             type="button"
             onClick={dismissInstallBanner}
             aria-label="Закрыть подсказку"
-            className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-[#838A92] hover:bg-[#F3ECE1] dark:hover:bg-[#242D37]"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
           >
             <X className="h-4 w-4" strokeWidth={2.2} />
           </button>

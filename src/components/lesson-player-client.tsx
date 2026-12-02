@@ -50,8 +50,8 @@ import { SpeakingExerciseCard } from './speaking-exercise-card';
 
 const SKILL_META: Array<{ key: SkillKey; icon: LucideIcon; shortRu: string }> = [
   { key: 'writing', icon: PenLine, shortRu: 'Письмо' },
-  { key: 'listening', icon: Headphones, shortRu: 'Слух' },
-  { key: 'speaking', icon: Mic, shortRu: 'Речь' },
+  { key: 'listening', icon: Headphones, shortRu: 'Слушание' },
+  { key: 'speaking', icon: Mic, shortRu: 'Говорение' },
   { key: 'reading', icon: BookOpen, shortRu: 'Чтение' },
 ];
 
@@ -106,7 +106,7 @@ export function LessonPlayerClient({
   const audioState = useAudioPlaybackState();
   const speechRate = profile.speechRate;
   const exercises = unit.skills[skill].exercises;
-  const persona = getCharacterPersona(unit.character);
+  const persona = getCharacterPersona(unit.character, unit.course);
   const unitProgress = unitProgressMap[unit.id];
   const ActiveSkillIcon = SKILL_ICONS[skill];
   const reportTimerRef = useRef<number | null>(null);
@@ -411,7 +411,12 @@ export function LessonPlayerClient({
               ? 'combo3'
               : 'correct';
 
-    const title = getCharacterReaction(unit.character, reactionKind, currentIndex + nextCombo);
+    const title = getCharacterReaction(
+      unit.character,
+      reactionKind,
+      currentIndex + nextCombo,
+      unit.course,
+    );
     const fallbackExplain =
       status === 'incorrect'
         ? 'Без штрафов — посмотри на верный вариант выше, и слово быстро закрепится.'
@@ -640,8 +645,8 @@ export function LessonPlayerClient({
               const done = getSkillDone(item.key);
               const hasExercises = unit.skills[item.key].exercises.length > 0;
               const SkillIcon = item.icon;
-              const label = item.key === 'writing' ? 'Сборка' : item.shortRu;
-              const itemClass = `relative flex min-h-10 items-center justify-center gap-1.5 rounded-xl px-2 py-1.5 text-xs font-extrabold transition ${
+              const label = item.shortRu;
+              const itemClass = `relative flex min-h-10 items-center justify-center gap-1 rounded-xl px-1.5 py-1.5 text-[11px] font-extrabold transition sm:gap-1.5 sm:px-2 sm:text-xs ${
                 active
                   ? 'bg-[var(--accent-primary)] text-[var(--accent-on-primary)] shadow-xs'
                   : done
@@ -930,7 +935,7 @@ export function LessonPlayerClient({
                             className={`btn-3d flex items-center gap-3 rounded-2xl border-2 border-b-4 px-3.5 py-3 text-left text-sm font-bold transition ${
                               isSelected
                                 ? 'border-[#0D7C7B] border-b-[#085453] bg-[#0D7C7B]/10 text-[#0A5352] dark:border-[#2BB3B1] dark:border-b-[#1B7D7C] dark:bg-[#2BB3B1]/15 dark:text-[#E5FAF9]'
-                                : 'border-[#E6DDD0] border-b-[#D5C7B4] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B]/50 hover:bg-[#FAF6F0] dark:border-[#2D3640] dark:border-b-[#1F2730] dark:bg-[#202831] dark:text-[#E5E0D8] dark:hover:border-[#2BB3B1]/50'
+                                : 'border-[#E6DDD0] border-b-[#D5C7B4] bg-[#FFFDF9] text-[#1E242B] hover:border-[var(--accent-primary)]/50 hover:bg-[var(--bg-elevated)] dark:border-[#2D3640] dark:border-b-[#1F2730] dark:bg-[#202831] dark:text-[#E5E0D8] dark:hover:border-[#2BB3B1]/50'
                             }`}
                           >
                             <span
@@ -977,7 +982,7 @@ export function LessonPlayerClient({
                           className={`btn-3d rounded-2xl border-2 border-b-4 p-4 text-center font-display text-base font-extrabold transition ${
                             isSelected
                               ? 'border-[#0D7C7B] border-b-[#085453] bg-[#0D7C7B]/10 text-[#0A5352] dark:border-[#2BB3B1] dark:border-b-[#1B7D7C] dark:bg-[#2BB3B1]/15 dark:text-[#E5FAF9]'
-                              : 'border-[#E6DDD0] border-b-[#D5C7B4] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B]/50 hover:bg-[#FAF6F0] dark:border-[#2D3640] dark:border-b-[#1F2730] dark:bg-[#202831] dark:text-[#E5E0D8]'
+                              : 'border-[#E6DDD0] border-b-[#D5C7B4] bg-[#FFFDF9] text-[#1E242B] hover:border-[var(--accent-primary)]/50 hover:bg-[var(--bg-elevated)] dark:border-[#2D3640] dark:border-b-[#1F2730] dark:bg-[#202831] dark:text-[#E5E0D8]'
                           }`}
                         >
                           {item}
@@ -1524,7 +1529,7 @@ export function LessonPlayerClient({
               onClick={handleCheckAnswer}
               className={`btn-3d w-full rounded-2xl border-b-4 py-3.5 text-base font-extrabold tracking-wide transition ${
                 canCheck
-                  ? 'border-[#085453] bg-[#0D7C7B] text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]'
+                  ? 'border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]'
                   : 'cursor-not-allowed border-[#DDD2C3] bg-[#EDE6DA] text-[#9A9287] dark:border-[#242D37] dark:bg-[#242D37] dark:text-[#66707B]'
               }`}
             >
