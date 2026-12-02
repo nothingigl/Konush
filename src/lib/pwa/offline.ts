@@ -1,6 +1,6 @@
 import type { CourseId, Unit } from '../content/schema';
 
-export const SHELL_CACHE_NAME = 'konus-shell-v2';
+export const SHELL_CACHE_NAME = 'konus-shell-v3';
 export const CONTENT_CACHE_NAME = 'konus-content-v2';
 export const AUDIO_CACHE_NAME = 'konus-audio-v2';
 
