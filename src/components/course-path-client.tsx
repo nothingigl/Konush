@@ -1,21 +1,23 @@
 'use client';
 
 import {
+  ArrowRight,
   Check,
   CheckCircle2,
   Compass,
   Download,
   Loader2,
   Play,
+  RotateCw,
   Sparkles,
   Trophy,
 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useState } from 'react';
-import { CHARACTERS_MAP } from '@/lib/content/characters';
-import type { Course } from '@/lib/content/schema';
-import { downloadSectionForOffline } from '@/lib/pwa/offline';
+import React, { useMemo, useState, useSyncExternalStore } from 'react';
+import { CHARACTERS_MAP, type CharacterPersona } from '@/lib/content/characters';
+import type { Course, CourseId } from '@/lib/content/schema';
+import { downloadSectionForOffline, getPersistedOfflineSections } from '@/lib/pwa/offline';
 import { getUnitIcon } from './icons/unit-icon';
 import { useAppState } from './providers/app-provider';
 
@@ -30,7 +32,16 @@ export interface CourseUnitSummary {
   exerciseCount: number;
 }
 
-const SECTION_THEMES = [
+interface SectionTheme {
+  bannerBg: string;
+  bannerBorder: string;
+  badgeBg: string;
+  nodeActive: string;
+  ring: string;
+  mascot: string;
+}
+
+const SECTION_THEMES: SectionTheme[] = [
   {
     bannerBg: 'bg-[#0D7C7B] dark:bg-[#115E5E]',
     bannerBorder: 'border-[#095E5D] dark:border-[#1E7C7B]',
@@ -72,6 +83,203 @@ const SECTION_THEMES = [
 // Mobile-safe winding sine-wave horizontal offsets (px) for the stepping-stone path
 const PATH_OFFSETS = [0, 34, 52, 34, 0, -34, -52, -34];
 
+const noopSubscribe = () => () => {};
+const EMPTY_PERSISTED_SECTIONS: Record<string, boolean> = {};
+let cachedPersistedSnapshotRaw: string | null = null;
+let cachedPersistedSnapshot: Record<string, boolean> = EMPTY_PERSISTED_SECTIONS;
+
+function getClientPersistedSections(): Record<string, boolean> {
+  if (typeof window === 'undefined') return EMPTY_PERSISTED_SECTIONS;
+  try {
+    const raw = window.localStorage.getItem('konush_offline_sections_v1');
+    if (raw === cachedPersistedSnapshotRaw) return cachedPersistedSnapshot;
+    cachedPersistedSnapshotRaw = raw;
+    cachedPersistedSnapshot = getPersistedOfflineSections();
+    return cachedPersistedSnapshot;
+  } catch {
+    return EMPTY_PERSISTED_SECTIONS;
+  }
+}
+
+interface UnitPathNodeProps {
+  courseId: CourseId;
+  unit: CourseUnitSummary;
+  idx: number;
+  hasNext: boolean;
+  isRecommended: boolean;
+  isCompleted: boolean;
+  theme: SectionTheme;
+  mascot: CharacterPersona;
+}
+
+const UnitPathNode = React.memo(function UnitPathNode({
+  courseId,
+  unit,
+  idx,
+  hasNext,
+  isRecommended,
+  isCompleted,
+  theme,
+  mascot,
+}: UnitPathNodeProps) {
+  const offsetX = PATH_OFFSETS[idx % PATH_OFFSETS.length]!;
+  const nextOffsetX = hasNext ? PATH_OFFSETS[(idx + 1) % PATH_OFFSETS.length]! : offsetX;
+  const iconNode = useMemo(
+    () =>
+      React.createElement(getUnitIcon(unit.slug, unit.title_ru, unit.boss), {
+        className: 'h-7 w-7',
+        strokeWidth: 2.1,
+      }),
+    [unit.boss, unit.slug, unit.title_ru],
+  );
+  const showMascotHere = idx === 2 || (isRecommended && idx > 0);
+
+  return (
+    <div
+      className="relative flex flex-col items-center"
+      style={{ transform: `translateX(${offsetX}px)` }}
+    >
+      {/* Connecting path segment to next node */}
+      {hasNext && (
+        <svg
+          aria-hidden="true"
+          width="140"
+          height="56"
+          viewBox="-70 0 140 56"
+          className="pointer-events-none absolute top-[68px] -z-10 overflow-visible"
+        >
+          <path
+            d={`M 0 0 C 0 28, ${nextOffsetX - offsetX} 28, ${nextOffsetX - offsetX} 56`}
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="4"
+            strokeLinecap="round"
+            strokeDasharray={isCompleted ? undefined : '6 7'}
+            className={
+              isCompleted
+                ? 'text-[#2E9E6B]/75 dark:text-[#44B983]/75'
+                : 'text-[#DDD2C3] dark:text-[#2F3944]'
+            }
+          />
+        </svg>
+      )}
+
+      {/* Floating START badge on recommended unit */}
+      {isRecommended && (
+        <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[#0D7C7B]/30 bg-[#FFFDF9] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#0D7C7B] shadow-xs dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#4DD0CE]">
+          <Sparkles className="h-3 w-3" strokeWidth={2.4} />
+          <span>Старт</span>
+        </div>
+      )}
+
+      {/* Mascot cheering alongside the path */}
+      {showMascotHere && (
+        <div
+          className={`pointer-events-none absolute top-1 hidden sm:block ${
+            offsetX >= 0 ? '-left-28' : '-right-28'
+          }`}
+        >
+          <div className="rounded-full border border-[#E6DDD0] bg-[#FFFDF9] p-1.5 shadow-sm dark:border-[#2D3640] dark:bg-[#1C232B]">
+            <Image
+              src={mascot.avatar}
+              alt={mascot.name_ru}
+              width={52}
+              height={52}
+              className="rounded-full"
+            />
+          </div>
+        </div>
+      )}
+
+      {/* Chunky 3D Circular Unit Node */}
+      <Link
+        href={`/${courseId}/units/${unit.slug}`}
+        className={`btn-3d relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-2 border-b-[6px] shadow-sm transition ${
+          isRecommended
+            ? `${theme.nodeActive} animate-pulse-halo ring-4 ${theme.ring}`
+            : unit.boss
+              ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9] dark:border-[#9E4520] dark:bg-[#EB8558] dark:text-[#14191F]'
+              : isCompleted
+                ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] dark:border-[#247D55] dark:bg-[#44B983] dark:text-[#14191F]'
+                : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#4C545D] hover:border-[#0D7C7B]/60 hover:text-[#0D7C7B] dark:border-[#34404C] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#B4BCC4] dark:hover:border-[#2BB3B1]/60 dark:hover:text-[#4DD0CE]'
+        }`}
+      >
+        {isCompleted && !isRecommended ? <Check className="h-7 w-7" strokeWidth={2.8} /> : iconNode}
+        <span
+          className={`absolute -bottom-1 -right-1 flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 text-[10px] font-extrabold tabular-nums ${
+            isRecommended || isCompleted || unit.boss
+              ? 'border-[#FFFDF9] bg-[#1E242B] text-[#FFFDF9] dark:border-[#14191F] dark:bg-[#F1ECE4] dark:text-[#14191F]'
+              : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#5C636B] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#CBD2D9]'
+          }`}
+        >
+          {unit.boss ? (
+            <Trophy className="h-3 w-3" strokeWidth={2.4} />
+          ) : (
+            `${unit.section}.${unit.order}`
+          )}
+        </span>
+      </Link>
+
+      {/* Crisp Short Title Below Node */}
+      <span className="mt-2.5 max-w-40 text-center text-xs font-bold leading-snug text-[#1E242B] dark:text-[#E5E0D8]">
+        {unit.title_ru}
+      </span>
+    </div>
+  );
+});
+
+interface MicroChapter {
+  index: number;
+  rangeLabel: string;
+  topicSummary: string;
+  units: CourseUnitSummary[];
+  startIdx: number;
+}
+
+function splitIntoMicroChapters(sectionUnits: CourseUnitSummary[]): MicroChapter[] {
+  if (sectionUnits.length <= 6) {
+    return [
+      {
+        index: 1,
+        rangeLabel: '',
+        topicSummary: '',
+        units: sectionUnits,
+        startIdx: 0,
+      },
+    ];
+  }
+
+  // Target 4–5 units per micro-chapter so long 27–31 unit sections feel calm and bite-sized
+  const chapters: MicroChapter[] = [];
+  const total = sectionUnits.length;
+  const chapterCount = Math.ceil(total / 5);
+  let cursor = 0;
+
+  for (let c = 0; c < chapterCount; c++) {
+    const remainingUnits = total - cursor;
+    const remainingChapters = chapterCount - c;
+    const size = Math.ceil(remainingUnits / remainingChapters);
+    const slice = sectionUnits.slice(cursor, cursor + size);
+    const first = slice[0]!;
+    const last = slice[slice.length - 1]!;
+    const firstNum = first.boss ? 'Босс' : `${first.section}.${first.order}`;
+    const lastNum = last.boss ? 'Босс' : `${last.section}.${last.order}`;
+    const topicSummary =
+      slice.length === 1 ? first.title_ru : `${first.title_ru} → ${last.title_ru}`;
+
+    chapters.push({
+      index: c + 1,
+      rangeLabel: firstNum === lastNum ? firstNum : `${firstNum}–${lastNum}`,
+      topicSummary,
+      units: slice,
+      startIdx: cursor,
+    });
+    cursor += size;
+  }
+
+  return chapters;
+}
+
 export function CoursePathClient({
   course,
   units,
@@ -79,60 +287,99 @@ export function CoursePathClient({
   course: Course;
   units: CourseUnitSummary[];
 }) {
-  const { unitProgressMap } = useAppState();
-  const [downloadingSection, setDownloadingSection] = useState<number | null>(null);
-  const [downloadProgress, setDownloadProgress] = useState<Record<number, string>>({});
-  const unitById = new Map(units.map((u) => [u.id, u]));
+  const { unitProgressMap, dueReviews, reviewStateMap } = useAppState();
+  const [downloadingKey, setDownloadingKey] = useState<string | null>(null);
+  const [downloadProgress, setDownloadProgress] = useState<Record<string, string>>({});
+  const persistedSections = useSyncExternalStore(
+    noopSubscribe,
+    getClientPersistedSections,
+    () => EMPTY_PERSISTED_SECTIONS,
+  );
 
-  const recommendedUnit =
-    units.find((u) => u.exerciseCount > 0 && !unitProgressMap[u.id]?.completedAt) ?? units[0];
+  const unitById = useMemo(() => new Map(units.map((u) => [u.id, u])), [units]);
+
+  const sectionsWithUnits = useMemo(
+    () =>
+      course.sections.map((sec, secIdx) => {
+        const theme = SECTION_THEMES[secIdx % SECTION_THEMES.length]!;
+        const mascot = CHARACTERS_MAP[theme.mascot] ?? CHARACTERS_MAP.elif!;
+        const sectionUnits = sec.unit_ids
+          .map((id) => unitById.get(id))
+          .filter((u): u is CourseUnitSummary => Boolean(u));
+        const chapters = splitIntoMicroChapters(sectionUnits);
+        return { sec, theme, mascot, sectionUnits, chapters };
+      }),
+    [course.sections, unitById],
+  );
+
+  const recommendedUnit = useMemo(
+    () => units.find((u) => u.exerciseCount > 0 && !unitProgressMap[u.id]?.completedAt) ?? units[0],
+    [unitProgressMap, units],
+  );
   const recommendedUnitId = recommendedUnit?.id;
 
+  const courseDueReviews = useMemo(
+    () => dueReviews.filter((r) => r.courseId === course.id),
+    [course.id, dueReviews],
+  );
+
+  const nextScheduledReview = useMemo(() => {
+    const courseScheduled = Object.values(reviewStateMap)
+      .filter((r) => r.courseId === course.id)
+      .sort((a, b) => new Date(a.dueAt).getTime() - new Date(b.dueAt).getTime());
+    return courseScheduled[0] ?? null;
+  }, [course.id, reviewStateMap]);
+
+  const firstDueUnit = courseDueReviews[0] ? unitById.get(courseDueReviews[0].unitId) : null;
+
   const handleDownloadSection = async (sectionNum: number, sectionUnits: CourseUnitSummary[]) => {
-    if (downloadingSection !== null || sectionUnits.length === 0) return;
-    setDownloadingSection(sectionNum);
+    const sectionKey = `${course.id}:${sectionNum}`;
+    if (downloadingKey !== null || sectionUnits.length === 0) return;
+    setDownloadingKey(sectionKey);
     setDownloadProgress((prev) => ({
       ...prev,
-      [sectionNum]: `0/${sectionUnits.length}`,
+      [sectionKey]: `0/${sectionUnits.length}`,
     }));
 
     const result = await downloadSectionForOffline({
       courseId: course.id,
       unitSlugs: sectionUnits.map((u) => u.slug),
+      unitIds: sectionUnits.map((u) => u.id),
+      sectionNum,
       onProgress: (completed, total) => {
         setDownloadProgress((prev) => ({
           ...prev,
-          [sectionNum]: `${completed}/${total}`,
+          [sectionKey]: `${completed}/${total}`,
         }));
       },
     });
 
-    setDownloadingSection(null);
+    setDownloadingKey(null);
     setDownloadProgress((prev) => ({
       ...prev,
-      [sectionNum]: result.quotaExceeded ? 'Память заполнена' : 'Сохранено',
+      [sectionKey]: result.quotaExceeded ? 'Память заполнена' : 'Сохранено',
     }));
   };
 
   return (
-    <main className="mx-auto flex max-w-xl flex-col gap-7 overflow-x-hidden px-3.5 py-4 sm:gap-9 sm:px-4 sm:py-6">
-      {/* Compact 1-tap Continue bar for mobile PWA users */}
+    <main className="mx-auto flex max-w-xl flex-col gap-6 overflow-x-hidden px-3.5 py-4 sm:gap-8 sm:px-4 sm:py-6">
+      {/* Compact 1-tap Continue bar */}
       {recommendedUnit && (
         <div className="surface-card flex items-center justify-between gap-3 rounded-2xl px-4 py-3">
           <div className="min-w-0 flex-1">
-            <div className="text-[11px] font-extrabold uppercase tracking-wide text-[#0D7C7B] dark:text-[#4DD0CE]">
+            <div className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
               Текущий урок ·{' '}
               {recommendedUnit.boss
                 ? 'Босс'
                 : `${recommendedUnit.section}.${recommendedUnit.order}`}
             </div>
-            <div className="truncate font-display text-sm font-extrabold text-[#1E242B] sm:text-base dark:text-[#F1ECE4]">
+            <div className="truncate font-display text-sm font-extrabold text-[var(--text-primary)] sm:text-base">
               {recommendedUnit.title_ru}
             </div>
           </div>
           <Link
             href={`/${course.id}/units/${recommendedUnit.slug}`}
-            className="btn-3d inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+            className="btn-3d inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
             <Play className="h-3.5 w-3.5 fill-current" strokeWidth={2.3} />
             <span>Продолжить</span>
@@ -140,21 +387,76 @@ export function CoursePathClient({
         </div>
       )}
 
-      {course.sections.map((sec, secIdx) => {
-        const theme = SECTION_THEMES[secIdx % SECTION_THEMES.length]!;
-        const mascot = CHARACTERS_MAP[theme.mascot] ?? CHARACTERS_MAP.elif!;
-        const sectionUnits = sec.unit_ids
-          .map((id) => unitById.get(id))
-          .filter((u): u is CourseUnitSummary => Boolean(u));
+      {/* Compact "Повтор за 60 секунд" widget on the main map */}
+      {(courseDueReviews.length > 0 || nextScheduledReview) && (
+        <div
+          className={`flex items-center justify-between gap-3 rounded-2xl border px-4 py-3 ${
+            courseDueReviews.length > 0
+              ? 'border-[var(--accent-terracotta)]/35 bg-[var(--accent-terracotta-soft)]'
+              : 'surface-subtle'
+          }`}
+        >
+          <div className="flex min-w-0 flex-1 items-center gap-3">
+            <span
+              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
+                courseDueReviews.length > 0
+                  ? 'bg-[var(--accent-terracotta)] text-white'
+                  : 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
+              }`}
+            >
+              <RotateCw className="h-4 w-4" strokeWidth={2.3} />
+            </span>
+            <div className="min-w-0 flex-1">
+              <div className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-terracotta-text)]">
+                Повтор за 60 секунд
+              </div>
+              {courseDueReviews.length > 0 ? (
+                <div className="truncate text-xs font-bold text-[var(--text-primary)] sm:text-sm">
+                  {firstDueUnit
+                    ? `${firstDueUnit.title_ru}${courseDueReviews.length > 1 ? ` и ещё ${courseDueReviews.length - 1}` : ''}`
+                    : `Готово к повтору: ${courseDueReviews.length}`}
+                </div>
+              ) : (
+                <div className="truncate text-xs font-semibold text-[var(--text-secondary)]">
+                  Следующий повтор:{' '}
+                  {new Date(nextScheduledReview!.dueAt).toLocaleDateString('ru-RU')}
+                </div>
+              )}
+            </div>
+          </div>
 
+          <Link
+            href={
+              courseDueReviews.length > 0 && firstDueUnit
+                ? `/${course.id}/units/${firstDueUnit.slug}`
+                : '/review'
+            }
+            className={`btn-3d inline-flex min-h-10 shrink-0 items-center gap-1 rounded-xl px-3.5 py-2 text-xs font-extrabold ${
+              courseDueReviews.length > 0
+                ? 'border-b-3 border-[var(--accent-terracotta-lip)] bg-[var(--accent-terracotta)] text-white hover:opacity-95'
+                : 'border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]'
+            }`}
+          >
+            <span>{courseDueReviews.length > 0 ? 'Повторить' : 'График'}</span>
+            <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.4} />
+          </Link>
+        </div>
+      )}
+
+      {sectionsWithUnits.map(({ sec, theme, mascot, sectionUnits, chapters }) => {
+        const sectionKey = `${course.id}:${sec.section}`;
         const completedCount = sectionUnits.filter((u) =>
           Boolean(unitProgressMap[u.id]?.completedAt),
         ).length;
         const sectionPct =
           sectionUnits.length > 0 ? Math.round((completedCount / sectionUnits.length) * 100) : 0;
+        const statusText =
+          downloadProgress[sectionKey] ?? (persistedSections[sectionKey] ? 'Сохранено' : undefined);
+        const isDownloadingThis = downloadingKey === sectionKey;
+        const hasMicroChapters = chapters.length > 1;
 
         return (
-          <section key={sec.section} className="space-y-7">
+          <section key={sectionKey} className="cv-auto space-y-6">
             {/* Warm Editorial Section Banner */}
             <div
               className={`rounded-3xl border border-b-4 p-5 text-[#FFFDF9] shadow-sm ${theme.bannerBg} ${theme.bannerBorder}`}
@@ -179,17 +481,17 @@ export function CoursePathClient({
                 {sectionUnits.length > 0 && (
                   <button
                     type="button"
-                    disabled={downloadingSection !== null}
+                    disabled={downloadingKey !== null}
                     onClick={() => void handleDownloadSection(sec.section, sectionUnits)}
                     title="Скачать секцию для офлайна"
-                    className="btn-3d inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[#FFFDF9] px-3 py-2 text-xs font-extrabold text-[#1E242B] shadow-xs hover:bg-[#FAF6F0] disabled:opacity-60 dark:border-white/15 dark:bg-[#1C232B] dark:text-[#F1ECE4] dark:hover:bg-[#242D37]"
+                    className="btn-3d inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[#FFFDF9] px-3 py-2 text-xs font-extrabold text-[#1E242B] shadow-xs hover:bg-[#FAF6F0] disabled:opacity-60 dark:border-white/15 dark:bg-[#1C232B] dark:text-[#F1ECE4] dark:hover:bg-[#242D37]"
                   >
-                    {downloadingSection === sec.section ? (
+                    {isDownloadingThis ? (
                       <Loader2
                         className="h-3.5 w-3.5 animate-spin text-[#0D7C7B]"
                         strokeWidth={2.4}
                       />
-                    ) : downloadProgress[sec.section] === 'Сохранено' ? (
+                    ) : statusText === 'Сохранено' ? (
                       <CheckCircle2 className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.4} />
                     ) : (
                       <Download
@@ -197,11 +499,7 @@ export function CoursePathClient({
                         strokeWidth={2.3}
                       />
                     )}
-                    <span>
-                      {downloadingSection === sec.section
-                        ? (downloadProgress[sec.section] ?? '')
-                        : (downloadProgress[sec.section] ?? 'Офлайн')}
-                    </span>
+                    <span>{statusText ?? 'Офлайн'}</span>
                   </button>
                 )}
               </div>
@@ -216,124 +514,76 @@ export function CoursePathClient({
               )}
             </div>
 
-            {/* Winding Stepping-Stone Path */}
+            {/* Winding Stepping-Stone Path grouped into 4-5 unit micro-chapters */}
             {sectionUnits.length > 0 ? (
-              <div className="relative flex flex-col items-center gap-7 py-2">
-                {sectionUnits.map((u, idx) => {
-                  const prog = unitProgressMap[u.id];
-                  const isRecommended = u.id === recommendedUnitId;
-                  const isCompleted = Boolean(prog?.completedAt);
-                  const offsetX = PATH_OFFSETS[idx % PATH_OFFSETS.length]!;
-                  const nextUnit = sectionUnits[idx + 1];
-                  const nextOffsetX =
-                    nextUnit !== undefined
-                      ? PATH_OFFSETS[(idx + 1) % PATH_OFFSETS.length]!
-                      : offsetX;
-                  const UnitIcon = getUnitIcon(u.slug, u.title_ru, u.boss);
-                  const showMascotHere = idx === 2 || (isRecommended && idx > 0);
+              <div className="space-y-8">
+                {chapters.map((chapter) => {
+                  const chapterCompleted = chapter.units.filter((u) =>
+                    Boolean(unitProgressMap[u.id]?.completedAt),
+                  ).length;
+                  const chapterPct = Math.round((chapterCompleted / chapter.units.length) * 100);
 
                   return (
-                    <div
-                      key={u.id}
-                      className="relative flex flex-col items-center"
-                      style={{ transform: `translateX(${offsetX}px)` }}
-                    >
-                      {/* Connecting path segment to next node */}
-                      {nextUnit && (
-                        <svg
-                          aria-hidden="true"
-                          width="140"
-                          height="56"
-                          viewBox="-70 0 140 56"
-                          className="pointer-events-none absolute top-[68px] -z-10 overflow-visible"
-                        >
-                          <path
-                            d={`M 0 0 C 0 28, ${nextOffsetX - offsetX} 28, ${nextOffsetX - offsetX} 56`}
-                            fill="none"
-                            stroke="currentColor"
-                            strokeWidth="4"
-                            strokeLinecap="round"
-                            strokeDasharray={isCompleted ? undefined : '6 7'}
-                            className={
-                              isCompleted
-                                ? 'text-[#2E9E6B]/75 dark:text-[#44B983]/75'
-                                : 'text-[#DDD2C3] dark:text-[#2F3944]'
-                            }
-                          />
-                        </svg>
-                      )}
-
-                      {/* Floating START badge on recommended unit */}
-                      {isRecommended && (
-                        <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[#0D7C7B]/30 bg-[#FFFDF9] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#0D7C7B] shadow-xs dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#4DD0CE]">
-                          <Sparkles className="h-3 w-3" strokeWidth={2.4} />
-                          <span>Старт</span>
-                        </div>
-                      )}
-
-                      {/* Mascot cheering alongside the path (no harsh delay) */}
-                      {showMascotHere && (
-                        <div
-                          className={`pointer-events-none absolute top-1 hidden sm:block ${
-                            offsetX >= 0 ? '-left-28' : '-right-28'
-                          }`}
-                        >
-                          <div className="rounded-full border border-[#E6DDD0] bg-[#FFFDF9] p-1.5 shadow-sm dark:border-[#2D3640] dark:bg-[#1C232B]">
-                            <Image
-                              src={mascot.avatar}
-                              alt={mascot.name_ru}
-                              width={52}
-                              height={52}
-                              className="rounded-full"
+                    <div key={`${sectionKey}-ch-${chapter.index}`} className="space-y-6">
+                      {hasMicroChapters && (
+                        <div className="surface-subtle rounded-2xl px-4 py-3">
+                          <div className="flex items-center justify-between gap-2">
+                            <div className="min-w-0 flex-1">
+                              <div className="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
+                                <span>Глава {chapter.index}</span>
+                                <span className="text-[var(--text-muted)]">·</span>
+                                <span className="tabular-nums text-[var(--text-secondary)]">
+                                  {chapter.rangeLabel}
+                                </span>
+                              </div>
+                              <div className="mt-0.5 truncate text-xs font-bold text-[var(--text-primary)]">
+                                {chapter.topicSummary}
+                              </div>
+                            </div>
+                            <span
+                              className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-extrabold tabular-nums ${
+                                chapterCompleted === chapter.units.length
+                                  ? 'bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]'
+                                  : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)]'
+                              }`}
+                            >
+                              {chapterCompleted}/{chapter.units.length}
+                            </span>
+                          </div>
+                          <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--bg-elevated)]">
+                            <div
+                              className="h-full rounded-full bg-[var(--accent-olive)] transition-all duration-500"
+                              style={{ width: `${chapterPct}%` }}
                             />
                           </div>
                         </div>
                       )}
 
-                      {/* Chunky 3D Circular Unit Node */}
-                      <Link
-                        href={`/${course.id}/units/${u.slug}`}
-                        className={`btn-3d relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-2 border-b-[6px] shadow-sm transition ${
-                          isRecommended
-                            ? `${theme.nodeActive} animate-pulse-halo ring-4 ${theme.ring}`
-                            : u.boss
-                              ? 'border-[#B6532A] bg-[#E06D3B] text-[#FFFDF9] dark:border-[#9E4520] dark:bg-[#EB8558] dark:text-[#14191F]'
-                              : isCompleted
-                                ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] dark:border-[#247D55] dark:bg-[#44B983] dark:text-[#14191F]'
-                                : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#4C545D] hover:border-[#0D7C7B]/60 hover:text-[#0D7C7B] dark:border-[#34404C] dark:border-b-[#232C35] dark:bg-[#1C232B] dark:text-[#B4BCC4] dark:hover:border-[#2BB3B1]/60 dark:hover:text-[#4DD0CE]'
-                        }`}
-                      >
-                        {isCompleted && !isRecommended ? (
-                          <Check className="h-7 w-7" strokeWidth={2.8} />
-                        ) : (
-                          <UnitIcon className="h-7 w-7" strokeWidth={2.1} />
-                        )}
-                        <span
-                          className={`absolute -bottom-1 -right-1 flex h-6 min-w-6 items-center justify-center rounded-full border px-1.5 text-[10px] font-extrabold tabular-nums ${
-                            isRecommended || isCompleted || u.boss
-                              ? 'border-[#FFFDF9] bg-[#1E242B] text-[#FFFDF9] dark:border-[#14191F] dark:bg-[#F1ECE4] dark:text-[#14191F]'
-                              : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#5C636B] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#CBD2D9]'
-                          }`}
-                        >
-                          {u.boss ? (
-                            <Trophy className="h-3 w-3" strokeWidth={2.4} />
-                          ) : (
-                            `${u.section}.${u.order}`
-                          )}
-                        </span>
-                      </Link>
-
-                      {/* Crisp Short Title Below Node */}
-                      <span className="mt-2.5 max-w-40 text-center text-xs font-bold leading-snug text-[#1E242B] dark:text-[#E5E0D8]">
-                        {u.title_ru}
-                      </span>
+                      <div className="relative flex flex-col items-center gap-7 py-1">
+                        {chapter.units.map((u, localIdx) => {
+                          const globalIdx = chapter.startIdx + localIdx;
+                          return (
+                            <UnitPathNode
+                              key={u.id}
+                              courseId={course.id}
+                              unit={u}
+                              idx={globalIdx}
+                              hasNext={localIdx + 1 < chapter.units.length}
+                              isRecommended={u.id === recommendedUnitId}
+                              isCompleted={Boolean(unitProgressMap[u.id]?.completedAt)}
+                              theme={theme}
+                              mascot={mascot}
+                            />
+                          );
+                        })}
+                      </div>
                     </div>
                   );
                 })}
               </div>
             ) : (
-              <div className="flex items-center justify-center gap-2 rounded-2xl border border-dashed border-[#DDD2C3] bg-[#FFFDF9]/60 p-5 text-center text-xs font-bold text-[#6C737B] dark:border-[#2D3640] dark:bg-[#1C232B]/40 dark:text-[#8F98A3]">
-                <Compass className="h-4 w-4 text-[#0D7C7B] dark:text-[#2BB3B1]" strokeWidth={2.1} />
+              <div className="flex items-center justify-center gap-2 rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-surface)]/60 p-5 text-center text-xs font-bold text-[var(--text-secondary)]">
+                <Compass className="h-4 w-4 text-[var(--accent-primary)]" strokeWidth={2.1} />
                 <span>Скоро откроются новые темы ({sec.planned_topics?.length ?? 0})</span>
               </div>
             )}

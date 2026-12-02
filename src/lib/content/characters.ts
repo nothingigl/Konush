@@ -8,6 +8,51 @@ export interface CharacterPersona {
   badgeClass: string;
 }
 
+export type ReactionKind = 'correct' | 'combo3' | 'combo5' | 'almost' | 'incorrect';
+
+const CHARACTER_REACTIONS: Record<CharacterPersona['id'], Record<ReactionKind, string[]>> = {
+  elif: {
+    correct: ['Отлично получилось!', 'Очень естественно звучит.', 'Супер, идём дальше!'],
+    combo3: ['Серия x3! Как в стамбульской кофейне.', 'Три подряд — отличный ритм!'],
+    combo5: ['Пять без ошибок! Ты уже чувствуешь язык.', 'Потрясающий темп — так держать!'],
+    almost: ['Почти в точку — обрати внимание на мелочь.', 'Очень близко, засчитываю!'],
+    incorrect: [
+      'Ничего страшного, сейчас закрепим.',
+      'Спокойно — с первого раза не обязано выйти.',
+    ],
+  },
+  kemal: {
+    correct: ['Точно в цель.', 'Отличный шаг вперёд.', 'Уверенно и аккуратно!'],
+    combo3: ['Серия x3 — отличная концентрация!', 'Три верных подряд, молодец.'],
+    combo5: ['Пять подряд! Система работает.', 'Высокий класс — отличный темп!'],
+    almost: ['Почти идеально, запомни этот нюанс.', 'Совсем близко к эталону!'],
+    incorrect: [
+      'Хорошая попытка — посмотри на подсказку ниже.',
+      'Ошибки помогают памяти закрепить форму.',
+    ],
+  },
+  zeynep: {
+    correct: ['Класс! Очень живо.', 'Здорово, прямо в точку!', 'Лёгкий и точный ответ.'],
+    combo3: ['Серия x3 — ты на волне!', 'Три подряд без пауз, круто!'],
+    combo5: ['Пять подряд — настоящий прорыв!', 'Невероятная серия, продолжаем!'],
+    almost: ['Почти идеально — крошечная поправка.', 'Очень близко, ты на верном пути!'],
+    incorrect: [
+      'Не переживай, в следующий раз точно вспомнишь.',
+      'Запомни эту форму — она скоро пригодится.',
+    ],
+  },
+  emre: {
+    correct: ['Есть! Чёткий ответ.', 'Отличная работа!', 'Точно! Двигаемся дальше.'],
+    combo3: ['Серия x3 — отличный разогрев!', 'Три подряд — уверенный темп!'],
+    combo5: ['Пять без промахов — мощный результат!', 'Отличный ритм, так держать!'],
+    almost: ['Почти идеально — чуть подправим деталь.', 'Хороший ход, совсем рядом!'],
+    incorrect: [
+      'Без штрафов — просто запомни верный вариант.',
+      'Спокойно, попробуем закрепить это дальше.',
+    ],
+  },
+};
+
 export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
   elif: {
     id: 'elif',
@@ -53,4 +98,14 @@ export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
 
 export function getCharacterPersona(characterId: string): CharacterPersona {
   return CHARACTERS_MAP[characterId] ?? CHARACTERS_MAP.elif!;
+}
+
+export function getCharacterReaction(
+  characterId: string,
+  kind: ReactionKind,
+  seed: number,
+): string {
+  const persona = getCharacterPersona(characterId);
+  const pool = CHARACTER_REACTIONS[persona.id][kind];
+  return pool[Math.abs(seed) % pool.length]!;
 }

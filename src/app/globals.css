@@ -7,37 +7,98 @@
   --font-display: var(--font-display), 'Nunito', var(--font-sans), system-ui, sans-serif;
 }
 
+/* ==========================================================================
+   Konuş! Design System Tokens (4/8px grid, warm ceramic light & slate dark)
+   ========================================================================== */
 :root {
+  /* Surfaces */
   --bg-primary: #faf6f0;
   --bg-surface: #fffdf9;
   --bg-elevated: #f3ece1;
+  --bg-subtle: #f6f0e6;
+
+  /* Typography */
   --text-primary: #1e242b;
   --text-secondary: #5c636b;
+  --text-muted: #7c838b;
+
+  /* Borders */
   --border-default: #e6ddd0;
   --border-strong: #d5c7b4;
+  --border-tile-lip: #c9baa5;
+
+  /* Brand & Semantic Accents */
   --accent-primary: #0d7c7b;
   --accent-primary-hover: #0a6766;
+  --accent-primary-lip: #085453;
+  --accent-primary-soft: rgba(13, 124, 123, 0.1);
+  --accent-primary-text: #0a5352;
+  --accent-on-primary: #fffdf9;
+
   --accent-terracotta: #e06d3b;
+  --accent-terracotta-lip: #a84a22;
+  --accent-terracotta-soft: rgba(224, 109, 59, 0.12);
+  --accent-terracotta-text: #b84d22;
+
   --accent-olive: #2e9e6b;
+  --accent-olive-lip: #217c52;
+  --accent-olive-soft: rgba(46, 158, 107, 0.12);
+  --accent-olive-text: #1d6342;
+
   --accent-danger: #d14949;
+  --accent-danger-lip: #a53232;
+  --accent-danger-soft: rgba(209, 73, 73, 0.11);
+  --accent-danger-text: #9e2f2f;
+
+  /* Radii & Motion */
+  --radius-sm: 0.75rem; /* 12px */
+  --radius-md: 1rem; /* 16px */
+  --radius-lg: 1.5rem; /* 24px */
   --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dark {
+  /* Surfaces */
   --bg-primary: #14191f;
   --bg-surface: #1c232b;
   --bg-elevated: #242d37;
+  --bg-subtle: #181f27;
+
+  /* Typography */
   --text-primary: #f1ece4;
   --text-secondary: #a8b0b8;
+  --text-muted: #828b95;
+
+  /* Borders */
   --border-default: #2d3640;
   --border-strong: #3d4854;
+  --border-tile-lip: #222a33;
+
+  /* Brand & Semantic Accents */
   --accent-primary: #2bb3b1;
   --accent-primary-hover: #38c5c3;
+  --accent-primary-lip: #1b7d7c;
+  --accent-primary-soft: rgba(43, 179, 177, 0.15);
+  --accent-primary-text: #7ee3e1;
+  --accent-on-primary: #14191f;
+
   --accent-terracotta: #eb8558;
+  --accent-terracotta-lip: #b6532a;
+  --accent-terracotta-soft: rgba(235, 133, 88, 0.16);
+  --accent-terracotta-text: #f6b090;
+
   --accent-olive: #44b983;
+  --accent-olive-lip: #247d55;
+  --accent-olive-soft: rgba(68, 185, 131, 0.16);
+  --accent-olive-text: #8ee0b9;
+
   --accent-danger: #e46b6b;
+  --accent-danger-lip: #a53d3d;
+  --accent-danger-soft: rgba(228, 107, 107, 0.15);
+  --accent-danger-text: #f4a6a6;
 }
 
+/* Accessible font scaling (100% / 112.5% / 125%) */
 html[data-font-scale='normal'] {
   font-size: 100%;
 }
@@ -78,14 +139,14 @@ h3,
   outline-offset: 2px;
 }
 
-/* Tactile 3D pressable button physics */
+/* Tactile pressable physics (GPU-only transform + lightweight color transitions) */
 .btn-3d {
   transition:
-    transform 130ms var(--ease-spring),
-    box-shadow 130ms var(--ease-spring),
+    transform 120ms var(--ease-spring),
     border-color 140ms ease,
     background-color 140ms ease,
-    color 140ms ease;
+    color 140ms ease,
+    opacity 140ms ease;
 }
 
 .btn-3d:hover:not(:disabled) {
@@ -93,7 +154,7 @@ h3,
 }
 
 .btn-3d:active:not(:disabled) {
-  transform: translateY(2px);
+  transform: translateY(2px) scale(0.985);
 }
 
 /* Warm tactile card surface */
@@ -102,13 +163,74 @@ h3,
   border: 1.5px solid var(--border-default);
   box-shadow:
     0 1px 0 rgba(30, 36, 43, 0.03),
-    0 8px 24px -12px rgba(45, 35, 22, 0.12);
+    0 8px 24px -14px rgba(45, 35, 22, 0.1);
 }
 
 .dark .surface-card {
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.03),
-    0 10px 28px -12px rgba(0, 0, 0, 0.45);
+    0 10px 28px -14px rgba(0, 0, 0, 0.42);
+}
+
+.surface-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+}
+
+/* Tactile word-builder tiles ("Кубики") */
+.tile-word {
+  min-height: 2.75rem; /* 44px minimum touch target */
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-strong);
+  border-bottom-width: 4px;
+  border-bottom-color: var(--border-tile-lip);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  padding: 0.5rem 0.9375rem;
+  font-weight: 700;
+  transition:
+    transform 120ms var(--ease-spring),
+    border-color 140ms ease,
+    background-color 140ms ease;
+}
+
+.tile-word:hover:not(:disabled) {
+  border-color: var(--accent-primary);
+  transform: translateY(-1.5px);
+}
+
+.tile-word:active:not(:disabled) {
+  transform: translateY(2px) scale(0.97);
+}
+
+.tile-word-active {
+  min-height: 2.75rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--accent-primary);
+  border-bottom-width: 4px;
+  border-bottom-color: var(--accent-primary-lip);
+  background-color: var(--accent-primary);
+  color: var(--accent-on-primary);
+  padding: 0.5rem 0.9375rem;
+  font-weight: 800;
+  transition:
+    transform 120ms var(--ease-spring),
+    opacity 140ms ease;
+}
+
+.tile-word-active:active:not(:disabled) {
+  transform: translateY(2px) scale(0.97);
+}
+
+.tile-word-slot {
+  min-height: 2.75rem;
+  border-radius: var(--radius-sm);
+  border: 2px dashed var(--border-default);
+  background-color: var(--bg-elevated);
+  color: transparent;
+  padding: 0.5rem 0.9375rem;
+  user-select: none;
+  pointer-events: none;
 }
 
 @keyframes float-gentle {
@@ -124,7 +246,7 @@ h3,
 @keyframes tile-spring {
   0% {
     opacity: 0;
-    transform: scale(0.86) translateY(8px);
+    transform: scale(0.86) translateY(6px);
   }
   65% {
     opacity: 1;
@@ -139,7 +261,7 @@ h3,
 @keyframes pop-in {
   0% {
     opacity: 0;
-    transform: scale(0.95) translateY(6px);
+    transform: scale(0.96) translateY(6px);
   }
   100% {
     opacity: 1;
@@ -168,34 +290,28 @@ h3,
 
 @keyframes success-pulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(46, 158, 107, 0.45);
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.02);
   }
   100% {
-    box-shadow: 0 0 0 14px rgba(46, 158, 107, 0);
+    transform: scale(1);
   }
 }
 
-@keyframes pulse-halo {
-  0%,
+@keyframes pulse-halo-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  70% {
+    transform: scale(1.24);
+    opacity: 0;
+  }
   100% {
-    box-shadow: 0 0 0 0 rgba(13, 124, 123, 0.38);
-  }
-  50% {
-    box-shadow: 0 0 0 13px rgba(13, 124, 123, 0);
-  }
-}
-
-.dark .animate-pulse-halo {
-  animation: pulse-halo-dark 2.4s var(--ease-spring) infinite;
-}
-
-@keyframes pulse-halo-dark {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgba(43, 179, 177, 0.4);
-  }
-  50% {
-    box-shadow: 0 0 0 13px rgba(43, 179, 177, 0);
+    transform: scale(1.24);
+    opacity: 0;
   }
 }
 
@@ -210,6 +326,7 @@ h3,
 
 .animate-float {
   animation: float-gentle 3s ease-in-out infinite;
+  will-change: transform;
 }
 
 .animate-pop {
@@ -217,7 +334,7 @@ h3,
 }
 
 .animate-tile-spring {
-  animation: tile-spring 260ms var(--ease-spring) forwards;
+  animation: tile-spring 240ms var(--ease-spring) forwards;
 }
 
 .animate-shake {
@@ -225,11 +342,22 @@ h3,
 }
 
 .animate-success-pulse {
-  animation: success-pulse 520ms var(--ease-spring);
+  animation: success-pulse 360ms var(--ease-spring);
 }
 
 .animate-pulse-halo {
-  animation: pulse-halo 2.4s var(--ease-spring) infinite;
+  position: relative;
+}
+
+.animate-pulse-halo::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 2px solid var(--accent-primary);
+  pointer-events: none;
+  animation: pulse-halo-ring 2.4s var(--ease-spring) infinite;
+  will-change: transform, opacity;
 }
 
 .progress-sheen {
@@ -242,8 +370,15 @@ h3,
   position: absolute;
   inset: 0;
   width: 40%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
-  animation: progress-shimmer 2.2s var(--ease-spring) infinite;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.36), transparent);
+  animation: progress-shimmer 2.4s var(--ease-spring) infinite;
+  will-change: transform;
+}
+
+/* Smooth 60fps scrolling for long course sections */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
 }
 
 /* Safe area padding for notch / Dynamic Island and mobile PWA bottom bar */

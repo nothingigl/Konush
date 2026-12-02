@@ -4,6 +4,8 @@ export const SHELL_CACHE_NAME = 'konus-shell-v2';
 export const CONTENT_CACHE_NAME = 'konus-content-v2';
 export const AUDIO_CACHE_NAME = 'konus-audio-v2';
 
+const CACHED_SECTIONS_KEY = 'konush_offline_sections_v1';
+
 export interface UnitOfflineUrls {
   pageUrls: string[];
   audioUrls: string[];
@@ -61,8 +63,44 @@ function isQuotaError(err: unknown): boolean {
   );
 }
 
+export function getPersistedOfflineSections(): Record<string, boolean> {
+  if (typeof window === 'undefined') return {};
+  try {
+    const raw = window.localStorage.getItem(CACHED_SECTIONS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    if (!parsed || typeof parsed !== 'object') return {};
+    return parsed as Record<string, boolean>;
+  } catch {
+    return {};
+  }
+}
+
+export function markSectionCachedOffline(courseId: CourseId, sectionNum: number): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const current = getPersistedOfflineSections();
+    current[`${courseId}:${sectionNum}`] = true;
+    window.localStorage.setItem(CACHED_SECTIONS_KEY, JSON.stringify(current));
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+export async function isUnitCachedOffline(unit: Unit): Promise<boolean> {
+  if (typeof window === 'undefined' || !('caches' in window)) return false;
+  try {
+    const contentCache = await caches.open(CONTENT_CACHE_NAME);
+    const { pageUrls } = collectUnitOfflineUrls(unit);
+    const matches = await Promise.all(pageUrls.map((url) => contentCache.match(url)));
+    return matches.every(Boolean);
+  } catch {
+    return false;
+  }
+}
+
 /**
- * Caches all pages (unit overview + 4 skill players) and available MP3 audio clips
+ * Caches all pages (unit overview + 4 skill routes), API JSON, and available MP3 audio clips
  * for a single unit into dedicated browser caches. Never throws on missing MP3 (404)
  * or QuotaExceededError — returns a clear Russian status message.
  */
@@ -77,18 +115,21 @@ export async function downloadUnitForOffline(unit: Unit): Promise<OfflineDownloa
   }
 
   const { pageUrls, audioUrls } = collectUnitOfflineUrls(unit);
+  const contentUrls = [...pageUrls, `/api/units/${unit.course}/${unit.id}`];
   let pagesCached = 0;
   let audioCached = 0;
   let quotaExceeded = false;
 
   try {
     const contentCache = await caches.open(CONTENT_CACHE_NAME);
-    for (const url of pageUrls) {
+    for (const url of contentUrls) {
       try {
         const res = await fetch(url);
         if (res.ok) {
           await contentCache.put(url, res.clone());
-          pagesCached += 1;
+          if (!url.startsWith('/api/')) {
+            pagesCached += 1;
+          }
         }
       } catch (err) {
         if (isQuotaError(err)) {
@@ -148,12 +189,14 @@ export async function downloadUnitForOffline(unit: Unit): Promise<OfflineDownloa
 }
 
 /**
- * Downloads all units of a course section (overview + 4 skill routes per unit) sequentially,
- * reporting progress so the UI can show a live counter without overloading mobile networks.
+ * Downloads all units of a course section (overview + 4 skill routes + API JSON per unit)
+ * in small concurrent batches, reporting live progress without overloading mobile networks.
  */
 export async function downloadSectionForOffline(params: {
   courseId: CourseId;
   unitSlugs: string[];
+  unitIds?: string[];
+  sectionNum?: number;
   onProgress?: (completed: number, total: number) => void;
 }): Promise<OfflineDownloadResult> {
   if (typeof window === 'undefined' || !('caches' in window)) {
@@ -171,10 +214,32 @@ export async function downloadSectionForOffline(params: {
 
   try {
     const contentCache = await caches.open(CONTENT_CACHE_NAME);
+
+    const cacheUrl = async (url: string, countAsPage: boolean): Promise<void> => {
+      if (quotaExceeded) return;
+      try {
+        const existing = await contentCache.match(url);
+        if (existing) {
+          if (countAsPage) pagesCached += 1;
+          return;
+        }
+        const res = await fetch(url);
+        if (res.ok) {
+          await contentCache.put(url, res.clone());
+          if (countAsPage) pagesCached += 1;
+        }
+      } catch (err) {
+        if (isQuotaError(err)) {
+          quotaExceeded = true;
+        }
+      }
+    };
+
     for (let i = 0; i < total; i++) {
       const slug = params.unitSlugs[i]!;
+      const unitId = params.unitIds?.[i];
       const base = `/${params.courseId}/units/${slug}`;
-      const urls = [
+      const pageUrls = [
         base,
         `${base}/play/speaking`,
         `${base}/play/listening`,
@@ -182,24 +247,15 @@ export async function downloadSectionForOffline(params: {
         `${base}/play/reading`,
       ];
 
-      for (const url of urls) {
-        try {
-          const existing = await contentCache.match(url);
-          if (existing) {
-            pagesCached += 1;
-            continue;
-          }
-          const res = await fetch(url);
-          if (res.ok) {
-            await contentCache.put(url, res.clone());
-            pagesCached += 1;
-          }
-        } catch (err) {
-          if (isQuotaError(err)) {
-            quotaExceeded = true;
-            break;
-          }
-        }
+      // Batch 3 requests at a time for snappy download without saturating mobile radio
+      for (let j = 0; j < pageUrls.length; j += 3) {
+        const batch = pageUrls.slice(j, j + 3);
+        await Promise.all(batch.map((url) => cacheUrl(url, true)));
+        if (quotaExceeded) break;
+      }
+
+      if (!quotaExceeded && unitId) {
+        await cacheUrl(`/api/units/${params.courseId}/${unitId}`, false);
       }
 
       params.onProgress?.(i + 1, total);
@@ -219,6 +275,10 @@ export async function downloadSectionForOffline(params: {
       messageRu:
         'Недостаточно свободного места на устройстве. Часть секции сохранена — очистите старый кэш в Настройках при необходимости.',
     };
+  }
+
+  if (params.sectionNum !== undefined) {
+    markSectionCachedOffline(params.courseId, params.sectionNum);
   }
 
   return {
@@ -285,7 +345,13 @@ export async function getOfflineCacheBreakdown(): Promise<OfflineCacheBreakdown>
  * Clears cached offline pages and MP3 audio WITHOUT deleting IndexedDB user progress.
  */
 export async function clearOfflineMediaCacheOnly(): Promise<void> {
-  if (typeof window === 'undefined' || !('caches' in window)) return;
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.removeItem(CACHED_SECTIONS_KEY);
+  } catch {
+    // Ignore storage errors
+  }
+  if (!('caches' in window)) return;
   const keys = await caches.keys();
   await Promise.all(
     keys

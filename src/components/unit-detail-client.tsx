@@ -9,6 +9,7 @@ import {
   CheckCircle2,
   Download,
   Headphones,
+  Loader2,
   Mic,
   PenLine,
   Share2,
@@ -16,12 +17,17 @@ import {
 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
-import { playReferenceAudio } from '@/lib/audio/speech';
+import { useEffect, useRef, useState } from 'react';
+import {
+  playReferenceAudio,
+  preloadReferenceAudio,
+  stopReferenceAudio,
+  useAudioPlaybackState,
+} from '@/lib/audio/speech';
 import { getCharacterPersona } from '@/lib/content/characters';
 import type { Unit } from '@/lib/content/schema';
 import type { SkillKey } from '@/lib/db/dexie';
-import { downloadUnitForOffline } from '@/lib/pwa/offline';
+import { downloadUnitForOffline, isUnitCachedOffline } from '@/lib/pwa/offline';
 import { useAppState } from './providers/app-provider';
 
 const SKILL_META: Array<{
@@ -64,16 +70,44 @@ const SKILL_META: Array<{
 export function UnitDetailClient({ unit }: { unit: Unit }) {
   const { profile, unitProgressMap, reviewStateMap, markWordsDone, cacheUnitOffline } =
     useAppState();
+  const audioState = useAudioPlaybackState();
   const [shareMsg, setShareMsg] = useState<string | null>(null);
   const [offlineSaved, setOfflineSaved] = useState(false);
+  const [downloadingOffline, setDownloadingOffline] = useState(false);
+  const toastTimerRef = useRef<number | null>(null);
 
   const progress = unitProgressMap[unit.id];
   const review = reviewStateMap[unit.id];
   const persona = getCharacterPersona(unit.character);
   const speechRate = profile.speechRate ?? 1.0;
 
+  const showNotice = (msg: string, ms = 3500) => {
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+    }
+    setShareMsg(msg);
+    toastTimerRef.current = window.setTimeout(() => {
+      toastTimerRef.current = null;
+      setShareMsg(null);
+    }, ms);
+  };
+
   useEffect(() => {
-    void cacheUnitOffline(unit).then(() => setOfflineSaved(true));
+    let active = true;
+    void cacheUnitOffline(unit);
+    void isUnitCachedOffline(unit).then((cached) => {
+      if (active) setOfflineSaved(cached);
+    });
+    preloadReferenceAudio(unit.words.slice(0, 6).map((w) => w.audio));
+
+    return () => {
+      active = false;
+      stopReferenceAudio();
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+        toastTimerRef.current = null;
+      }
+    };
   }, [cacheUnitOffline, unit]);
 
   const handleShare = async () => {
@@ -91,8 +125,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       }
       if (typeof navigator !== 'undefined' && navigator.clipboard) {
         await navigator.clipboard.writeText(shareUrl);
-        setShareMsg('Ссылка скопирована в буфер обмена!');
-        setTimeout(() => setShareMsg(null), 3000);
+        showNotice('Ссылка скопирована в буфер обмена!', 3000);
       }
     } catch {
       // Ignore share cancellation
@@ -100,11 +133,16 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
   };
 
   const handleOfflineDownload = async () => {
-    await cacheUnitOffline(unit);
-    const result = await downloadUnitForOffline(unit);
-    setOfflineSaved(!result.quotaExceeded);
-    setShareMsg(result.messageRu);
-    setTimeout(() => setShareMsg(null), 4000);
+    if (downloadingOffline) return;
+    setDownloadingOffline(true);
+    try {
+      await cacheUnitOffline(unit);
+      const result = await downloadUnitForOffline(unit);
+      setOfflineSaved(!result.quotaExceeded && result.pagesCached > 0);
+      showNotice(result.messageRu, 4000);
+    } finally {
+      setDownloadingOffline(false);
+    }
   };
 
   const getBestScore = (skill: SkillKey): number | null => {
@@ -141,10 +179,13 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
+            disabled={downloadingOffline}
             onClick={() => void handleOfflineDownload()}
-            className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+            className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] disabled:opacity-60 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
           >
-            {offlineSaved ? (
+            {downloadingOffline ? (
+              <Loader2 className="h-3.5 w-3.5 animate-spin text-[#0D7C7B]" strokeWidth={2.4} />
+            ) : offlineSaved ? (
               <Check className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.6} />
             ) : (
               <Download
@@ -152,7 +193,13 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                 strokeWidth={2.2}
               />
             )}
-            <span>{offlineSaved ? 'Доступен офлайн' : 'Скачать для офлайна'}</span>
+            <span>
+              {downloadingOffline
+                ? 'Сохраняем…'
+                : offlineSaved
+                  ? 'Доступен офлайн'
+                  : 'Скачать для офлайна'}
+            </span>
           </button>
 
           <button
@@ -244,37 +291,57 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
           </div>
 
           <div className="mt-4 grid gap-2.5 sm:grid-cols-2 md:grid-cols-3">
-            {unit.words.map((word) => (
-              <button
-                key={word.id}
-                type="button"
-                aria-label={`Прослушать ${word.text} — ${word.ru}`}
-                onClick={() =>
-                  void playReferenceAudio({
-                    text: word.text,
-                    course: unit.course,
-                    audioRelPath: word.audio,
-                    rate: speechRate,
-                  })
-                }
-                className="btn-3d flex items-center justify-between rounded-2xl border border-b-3 border-[#E6DDD0] bg-[#FAF6F0] px-3.5 py-2.5 text-left transition hover:border-[#0D7C7B]/60 hover:bg-[#FFFDF9] dark:border-[#2D3640] dark:bg-[#14191F]/60 dark:hover:border-[#2BB3B1]/60"
-              >
-                <div>
-                  <div
-                    lang={unit.course}
-                    className="font-extrabold text-[#1E242B] dark:text-[#F1ECE4]"
-                  >
-                    {word.text}
+            {unit.words.map((word) => {
+              const wordKey = `word:${word.id}`;
+              const isLoading = audioState.status === 'loading' && audioState.key === wordKey;
+              const isPlaying = audioState.status === 'playing' && audioState.key === wordKey;
+              return (
+                <button
+                  key={word.id}
+                  type="button"
+                  aria-label={`Прослушать ${word.text} — ${word.ru}`}
+                  onClick={() =>
+                    void playReferenceAudio({
+                      text: word.text,
+                      course: unit.course,
+                      audioRelPath: word.audio,
+                      rate: speechRate,
+                      key: wordKey,
+                    })
+                  }
+                  className={`btn-3d flex items-center justify-between rounded-2xl border border-b-3 px-3.5 py-2.5 text-left transition ${
+                    isPlaying
+                      ? 'border-[#0D7C7B] bg-[#0D7C7B]/10 dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15'
+                      : 'border-[#E6DDD0] bg-[#FAF6F0] hover:border-[#0D7C7B]/60 hover:bg-[#FFFDF9] dark:border-[#2D3640] dark:bg-[#14191F]/60 dark:hover:border-[#2BB3B1]/60'
+                  }`}
+                >
+                  <div>
+                    <div
+                      lang={unit.course}
+                      className="font-extrabold text-[#1E242B] dark:text-[#F1ECE4]"
+                    >
+                      {word.text}
+                    </div>
+                    <div className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">{word.ru}</div>
                   </div>
-                  <div className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">{word.ru}</div>
-                </div>
-                <Volume2
-                  aria-hidden="true"
-                  className="h-4 w-4 shrink-0 text-[#0D7C7B] dark:text-[#4DD0CE]"
-                  strokeWidth={2.2}
-                />
-              </button>
-            ))}
+                  {isLoading ? (
+                    <Loader2
+                      aria-hidden="true"
+                      className="h-4 w-4 shrink-0 animate-spin text-[#0D7C7B] dark:text-[#4DD0CE]"
+                      strokeWidth={2.3}
+                    />
+                  ) : (
+                    <Volume2
+                      aria-hidden="true"
+                      className={`h-4 w-4 shrink-0 text-[#0D7C7B] transition-transform dark:text-[#4DD0CE] ${
+                        isPlaying ? 'scale-115' : ''
+                      }`}
+                      strokeWidth={2.2}
+                    />
+                  )}
+                </button>
+              );
+            })}
           </div>
         </section>
       )}

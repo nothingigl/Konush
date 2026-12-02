@@ -41,12 +41,20 @@ export default function SettingsPage() {
   } = useAppState();
 
   const [storageInfo, setStorageInfo] = useState<OfflineCacheBreakdown | null>(null);
+  const [isPersisted, setIsPersisted] = useState<boolean | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
 
   const refreshStorageInfo = async () => {
     const breakdown = await getOfflineCacheBreakdown();
     setStorageInfo(breakdown);
+    if (typeof navigator !== 'undefined' && navigator.storage?.persisted) {
+      try {
+        setIsPersisted(await navigator.storage.persisted());
+      } catch {
+        setIsPersisted(null);
+      }
+    }
   };
 
   useEffect(() => {
@@ -54,6 +62,16 @@ export default function SettingsPage() {
     void getOfflineCacheBreakdown().then((breakdown) => {
       if (active) setStorageInfo(breakdown);
     });
+    if (typeof navigator !== 'undefined' && navigator.storage?.persisted) {
+      void navigator.storage
+        .persisted()
+        .then((granted) => {
+          if (active) setIsPersisted(granted);
+        })
+        .catch(() => {
+          // Ignore persisted() check errors
+        });
+    }
     return () => {
       active = false;
     };
@@ -256,22 +274,33 @@ export default function SettingsPage() {
         <div className="mt-4 flex flex-wrap gap-2.5">
           <button
             type="button"
+            disabled={isPersisted === true}
             onClick={() => {
               if (navigator.storage?.persist) {
                 void navigator.storage
                   .persist()
-                  .then((granted) =>
+                  .then((granted) => {
+                    setIsPersisted(granted);
                     setStatusMessage(
                       granted
                         ? 'Постоянное хранение офлайн-данных разрешено браузером.'
                         : 'Хранилище управляется браузером автоматически.',
-                    ),
-                  );
+                    );
+                  })
+                  .catch(() => {
+                    setStatusMessage('Браузер не разрешил постоянное хранение.');
+                  });
+              } else {
+                setStatusMessage(
+                  'Этот браузер управляет постоянным хранилищем автоматически (API persist не поддерживается).',
+                );
               }
             }}
-            className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-4 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+            className="btn-3d rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-4 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] disabled:opacity-65 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
           >
-            Запросить постоянное хранение (persist)
+            {isPersisted === true
+              ? 'Постоянное хранение активно'
+              : 'Запросить постоянное хранение (persist)'}
           </button>
 
           <button

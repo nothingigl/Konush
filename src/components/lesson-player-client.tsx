@@ -15,6 +15,7 @@ import {
   Gauge,
   Headphones,
   Lightbulb,
+  Loader2,
   Map as MapIcon,
   Mic,
   PenLine,
@@ -26,10 +27,15 @@ import {
 } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SpeakingEvaluation } from '@/lib/audio/speaking-evaluator';
-import { playReferenceAudio, stopReferenceAudio } from '@/lib/audio/speech';
-import { getCharacterPersona } from '@/lib/content/characters';
+import {
+  playReferenceAudio,
+  preloadReferenceAudio,
+  stopReferenceAudio,
+  useAudioPlaybackState,
+} from '@/lib/audio/speech';
+import { getCharacterPersona, getCharacterReaction } from '@/lib/content/characters';
 import { checkTypedAnswer } from '@/lib/content/normalize';
 import {
   cleanOptionLabels,
@@ -97,15 +103,21 @@ export function LessonPlayerClient({
   onContinueNext?: () => void;
 }) {
   const { profile, unitProgressMap, completeSkillSession, submitFeedback } = useAppState();
+  const audioState = useAudioPlaybackState();
   const speechRate = profile.speechRate;
   const exercises = unit.skills[skill].exercises;
   const persona = getCharacterPersona(unit.character);
   const unitProgress = unitProgressMap[unit.id];
   const ActiveSkillIcon = SKILL_ICONS[skill];
+  const reportTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
     return () => {
       stopReferenceAudio();
+      if (reportTimerRef.current !== null) {
+        window.clearTimeout(reportTimerRef.current);
+        reportTimerRef.current = null;
+      }
     };
   }, []);
 
@@ -155,6 +167,70 @@ export function LessonPlayerClient({
 
   const currentExercise: Exercise | undefined = exercises[currentIndex];
   const isTr = unit.course === 'tr';
+
+  // Preload audio clips for the current and next 2 exercises so playback is instant
+  useEffect(() => {
+    const upcoming = exercises
+      .slice(currentIndex, currentIndex + 3)
+      .map((item) => item.audio)
+      .filter((a): a is string => Boolean(a));
+    if (upcoming.length > 0) {
+      preloadReferenceAudio(upcoming);
+    }
+  }, [currentIndex, exercises]);
+
+  // Memoize deterministic option shuffles and label cleanups per exercise ID
+  const exerciseMeta = useMemo(() => {
+    if (!currentExercise) return null;
+    switch (currentExercise.type) {
+      case 'listen_choose':
+      case 'multiple_choice':
+        return {
+          kind: 'choice' as const,
+          cleanedOptions: cleanOptionLabels(currentExercise.options),
+          optionOrder: createSeededOrder(
+            currentExercise.options.length,
+            `${currentExercise.id}:options`,
+          ),
+        };
+      case 'odd_one_out':
+        return {
+          kind: 'odd' as const,
+          cleanedItems: cleanOptionLabels(currentExercise.items),
+          itemOrder: createSeededOrder(currentExercise.items.length, `${currentExercise.id}:odd`),
+        };
+      case 'build_sentence':
+        return {
+          kind: 'bank' as const,
+          bankOrder: createSeededOrder(currentExercise.bank.length, `${currentExercise.id}:bank`),
+        };
+      case 'match_pairs': {
+        const leftOrder = createSeededOrder(
+          currentExercise.pairs.length,
+          `${currentExercise.id}:left`,
+        );
+        return {
+          kind: 'pairs' as const,
+          cleanedLeft: cleanOptionLabels(currentExercise.pairs.map((p) => p.left)),
+          cleanedRight: cleanOptionLabels(currentExercise.pairs.map((p) => p.right)),
+          leftOrder,
+          rightOrder: createDerangedOrder(leftOrder, `${currentExercise.id}:right`),
+        };
+      }
+      case 'read_comprehension':
+        return {
+          kind: 'reading' as const,
+          questions: currentExercise.questions.map((q, qIdx) => ({
+            cleanedOptions: q.options ? cleanOptionLabels(q.options) : null,
+            optionOrder: q.options
+              ? createSeededOrder(q.options.length, `${currentExercise.id}:q${qIdx}`)
+              : null,
+          })),
+        };
+      default:
+        return null;
+    }
+  }, [currentExercise]);
 
   const getSkillDone = (sk: SkillKey): boolean => {
     if (!unitProgress) return false;
@@ -316,21 +392,36 @@ export function LessonPlayerClient({
       }
     }
 
+    const nextCombo = status === 'correct' || status === 'almost_correct' ? combo + 1 : 0;
     if (status === 'correct' || status === 'almost_correct') {
       setCorrectCount((prev) => prev + 1);
-      setCombo((prev) => prev + 1);
+      setCombo(nextCombo);
     } else {
       setCombo(0);
     }
 
-    const title =
-      status === 'correct' ? 'Отлично!' : status === 'almost_correct' ? 'Почти верно!' : 'Запомни';
+    const reactionKind =
+      status === 'incorrect'
+        ? 'incorrect'
+        : status === 'almost_correct'
+          ? 'almost'
+          : nextCombo >= 5
+            ? 'combo5'
+            : nextCombo >= 3
+              ? 'combo3'
+              : 'correct';
+
+    const title = getCharacterReaction(unit.character, reactionKind, currentIndex + nextCombo);
+    const fallbackExplain =
+      status === 'incorrect'
+        ? 'Без штрафов — посмотри на верный вариант выше, и слово быстро закрепится.'
+        : null;
 
     setFeedback({
       status,
       title,
       detail,
-      explain: ex.explain_ru,
+      explain: ex.explain_ru ?? fallbackExplain,
     });
   };
 
@@ -389,7 +480,11 @@ export function LessonPlayerClient({
     });
     setReportStatus('Спасибо! Отправлено.');
     setReportText('');
-    setTimeout(() => {
+    if (reportTimerRef.current !== null) {
+      window.clearTimeout(reportTimerRef.current);
+    }
+    reportTimerRef.current = window.setTimeout(() => {
+      reportTimerRef.current = null;
       setShowReportModal(false);
       setReportStatus(null);
     }, 1300);
@@ -482,122 +577,155 @@ export function LessonPlayerClient({
       }`}
     >
       {/* Unified Tactile Lesson Stage Container (full-bleed app screen on mobile, card on desktop) */}
-      <div className="flex flex-1 flex-col bg-[#FFFDF9] sm:surface-card sm:flex-initial sm:overflow-hidden sm:rounded-3xl dark:bg-[#1C232B]">
-        {/* Top compact progress & skill bar */}
+      <div className="flex flex-1 flex-col bg-[var(--bg-surface)] sm:surface-card sm:flex-initial sm:overflow-hidden sm:rounded-3xl">
+        {/* Top compact progress & 4-skill switcher bar */}
         <header
-          className={`${!embeddedOnHome ? 'pt-safe' : ''} sticky top-0 z-20 space-y-3 border-b border-[#E6DDD0]/85 bg-[#FAF6F0]/95 px-4 py-3 backdrop-blur-md sm:static sm:px-6 sm:py-3.5 dark:border-[#2D3640]/85 dark:bg-[#14191F]/95`}
+          className={`${!embeddedOnHome ? 'pt-safe' : ''} sticky top-0 z-20 space-y-3 border-b border-[var(--border-default)] bg-[var(--bg-primary)]/95 px-4 py-3 backdrop-blur-md sm:static sm:px-6 sm:py-3.5`}
         >
-          {embeddedOnHome ? (
-            <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center justify-between gap-2">
+            {embeddedOnHome ? (
               <Link
-                href={`/${unit.course}`}
-                className="btn-3d inline-flex min-w-0 items-center gap-2 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-extrabold text-[#1E242B] hover:border-[#0D7C7B]/50 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+                href={`/${unit.course}/units/${unit.slug}`}
+                className="btn-3d inline-flex min-h-11 min-w-0 items-center gap-2 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-extrabold text-[var(--text-primary)] hover:border-[var(--accent-primary)]"
               >
                 <MapIcon
-                  className="h-3.5 w-3.5 shrink-0 text-[#0D7C7B] dark:text-[#4DD0CE]"
+                  className="h-3.5 w-3.5 shrink-0 text-[var(--accent-primary)]"
                   strokeWidth={2.3}
                 />
                 <span className="truncate">
                   {unit.section}.{unit.order} {unit.title_ru}
                 </span>
               </Link>
-
-              {onSelectSkill && (
-                <div
-                  className="flex shrink-0 items-center gap-1"
-                  role="tablist"
-                  aria-label="Навыки"
-                >
-                  {SKILL_META.map((item) => {
-                    const active = item.key === skill;
-                    const done = getSkillDone(item.key);
-                    const SkillIcon = item.icon;
-                    return (
-                      <button
-                        key={item.key}
-                        type="button"
-                        role="tab"
-                        aria-selected={active}
-                        title={item.shortRu}
-                        onClick={() => onSelectSkill(item.key)}
-                        className={`btn-3d relative flex h-8 w-8 items-center justify-center rounded-xl border border-b-2 transition ${
-                          active
-                            ? 'border-[#085453] bg-[#0D7C7B] text-[#FFFDF9] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]'
-                            : 'border-[#DDD2C3] bg-[#FFFDF9] text-[#5C636B] hover:border-[#0D7C7B]/50 hover:text-[#1E242B] dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#A8B0B8]'
-                        }`}
-                      >
-                        <SkillIcon className="h-4 w-4" strokeWidth={2.2} />
-                        {done && !active && (
-                          <span className="absolute -right-1 -top-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#2E9E6B] text-[#FFFDF9]">
-                            <Check className="h-2.5 w-2.5" strokeWidth={3} />
-                          </span>
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-          ) : (
-            <div className="flex items-center justify-between gap-2">
+            ) : (
               <Link
                 href={`/${unit.course}/units/${unit.slug}`}
                 aria-label="Выйти из урока"
-                className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#DDD2C3] bg-[#FFFDF9] text-[#5C636B] transition hover:text-[#1E242B] dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#A8B0B8]"
+                className="btn-3d flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               >
                 <X className="h-4 w-4" strokeWidth={2.4} />
               </Link>
-              <div className="inline-flex min-w-0 items-center gap-1.5 text-xs font-extrabold text-[#5C636B] dark:text-[#A8B0B8]">
-                <span className="truncate">{unit.title_ru}</span>
-                <span>·</span>
-                <ActiveSkillIcon
-                  className="h-3.5 w-3.5 shrink-0 text-[#0D7C7B] dark:text-[#4DD0CE]"
-                  strokeWidth={2.3}
-                />
-                <span className="shrink-0">{SKILL_TITLES[skill]}</span>
+            )}
+
+            {!embeddedOnHome && (
+              <div className="min-w-0 flex-1 text-center">
+                <div className="truncate font-display text-sm font-extrabold text-[var(--text-primary)]">
+                  {unit.title_ru}
+                </div>
+                <div className="text-[11px] font-bold text-[var(--text-secondary)]">
+                  {unit.boss ? 'Босс-раунд' : `Юнит ${unit.section}.${unit.order}`} ·{' '}
+                  {SKILL_TITLES[skill]}
+                </div>
               </div>
-              <button
-                type="button"
-                onClick={() => setShowReportModal(true)}
-                aria-label="Сообщить об ошибке"
-                title="Сообщить об ошибке"
-                className="flex h-8 w-8 items-center justify-center rounded-xl text-[#838A92] transition hover:bg-[#EDE6DA] hover:text-[#1E242B] dark:hover:bg-[#242D37] dark:hover:text-[#F1ECE4]"
-              >
-                <Flag className="h-4 w-4" strokeWidth={2.1} />
-              </button>
-            </div>
-          )}
+            )}
+
+            <button
+              type="button"
+              onClick={() => setShowReportModal(true)}
+              aria-label="Сообщить об ошибке"
+              title="Сообщить об ошибке"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
+            >
+              <Flag className="h-4 w-4" strokeWidth={2.1} />
+            </button>
+          </div>
+
+          {/* 4-Skill Segmented Progress Bar (always visible & switchable inside the lesson) */}
+          <div
+            className="grid grid-cols-4 gap-1.5 rounded-2xl border border-[var(--border-default)] bg-[var(--bg-surface)] p-1"
+            role="tablist"
+            aria-label="4 навыка урока"
+          >
+            {SKILL_META.map((item) => {
+              const active = item.key === skill;
+              const done = getSkillDone(item.key);
+              const hasExercises = unit.skills[item.key].exercises.length > 0;
+              const SkillIcon = item.icon;
+              const label = item.key === 'writing' ? 'Сборка' : item.shortRu;
+              const itemClass = `relative flex min-h-10 items-center justify-center gap-1.5 rounded-xl px-2 py-1.5 text-xs font-extrabold transition ${
+                active
+                  ? 'bg-[var(--accent-primary)] text-[var(--accent-on-primary)] shadow-xs'
+                  : done
+                    ? 'bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)] hover:opacity-90'
+                    : hasExercises
+                      ? 'text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]'
+                      : 'cursor-not-allowed text-[var(--text-muted)] opacity-45'
+              }`;
+
+              const inner = (
+                <>
+                  <SkillIcon className="h-3.5 w-3.5 shrink-0" strokeWidth={2.3} />
+                  <span className="truncate">{label}</span>
+                  {done && !active && (
+                    <Check
+                      className="h-3 w-3 shrink-0 text-[var(--accent-olive)]"
+                      strokeWidth={3}
+                    />
+                  )}
+                </>
+              );
+
+              if (onSelectSkill) {
+                return (
+                  <button
+                    key={item.key}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    disabled={!hasExercises}
+                    onClick={() => onSelectSkill(item.key)}
+                    className={itemClass}
+                  >
+                    {inner}
+                  </button>
+                );
+              }
+
+              if (!hasExercises || active) {
+                return (
+                  <span key={item.key} role="tab" aria-selected={active} className={itemClass}>
+                    {inner}
+                  </span>
+                );
+              }
+
+              return (
+                <Link
+                  key={item.key}
+                  href={`/${unit.course}/units/${unit.slug}/play/${item.key}`}
+                  role="tab"
+                  aria-selected={false}
+                  className={itemClass}
+                >
+                  {inner}
+                </Link>
+              );
+            })}
+          </div>
 
           {/* Live Progress Bar with Sheen + Combo Pill */}
           <div className="flex items-center gap-2.5">
-            <div className="h-3 flex-1 overflow-hidden rounded-full bg-[#E6DDD0] p-0.5 dark:bg-[#242D37]">
+            <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-[var(--bg-elevated)] p-0.5">
               <div
-                className="progress-sheen h-full rounded-full bg-gradient-to-r from-[#0D7C7B] to-[#2E9E6B] transition-all duration-500 ease-out dark:from-[#2BB3B1] dark:to-[#44B983]"
+                className="progress-sheen h-full rounded-full bg-gradient-to-r from-[var(--accent-primary)] to-[var(--accent-olive)] transition-all duration-500 ease-out"
                 style={{ width: `${progressPct}%` }}
               />
             </div>
 
-            <span className="shrink-0 text-xs font-extrabold tabular-nums text-[#5C636B] dark:text-[#A8B0B8]">
+            <span className="shrink-0 text-xs font-extrabold tabular-nums text-[var(--text-secondary)]">
               {currentIndex + 1}/{exercises.length}
             </span>
 
             {combo >= 2 && (
-              <span className="animate-pop inline-flex shrink-0 items-center gap-1 rounded-full bg-[#E06D3B] px-2 py-0.5 text-[11px] font-extrabold text-[#FFFDF9]">
-                <Flame className="h-3 w-3" strokeWidth={2.4} />
-                <span>x{combo}</span>
-              </span>
-            )}
-
-            {embeddedOnHome && (
-              <button
-                type="button"
-                onClick={() => setShowReportModal(true)}
-                aria-label="Сообщить об ошибке"
-                title="Сообщить об ошибке"
-                className="shrink-0 rounded-lg p-1 text-[#838A92] transition hover:bg-[#EDE6DA] hover:text-[#1E242B] dark:hover:bg-[#242D37] dark:hover:text-[#F1ECE4]"
+              <span
+                className={`animate-pop inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-extrabold text-white ${
+                  combo >= 5 ? 'bg-[var(--accent-olive)]' : 'bg-[var(--accent-terracotta)]'
+                }`}
               >
-                <Flag className="h-3.5 w-3.5" strokeWidth={2.1} />
-              </button>
+                <Flame className="h-3 w-3" strokeWidth={2.4} />
+                <span>
+                  {combo >= 5 ? `Темп x${combo}` : combo >= 3 ? `Серия x${combo}` : `x${combo}`}
+                </span>
+              </span>
             )}
           </div>
         </header>
@@ -658,12 +786,23 @@ export function LessonPlayerClient({
                       course: unit.course,
                       audioRelPath: ex.audio,
                       rate: speechRate,
+                      key: `ex:${ex.id}`,
                     })
                   }
-                  className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-6 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+                  className="btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-6 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
                 >
-                  <Volume2 className="h-4 w-4" strokeWidth={2.3} />
-                  <span>Слушать</span>
+                  {audioState.status === 'loading' && audioState.key === `ex:${ex.id}` ? (
+                    <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2.4} />
+                  ) : (
+                    <Volume2 className="h-4 w-4" strokeWidth={2.3} />
+                  )}
+                  <span>
+                    {audioState.status === 'loading' && audioState.key === `ex:${ex.id}`
+                      ? 'Загрузка…'
+                      : audioState.status === 'playing' && audioState.key === `ex:${ex.id}`
+                        ? 'Звучит…'
+                        : 'Слушать'}
+                  </span>
                 </button>
               </div>
             )}
@@ -686,43 +825,86 @@ export function LessonPlayerClient({
             {/* 3. listen_choose & multiple_choice */}
             {(ex.type === 'listen_choose' || ex.type === 'multiple_choice') &&
               (() => {
-                const cleanedOptions = cleanOptionLabels(ex.options);
-                const optionOrder = createSeededOrder(ex.options.length, `${ex.id}:options`);
+                const cleanedOptions =
+                  exerciseMeta?.kind === 'choice'
+                    ? exerciseMeta.cleanedOptions
+                    : cleanOptionLabels(ex.options);
+                const optionOrder =
+                  exerciseMeta?.kind === 'choice'
+                    ? exerciseMeta.optionOrder
+                    : createSeededOrder(ex.options.length, `${ex.id}:options`);
+                const playKey = `ex:${ex.id}`;
+                const slowKey = `ex:${ex.id}:slow`;
+                const isMainLoading = audioState.status === 'loading' && audioState.key === playKey;
+                const isMainPlaying = audioState.status === 'playing' && audioState.key === playKey;
+                const isSlowLoading = audioState.status === 'loading' && audioState.key === slowKey;
+                const isSlowPlaying = audioState.status === 'playing' && audioState.key === slowKey;
+                const audioErr =
+                  audioState.status === 'error' &&
+                  (audioState.key === playKey || audioState.key === slowKey)
+                    ? audioState.errorMessage
+                    : null;
                 return (
                   <div className="space-y-4">
                     {ex.type === 'listen_choose' ? (
-                      <div className="flex items-center justify-center gap-3 py-2">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            void playReferenceAudio({
-                              text: ex.transcript,
-                              course: unit.course,
-                              audioRelPath: ex.audio,
-                              rate: speechRate,
-                            })
-                          }
-                          className="btn-3d flex h-14 items-center gap-2.5 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-6 text-base font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
-                        >
-                          <Volume2 className="h-5 w-5" strokeWidth={2.3} />
-                          <span>Слушать</span>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            void playReferenceAudio({
-                              text: ex.transcript,
-                              course: unit.course,
-                              audioRelPath: ex.audio,
-                              rate: 0.75,
-                            })
-                          }
-                          title="Медленно (0.75x)"
-                          className="btn-3d inline-flex h-14 items-center gap-1.5 rounded-2xl border-2 border-b-4 border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FAF6F0] px-4 text-xs font-extrabold text-[#5C636B] hover:border-[#0D7C7B] hover:text-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#242D37] dark:text-[#A8B0B8]"
-                        >
-                          <Gauge className="h-4 w-4" strokeWidth={2.2} />
-                          <span>0.75x</span>
-                        </button>
+                      <div className="space-y-2 py-2">
+                        <div className="flex items-center justify-center gap-3">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              void playReferenceAudio({
+                                text: ex.transcript,
+                                course: unit.course,
+                                audioRelPath: ex.audio,
+                                rate: speechRate,
+                                key: playKey,
+                              })
+                            }
+                            className="btn-3d flex h-14 items-center gap-2.5 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-6 text-base font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+                          >
+                            {isMainLoading ? (
+                              <Loader2 className="h-5 w-5 animate-spin" strokeWidth={2.4} />
+                            ) : (
+                              <Volume2 className="h-5 w-5" strokeWidth={2.3} />
+                            )}
+                            <span>
+                              {isMainLoading ? 'Загрузка…' : isMainPlaying ? 'Звучит…' : 'Слушать'}
+                            </span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              void playReferenceAudio({
+                                text: ex.transcript,
+                                course: unit.course,
+                                audioRelPath: ex.audio,
+                                rate: 0.75,
+                                key: slowKey,
+                              })
+                            }
+                            title="Медленно (0.75x)"
+                            className={`btn-3d inline-flex h-14 items-center gap-1.5 rounded-2xl border-2 border-b-4 px-4 text-xs font-extrabold transition ${
+                              isSlowPlaying
+                                ? 'border-[#0D7C7B] bg-[#0D7C7B]/12 text-[#0D7C7B] dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]'
+                                : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FAF6F0] text-[#5C636B] hover:border-[#0D7C7B] hover:text-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#242D37] dark:text-[#A8B0B8]'
+                            }`}
+                          >
+                            {isSlowLoading ? (
+                              <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2.3} />
+                            ) : (
+                              <Gauge className="h-4 w-4" strokeWidth={2.2} />
+                            )}
+                            <span>0.75x</span>
+                          </button>
+                        </div>
+                        {audioErr && (
+                          <p
+                            role="status"
+                            className="text-center text-xs font-semibold text-[#C45526] dark:text-[#F09A72]"
+                          >
+                            {audioErr}
+                          </p>
+                        )}
                       </div>
                     ) : (
                       ex.question_text && (
@@ -772,8 +954,14 @@ export function LessonPlayerClient({
             {/* 4. odd_one_out */}
             {ex.type === 'odd_one_out' &&
               (() => {
-                const cleanedItems = cleanOptionLabels(ex.items);
-                const itemOrder = createSeededOrder(ex.items.length, `${ex.id}:odd`);
+                const cleanedItems =
+                  exerciseMeta?.kind === 'odd'
+                    ? exerciseMeta.cleanedItems
+                    : cleanOptionLabels(ex.items);
+                const itemOrder =
+                  exerciseMeta?.kind === 'odd'
+                    ? exerciseMeta.itemOrder
+                    : createSeededOrder(ex.items.length, `${ex.id}:odd`);
                 return (
                   <div className="grid grid-cols-2 gap-3">
                     {itemOrder.map((origIdx) => {
@@ -803,7 +991,10 @@ export function LessonPlayerClient({
             {/* 5. build_sentence ("Кубики") */}
             {ex.type === 'build_sentence' &&
               (() => {
-                const bankOrder = createSeededOrder(ex.bank.length, `${ex.id}:bank`);
+                const bankOrder =
+                  exerciseMeta?.kind === 'bank'
+                    ? exerciseMeta.bankOrder
+                    : createSeededOrder(ex.bank.length, `${ex.id}:bank`);
                 return (
                   <div className="space-y-4">
                     {ex.source_text && (
@@ -812,11 +1003,11 @@ export function LessonPlayerClient({
                       </div>
                     )}
 
-                    <div className="min-h-18 rounded-2xl border-2 border-dashed border-[#D5C7B4] bg-[#FAF6F0]/70 p-3 dark:border-[#36414D] dark:bg-[#14191F]/50">
+                    <div className="min-h-20 rounded-2xl border-2 border-dashed border-[var(--border-strong)] bg-[var(--bg-subtle)] p-3">
                       {selectedTiles.length === 0 ? (
-                        <div className="flex h-11 items-center justify-center gap-1.5 text-xs font-bold text-[#838A92]">
+                        <div className="flex h-12 items-center justify-center gap-1.5 text-xs font-bold text-[var(--text-muted)]">
                           <Sparkles
-                            className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#4DD0CE]"
+                            className="h-3.5 w-3.5 text-[var(--accent-primary)]"
                             strokeWidth={2.2}
                           />
                           <span>Нажимай на слова ниже, чтобы собрать фразу</span>
@@ -832,7 +1023,7 @@ export function LessonPlayerClient({
                                 setSelectedTiles((prev) => prev.filter((_, i) => i !== pos))
                               }
                               lang={unit.course}
-                              className="btn-3d animate-tile-spring rounded-xl border-b-4 border-[#085453] bg-[#0D7C7B] px-3.5 py-2 text-sm font-extrabold text-[#FFFDF9] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+                              className="tile-word-active animate-tile-spring text-sm"
                             >
                               {ex.bank[bankIdx]}
                             </button>
@@ -841,7 +1032,7 @@ export function LessonPlayerClient({
                       )}
                     </div>
 
-                    <div className="flex flex-wrap justify-center gap-2 pt-1">
+                    <div className="flex flex-wrap justify-center gap-2.5 pt-1">
                       {bankOrder.map((origIdx) => {
                         const word = ex.bank[origIdx]!;
                         const used = selectedTiles.includes(origIdx);
@@ -852,11 +1043,8 @@ export function LessonPlayerClient({
                             disabled={used || Boolean(feedback)}
                             onClick={() => setSelectedTiles((prev) => [...prev, origIdx])}
                             lang={unit.course}
-                            className={`btn-3d rounded-xl border-2 border-b-4 px-4 py-2 text-sm font-bold transition ${
-                              used
-                                ? 'border-[#E6DDD0] bg-[#F3ECE1]/70 text-transparent dark:border-[#242D37] dark:bg-[#14191F]/60'
-                                : 'border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FFFDF9] text-[#1E242B] hover:border-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#202831] dark:text-[#F1ECE4]'
-                            }`}
+                            aria-hidden={used}
+                            className={`text-sm ${used ? 'tile-word-slot' : 'tile-word'}`}
                           >
                             {word}
                           </button>
@@ -871,7 +1059,7 @@ export function LessonPlayerClient({
             {(ex.type === 'type_answer' || ex.type === 'listen_type' || ex.type === 'fix_bug') && (
               <div className="space-y-4">
                 {ex.type === 'listen_type' && (
-                  <div className="flex justify-center">
+                  <div className="flex items-center justify-center gap-2.5">
                     <button
                       type="button"
                       onClick={() =>
@@ -880,12 +1068,40 @@ export function LessonPlayerClient({
                           course: unit.course,
                           audioRelPath: ex.audio,
                           rate: speechRate,
+                          key: `ex:${ex.id}`,
                         })
                       }
-                      className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-6 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+                      className="btn-3d inline-flex min-h-12 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-6 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
                     >
-                      <Volume2 className="h-4 w-4" strokeWidth={2.3} />
-                      <span>Слушать</span>
+                      {audioState.status === 'loading' && audioState.key === `ex:${ex.id}` ? (
+                        <Loader2 className="h-4 w-4 animate-spin" strokeWidth={2.4} />
+                      ) : (
+                        <Volume2 className="h-4 w-4" strokeWidth={2.3} />
+                      )}
+                      <span>
+                        {audioState.status === 'loading' && audioState.key === `ex:${ex.id}`
+                          ? 'Загрузка…'
+                          : audioState.status === 'playing' && audioState.key === `ex:${ex.id}`
+                            ? 'Звучит…'
+                            : 'Слушать'}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        void playReferenceAudio({
+                          text: ex.transcript,
+                          course: unit.course,
+                          audioRelPath: ex.audio,
+                          rate: 0.75,
+                          key: `ex:${ex.id}:slow`,
+                        })
+                      }
+                      title="Медленно (0.75x)"
+                      className="btn-3d inline-flex min-h-12 items-center gap-1.5 rounded-2xl border-2 border-b-4 border-[#DDD2C3] border-b-[#C9BAA5] bg-[#FAF6F0] px-4 text-xs font-extrabold text-[#5C636B] hover:border-[#0D7C7B] hover:text-[#0D7C7B] dark:border-[#36414D] dark:border-b-[#232C35] dark:bg-[#242D37] dark:text-[#A8B0B8]"
+                    >
+                      <Gauge className="h-4 w-4" strokeWidth={2.2} />
+                      <span>0.75x</span>
                     </button>
                   </div>
                 )}
@@ -937,10 +1153,22 @@ export function LessonPlayerClient({
             {/* 7. match_pairs */}
             {ex.type === 'match_pairs' &&
               (() => {
-                const cleanedLeft = cleanOptionLabels(ex.pairs.map((p) => p.left));
-                const cleanedRight = cleanOptionLabels(ex.pairs.map((p) => p.right));
-                const leftOrder = createSeededOrder(ex.pairs.length, `${ex.id}:left`);
-                const rightOrder = createDerangedOrder(leftOrder, `${ex.id}:right`);
+                const cleanedLeft =
+                  exerciseMeta?.kind === 'pairs'
+                    ? exerciseMeta.cleanedLeft
+                    : cleanOptionLabels(ex.pairs.map((p) => p.left));
+                const cleanedRight =
+                  exerciseMeta?.kind === 'pairs'
+                    ? exerciseMeta.cleanedRight
+                    : cleanOptionLabels(ex.pairs.map((p) => p.right));
+                const leftOrder =
+                  exerciseMeta?.kind === 'pairs'
+                    ? exerciseMeta.leftOrder
+                    : createSeededOrder(ex.pairs.length, `${ex.id}:left`);
+                const rightOrder =
+                  exerciseMeta?.kind === 'pairs'
+                    ? exerciseMeta.rightOrder
+                    : createDerangedOrder(leftOrder, `${ex.id}:right`);
 
                 const connectPair = (leftIdx: number, rightIdx: number) => {
                   setMatchedPairs((prev) => [
@@ -1124,9 +1352,9 @@ export function LessonPlayerClient({
                             return copy;
                           });
                         }}
-                        className="btn-3d flex h-8 w-8 items-center justify-center rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] text-[#1E242B] disabled:opacity-35 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+                        className="btn-3d flex h-11 w-11 items-center justify-center rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] disabled:opacity-35"
                       >
-                        <ArrowUp className="h-3.5 w-3.5" strokeWidth={2.4} />
+                        <ArrowUp className="h-4 w-4" strokeWidth={2.4} />
                       </button>
                       <button
                         type="button"
@@ -1141,9 +1369,9 @@ export function LessonPlayerClient({
                             return copy;
                           });
                         }}
-                        className="btn-3d flex h-8 w-8 items-center justify-center rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] text-[#1E242B] disabled:opacity-35 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#F1ECE4]"
+                        className="btn-3d flex h-11 w-11 items-center justify-center rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] disabled:opacity-35"
                       >
-                        <ArrowDown className="h-3.5 w-3.5" strokeWidth={2.4} />
+                        <ArrowDown className="h-4 w-4" strokeWidth={2.4} />
                       </button>
                     </div>
                   </div>
@@ -1169,20 +1397,34 @@ export function LessonPlayerClient({
                         course: unit.course,
                         audioRelPath: ex.audio,
                         rate: speechRate,
+                        key: `ex:${ex.id}`,
                       })
                     }
-                    className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#0D7C7B]/35 bg-[#FFFDF9] px-3 py-1.5 text-xs font-extrabold text-[#0D7C7B] hover:bg-[#0D7C7B]/8 dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#4DD0CE]"
+                    className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[#0D7C7B]/35 bg-[#FFFDF9] px-3 py-1.5 text-xs font-extrabold text-[#0D7C7B] hover:bg-[#0D7C7B]/8 dark:border-[#2BB3B1]/40 dark:bg-[#1C232B] dark:text-[#4DD0CE]"
                   >
-                    <Volume2 className="h-3.5 w-3.5" strokeWidth={2.3} />
-                    <span>Слушать</span>
+                    {audioState.status === 'loading' && audioState.key === `ex:${ex.id}` ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={2.4} />
+                    ) : (
+                      <Volume2 className="h-3.5 w-3.5" strokeWidth={2.3} />
+                    )}
+                    <span>
+                      {audioState.status === 'loading' && audioState.key === `ex:${ex.id}`
+                        ? 'Загрузка…'
+                        : audioState.status === 'playing' && audioState.key === `ex:${ex.id}`
+                          ? 'Звучит…'
+                          : 'Слушать'}
+                    </span>
                   </button>
                 </div>
 
                 {ex.questions.map((q, qIdx) => {
-                  const cleanedOptions = q.options ? cleanOptionLabels(q.options) : null;
-                  const optionOrder = q.options
-                    ? createSeededOrder(q.options.length, `${ex.id}:q${qIdx}`)
-                    : null;
+                  const qMeta =
+                    exerciseMeta?.kind === 'reading' ? exerciseMeta.questions[qIdx] : null;
+                  const cleanedOptions =
+                    qMeta?.cleanedOptions ?? (q.options ? cleanOptionLabels(q.options) : null);
+                  const optionOrder =
+                    qMeta?.optionOrder ??
+                    (q.options ? createSeededOrder(q.options.length, `${ex.id}:q${qIdx}`) : null);
                   return (
                     <div key={q.question_ru} className="space-y-2">
                       <div className="text-sm font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
@@ -1222,8 +1464,8 @@ export function LessonPlayerClient({
 
         {/* Attached Bottom Action Dock — pinned in thumb zone on mobile */}
         <footer
-          className={`sticky bottom-0 z-20 space-y-3 border-t px-4 pt-3.5 backdrop-blur-md sm:static sm:px-6 sm:py-4 ${
-            !embeddedOnHome ? 'pb-safe-dock' : 'pb-4'
+          className={`sticky z-20 space-y-3 border-t px-4 pt-3.5 backdrop-blur-md sm:static sm:px-6 sm:py-4 ${
+            !embeddedOnHome ? 'bottom-0 pb-safe-dock' : 'bottom-[4.25rem] pb-3.5 md:bottom-0'
           } ${
             feedback?.status === 'correct'
               ? 'border-[#2E9E6B]/30 bg-[#EDF8F2]/96 dark:border-[#44B983]/30 dark:bg-[#182B24]/96'

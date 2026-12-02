@@ -102,7 +102,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Navigation & RSC requests: Network-first with cache fallback and /offline page fallback
+  // Navigation, unit API JSON & RSC requests: Network-first with cache fallback and /offline page fallback
   event.respondWith(
     fetch(request)
       .then(async (response) => {
@@ -113,8 +113,13 @@ self.addEventListener('fetch', (event) => {
         return response;
       })
       .catch(async () => {
-        const cachedContent = await caches.match(request);
-        if (cachedContent) return cachedContent;
+        const cachedExact = await caches.match(request);
+        if (cachedExact) return cachedExact;
+
+        if (request.mode === 'navigate' || url.pathname.startsWith('/api/units/')) {
+          const cachedByPath = await caches.match(url.pathname, { ignoreSearch: true });
+          if (cachedByPath) return cachedByPath;
+        }
 
         if (request.mode === 'navigate') {
           const offlineFallback = await caches.match('/offline');

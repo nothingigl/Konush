@@ -67,14 +67,19 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
 };
 
+const PREHYDRATION_UI_SCRIPT = `(function(){try{var raw=localStorage.getItem('konush_ui_prefs_v1');var p=raw?JSON.parse(raw):{};var t=p.theme||'system';var fs=p.fontScale||'normal';var r=document.documentElement;r.setAttribute('data-font-scale',fs);var dark=t==='dark'||(t==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(dark){r.classList.add('dark');}else{r.classList.remove('dark');}}catch(e){}})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ru" className={`${onest.variable} ${nunito.variable}`}>
-      <body className="min-h-dvh bg-[#FAF6F0] font-sans text-[#1E242B] antialiased dark:bg-[#14191F] dark:text-[#F1ECE4]">
+    <html lang="ru" suppressHydrationWarning className={`${onest.variable} ${nunito.variable}`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: PREHYDRATION_UI_SCRIPT }} />
+      </head>
+      <body className="min-h-dvh bg-[var(--bg-primary)] font-sans text-[var(--text-primary)] antialiased">
         <AppProvider>
           <AppShell>{children}</AppShell>
           <PwaRegister />

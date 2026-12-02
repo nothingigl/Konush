@@ -2,6 +2,7 @@
 
 import type { LucideIcon } from 'lucide-react';
 import {
+  ArrowRight,
   Award,
   Calendar,
   Check,
@@ -12,6 +13,8 @@ import {
   Lock,
   RefreshCw,
   Settings,
+  Share2,
+  Sparkles,
   Sprout,
   Star,
   Trophy,
@@ -22,6 +25,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
+import { ShareProgressModal } from '@/components/share-progress-modal';
 import { CHARACTERS_MAP, getCharacterPersona } from '@/lib/content/characters';
 import { toLocalDayString } from '@/lib/sync/merge';
 
@@ -44,6 +48,7 @@ export default function ProfilePage() {
 
   const [nameOverride, setNameOverride] = useState<string | null>(null);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
+  const [shareOpen, setShareOpen] = useState(false);
 
   const nameInput = nameOverride ?? profile.displayName;
   const persona = getCharacterPersona(profile.avatarKey || 'elif');
@@ -178,8 +183,16 @@ export default function ProfilePage() {
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
+              onClick={() => setShareOpen(true)}
+              className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] px-3.5 py-2 text-xs font-extrabold text-[var(--accent-primary-text)] hover:opacity-90"
+            >
+              <Share2 className="h-3.5 w-3.5" strokeWidth={2.3} />
+              <span>Поделиться прогрессом</span>
+            </button>
+            <button
+              type="button"
               onClick={() => void triggerSync()}
-              className="btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+              className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] px-3.5 py-2 text-xs font-bold text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
             >
               <RefreshCw
                 className="h-3.5 w-3.5 text-[#0D7C7B] dark:text-[#4DD0CE]"
@@ -272,36 +285,62 @@ export default function ProfilePage() {
         </div>
       </section>
 
-      {/* 28-Day Habit Tracker Calendar */}
-      <section className="surface-card rounded-3xl p-6">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#2E9E6B]/12 text-[#217C52] dark:bg-[#44B983]/15 dark:text-[#6CD1A2]">
-              <Calendar className="h-4 w-4" strokeWidth={2.2} />
+      {/* First-time Empty State CTA when user has not started yet */}
+      {totalLessons === 0 && totalXp === 0 && (
+        <section className="surface-card flex flex-col items-start justify-between gap-4 rounded-3xl p-5 sm:flex-row sm:items-center sm:p-6">
+          <div className="flex items-start gap-3.5">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]">
+              <Sparkles className="h-5 w-5" strokeWidth={2.2} />
             </span>
             <div>
-              <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-                Трекер практики (4 недели)
+              <h2 className="font-display text-lg font-extrabold text-[var(--text-primary)]">
+                Ваш трекер ждёт первого урока
               </h2>
-              <p className="text-xs text-[#5C636B] dark:text-[#A8B0B8]">
-                Наведите на день, чтобы увидеть подробности. Сегодняшний день выделен рамкой.
+              <p className="mt-0.5 text-sm leading-relaxed text-[var(--text-secondary)]">
+                Пройдите короткую мини-игру за 3 минуты — откроется первый значок и начнётся серия
+                дней.
               </p>
             </div>
           </div>
-          <span className="rounded-xl bg-[#FAF6F0] px-3 py-1.5 text-xs font-bold text-[#5C636B] dark:bg-[#242D37] dark:text-[#A8B0B8]">
-            Уроков пройдено:{' '}
-            <strong className="text-[#1E242B] dark:text-[#F1ECE4]">{totalLessons}</strong>
+          <Link
+            href="/lesson"
+            className="btn-3d inline-flex min-h-11 shrink-0 items-center gap-2 rounded-2xl border-b-4 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-5 py-2.5 text-sm font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
+          >
+            <span>Начать первый урок</span>
+            <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
+          </Link>
+        </section>
+      )}
+
+      {/* 28-Day Habit Tracker Calendar */}
+      <section className="surface-card rounded-3xl p-5 sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5">
+            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]">
+              <Calendar className="h-4 w-4" strokeWidth={2.2} />
+            </span>
+            <div>
+              <h2 className="font-display text-lg font-extrabold text-[var(--text-primary)]">
+                Трекер практики (4 недели)
+              </h2>
+              <p className="text-xs text-[var(--text-secondary)]">
+                Сегодняшний день выделен тёплой рамкой.
+              </p>
+            </div>
+          </div>
+          <span className="rounded-xl bg-[var(--bg-subtle)] px-3 py-1.5 text-xs font-bold text-[var(--text-secondary)]">
+            Уроков пройдено: <strong className="text-[var(--text-primary)]">{totalLessons}</strong>
           </span>
         </div>
 
         {/* Weekday header */}
-        <div className="mt-5 grid grid-cols-7 gap-2 text-center text-[11px] font-extrabold uppercase tracking-wider text-[#838A92] dark:text-[#7D8792]">
+        <div className="mt-5 grid grid-cols-7 gap-1.5 text-center text-[11px] font-extrabold uppercase tracking-wider text-[var(--text-muted)] sm:gap-2">
           {WEEKDAY_SHORT_RU.map((d) => (
             <div key={d}>{d}</div>
           ))}
         </div>
 
-        <div className="mt-2 grid grid-cols-7 gap-2 sm:gap-2.5">
+        <div className="mt-2 grid grid-cols-7 gap-1.5 sm:gap-2.5">
           {calendarDays.map((item) => {
             const active = item.xp > 0;
             const goalMet = item.xp >= profile.dailyGoalXp;
@@ -309,29 +348,23 @@ export default function ProfilePage() {
               <div
                 key={item.dayStr}
                 title={`${item.dayNum} ${item.monthShort} (${item.dayStr}): ${item.xp} XP, уроков: ${item.lessons}`}
-                className={`relative flex flex-col items-center justify-center rounded-2xl border py-2.5 text-xs font-bold transition ${
+                className={`relative flex min-w-0 flex-col items-center justify-center rounded-xl border px-0.5 py-2 text-xs font-bold transition sm:rounded-2xl sm:py-2.5 ${
                   item.isFuture
-                    ? 'border-dashed border-[#E6DDD0]/70 bg-transparent text-[#B8AFA3] dark:border-[#2D3640]/60 dark:text-[#4E5863]'
+                    ? 'border-dashed border-[var(--border-default)] bg-transparent text-[var(--text-muted)] opacity-55'
                     : goalMet
-                      ? 'border-[#217C52] bg-[#2E9E6B] text-[#FFFDF9] shadow-xs dark:border-[#399F70] dark:bg-[#2E9E6B]'
+                      ? 'border-[var(--accent-olive-lip)] bg-[var(--accent-olive)] text-white shadow-xs'
                       : active
-                        ? 'border-[#2E9E6B]/40 bg-[#2E9E6B]/16 text-[#1E5C3F] dark:border-[#44B983]/35 dark:bg-[#44B983]/18 dark:text-[#8EE0B9]'
-                        : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#7D776E] dark:border-[#2D3640] dark:bg-[#14191F]/70 dark:text-[#7D8792]'
+                        ? 'border-[var(--accent-olive)]/40 bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]'
+                        : 'border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--text-secondary)]'
                 } ${
                   item.isToday
-                    ? 'ring-2 ring-[#E06D3B] ring-offset-2 ring-offset-[#FFFDF9] dark:ring-[#EB8558] dark:ring-offset-[#1C232B]'
+                    ? 'ring-2 ring-[var(--accent-terracotta)] ring-offset-2 ring-offset-[var(--bg-surface)]'
                     : ''
                 }`}
               >
                 <span className="tabular-nums">{item.dayNum}</span>
-                <span className="mt-0.5 text-[10px] font-extrabold opacity-85">
-                  {item.isFuture
-                    ? ''
-                    : item.xp > 0
-                      ? `${item.xp} XP`
-                      : item.isToday
-                        ? 'сегодня'
-                        : '·'}
+                <span className="mt-0.5 max-w-full truncate text-[10px] font-extrabold opacity-85">
+                  {item.isFuture ? '' : item.xp > 0 ? `${item.xp}` : item.isToday ? '•' : '·'}
                 </span>
               </div>
             );
@@ -472,6 +505,19 @@ export default function ProfilePage() {
           </p>
         )}
       </section>
+
+      <ShareProgressModal
+        open={shareOpen}
+        onClose={() => setShareOpen(false)}
+        displayName={profile.displayName}
+        course={profile.preferredCourse}
+        persona={persona}
+        streakDays={streakDays}
+        totalXp={totalXp}
+        completedUnitsCount={completedUnitsCount}
+        earnedBadgesCount={badges.filter((b) => b.earned).length}
+        totalBadgesCount={badges.length}
+      />
     </main>
   );
 }
