@@ -5,6 +5,7 @@
   "order": 15,
   "slug": "2-15-plan-a-move",
   "title_ru": "Переезд",
+  "title_kk": "Көшу",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-15-w01",
       "text": "move",
       "ru": "переезжать",
+      "kk": "көшу",
       "audio": "en/2-15/w01.mp3"
     },
     {
       "id": "en-2-15-w02",
       "text": "apartment",
       "ru": "квартира",
+      "kk": "пәтер",
       "audio": "en/2-15/w02.mp3"
     },
     {
       "id": "en-2-15-w03",
       "text": "box",
       "ru": "коробка",
+      "kk": "қорап",
       "audio": "en/2-15/w03.mp3"
     },
     {
       "id": "en-2-15-w04",
       "text": "furniture",
       "ru": "мебель",
+      "kk": "жиһаз",
       "audio": "en/2-15/w04.mp3"
     },
     {
       "id": "en-2-15-w05",
       "text": "rent",
       "ru": "аренда",
+      "kk": "жалдау ақысы",
       "audio": "en/2-15/w05.mp3"
     },
     {
       "id": "en-2-15-w06",
       "text": "landlord",
       "ru": "арендодатель",
+      "kk": "жалға беруші",
       "audio": "en/2-15/w06.mp3"
     },
     {
       "id": "en-2-15-w07",
       "text": "address",
       "ru": "адрес",
+      "kk": "мекенжай",
       "audio": "en/2-15/w07.mp3"
     },
     {
       "id": "en-2-15-w08",
       "text": "pack",
       "ru": "упаковывать",
+      "kk": "буып-түю",
       "audio": "en/2-15/w08.mp3"
     },
     {
       "id": "en-2-15-w09",
       "text": "sofa",
       "ru": "диван",
+      "kk": "диван",
       "audio": "en/2-15/w09.mp3"
     },
     {
       "id": "en-2-15-w10",
       "text": "truck",
       "ru": "грузовик",
+      "kk": "жүк көлігі",
       "audio": "en/2-15/w10.mp3"
     },
     {
       "id": "en-2-15-w11",
       "text": "move out",
       "ru": "съезжать",
+      "kk": "көшіп кету",
       "audio": "en/2-15/w11.mp3"
     },
     {
       "id": "en-2-15-w12",
       "text": "new home",
       "ru": "новый дом",
+      "kk": "жаңа үй",
       "audio": "en/2-15/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Скоро переезд: расскажите о переезде в новую квартиру:",
+          "prompt_kk": "Жақында көшу: жаңа пәтерге көшу туралы айтып беріңіз:",
           "target_text": "I move to a new apartment next week. I pack boxes every evening. The rent is cheap.",
           "translation_ru": "Я переезжаю в новую квартиру на следующей неделе. Я упаковываю коробки каждый вечер. Аренда дешёвая.",
+          "translation_kk": "Мен келесі аптада жаңа пәтерге көшемін. Күн сайын кешке қораптарды буып-түйемін. Жалдау ақысы арзан.",
           "explain_ru": "Move to a new apartment — переезжать в новую квартиру; pack boxes — упаковывать коробки.",
+          "explain_kk": "Move to a new apartment — жаңа пәтерге көшу; pack boxes — қораптарды буып-түю.",
           "audio": "en/2-15/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы съезжаете в пятницу:",
+          "prompt_kk": "Жұма күні көшіп кететініңізді айтыңыз:",
           "target_text": "We move out on Friday morning.",
           "translation_ru": "Мы съезжаем в пятницу утром.",
+          "translation_kk": "Біз жұма күні таңертең көшіп кетеміз.",
           "explain_ru": "Move out — съезжать (из квартиры или дома).",
+          "explain_kk": "Move out — көшіп кету (пәтерден немесе үйден).",
           "audio": "en/2-15/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш новый дом рядом с парком:",
+          "prompt_kk": "Жаңа үйіңіз саябақтың жанында екенін айтыңыз:",
           "target_text": "Our new home is near the park.",
           "translation_ru": "Наш новый дом рядом с парком.",
+          "translation_kk": "Біздің жаңа үйіміз саябақтың жанында.",
           "explain_ru": "New home — новый дом (жилище, родной дом).",
+          "explain_kk": "New home — жаңа үй (баспана, шаңырақ).",
           "audio": "en/2-15/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про старую мебель и большой диван:",
+          "prompt_kk": "Жиһаз бен үлкен диван туралы айтыңыз:",
           "target_text": "The apartment has nice furniture and a big sofa.",
           "translation_ru": "В квартире хорошая мебель и большой диван.",
+          "translation_kk": "Пәтерде жақсы жиһаз және үлкен диван бар.",
           "explain_ru": "Слово furniture неисчисляемое, артикль a с ним не используется.",
+          "explain_kk": "Furniture сөзі саналмайтын зат есім, онымен a артиклі қолданылмайды.",
           "audio": "en/2-15/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что арендодатель даёт вам ключ:",
+          "prompt_kk": "Жалға беруші сізге кілт беретінін айтыңыз:",
           "target_text": "The landlord gives us the key to the apartment.",
           "translation_ru": "Арендодатель даёт нам ключ от квартиры.",
+          "translation_kk": "Жалға беруші бізге пәтердің кілтін береді.",
           "explain_ru": "Landlord — арендодатель (хозяин сдаваемого жилья).",
+          "explain_kk": "Landlord — жалға беруші (жалға берілетін баспананың иесі).",
           "audio": "en/2-15/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что грузовик ждёт на улице:",
+          "prompt_kk": "Жүк көлігі көшеде тұрғанын айтыңыз:",
           "target_text": "The big truck is on the street.",
           "translation_ru": "Большой грузовик на улице.",
+          "translation_kk": "Үлкен жүк көлігі көшеде тұр.",
           "explain_ru": "Truck — грузовик.",
+          "explain_kk": "Truck — жүк көлігі.",
           "audio": "en/2-15/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите свой новый адрес:",
+          "prompt_kk": "Жаңа мекенжайыңызды айтыңыз:",
           "target_text": "My new address is ten Park Street.",
           "translation_ru": "Мой новый адрес — Парк-стрит, дом десять.",
+          "translation_kk": "Менің жаңа мекенжайым — Парк-стрит, 10-үй.",
           "explain_ru": "В английском адресе номер дома обычно ставится перед названием улицы.",
+          "explain_kk": "Ағылшын тіліндегі мекенжайда үй нөмірі әдетте көше атауынан бұрын қойылады.",
           "audio": "en/2-15/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы кладёте книги в большую коробку:",
+          "prompt_kk": "Кітаптарды үлкен қорапқа салып жатқаныңызды айтыңыз:",
           "target_text": "I pack my books in a big box.",
           "translation_ru": "Я упаковываю свои книги в большую коробку.",
+          "translation_kk": "Мен кітаптарымды үлкен қорапқа буып-түйемін.",
           "explain_ru": "Pack — упаковывать; box — коробка.",
+          "explain_kk": "Pack — буып-түю; box — қорап.",
           "audio": "en/2-15/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "День переезда (1/2): прослушайте скрипт и ответьте, во сколько приезжает грузовик:",
+          "prompt_kk": "Көшу күні (1/2): жазбаны тыңдап, жүк көлігінің сағат нешеде келетініне жауап беріңіз:",
           "transcript": "The truck comes at nine. We pack the boxes and the sofa. The new address is five Green Street.",
-          "options": ["в 9", "в 5", "в 8", "в 10"],
+          "options": [
+            "в 9",
+            "в 5",
+            "в 8",
+            "в 10"
+          ],
+          "options_kk": [
+            "9-да",
+            "5-те",
+            "8-де",
+            "10-да"
+          ],
           "correct_index": 0,
           "explain_ru": "The truck comes at nine — Грузовик приезжает в девять.",
+          "explain_kk": "The truck comes at nine — Жүк көлігі сағат тоғызда келеді.",
           "audio": "en/2-15/ls-01.mp3"
         },
         {
@@ -184,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "День переезда (2/2): что они упаковали?",
+          "prompt_kk": "Көшу күні (2/2): олар нені буып-түйді?",
           "transcript": "The truck comes at nine. We pack the boxes and the sofa. The new address is five Green Street.",
           "options": [
             "коробки и диван",
@@ -191,8 +242,15 @@
             "компьютер и принтер",
             "цветы и свечи"
           ],
+          "options_kk": [
+            "қораптар мен диванды",
+            "кереует пен сүлгілерді",
+            "компьютер мен принтерді",
+            "гүлдер мен майшамдарды"
+          ],
           "correct_index": 0,
           "explain_ru": "We pack the boxes and the sofa — Мы упаковываем коробки и диван.",
+          "explain_kk": "We pack the boxes and the sofa — Біз қораптар мен диванды буып-түйеміз.",
           "audio": "en/2-15/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Алекс съезжает из старой квартиры?",
+          "prompt_kk": "Алекс ескі пәтерден неге көшіп кеткісі келеді?",
           "transcript": "Alex wants to move out because the rent is very expensive.",
           "options": [
             "аренда очень дорогая",
@@ -207,8 +266,15 @@
             "грузовик не приехал",
             "сосед переезжает"
           ],
+          "options_kk": [
+            "жалдау ақысы өте қымбат",
+            "пәтер тым үлкен",
+            "жүк көлігі келмеді",
+            "көршісі көшіп жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Move out — съезжать; the rent is very expensive — аренда очень дорогая.",
+          "explain_kk": "Move out — көшіп кету; the rent is very expensive — жалдау ақысы өте қымбат.",
           "audio": "en/2-15/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что уже есть в новом доме Сары?",
+          "prompt_kk": "Сараның жаңа үйінде не бар?",
           "transcript": "Sara likes her new home. There is new furniture in the room and a nice sofa.",
           "options": [
             "новая мебель и хороший диван",
@@ -223,8 +290,15 @@
             "корзина и пакеты",
             "большая библиотека"
           ],
+          "options_kk": [
+            "жаңа жиһаз бен жақсы диван",
+            "ескі принтер мен жұмыс үстелі",
+            "себет пен пакеттер",
+            "үлкен кітапхана"
+          ],
           "correct_index": 0,
           "explain_ru": "New furniture and a nice sofa — новая мебель и хороший диван.",
+          "explain_kk": "New furniture and a nice sofa — жаңа жиһаз бен жақсы диван.",
           "audio": "en/2-15/ls-04.mp3"
         },
         {
@@ -232,10 +306,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кому Том звонит по поводу адреса и ключей?",
+          "prompt_kk": "Том мекенжай мен кілттер жөнінде кіммен сөйлеседі?",
           "transcript": "Tom talks to his new landlord. The landlord gives him the address and the key.",
-          "options": ["новому арендодателю", "кассиру", "начальнику", "учителю"],
+          "options": [
+            "новому арендодателю",
+            "кассиру",
+            "начальнику",
+            "учителю"
+          ],
+          "options_kk": [
+            "жаңа жалға берушімен",
+            "кассирмен",
+            "бастықпен",
+            "мұғаліммен"
+          ],
           "correct_index": 0,
           "explain_ru": "His new landlord — его новый арендодатель.",
+          "explain_kk": "His new landlord — оның жаңа жалға берушісі.",
           "audio": "en/2-15/ls-05.mp3"
         },
         {
@@ -243,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что лежит в маленькой коробке?",
+          "prompt_kk": "Кішкентай қорапта не жатыр?",
           "transcript": "I pack my sweater and shoes in one small box.",
-          "options": ["свитер и туфли", "диван и стол", "хлеб и масло", "цветы и торт"],
+          "options": [
+            "свитер и туфли",
+            "диван и стол",
+            "хлеб и масло",
+            "цветы и торт"
+          ],
+          "options_kk": [
+            "жемпір мен аяқ киім",
+            "диван мен үстел",
+            "нан мен сары май",
+            "гүлдер мен торт"
+          ],
           "correct_index": 0,
           "explain_ru": "Sweater and shoes in one small box — свитер и туфли в одной маленькой коробке.",
+          "explain_kk": "Sweater and shoes in one small box — бір кішкентай қораптағы жемпір мен аяқ киім.",
           "audio": "en/2-15/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где находится новая квартира Анны?",
+          "prompt_kk": "Аннаның жаңа пәтері қайда орналасқан?",
           "transcript": "Anna moves to a small apartment downtown. It is on the third floor.",
           "options": [
             "в центре города на третьем этаже",
@@ -261,8 +362,15 @@
             "рядом с аэропортом",
             "возле университета"
           ],
+          "options_kk": [
+            "қала орталығында, үшінші қабатта",
+            "қонақүйде, бірінші қабатта",
+            "әуежайдың жанында",
+            "университеттің қасында"
+          ],
           "correct_index": 0,
           "explain_ru": "A small apartment downtown. It is on the third floor — маленькая квартира в центре на третьем этаже.",
+          "explain_kk": "A small apartment downtown. It is on the third floor — қала орталығындағы үшінші қабаттағы шағын пәтер.",
           "audio": "en/2-15/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "We move next week.",
-          "accepted": ["We move next week."],
+          "accepted": [
+            "We move next week."
+          ],
           "explain_ru": "We move next week — Мы переезжаем на следующей неделе.",
+          "explain_kk": "We move next week — Біз келесі аптада көшеміз.",
           "audio": "en/2-15/ls-08.mp3"
         }
       ]
@@ -284,10 +396,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Мы переезжаем на следующей неделе»:",
+          "prompt_kk": "Текшелер: «Біз келесі аптада көшеміз» сөйлемін құрастырыңыз:",
           "source_text": "Мы переезжаем на следующей неделе.",
-          "bank": ["move", "we", "next", "week"],
-          "accepted": ["We move next week"],
+          "source_text_kk": "Біз келесі аптада көшеміз.",
+          "bank": [
+            "move",
+            "we",
+            "next",
+            "week"
+          ],
+          "accepted": [
+            "We move next week"
+          ],
           "explain_ru": "We move next week — Мы переезжаем на следующей неделе.",
+          "explain_kk": "We move next week — Біз келесі аптада көшеміз.",
           "audio": null
         },
         {
@@ -295,9 +417,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку во множественном числе:",
+          "prompt_kk": "Қатені түзет: көпше түрдегі қатені тауып, түзетіңіз:",
           "buggy_text": "I pack the boxs.",
-          "accepted": ["I pack the boxes."],
+          "accepted": [
+            "I pack the boxes."
+          ],
           "explain_ru": "Слова на -x во множественном числе получают -es: box → boxes.",
+          "explain_kk": "-x әрпіне аяқталатын сөздер көпше түрде -es жалғауын қабылдайды: box → boxes.",
           "audio": null
         },
         {
@@ -305,9 +431,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери перевод: напишите по-английски слово «аренда»:",
+          "prompt_kk": "Аудармасын тап: «жалдау ақысы» сөзін ағылшынша жазыңыз:",
           "source_text": "аренда",
-          "accepted": ["rent"],
+          "source_text_kk": "жалдау ақысы",
+          "accepted": [
+            "rent"
+          ],
           "explain_ru": "Rent — аренда.",
+          "explain_kk": "Rent — жалдау ақысы.",
           "audio": null
         },
         {
@@ -315,13 +446,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова темы «Переезд» с переводом:",
+          "prompt_kk": "«Көшу» тақырыбындағы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "apartment", "right": "квартира" },
-            { "left": "furniture", "right": "мебель" },
-            { "left": "landlord", "right": "арендодатель" },
-            { "left": "address", "right": "адрес" }
+            {
+              "left": "apartment",
+              "right": "квартира"
+            },
+            {
+              "left": "furniture",
+              "right": "мебель"
+            },
+            {
+              "left": "landlord",
+              "right": "арендодатель"
+            },
+            {
+              "left": "address",
+              "right": "адрес"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "apartment",
+              "right": "пәтер"
+            },
+            {
+              "left": "furniture",
+              "right": "жиһаз"
+            },
+            {
+              "left": "landlord",
+              "right": "жалға беруші"
+            },
+            {
+              "left": "address",
+              "right": "мекенжай"
+            }
           ],
           "explain_ru": "Apartment — квартира, furniture — мебель, landlord — арендодатель, address — адрес.",
+          "explain_kk": "Apartment — пәтер, furniture — жиһаз, landlord — жалға беруші, address — мекенжай.",
           "audio": null
         },
         {
@@ -329,13 +492,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "sofa", "right": "диван" },
-            { "left": "truck", "right": "грузовик" },
-            { "left": "move out", "right": "съезжать" },
-            { "left": "new home", "right": "новый дом" }
+            {
+              "left": "sofa",
+              "right": "диван"
+            },
+            {
+              "left": "truck",
+              "right": "грузовик"
+            },
+            {
+              "left": "move out",
+              "right": "съезжать"
+            },
+            {
+              "left": "new home",
+              "right": "новый дом"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "sofa",
+              "right": "диван"
+            },
+            {
+              "left": "truck",
+              "right": "жүк көлігі"
+            },
+            {
+              "left": "move out",
+              "right": "көшіп кету"
+            },
+            {
+              "left": "new home",
+              "right": "жаңа үй"
+            }
           ],
           "explain_ru": "Sofa — диван, truck — грузовик, move out — съезжать, new home — новый дом.",
+          "explain_kk": "Sofa — диван, truck — жүк көлігі, move out — көшіп кету, new home — жаңа үй.",
           "audio": null
         },
         {
@@ -343,9 +538,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с неисчисляемым существительным furniture:",
+          "prompt_kk": "Саналмайтын furniture зат есімімен болған қатені түзетіңіз:",
           "buggy_text": "The furniture are new.",
-          "accepted": ["The furniture is new."],
+          "accepted": [
+            "The furniture is new."
+          ],
           "explain_ru": "Furniture — неисчисляемое существительное в единственном числе, поэтому нужен глагол is.",
+          "explain_kk": "Furniture — жекеше түрдегі саналмайтын зат есім, сондықтан is етістігі қажет.",
           "audio": null
         },
         {
@@ -353,10 +552,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Аренда дешёвая»:",
+          "prompt_kk": "«Жалдау ақысы арзан» сөйлемін құрастырыңыз:",
           "source_text": "Аренда дешёвая.",
-          "bank": ["cheap", "rent", "is", "the"],
-          "accepted": ["The rent is cheap"],
+          "source_text_kk": "Жалдау ақысы арзан.",
+          "bank": [
+            "cheap",
+            "rent",
+            "is",
+            "the"
+          ],
+          "accepted": [
+            "The rent is cheap"
+          ],
           "explain_ru": "The rent is cheap — Аренда дешёвая.",
+          "explain_kk": "The rent is cheap — Жалдау ақысы арзан.",
           "audio": null
         },
         {
@@ -364,9 +573,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «упаковывать» по-английски:",
+          "prompt_kk": "«Буып-түю» сөзін ағылшынша аударыңыз:",
           "source_text": "упаковывать",
-          "accepted": ["pack"],
+          "source_text_kk": "буып-түю",
+          "accepted": [
+            "pack"
+          ],
           "explain_ru": "Pack — упаковывать.",
+          "explain_kk": "Pack — буып-түю.",
           "audio": null
         }
       ]
@@ -378,22 +592,68 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Новая квартира: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Жаңа пәтер: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Our new apartment is on the second floor. It has a big kitchen. The landlord is nice. The rent is five hundred dollars.",
           "questions": [
             {
               "question_ru": "Какая кухня в новой квартире?",
-              "options": ["большая", "маленькая", "шумная", "старая"],
+              "question_kk": "Жаңа пәтердегі асүй қандай?",
+              "options": [
+                "большая",
+                "маленькая",
+                "шумная",
+                "старая"
+              ],
+              "options_kk": [
+                "үлкен",
+                "кішкентай",
+                "шулы",
+                "ескі"
+              ],
               "correct_index": 0,
-              "accepted": ["большая", "big", "a big kitchen"]
+              "accepted": [
+                "большая",
+                "big",
+                "a big kitchen"
+              ],
+              "accepted_kk": [
+                "үлкен",
+                "big",
+                "a big kitchen"
+              ]
             },
             {
               "question_ru": "Сколько стоит аренда?",
-              "options": ["500 долларов", "200 долларов", "50 долларов", "100 долларов"],
+              "question_kk": "Жалдау ақысы қанша тұрады?",
+              "options": [
+                "500 долларов",
+                "200 долларов",
+                "50 долларов",
+                "100 долларов"
+              ],
+              "options_kk": [
+                "500 доллар",
+                "200 доллар",
+                "50 доллар",
+                "100 доллар"
+              ],
               "correct_index": 0,
-              "accepted": ["500 долларов", "пятьсот долларов", "five hundred dollars", "500"]
+              "accepted": [
+                "500 долларов",
+                "пятьсот долларов",
+                "five hundred dollars",
+                "500"
+              ],
+              "accepted_kk": [
+                "500 доллар",
+                "бес жүз доллар",
+                "five hundred dollars",
+                "500"
+              ]
             }
           ],
           "explain_ru": "It has a big kitchen — В ней большая кухня; five hundred dollars — 500 долларов.",
+          "explain_kk": "It has a big kitchen — Онда үлкен асүй бар; five hundred dollars — 500 доллар.",
           "audio": null
         },
         {
@@ -401,10 +661,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «furniture»:",
+          "prompt_kk": "«furniture» сөзінің аудармасын таңдаңыз:",
           "question_text": "furniture",
-          "options": ["мебель", "квартира", "коробка", "адрес"],
+          "options": [
+            "мебель",
+            "квартира",
+            "коробка",
+            "адрес"
+          ],
+          "options_kk": [
+            "жиһаз",
+            "пәтер",
+            "қорап",
+            "мекенжай"
+          ],
           "correct_index": 0,
           "explain_ru": "Furniture — мебель.",
+          "explain_kk": "Furniture — жиһаз.",
           "audio": null
         },
         {
@@ -412,10 +685,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «landlord»:",
+          "prompt_kk": "«landlord» сөзінің аудармасын таңдаңыз:",
           "question_text": "landlord",
-          "options": ["арендодатель", "кассир", "начальник", "сосед"],
+          "options": [
+            "арендодатель",
+            "кассир",
+            "начальник",
+            "сосед"
+          ],
+          "options_kk": [
+            "жалға беруші",
+            "кассир",
+            "бастық",
+            "көрші"
+          ],
           "correct_index": 0,
           "explain_ru": "Landlord — арендодатель.",
+          "explain_kk": "Landlord — жалға беруші.",
           "audio": null
         },
         {
@@ -423,10 +709,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «move out»:",
+          "prompt_kk": "«move out» тіркесінің аудармасын таңдаңыз:",
           "question_text": "move out",
-          "options": ["съезжать", "упаковывать", "просыпаться", "приглашать"],
+          "options": [
+            "съезжать",
+            "упаковывать",
+            "просыпаться",
+            "приглашать"
+          ],
+          "options_kk": [
+            "көшіп кету",
+            "буып-түю",
+            "ояну",
+            "шақыру"
+          ],
           "correct_index": 0,
           "explain_ru": "Move out — съезжать.",
+          "explain_kk": "Move out — көшіп кету.",
           "audio": null
         },
         {
@@ -434,10 +733,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «truck»:",
+          "prompt_kk": "«truck» сөзінің аудармасын таңдаңыз:",
           "question_text": "truck",
-          "options": ["грузовик", "поезд", "автобус", "такси"],
+          "options": [
+            "грузовик",
+            "поезд",
+            "автобус",
+            "такси"
+          ],
+          "options_kk": [
+            "жүк көлігі",
+            "пойыз",
+            "автобус",
+            "такси"
+          ],
           "correct_index": 0,
           "explain_ru": "Truck — грузовик.",
+          "explain_kk": "Truck — жүк көлігі.",
           "audio": null
         },
         {
@@ -445,10 +757,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «new home»:",
+          "prompt_kk": "«new home» тіркесінің аудармасын таңдаңыз:",
           "question_text": "new home",
-          "options": ["новый дом", "рабочий стол", "старый адрес", "большая комната"],
+          "options": [
+            "новый дом",
+            "рабочий стол",
+            "старый адрес",
+            "большая комната"
+          ],
+          "options_kk": [
+            "жаңа үй",
+            "жұмыс үстелі",
+            "ескі мекенжай",
+            "үлкен бөлме"
+          ],
           "correct_index": 0,
           "explain_ru": "New home — новый дом.",
+          "explain_kk": "New home — жаңа үй.",
           "audio": null
         },
         {
@@ -456,10 +781,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «address»:",
+          "prompt_kk": "«address» сөзінің аудармасын таңдаңыз:",
           "question_text": "address",
-          "options": ["адрес", "аренда", "этаж", "диван"],
+          "options": [
+            "адрес",
+            "аренда",
+            "этаж",
+            "диван"
+          ],
+          "options_kk": [
+            "мекенжай",
+            "жалдау ақысы",
+            "қабат",
+            "диван"
+          ],
           "correct_index": 0,
           "explain_ru": "Address — адрес.",
+          "explain_kk": "Address — мекенжай.",
           "audio": null
         },
         {
@@ -467,16 +805,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сообщение о переезде и ответьте на вопрос:",
+          "prompt_kk": "Көшу туралы хабарламаны оқып, сұраққа жауап беріңіз:",
           "passage": "Tomorrow we move out of our old apartment. My friend Tom helps us pack the furniture and boxes into the truck. We are happy about our new home.",
           "questions": [
             {
               "question_ru": "Кто помогает упаковать мебель и коробки в грузовик?",
-              "options": ["друг Том", "арендодатель", "начальник", "сестра Анна"],
+              "question_kk": "Жиһаз бен қораптарды жүк көлігіне буып-түюге кім көмектеседі?",
+              "options": [
+                "друг Том",
+                "арендодатель",
+                "начальник",
+                "сестра Анна"
+              ],
+              "options_kk": [
+                "досы Том",
+                "жалға беруші",
+                "бастық",
+                "қарындасы Анна"
+              ],
               "correct_index": 0,
-              "accepted": ["друг Том", "Том", "Tom"]
+              "accepted": [
+                "друг Том",
+                "Том",
+                "Tom"
+              ],
+              "accepted_kk": [
+                "досы Том",
+                "Том",
+                "Tom"
+              ]
             }
           ],
           "explain_ru": "My friend Tom helps us pack the furniture and boxes into the truck — Мой друг Том помогает нам упаковать мебель и коробки в грузовик.",
+          "explain_kk": "My friend Tom helps us pack the furniture and boxes into the truck — Досым Том бізге жиһаз бен қораптарды жүк көлігіне салуға көмектеседі.",
           "audio": null
         }
       ]

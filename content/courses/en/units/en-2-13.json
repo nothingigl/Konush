@@ -5,6 +5,7 @@
   "order": 13,
   "slug": "2-13-talk-about-groceries",
   "title_ru": "Продукты",
+  "title_kk": "Азық-түлік",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-13-w01",
       "text": "store",
       "ru": "магазин",
+      "kk": "дүкен",
       "audio": "en/2-13/w01.mp3"
     },
     {
       "id": "en-2-13-w02",
       "text": "butter",
       "ru": "масло",
+      "kk": "сары май",
       "audio": "en/2-13/w02.mp3"
     },
     {
       "id": "en-2-13-w03",
       "text": "tomato",
       "ru": "помидор",
+      "kk": "қызанақ",
       "audio": "en/2-13/w03.mp3"
     },
     {
       "id": "en-2-13-w04",
       "text": "potato",
       "ru": "картофель",
+      "kk": "картоп",
       "audio": "en/2-13/w04.mp3"
     },
     {
       "id": "en-2-13-w05",
       "text": "price",
       "ru": "цена",
+      "kk": "баға",
       "audio": "en/2-13/w05.mp3"
     },
     {
       "id": "en-2-13-w06",
       "text": "cheap",
       "ru": "дешёвый",
+      "kk": "арзан",
       "audio": "en/2-13/w06.mp3"
     },
     {
       "id": "en-2-13-w07",
       "text": "expensive",
       "ru": "дорогой",
+      "kk": "қымбат",
       "audio": "en/2-13/w07.mp3"
     },
     {
       "id": "en-2-13-w08",
       "text": "basket",
       "ru": "корзина",
+      "kk": "себет",
       "audio": "en/2-13/w08.mp3"
     },
     {
       "id": "en-2-13-w09",
       "text": "bag",
       "ru": "пакет, сумка",
+      "kk": "пакет, сөмке",
       "audio": "en/2-13/w09.mp3"
     },
     {
       "id": "en-2-13-w10",
       "text": "cashier",
       "ru": "кассир",
+      "kk": "кассир",
       "audio": "en/2-13/w10.mp3"
     },
     {
       "id": "en-2-13-w11",
       "text": "fresh",
       "ru": "свежий",
+      "kk": "балғын",
       "audio": "en/2-13/w11.mp3"
     },
     {
       "id": "en-2-13-w12",
       "text": "how much",
       "ru": "сколько стоит",
+      "kk": "қанша тұрады",
       "audio": "en/2-13/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В магазине: спросите цену масла, опишите помидоры и попросите пакет:",
+          "prompt_kk": "Дүкенде: сары майдың бағасын сұраңыз, қызанақтарды сипаттаңыз және пакет сұраңыз:",
           "target_text": "How much is the butter? The tomatoes are fresh and cheap. I need a bag, please.",
           "translation_ru": "Сколько стоит масло? Помидоры свежие и дешёвые. Мне нужен пакет, пожалуйста.",
+          "translation_kk": "Сары май қанша тұрады? Қызанақтар балғын әрі арзан. Маған пакет керек, өтінемін.",
           "explain_ru": "How much is...? — Сколько стоит...?; fresh — свежий; cheap — дешёвый.",
+          "explain_kk": "How much is...? — ... қанша тұрады?; fresh — балғын; cheap — арзан.",
           "audio": "en/2-13/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы идёте в магазин с корзиной:",
+          "prompt_kk": "Дүкенде екеніңізді және себет алғаныңызды айтыңыз:",
           "target_text": "I am at the store. I take a basket.",
           "translation_ru": "Я в магазине. Я беру корзину.",
+          "translation_kk": "Мен дүкендемін. Мен себет аламын.",
           "explain_ru": "At the store — в магазине; basket — корзина.",
+          "explain_kk": "At the store — дүкенде; basket — себет.",
           "audio": "en/2-13/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что этот сыр дорогой, а картофель дешёвый:",
+          "prompt_kk": "Бұл ірімшік қымбат, ал картоп арзан екенін айтыңыз:",
           "target_text": "This cheese is expensive, but the potato is cheap.",
           "translation_ru": "Этот сыр дорогой, но картофель дешёвый.",
+          "translation_kk": "Бұл ірімшік қымбат, бірақ картоп арзан.",
           "explain_ru": "Expensive — дорогой; cheap — дешёвый.",
+          "explain_kk": "Expensive — қымбат; cheap — арзан.",
           "audio": "en/2-13/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите кассира о цене помидора:",
+          "prompt_kk": "Кассирден қызанақтың бағасын сұраңыз:",
           "target_text": "Excuse me, what is the price of this tomato?",
           "translation_ru": "Простите, какая цена у этого помидора?",
+          "translation_kk": "Кешіріңіз, мына қызанақтың бағасы қанша?",
           "explain_ru": "Price — цена; tomato — помидор.",
+          "explain_kk": "Price — баға; tomato — қызанақ.",
           "audio": "en/2-13/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, сколько стоит свежий хлеб:",
+          "prompt_kk": "Балғын нанның қанша тұратынын сұраңыз:",
           "target_text": "How much is the fresh bread?",
           "translation_ru": "Сколько стоит свежий хлеб?",
+          "translation_kk": "Балғын нан қанша тұрады?",
           "explain_ru": "How much is...? — Сколько стоит...?; fresh bread — свежий хлеб.",
+          "explain_kk": "How much is...? — ... қанша тұрады?; fresh bread — балғын нан.",
           "audio": "en/2-13/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что кассир очень приятный:",
+          "prompt_kk": "Кассир өте жайлы адам екенін айтыңыз:",
           "target_text": "The cashier at this store is very nice.",
           "translation_ru": "Кассир в этом магазине очень приятный.",
+          "translation_kk": "Бұл дүкендегі кассир өте жайлы.",
           "explain_ru": "Cashier — кассир.",
+          "explain_kk": "Cashier — кассир.",
           "audio": "en/2-13/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас в корзине масло и картофель:",
+          "prompt_kk": "Себетіңізде сары май мен картоп бар екенін айтыңыз:",
           "target_text": "I have butter and potatoes in my basket.",
           "translation_ru": "У меня в корзине масло и картофель.",
+          "translation_kk": "Себетімде сары май мен картоп бар.",
           "explain_ru": "Butter — масло (неисчисляемое); potato во множественном числе — potatoes.",
+          "explain_kk": "Butter — сары май (саналмайтын зат есім); potato көпше түрде — potatoes.",
           "audio": "en/2-13/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас большая сумка для продуктов:",
+          "prompt_kk": "Көкөністерге арналған үлкен сөмкеңіз бар екенін айтыңыз:",
           "target_text": "I have a big bag for the vegetables.",
           "translation_ru": "У меня большая сумка для овощей.",
+          "translation_kk": "Менде көкөністерге арналған үлкен сөмке бар.",
           "explain_ru": "Bag — пакет или сумка.",
+          "explain_kk": "Bag — пакет немесе сөмке.",
           "audio": "en/2-13/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Цены: прослушайте скрипт и посчитайте, сколько стоят картофель и помидоры вместе:",
+          "prompt_kk": "Бағалар: жазбаны тыңдап, картоп пен қызанақ бірге қанша тұратынын есептеңіз:",
           "transcript": "Potatoes — two dollars. Tomatoes — three dollars. Milk — one dollar.",
-          "options": ["5 долларов", "3 доллара", "4 доллара", "6 долларов"],
+          "options": [
+            "5 долларов",
+            "3 доллара",
+            "4 доллара",
+            "6 долларов"
+          ],
+          "options_kk": [
+            "5 доллар",
+            "3 доллар",
+            "4 доллар",
+            "6 доллар"
+          ],
           "correct_index": 0,
           "explain_ru": "Potatoes (2) + Tomatoes (3) = 5 долларов.",
+          "explain_kk": "Potatoes (2) + Tomatoes (3) = 5 доллар.",
           "audio": "en/2-13/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько стоит молоко в этом магазине?",
+          "prompt_kk": "Бұл дүкенде сүт қанша тұрады?",
           "transcript": "Potatoes — two dollars. Tomatoes — three dollars. Milk — one dollar.",
-          "options": ["1 доллар", "2 доллара", "3 доллара", "5 долларов"],
+          "options": [
+            "1 доллар",
+            "2 доллара",
+            "3 доллара",
+            "5 долларов"
+          ],
+          "options_kk": [
+            "1 доллар",
+            "2 доллар",
+            "3 доллар",
+            "5 доллар"
+          ],
           "correct_index": 0,
           "explain_ru": "Milk — one dollar (Молоко — один доллар).",
+          "explain_kk": "Milk — one dollar (Сүт — бір доллар).",
           "audio": "en/2-13/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Том не покупает сыр?",
+          "prompt_kk": "Том неге ірімшік сатып алмайды?",
           "transcript": "Tom looks at the price of the cheese. It is very expensive, so he takes butter.",
           "options": [
             "сыр очень дорогой",
@@ -202,8 +266,15 @@
             "у него нет корзины",
             "он не любит масло"
           ],
+          "options_kk": [
+            "ірімшік өте қымбат",
+            "ірімшік балғын емес",
+            "оның себеті жоқ",
+            "ол сары майды ұнатпайды"
+          ],
           "correct_index": 0,
           "explain_ru": "It is very expensive — Он очень дорогой.",
+          "explain_kk": "It is very expensive — Ол өте қымбат.",
           "audio": "en/2-13/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что спрашивает покупатель у кассира?",
+          "prompt_kk": "Сатып алушы кассирден не сұрайды?",
           "transcript": "Customer: How much is the butter? Cashier: Three dollars. Do you need a bag?",
           "options": [
             "сколько стоит масло",
@@ -218,8 +290,15 @@
             "свежие ли помидоры",
             "где взять корзину"
           ],
+          "options_kk": [
+            "сары май қанша тұрады",
+            "саябақ қайда орналасқан",
+            "қызанақтар балғын ба",
+            "себетті қайдан алуға болады"
+          ],
           "correct_index": 0,
           "explain_ru": "How much is the butter? — Сколько стоит масло?",
+          "explain_kk": "How much is the butter? — Сары май қанша тұрады?",
           "audio": "en/2-13/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие овощи в корзине у Сары?",
+          "prompt_kk": "Сараның себетінде қандай көкөністер бар?",
           "transcript": "Sara puts fresh tomatoes and potatoes in her basket.",
           "options": [
             "свежие помидоры и картофель",
@@ -234,8 +314,15 @@
             "хлеб и масло",
             "суп и салат"
           ],
+          "options_kk": [
+            "балғын қызанақтар мен картоп",
+            "алма мен банан",
+            "нан мен сары май",
+            "сорпа мен салат"
+          ],
           "correct_index": 0,
           "explain_ru": "Fresh tomatoes and potatoes — свежие помидоры и картофель.",
+          "explain_kk": "Fresh tomatoes and potatoes — балғын қызанақтар мен картоп.",
           "audio": "en/2-13/ls-05.mp3"
         },
         {
@@ -243,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой магазин рядом с домом Макса?",
+          "prompt_kk": "Макстың үйінің жанында қандай дүкен бар?",
           "transcript": "There is a small store near my house. The prices are cheap and the bread is fresh.",
           "options": [
             "маленький магазин с низкими ценами и свежим хлебом",
@@ -250,8 +338,15 @@
             "шумный отель в центре",
             "новый университет"
           ],
+          "options_kk": [
+            "бағасы арзан әрі наны балғын шағын дүкен",
+            "үлкен қымбат мейрамхана",
+            "орталықтағы шулы қонақүй",
+            "жаңа университет"
+          ],
           "correct_index": 0,
           "explain_ru": "A small store... prices are cheap... bread is fresh — маленький магазин, цены дешёвые, хлеб свежий.",
+          "explain_kk": "A small store... prices are cheap... bread is fresh — шағын дүкен, бағасы арзан, наны балғын.",
           "audio": "en/2-13/ls-06.mp3"
         },
         {
@@ -259,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что кассир даёт Кейт?",
+          "prompt_kk": "Кассир Кейтке не береді?",
           "transcript": "Kate needs a bag for her apples and butter. The cashier gives her a big bag.",
-          "options": ["большой пакет", "маленькую корзину", "свежий помидор", "меню"],
+          "options": [
+            "большой пакет",
+            "маленькую корзину",
+            "свежий помидор",
+            "меню"
+          ],
+          "options_kk": [
+            "үлкен пакет",
+            "кішкентай себет",
+            "балғын қызанақ",
+            "мәзір"
+          ],
           "correct_index": 0,
           "explain_ru": "The cashier gives her a big bag — Кассир даёт ей большой пакет.",
+          "explain_kk": "The cashier gives her a big bag — Кассир оған үлкен пакет береді.",
           "audio": "en/2-13/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите вопрос по-английски:",
+          "prompt_kk": "Тыңдап, сұрақты ағылшынша жазыңыз:",
           "transcript": "How much is the butter?",
-          "accepted": ["How much is the butter?"],
+          "accepted": [
+            "How much is the butter?"
+          ],
           "explain_ru": "How much is the butter? — Сколько стоит масло?",
+          "explain_kk": "How much is the butter? — Сары май қанша тұрады?",
           "audio": "en/2-13/ls-08.mp3"
         }
       ]
@@ -284,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Сколько стоит масло?»:",
+          "prompt_kk": "Текшелер: «Сары май қанша тұрады?» сұрағын құрастырыңыз:",
           "source_text": "Сколько стоит масло?",
-          "bank": ["much", "how", "is", "butter", "the"],
-          "accepted": ["How much is the butter"],
+          "source_text_kk": "Сары май қанша тұрады?",
+          "bank": [
+            "much",
+            "how",
+            "is",
+            "butter",
+            "the"
+          ],
+          "accepted": [
+            "How much is the butter"
+          ],
           "explain_ru": "How much is the butter? — Сколько стоит масло?",
+          "explain_kk": "How much is the butter? — Сары май қанша тұрады?",
           "audio": null
         },
         {
@@ -295,9 +418,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в вопросе о цене:",
+          "prompt_kk": "Қатені түзет: баға туралы сұрақтағы қатені тауып, түзетіңіз:",
           "buggy_text": "How many is the milk?",
-          "accepted": ["How much is the milk?"],
+          "accepted": [
+            "How much is the milk?"
+          ],
           "explain_ru": "Для вопроса о цене всегда используется How much, а не How many.",
+          "explain_kk": "Бағаны сұрау үшін әрқашан How many емес, How much қолданылады.",
           "audio": null
         },
         {
@@ -305,9 +432,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антонимы: напишите противоположное по смыслу слово для cheap (дешёвый):",
+          "prompt_kk": "Антонимдер: cheap (арзан) сөзінің қарама-қарсы мағыналы сөзін жазыңыз:",
           "source_text": "cheap ↔ ___",
-          "accepted": ["expensive"],
+          "accepted": [
+            "expensive"
+          ],
           "explain_ru": "Cheap (дешёвый) ↔ expensive (дорогой).",
+          "explain_kk": "Cheap (арзан) ↔ expensive (қымбат).",
           "audio": null
         },
         {
@@ -315,13 +446,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините продукты с переводом:",
+          "prompt_kk": "Азық-түлік сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "butter", "right": "масло" },
-            { "left": "tomato", "right": "помидор" },
-            { "left": "potato", "right": "картофель" },
-            { "left": "fresh", "right": "свежий" }
+            {
+              "left": "butter",
+              "right": "масло"
+            },
+            {
+              "left": "tomato",
+              "right": "помидор"
+            },
+            {
+              "left": "potato",
+              "right": "картофель"
+            },
+            {
+              "left": "fresh",
+              "right": "свежий"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "butter",
+              "right": "сары май"
+            },
+            {
+              "left": "tomato",
+              "right": "қызанақ"
+            },
+            {
+              "left": "potato",
+              "right": "картоп"
+            },
+            {
+              "left": "fresh",
+              "right": "балғын"
+            }
           ],
           "explain_ru": "Butter — масло, tomato — помидор, potato — картофель, fresh — свежий.",
+          "explain_kk": "Butter — сары май, tomato — қызанақ, potato — картоп, fresh — балғын.",
           "audio": null
         },
         {
@@ -329,13 +492,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова магазина с переводом:",
+          "prompt_kk": "Дүкен сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "store", "right": "магазин" },
-            { "left": "price", "right": "цена" },
-            { "left": "basket", "right": "корзина" },
-            { "left": "cashier", "right": "кассир" }
+            {
+              "left": "store",
+              "right": "магазин"
+            },
+            {
+              "left": "price",
+              "right": "цена"
+            },
+            {
+              "left": "basket",
+              "right": "корзина"
+            },
+            {
+              "left": "cashier",
+              "right": "кассир"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "store",
+              "right": "дүкен"
+            },
+            {
+              "left": "price",
+              "right": "баға"
+            },
+            {
+              "left": "basket",
+              "right": "себет"
+            },
+            {
+              "left": "cashier",
+              "right": "кассир"
+            }
           ],
           "explain_ru": "Store — магазин, price — цена, basket — корзина, cashier — кассир.",
+          "explain_kk": "Store — дүкен, price — баға, basket — себет, cashier — кассир.",
           "audio": null
         },
         {
@@ -343,9 +538,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в числе существительного:",
+          "prompt_kk": "Зат есімнің санындағы қатені түзетіңіз:",
           "buggy_text": "The tomato are fresh and cheap.",
-          "accepted": ["The tomatoes are fresh and cheap."],
+          "accepted": [
+            "The tomatoes are fresh and cheap."
+          ],
           "explain_ru": "С глаголом are нужно множественное число: tomato → tomatoes.",
+          "explain_kk": "Are етістігімен көпше түр қажет: tomato → tomatoes.",
           "audio": null
         },
         {
@@ -353,10 +552,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Мне нужен пакет, пожалуйста»:",
+          "prompt_kk": "«Маған пакет керек, өтінемін» сөйлемін құрастырыңыз:",
           "source_text": "Мне нужен пакет, пожалуйста.",
-          "bank": ["bag", "need", "a", "I", "please"],
-          "accepted": ["I need a bag please"],
+          "source_text_kk": "Маған пакет керек, өтінемін.",
+          "bank": [
+            "bag",
+            "need",
+            "a",
+            "I",
+            "please"
+          ],
+          "accepted": [
+            "I need a bag please"
+          ],
           "explain_ru": "I need a bag, please — Мне нужен пакет, пожалуйста.",
+          "explain_kk": "I need a bag, please — Маған пакет керек, өтінемін.",
           "audio": null
         },
         {
@@ -364,9 +574,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «цена» по-английски:",
+          "prompt_kk": "«Баға» сөзін ағылшынша аударыңыз:",
           "source_text": "цена",
-          "accepted": ["price"],
+          "source_text_kk": "баға",
+          "accepted": [
+            "price"
+          ],
           "explain_ru": "Price — цена.",
+          "explain_kk": "Price — баға.",
           "audio": null
         }
       ]
@@ -378,22 +593,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Анна в магазине: прочитайте текст («buys» — покупает, «pays» — платит) и ответьте на вопросы:",
+          "prompt_kk": "Анна дүкенде: мәтінді оқып («buys» — сатып алады, «pays» — төлейді), сұрақтарға жауап беріңіз:",
           "passage": "Anna is at the store. She takes a basket. She buys potatoes, tomatoes and butter. At the end she pays the cashier.",
           "questions": [
             {
               "question_ru": "Что Анна берёт сначала?",
-              "options": ["корзину", "пакет", "меню", "тетрадь"],
+              "question_kk": "Анна алдымен не алады?",
+              "options": [
+                "корзину",
+                "пакет",
+                "меню",
+                "тетрадь"
+              ],
+              "options_kk": [
+                "себет",
+                "пакет",
+                "мәзір",
+                "дәптер"
+              ],
               "correct_index": 0,
-              "accepted": ["корзину", "a basket", "basket"]
+              "accepted": [
+                "корзину",
+                "a basket",
+                "basket"
+              ],
+              "accepted_kk": [
+                "себет",
+                "a basket",
+                "basket"
+              ]
             },
             {
               "question_ru": "Кому она платит в конце?",
-              "options": ["кассиру", "начальнику", "учителю", "соседу"],
+              "question_kk": "Соңында ол кімге төлейді?",
+              "options": [
+                "кассиру",
+                "начальнику",
+                "учителю",
+                "соседу"
+              ],
+              "options_kk": [
+                "кассирге",
+                "бастыққа",
+                "мұғалімге",
+                "көршіге"
+              ],
               "correct_index": 0,
-              "accepted": ["кассиру", "the cashier", "cashier"]
+              "accepted": [
+                "кассиру",
+                "the cashier",
+                "cashier"
+              ],
+              "accepted_kk": [
+                "кассирге",
+                "the cashier",
+                "cashier"
+              ]
             }
           ],
           "explain_ru": "She takes a basket — Она берёт корзину; she pays the cashier — она платит кассиру.",
+          "explain_kk": "She takes a basket — Ол себет алады; she pays the cashier — ол кассирге төлейді.",
           "audio": null
         },
         {
@@ -401,10 +660,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «expensive»:",
+          "prompt_kk": "«expensive» сөзінің аудармасын таңдаңыз:",
           "question_text": "expensive",
-          "options": ["дорогой", "дешёвый", "свежий", "вкусный"],
+          "options": [
+            "дорогой",
+            "дешёвый",
+            "свежий",
+            "вкусный"
+          ],
+          "options_kk": [
+            "қымбат",
+            "арзан",
+            "балғын",
+            "дәмді"
+          ],
           "correct_index": 0,
           "explain_ru": "Expensive — дорогой.",
+          "explain_kk": "Expensive — қымбат.",
           "audio": null
         },
         {
@@ -412,10 +684,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cheap»:",
+          "prompt_kk": "«cheap» сөзінің аудармасын таңдаңыз:",
           "question_text": "cheap",
-          "options": ["дешёвый", "дорогой", "большой", "маленький"],
+          "options": [
+            "дешёвый",
+            "дорогой",
+            "большой",
+            "маленький"
+          ],
+          "options_kk": [
+            "арзан",
+            "қымбат",
+            "үлкен",
+            "кішкентай"
+          ],
           "correct_index": 0,
           "explain_ru": "Cheap — дешёвый.",
+          "explain_kk": "Cheap — арзан.",
           "audio": null
         },
         {
@@ -423,10 +708,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «basket»:",
+          "prompt_kk": "«basket» сөзінің аудармасын таңдаңыз:",
           "question_text": "basket",
-          "options": ["корзина", "пакет", "кассир", "цена"],
+          "options": [
+            "корзина",
+            "пакет",
+            "кассир",
+            "цена"
+          ],
+          "options_kk": [
+            "себет",
+            "пакет",
+            "кассир",
+            "баға"
+          ],
           "correct_index": 0,
           "explain_ru": "Basket — корзина.",
+          "explain_kk": "Basket — себет.",
           "audio": null
         },
         {
@@ -434,10 +732,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cashier»:",
+          "prompt_kk": "«cashier» сөзінің аудармасын таңдаңыз:",
           "question_text": "cashier",
-          "options": ["кассир", "коллега", "водитель", "турист"],
+          "options": [
+            "кассир",
+            "коллега",
+            "водитель",
+            "турист"
+          ],
+          "options_kk": [
+            "кассир",
+            "әріптес",
+            "жүргізуші",
+            "турист"
+          ],
           "correct_index": 0,
           "explain_ru": "Cashier — кассир.",
+          "explain_kk": "Cashier — кассир.",
           "audio": null
         },
         {
@@ -445,10 +756,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «how much»:",
+          "prompt_kk": "«how much» тіркесінің аудармасын таңдаңыз:",
           "question_text": "how much",
-          "options": ["сколько стоит", "сколько лет", "откуда ты", "как тебя зовут"],
+          "options": [
+            "сколько стоит",
+            "сколько лет",
+            "откуда ты",
+            "как тебя зовут"
+          ],
+          "options_kk": [
+            "қанша тұрады",
+            "жасың нешеде",
+            "қайдансың",
+            "атың кім"
+          ],
           "correct_index": 0,
           "explain_ru": "How much — сколько (стоит / о неисчисляемом).",
+          "explain_kk": "How much — қанша (тұрады / саналмайтын заттар үшін).",
           "audio": null
         },
         {
@@ -456,10 +780,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fresh»:",
+          "prompt_kk": "«fresh» сөзінің аудармасын таңдаңыз:",
           "question_text": "fresh",
-          "options": ["свежий", "дорогой", "голодный", "тихий"],
+          "options": [
+            "свежий",
+            "дорогой",
+            "голодный",
+            "тихий"
+          ],
+          "options_kk": [
+            "балғын",
+            "қымбат",
+            "аш",
+            "тыныш"
+          ],
           "correct_index": 0,
           "explain_ru": "Fresh — свежий.",
+          "explain_kk": "Fresh — балғын.",
           "audio": null
         },
         {
@@ -467,16 +804,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог в магазине и ответьте на вопрос:",
+          "prompt_kk": "Дүкендегі қысқа диалогті оқып, сұраққа жауап беріңіз:",
           "passage": "Tom: Excuse me, how much is this potato bag? Cashier: Two dollars. The potatoes are fresh today. Tom: Great! That is a cheap price.",
           "questions": [
             {
               "question_ru": "Сколько стоит пакет картофеля?",
-              "options": ["два доллара", "три доллара", "один доллар", "пять долларов"],
+              "question_kk": "Бір пакет картоп қанша тұрады?",
+              "options": [
+                "два доллара",
+                "три доллара",
+                "один доллар",
+                "пять долларов"
+              ],
+              "options_kk": [
+                "екі доллар",
+                "үш доллар",
+                "бір доллар",
+                "бес доллар"
+              ],
               "correct_index": 0,
-              "accepted": ["два доллара", "2 доллара", "two dollars"]
+              "accepted": [
+                "два доллара",
+                "2 доллара",
+                "two dollars"
+              ],
+              "accepted_kk": [
+                "екі доллар",
+                "2 доллар",
+                "two dollars"
+              ]
             }
           ],
           "explain_ru": "Two dollars — два доллара; cheap price — низкая (дешёвая) цена.",
+          "explain_kk": "Two dollars — екі доллар; cheap price — арзан (төмен) баға.",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 5,
   "slug": "1-5-describe-places",
   "title_ru": "Места",
+  "title_kk": "Орындар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-5-w01",
       "text": "house",
       "ru": "дом",
+      "kk": "үй",
       "audio": "en/1-5/w01.mp3"
     },
     {
       "id": "en-1-5-w02",
       "text": "school",
       "ru": "школа",
+      "kk": "мектеп",
       "audio": "en/1-5/w02.mp3"
     },
     {
       "id": "en-1-5-w03",
       "text": "shop",
       "ru": "магазин",
+      "kk": "дүкен",
       "audio": "en/1-5/w03.mp3"
     },
     {
       "id": "en-1-5-w04",
       "text": "park",
       "ru": "парк",
+      "kk": "саябақ",
       "audio": "en/1-5/w04.mp3"
     },
     {
       "id": "en-1-5-w05",
       "text": "street",
       "ru": "улица",
+      "kk": "көше",
       "audio": "en/1-5/w05.mp3"
     },
     {
       "id": "en-1-5-w06",
       "text": "room",
       "ru": "комната",
+      "kk": "бөлме",
       "audio": "en/1-5/w06.mp3"
     },
     {
       "id": "en-1-5-w07",
       "text": "kitchen",
       "ru": "кухня",
+      "kk": "асүй",
       "audio": "en/1-5/w07.mp3"
     },
     {
       "id": "en-1-5-w08",
       "text": "office",
       "ru": "офис",
+      "kk": "кеңсе",
       "audio": "en/1-5/w08.mp3"
     },
     {
       "id": "en-1-5-w09",
       "text": "restaurant",
       "ru": "ресторан",
+      "kk": "мейрамхана",
       "audio": "en/1-5/w09.mp3"
     },
     {
       "id": "en-1-5-w10",
       "text": "hospital",
       "ru": "больница",
+      "kk": "аурухана",
       "audio": "en/1-5/w10.mp3"
     },
     {
       "id": "en-1-5-w11",
       "text": "big",
       "ru": "большой",
+      "kk": "үлкен",
       "audio": "en/1-5/w11.mp3"
     },
     {
       "id": "en-1-5-w12",
       "text": "small",
       "ru": "маленький",
+      "kk": "кішкентай",
       "audio": "en/1-5/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Экскурсовод (1/2): покажите вокруг и опишите дом и магазин:",
+          "prompt_kk": "Экскурсовод (1/2): айналаны көрсетіп, үй мен дүкенді сипаттаңыз:",
           "target_text": "This is my house. It is big. That is a small shop.",
           "translation_ru": "Это мой дом. Он большой. То маленький магазин.",
+          "translation_kk": "Бұл менің үйім. Ол үлкен. Анау кішкентай дүкен.",
           "explain_ru": "This — этот (рядом), that — тот (подальше); it заменяет неодушевлённые предметы.",
+          "explain_kk": "This — мына (жақын), that — анау (алыстау); it жансыз заттарды алмастырады.",
           "audio": "en/1-5/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Экскурсовод (2/2): назовите вслух шесть городских мест:",
+          "prompt_kk": "Экскурсовод (2/2): алты қалалық орынды дауыстап атаңыз:",
           "target_text": "school, park, street, office, restaurant, hospital",
           "translation_ru": "школа, парк, улица, офис, ресторан, больница",
+          "translation_kk": "мектеп, саябақ, көше, кеңсе, мейрамхана, аурухана",
           "explain_ru": "В слове school сочетание ch читается как [k].",
+          "explain_kk": "school сөзіндегі ch тіркесі [k] болып оқылады.",
           "audio": "en/1-5/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите комнату и кухню:",
+          "prompt_kk": "Бөлме мен асүйді сипаттаңыз:",
           "target_text": "My room is small. My kitchen is big.",
           "translation_ru": "Моя комната маленькая. Моя кухня большая.",
+          "translation_kk": "Менің бөлмем кішкентай. Менің асүйім үлкен.",
           "explain_ru": "Room — комната, kitchen — кухня.",
+          "explain_kk": "Room — бөлме, kitchen — асүй.",
           "audio": "en/1-5/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что есть на вашей улице:",
+          "prompt_kk": "Көшеңізде не барын айтыңыз:",
           "target_text": "There is a park and a restaurant on my street.",
           "translation_ru": "На моей улице есть парк и ресторан.",
+          "translation_kk": "Менің көшемде саябақ пен мейрамхана бар.",
           "explain_ru": "Оборот There is используется, чтобы сказать, что где-то что-то находится.",
+          "explain_kk": "There is құрылымы бір жерде бірдеңенің орналасқанын айту үшін қолданылады.",
           "audio": "en/1-5/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про офис и больницу:",
+          "prompt_kk": "Кеңсе мен аурухана туралы айтыңыз:",
           "target_text": "The office is big. The hospital is near the park.",
           "translation_ru": "Офис большой. Больница рядом с парком.",
+          "translation_kk": "Кеңсе үлкен. Аурухана саябақтың жанында.",
           "explain_ru": "Near — рядом с.",
+          "explain_kk": "Near — жанында.",
           "audio": "en/1-5/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про школу и магазин:",
+          "prompt_kk": "Мектеп пен дүкен туралы айтыңыз:",
           "target_text": "The school is big. The shop is small.",
           "translation_ru": "Школа большая. Магазин маленький.",
+          "translation_kk": "Мектеп үлкен. Дүкен кішкентай.",
           "explain_ru": "Определённый артикль the указывает на конкретную школу и конкретный магазин.",
+          "explain_kk": "the белгілі артиклі нақты мектеп пен нақты дүкенді көрсетеді.",
           "audio": "en/1-5/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу про свой дом и улицу:",
+          "prompt_kk": "Өз үйіңіз бен көшеңіз туралы сөйлем айтыңыз:",
           "target_text": "I live in a small house on a big street.",
           "translation_ru": "Я живу в маленьком доме на большой улице.",
+          "translation_kk": "Мен үлкен көшедегі кішкентай үйде тұрамын.",
           "explain_ru": "В доме — in a house, на улице — on a street.",
+          "explain_kk": "Үйде — in a house, көшеде — on a street.",
           "audio": "en/1-5/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите пару антонимов с примерами:",
+          "prompt_kk": "Антонимдер жұбын мысалдармен дауыстап айтыңыз:",
           "target_text": "big — small: a big restaurant, a small kitchen",
           "translation_ru": "большой — маленький: большой ресторан, маленькая кухня",
+          "translation_kk": "үлкен — кішкентай: үлкен мейрамхана, кішкентай асүй",
           "explain_ru": "Прилагательное в английском ставится перед существительным.",
+          "explain_kk": "Ағылшын тілінде сын есім зат есімнің алдында тұрады.",
           "audio": "en/1-5/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Где что? (1/2). Прослушайте аудио: какое место большое?",
+          "prompt_kk": "Қайда не бар? (1/2). Аудионы тыңдаңыз: қай орын үлкен?",
           "transcript": "The park is big. The shop is small. The school is near the park.",
-          "options": ["парк (the park)", "магазин (the shop)", "школа (the school)", "офис"],
+          "options": [
+            "парк (the park)",
+            "магазин (the shop)",
+            "школа (the school)",
+            "офис"
+          ],
+          "options_kk": [
+            "саябақ (the park)",
+            "дүкен (the shop)",
+            "мектеп (the school)",
+            "кеңсе"
+          ],
           "correct_index": 0,
           "explain_ru": "The park is big — Парк большой.",
+          "explain_kk": "The park is big — Саябақ үлкен.",
           "audio": "en/1-5/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Где что? (2/2). Прослушайте тот же скрипт: что находится рядом с парком?",
+          "prompt_kk": "Қайда не бар? (2/2). Сол жазбаны тыңдаңыз: саябақтың жанында не орналасқан?",
           "transcript": "The park is big. The shop is small. The school is near the park.",
-          "options": ["школа (the school)", "больница (the hospital)", "ресторан", "дом"],
+          "options": [
+            "школа (the school)",
+            "больница (the hospital)",
+            "ресторан",
+            "дом"
+          ],
+          "options_kk": [
+            "мектеп (the school)",
+            "аурухана (the hospital)",
+            "мейрамхана",
+            "үй"
+          ],
           "correct_index": 0,
           "explain_ru": "The school is near the park — Школа рядом с парком (near — рядом с).",
+          "explain_kk": "The school is near the park — Мектеп саябақтың жанында (near — жанында).",
           "audio": "en/1-5/ls-01.mp3"
         },
         {
@@ -195,9 +258,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «кухня»:",
+          "prompt_kk": "Тыңдап, «асүй» сөзін ағылшынша жазыңыз:",
           "transcript": "kitchen",
-          "accepted": ["kitchen"],
+          "accepted": [
+            "kitchen"
+          ],
           "explain_ru": "Kitchen — кухня.",
+          "explain_kk": "Kitchen — асүй.",
           "audio": "en/1-5/w07.mp3"
         },
         {
@@ -205,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «больница»:",
+          "prompt_kk": "Тыңдап, «аурухана» сөзін ағылшынша жазыңыз:",
           "transcript": "hospital",
-          "accepted": ["hospital"],
+          "accepted": [
+            "hospital"
+          ],
           "explain_ru": "Hospital — больница.",
+          "explain_kk": "Hospital — аурухана.",
           "audio": "en/1-5/w10.mp3"
         },
         {
@@ -215,6 +286,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие размеры у комнаты и кухни?",
+          "prompt_kk": "Бөлме мен асүйдің өлшемдері қандай?",
           "transcript": "My room is small. My kitchen is big.",
           "options": [
             "Комната маленькая, кухня большая",
@@ -222,8 +294,15 @@
             "Обе комнаты большие",
             "Дом маленький"
           ],
+          "options_kk": [
+            "Бөлме кішкентай, асүй үлкен",
+            "Бөлме үлкен, асүй кішкентай",
+            "Екі бөлме де үлкен",
+            "Үй кішкентай"
+          ],
           "correct_index": 0,
           "explain_ru": "Small — маленькая, big — большая.",
+          "explain_kk": "Small — кішкентай, big — үлкен.",
           "audio": "en/1-5/sp-03.mp3"
         },
         {
@@ -231,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «улица»:",
+          "prompt_kk": "Тыңдап, «көше» сөзін ағылшынша жазыңыз:",
           "transcript": "street",
-          "accepted": ["street"],
+          "accepted": [
+            "street"
+          ],
           "explain_ru": "Street — улица.",
+          "explain_kk": "Street — көше.",
           "audio": "en/1-5/w05.mp3"
         },
         {
@@ -241,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «офис»:",
+          "prompt_kk": "Тыңдап, «кеңсе» сөзін ағылшынша жазыңыз:",
           "transcript": "office",
-          "accepted": ["office"],
+          "accepted": [
+            "office"
+          ],
           "explain_ru": "Office — офис.",
+          "explain_kk": "Office — кеңсе.",
           "audio": "en/1-5/w08.mp3"
         },
         {
@@ -251,6 +338,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть на улице говорящего?",
+          "prompt_kk": "Сөйлеушінің көшесінде не бар?",
           "transcript": "There is a park and a restaurant on my street.",
           "options": [
             "парк и ресторан",
@@ -258,8 +346,15 @@
             "офис и магазин",
             "только один дом"
           ],
+          "options_kk": [
+            "саябақ пен мейрамхана",
+            "мектеп пен аурухана",
+            "кеңсе мен дүкен",
+            "тек бір үй"
+          ],
           "correct_index": 0,
           "explain_ru": "A park and a restaurant — парк и ресторан.",
+          "explain_kk": "A park and a restaurant — саябақ пен мейрамхана.",
           "audio": "en/1-5/sp-04.mp3"
         }
       ]
@@ -271,9 +366,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее (1/2): выберите слово, которое не является частью дома:",
-          "items": ["house", "room", "kitchen", "hospital"],
+          "prompt_kk": "Артық сөзді табыңыз (1/2): үйдің бөлігі болып табылмайтын сөзді таңдаңыз:",
+          "items": [
+            "house",
+            "room",
+            "kitchen",
+            "hospital"
+          ],
           "odd_index": 3,
           "explain_ru": "Hospital (больница) — отдельное городское здание, а не часть жилого дома.",
+          "explain_kk": "Hospital (аурухана) — бөлек қалалық ғимарат, тұрғын үйдің бөлігі емес.",
           "audio": null
         },
         {
@@ -281,9 +383,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее (2/2): выберите место, которое находится внутри дома, а не на улице:",
-          "items": ["park", "street", "shop", "kitchen"],
+          "prompt_kk": "Артық сөзді табыңыз (2/2): көшеде емес, үйдің ішінде орналасқан орынды таңдаңыз:",
+          "items": [
+            "park",
+            "street",
+            "shop",
+            "kitchen"
+          ],
           "odd_index": 3,
           "explain_ru": "Kitchen (кухня) — помещение внутри дома, а park, street и shop находятся в городе.",
+          "explain_kk": "Kitchen (асүй) — үйдің ішіндегі бөлме, ал park, street және shop қалада орналасқан.",
           "audio": null
         },
         {
@@ -291,10 +400,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Дом большой»",
+          "prompt_kk": "Текшелер: «Үй үлкен» сөйлемін құрастырыңыз",
           "source_text": "Дом большой.",
-          "bank": ["is", "big", "the", "house"],
-          "accepted": ["The house is big"],
+          "source_text_kk": "Үй үлкен.",
+          "bank": [
+            "is",
+            "big",
+            "the",
+            "house"
+          ],
+          "accepted": [
+            "The house is big"
+          ],
           "explain_ru": "The house is big — (Этот) дом большой.",
+          "explain_kk": "The house is big — (Бұл) үй үлкен.",
           "audio": null
         },
         {
@@ -302,13 +421,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините места в городе с переводом",
+          "prompt_kk": "Қаладағы орындарды аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "school", "right": "школа" },
-            { "left": "shop", "right": "магазин" },
-            { "left": "restaurant", "right": "ресторан" },
-            { "left": "hospital", "right": "больница" }
+            {
+              "left": "school",
+              "right": "школа"
+            },
+            {
+              "left": "shop",
+              "right": "магазин"
+            },
+            {
+              "left": "restaurant",
+              "right": "ресторан"
+            },
+            {
+              "left": "hospital",
+              "right": "больница"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "school",
+              "right": "мектеп"
+            },
+            {
+              "left": "shop",
+              "right": "дүкен"
+            },
+            {
+              "left": "restaurant",
+              "right": "мейрамхана"
+            },
+            {
+              "left": "hospital",
+              "right": "аурухана"
+            }
           ],
           "explain_ru": "School, shop, restaurant, hospital.",
+          "explain_kk": "School, shop, restaurant, hospital.",
           "audio": null
         },
         {
@@ -316,13 +467,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "room", "right": "комната" },
-            { "left": "office", "right": "офис" },
-            { "left": "big", "right": "большой" },
-            { "left": "small", "right": "маленький" }
+            {
+              "left": "room",
+              "right": "комната"
+            },
+            {
+              "left": "office",
+              "right": "офис"
+            },
+            {
+              "left": "big",
+              "right": "большой"
+            },
+            {
+              "left": "small",
+              "right": "маленький"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "room",
+              "right": "бөлме"
+            },
+            {
+              "left": "office",
+              "right": "кеңсе"
+            },
+            {
+              "left": "big",
+              "right": "үлкен"
+            },
+            {
+              "left": "small",
+              "right": "кішкентай"
+            }
           ],
           "explain_ru": "Room — комната, office — офис, big — большой, small — маленький.",
+          "explain_kk": "Room — бөлме, office — кеңсе, big — үлкен, small — кішкентай.",
           "audio": null
         },
         {
@@ -330,9 +513,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски: «маленький магазин» (с артиклем a)",
+          "prompt_kk": "Ағылшынша жазыңыз: «кішкентай дүкен» (a артиклімен)",
           "source_text": "маленький магазин",
-          "accepted": ["a small shop"],
+          "source_text_kk": "кішкентай дүкен",
+          "accepted": [
+            "a small shop"
+          ],
           "explain_ru": "A small shop — маленький магазин.",
+          "explain_kk": "A small shop — кішкентай дүкен.",
           "audio": null
         },
         {
@@ -340,10 +528,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Моя улица маленькая»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Менің көшем кішкентай»",
           "source_text": "Моя улица маленькая.",
-          "bank": ["small", "my", "is", "street"],
-          "accepted": ["My street is small"],
+          "source_text_kk": "Менің көшем кішкентай.",
+          "bank": [
+            "small",
+            "my",
+            "is",
+            "street"
+          ],
+          "accepted": [
+            "My street is small"
+          ],
           "explain_ru": "My street is small — Моя улица маленькая.",
+          "explain_kk": "My street is small — Менің көшем кішкентай.",
           "audio": null
         },
         {
@@ -351,9 +549,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «ресторан»:",
+          "prompt_kk": "«мейрамхана» сөзін ағылшынша жазыңыз:",
           "source_text": "ресторан",
-          "accepted": ["restaurant"],
+          "source_text_kk": "мейрамхана",
+          "accepted": [
+            "restaurant"
+          ],
           "explain_ru": "Обратите внимание на написание: r-e-s-t-a-u-r-a-n-t.",
+          "explain_kk": "Жазылуына назар аударыңыз: r-e-s-t-a-u-r-a-n-t.",
           "audio": null
         }
       ]
@@ -365,22 +568,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Мой район. Прочитайте текст и ответьте на два вопроса (There is — есть):",
+          "prompt_kk": "Менің ауданым. Мәтінді оқып, екі сұраққа жауап беріңіз (There is — бар):",
           "passage": "My street is small. There is a park and a shop. There is no hospital.",
           "questions": [
             {
               "question_ru": "Что есть на улице?",
-              "options": ["парк и магазин (a park and a shop)", "школа и офис", "ресторан и больница", "только дома"],
+              "question_kk": "Көшеде не бар?",
+              "options": [
+                "парк и магазин (a park and a shop)",
+                "школа и офис",
+                "ресторан и больница",
+                "только дома"
+              ],
+              "options_kk": [
+                "саябақ пен дүкен (a park and a shop)",
+                "мектеп пен кеңсе",
+                "мейрамхана мен аурухана",
+                "тек үйлер"
+              ],
               "correct_index": 0,
-              "accepted": ["парк и магазин", "a park and a shop"]
+              "accepted": [
+                "парк и магазин",
+                "a park and a shop"
+              ],
+              "accepted_kk": [
+                "саябақ пен дүкен",
+                "a park and a shop"
+              ]
             },
             {
               "question_ru": "Чего нет на улице?",
-              "options": ["больницы (hospital)", "парка (park)", "магазина (shop)", "домов"],
+              "question_kk": "Көшеде не жоқ?",
+              "options": [
+                "больницы (hospital)",
+                "парка (park)",
+                "магазина (shop)",
+                "домов"
+              ],
+              "options_kk": [
+                "аурухана (hospital)",
+                "саябақ (park)",
+                "дүкен (shop)",
+                "үйлер"
+              ],
               "correct_index": 0,
-              "accepted": ["больницы", "hospital"]
+              "accepted": [
+                "больницы",
+                "hospital"
+              ],
+              "accepted_kk": [
+                "аурухана",
+                "hospital"
+              ]
             }
           ],
           "explain_ru": "There is a park and a shop (Есть парк и магазин). There is no hospital (Больницы нет).",
+          "explain_kk": "There is a park and a shop (Саябақ пен дүкен бар). There is no hospital (Аурухана жоқ).",
           "audio": null
         },
         {
@@ -388,10 +631,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним к слову «big»:",
+          "prompt_kk": "«big» сөзінің антонимін таңдаңыз:",
           "question_text": "big ↔ ?",
-          "options": ["small", "house", "room", "street"],
+          "options": [
+            "small",
+            "house",
+            "room",
+            "street"
+          ],
           "correct_index": 0,
           "explain_ru": "Big (большой) ↔ small (маленький).",
+          "explain_kk": "Big (үлкен) ↔ small (кішкентай).",
           "audio": null
         },
         {
@@ -399,10 +649,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «kitchen»?",
+          "prompt_kk": "«kitchen» сөзі нені білдіреді?",
           "question_text": "kitchen",
-          "options": ["кухня", "комната", "офис", "школа"],
+          "options": [
+            "кухня",
+            "комната",
+            "офис",
+            "школа"
+          ],
+          "options_kk": [
+            "асүй",
+            "бөлме",
+            "кеңсе",
+            "мектеп"
+          ],
           "correct_index": 0,
           "explain_ru": "Kitchen — кухня.",
+          "explain_kk": "Kitchen — асүй.",
           "audio": "en/1-5/w07.mp3"
         },
         {
@@ -410,16 +673,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание дома и ответьте на вопрос:",
+          "prompt_kk": "Үйдің сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "This is my house. It has a big kitchen and two small rooms. My father's office is near our house.",
           "questions": [
             {
               "question_ru": "Какая кухня в этом доме?",
-              "options": ["большая (big)", "маленькая (small)", "её нет", "старая"],
+              "question_kk": "Бұл үйдегі асүй қандай?",
+              "options": [
+                "большая (big)",
+                "маленькая (small)",
+                "её нет",
+                "старая"
+              ],
+              "options_kk": [
+                "үлкен (big)",
+                "кішкентай (small)",
+                "ол жоқ",
+                "ескі"
+              ],
               "correct_index": 0,
-              "accepted": ["большая", "big"]
+              "accepted": [
+                "большая",
+                "big"
+              ],
+              "accepted_kk": [
+                "үлкен",
+                "big"
+              ]
             }
           ],
           "explain_ru": "It has a big kitchen — В нём большая кухня.",
+          "explain_kk": "It has a big kitchen — Онда үлкен асүй бар.",
           "audio": null
         },
         {
@@ -427,11 +711,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «дом»:",
+          "prompt_kk": "«үй» сөзін есте сақтаңыз:",
           "target_text": "house",
           "translation_ru": "дом (здание)",
+          "translation_kk": "үй (ғимарат)",
           "example_text": "This is my house. It is big.",
           "example_ru": "Это мой дом. Он большой.",
+          "example_kk": "Бұл менің үйім. Ол үлкен.",
           "explain_ru": "House обозначает именно здание дома.",
+          "explain_kk": "House дәл үй ғимаратын білдіреді.",
           "audio": "en/1-5/w01.mp3"
         },
         {
@@ -439,10 +727,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Где обычно работают учителя (teachers) и учатся ученики?",
+          "prompt_kk": "Әдетте мұғалімдер (teachers) жұмыс істеп, оқушылар оқитын жер қайсы?",
           "question_text": "teacher → ?",
-          "options": ["school (школа)", "restaurant (ресторан)", "shop (магазин)", "kitchen (кухня)"],
+          "options": [
+            "school (школа)",
+            "restaurant (ресторан)",
+            "shop (магазин)",
+            "kitchen (кухня)"
+          ],
+          "options_kk": [
+            "school (мектеп)",
+            "restaurant (мейрамхана)",
+            "shop (дүкен)",
+            "kitchen (асүй)"
+          ],
           "correct_index": 0,
           "explain_ru": "School — школа.",
+          "explain_kk": "School — мектеп.",
           "audio": null
         },
         {
@@ -450,6 +751,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «There is a big restaurant in my city»?",
+          "prompt_kk": "«There is a big restaurant in my city» нені білдіреді?",
           "question_text": "There is a big restaurant in my city.",
           "options": [
             "В моём городе есть большой ресторан.",
@@ -457,8 +759,15 @@
             "Моя комната маленькая.",
             "Больница находится рядом с парком."
           ],
+          "options_kk": [
+            "Менің қаламда үлкен мейрамхана бар.",
+            "Менің көшемде дүкен жоқ.",
+            "Менің бөлмем кішкентай.",
+            "Аурухана саябақтың жанында орналасқан."
+          ],
           "correct_index": 0,
           "explain_ru": "There is a big restaurant — есть большой ресторан, in my city — в моём городе.",
+          "explain_kk": "There is a big restaurant — үлкен мейрамхана бар, in my city — менің қаламда.",
           "audio": null
         },
         {
@@ -466,9 +775,21 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте места от меньшего к большему («комната → дом → улица → город»):",
-          "items_shuffled": ["city", "room", "street", "house"],
-          "correct_order": ["room", "house", "street", "city"],
+          "prompt_kk": "Орындарды кішіден үлкенге қарай орналастырыңыз («бөлме → үй → көше → қала»):",
+          "items_shuffled": [
+            "city",
+            "room",
+            "street",
+            "house"
+          ],
+          "correct_order": [
+            "room",
+            "house",
+            "street",
+            "city"
+          ],
           "explain_ru": "Room (комната) → house (дом) → street (улица) → city (город).",
+          "explain_kk": "Room (бөлме) → house (үй) → street (көше) → city (қала).",
           "audio": null
         }
       ]

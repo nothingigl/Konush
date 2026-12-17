@@ -5,6 +5,7 @@
   "order": 25,
   "slug": "2-25-ordinal-numbers",
   "title_ru": "Порядковые числительные",
+  "title_kk": "Реттік сан есімдер",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-25-w01",
       "text": "birinci",
       "ru": "первый",
+      "kk": "бірінші",
       "audio": "tr/2-25/w01.mp3"
     },
     {
       "id": "tr-2-25-w02",
       "text": "ikinci",
       "ru": "второй",
+      "kk": "екінші",
       "audio": "tr/2-25/w02.mp3"
     },
     {
       "id": "tr-2-25-w03",
       "text": "üçüncü",
       "ru": "третий",
+      "kk": "үшінші",
       "audio": "tr/2-25/w03.mp3"
     },
     {
       "id": "tr-2-25-w04",
       "text": "dördüncü",
       "ru": "четвёртый",
+      "kk": "төртінші",
       "audio": "tr/2-25/w04.mp3"
     },
     {
       "id": "tr-2-25-w05",
       "text": "beşinci",
       "ru": "пятый",
+      "kk": "бесінші",
       "audio": "tr/2-25/w05.mp3"
     },
     {
       "id": "tr-2-25-w06",
       "text": "altıncı",
       "ru": "шестой",
+      "kk": "алтыншы",
       "audio": "tr/2-25/w06.mp3"
     },
     {
       "id": "tr-2-25-w07",
       "text": "yedinci",
       "ru": "седьмой",
+      "kk": "жетінші",
       "audio": "tr/2-25/w07.mp3"
     },
     {
       "id": "tr-2-25-w08",
       "text": "sekizinci",
       "ru": "восьмой",
+      "kk": "сегізінші",
       "audio": "tr/2-25/w08.mp3"
     },
     {
       "id": "tr-2-25-w09",
       "text": "dokuzuncu",
       "ru": "девятый",
+      "kk": "тоғызыншы",
       "audio": "tr/2-25/w09.mp3"
     },
     {
       "id": "tr-2-25-w10",
       "text": "onuncu",
       "ru": "десятый",
+      "kk": "оныншы",
       "audio": "tr/2-25/w10.mp3"
     },
     {
       "id": "tr-2-25-w11",
       "text": "ilk",
       "ru": "первый (по времени)",
+      "kk": "алғашқы, бірінші (уақыт бойынша)",
       "audio": "tr/2-25/w11.mp3"
     },
     {
       "id": "tr-2-25-w12",
       "text": "son",
       "ru": "последний",
+      "kk": "соңғы",
       "audio": "tr/2-25/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Гонка (1/2): объявите призёров вслух:",
+          "prompt_kk": "Жарыс (1/2): жүлдегерлерді дауыстап жариялаңыз:",
           "target_text": "Birinci Ali, ikinci Ayşe, üçüncü Mehmet.",
           "translation_ru": "Первый — Али, вторая — Айше, третий — Мехмет.",
+          "translation_kk": "Бірінші — Әли, екінші — Айше, үшінші — Мехмет.",
           "explain_ru": "Порядковые числительные образуются аффиксом -(ı)ncı / -(i)nci / -(u)ncu / -(ü)ncü.",
+          "explain_kk": "Реттік сан есімдер -(ı)ncı / -(i)nci / -(u)ncu / -(ü)ncü жұрнағымен жасалады (қазақша -ыншы/-інші жұрнағымен түбірлес).",
           "audio": "tr/2-25/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Гонка (2/2): посчитайте этажи от первого до десятого (kat — этаж):",
+          "prompt_kk": "Жарыс (2/2): қабаттарды біріншіден оныншыға дейін санап шығыңыз (kat — қабат):",
           "target_text": "Birinci kat, ikinci kat, üçüncü kat, dördüncü kat, beşinci kat, altıncı kat, yedinci kat, sekizinci kat, dokuzuncu kat, onuncu kat.",
           "translation_ru": "Первый этаж, второй этаж, ..., десятый этаж.",
+          "translation_kk": "Бірінші қабат, екінші қабат, ..., оныншы қабат.",
           "explain_ru": "В слове dört (4) глухая t озвончается в d перед гласной: dördüncü.",
+          "explain_kk": "dört (4) сөзінде дауысты дыбыс алдында қатаң t ұяңданып d-ға айналады: dördüncü.",
           "audio": "tr/2-25/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Это мой первый урок и последняя страница» (sayfa — страница):",
+          "prompt_kk": "«Бұл менің алғашқы сабағым және соңғы бет» (sayfa — бет) деп айтыңыз:",
           "target_text": "Bu benim ilk dersim ve son sayfa.",
           "translation_ru": "Это мой первый урок и последняя страница.",
+          "translation_kk": "Бұл менің алғашқы сабағым және соңғы бет.",
           "explain_ru": "İlk — первый (по времени/порядку), son — последний.",
+          "explain_kk": "İlk — алғашқы/бірінші (уақыт не рет бойынша), son — соңғы.",
           "audio": "tr/2-25/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Моя комната на четвёртом этаже, а твоя — на седьмом»:",
+          "prompt_kk": "«Менің бөлмем төртінші қабатта, ал сенікі — жетінші қабатта» деп айтыңыз:",
           "target_text": "Benim odam dördüncü katta, senin odan yedinci katta.",
           "translation_ru": "Моя комната на четвёртом этаже, а твоя комната на седьмом этаже.",
+          "translation_kk": "Менің бөлмем төртінші қабатта, сенің бөлмең жетінші қабатта.",
           "explain_ru": "После глухой t в слове kat ставится -ta: katta.",
+          "explain_kk": "kat сөзі қатаң t дыбысына аяқталғандықтан, жатыс септігі -ta болады: katta.",
           "audio": "tr/2-25/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Пятый вопрос лёгкий, но восьмой вопрос трудный»:",
+          "prompt_kk": "«Бесінші сұрақ оңай, бірақ сегізінші сұрақ қиын» деп айтыңыз:",
           "target_text": "Beşinci soru kolay ama sekizinci soru zor.",
           "translation_ru": "Пятый вопрос лёгкий, но восьмой вопрос трудный.",
+          "translation_kk": "Бесінші сұрақ оңай, бірақ сегізінші сұрақ қиын.",
           "explain_ru": "Beşinci — пятый, sekizinci — восьмой.",
+          "explain_kk": "Beşinci — бесінші, sekizinci — сегізінші.",
           "audio": "tr/2-25/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Шестой автобус едет в центр, девятый — на вокзал» (merkez — центр):",
+          "prompt_kk": "«Алтыншы автобус орталыққа, тоғызыншысы вокзалға барады» (merkez — орталық) деп айтыңыз:",
           "target_text": "Altıncı otobüs merkeze, dokuzuncu otobüs istasyona gidiyor.",
           "translation_ru": "Шестой автобус едет в центр, девятый автобус — на вокзал.",
+          "translation_kk": "Алтыншы автобус орталыққа, тоғызыншы автобус вокзалға барады.",
           "explain_ru": "Altı оканчивается на гласную, поэтому добавляется -ncı: altıncı.",
+          "explain_kk": "Altı дауыстыға аяқталғандықтан, -ncı жалғанады (қазақша «алтыншы» сияқты): altıncı.",
           "audio": "tr/2-25/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Последний поезд уходит в десять часов»:",
+          "prompt_kk": "«Соңғы пойыз сағат онда аттанады» деп айтыңыз:",
           "target_text": "Son tren saat onda kalkıyor.",
           "translation_ru": "Последний поезд отправляется в десять часов.",
+          "translation_kk": "Соңғы пойыз сағат онда жүреді.",
           "explain_ru": "Son — последний, tren — поезд.",
+          "explain_kk": "Son — соңғы, tren — пойыз.",
           "audio": "tr/2-25/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Это десятый день нашего отпуска» (gün — день):",
+          "prompt_kk": "«Бұл демалысымыздың оныншы күні» (gün — күн) деп айтыңыз:",
           "target_text": "Bu tatilimizin onuncu günü.",
           "translation_ru": "Это десятый день нашего отпуска.",
+          "translation_kk": "Бұл демалысымыздың оныншы күні.",
           "explain_ru": "On (10) + -uncu = onuncu (десятый).",
+          "explain_kk": "On (10) + -uncu = onuncu (оныншы).",
           "audio": "tr/2-25/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Результаты: прослушайте скрипт и ответьте, кто пришёл третьим:",
+          "prompt_kk": "Нәтижелер: аудионы тыңдап, кімнің үшінші келгенін табыңыз:",
           "transcript": "Ali birinci. Ayşe üçüncü. Mehmet beşinci. Hasan son.",
           "options": [
             "Айше (Ayşe üçüncü)",
@@ -180,8 +218,15 @@
             "Мехмет (Mehmet beşinci)",
             "Хасан (Hasan son)"
           ],
+          "options_kk": [
+            "Айше (Ayşe üçüncü)",
+            "Әли (Ali birinci)",
+            "Мехмет (Mehmet beşinci)",
+            "Хасан (Hasan son)"
+          ],
           "correct_index": 0,
           "explain_ru": "Ayşe üçüncü — Айше третья.",
+          "explain_kk": "Ayşe üçüncü — Айше үшінші.",
           "audio": "tr/2-25/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите порядковое числительное «второй» по-турецки:",
+          "prompt_kk": "«Екінші» реттік сан есімін тыңдап, түрікше жазыңыз:",
           "transcript": "ikinci",
-          "accepted": ["ikinci"],
+          "accepted": [
+            "ikinci"
+          ],
           "explain_ru": "İki + -nci = ikinci (второй).",
+          "explain_kk": "İki + -nci = ikinci (екінші).",
           "audio": "tr/2-25/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите порядковое числительное «седьмой» по-турецки:",
+          "prompt_kk": "«Жетінші» реттік сан есімін тыңдап, түрікше жазыңыз:",
           "transcript": "yedinci",
-          "accepted": ["yedinci"],
+          "accepted": [
+            "yedinci"
+          ],
           "explain_ru": "Yedi + -nci = yedinci (седьмой).",
+          "explain_kk": "Yedi + -nci = yedinci (жетінші).",
           "audio": "tr/2-25/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "На каком этаже находится библиотека?",
+          "prompt_kk": "Кітапхана нешінші қабатта орналасқан?",
           "transcript": "Kütüphane sekizinci katta. Restoran birinci katta.",
           "options": [
             "на восьмом этаже (sekizinci katta)",
@@ -216,8 +270,15 @@
             "на девятом этаже (dokuzuncu katta)",
             "на четвёртом этаже (dördüncü katta)"
           ],
+          "options_kk": [
+            "сегізінші қабатта (sekizinci katta)",
+            "бірінші қабатта (birinci katta)",
+            "тоғызыншы қабатта (dokuzuncu katta)",
+            "төртінші қабатта (dördüncü katta)"
+          ],
           "correct_index": 0,
           "explain_ru": "Kütüphane sekizinci katta — Библиотека на восьмом этаже.",
+          "explain_kk": "Kütüphane sekizinci katta — Кітапхана сегізінші қабатта.",
           "audio": "tr/2-25/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «восьмой» по-турецки:",
+          "prompt_kk": "«Сегізінші» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "sekizinci",
-          "accepted": ["sekizinci"],
+          "accepted": [
+            "sekizinci"
+          ],
           "explain_ru": "Sekiz + -inci = sekizinci (восьмой).",
+          "explain_kk": "Sekiz + -inci = sekizinci (сегізінші).",
           "audio": "tr/2-25/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «первый (по времени)» по-турецки:",
+          "prompt_kk": "«Алғашқы / бірінші (уақыт бойынша)» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "ilk",
-          "accepted": ["ilk"],
+          "accepted": [
+            "ilk"
+          ],
           "explain_ru": "İlk — первый (по времени, начальный).",
+          "explain_kk": "İlk — алғашқы, бірінші (уақыт бойынша).",
           "audio": "tr/2-25/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда первый и последний автобус?",
+          "prompt_kk": "Бірінші және соңғы автобус сағат нешеде?",
           "transcript": "İlk otobüs saat altıda. Son otobüs saat onda.",
           "options": [
             "Первый автобус в шесть, последний в десять",
@@ -252,8 +322,15 @@
             "Первый автобус в пять, последний в восемь",
             "Первый автобус в четыре, последний в шесть"
           ],
+          "options_kk": [
+            "Бірінші автобус алтыда, соңғысы онда",
+            "Бірінші автобус жетіде, соңғысы тоғызда",
+            "Бірінші автобус бесте, соңғысы сегізде",
+            "Бірінші автобус төртте, соңғысы алтыда"
+          ],
           "correct_index": 0,
           "explain_ru": "İlk otobüs (первый автобус) saat altıda (в шесть); son otobüs (последний) saat onda (в десять).",
+          "explain_kk": "İlk otobüs (бірінші автобус) saat altıda (алтыда); son otobüs (соңғысы) saat onda (онда).",
           "audio": "tr/2-25/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «третий» по-турецки:",
+          "prompt_kk": "«Үшінші» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "üçüncü",
-          "accepted": ["üçüncü"],
+          "accepted": [
+            "üçüncü"
+          ],
           "explain_ru": "Üç + -üncü = üçüncü (третий).",
+          "explain_kk": "Üç + -üncü = üçüncü (үшінші).",
           "audio": "tr/2-25/ls-08.mp3"
         }
       ]
@@ -275,9 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Цифра → слово (1/4): напишите по-турецки «4-й» (четвёртый):",
+          "prompt_kk": "Цифр → сөз (1/4): «4-ші» (төртінші) сөзін түрікше жазыңыз:",
           "source_text": "4.",
-          "accepted": ["dördüncü"],
+          "accepted": [
+            "dördüncü"
+          ],
           "explain_ru": "Dört + -üncü → dördüncü (происходит озвончение t → d).",
+          "explain_kk": "Dört + -üncü → dördüncü (t → d болып ұяңданады).",
           "audio": null
         },
         {
@@ -285,9 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Цифра → слово (2/4): напишите по-турецки «6-й» (шестой):",
+          "prompt_kk": "Цифр → сөз (2/4): «6-шы» (алтыншы) сөзін түрікше жазыңыз:",
           "source_text": "6.",
-          "accepted": ["altıncı"],
+          "accepted": [
+            "altıncı"
+          ],
           "explain_ru": "Altı + -ncı = altıncı (после гласной ı начальная гласная аффикса опускается).",
+          "explain_kk": "Altı + -ncı = altıncı (ı дауыстысынан кейін жұрнақтың бастапқы дауыстысы түсіп қалады).",
           "audio": null
         },
         {
@@ -295,9 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Цифра → слово (3/4): напишите по-турецки «9-й» (девятый):",
+          "prompt_kk": "Цифр → сөз (3/4): «9-шы» (тоғызыншы) сөзін түрікше жазыңыз:",
           "source_text": "9.",
-          "accepted": ["dokuzuncu"],
+          "accepted": [
+            "dokuzuncu"
+          ],
           "explain_ru": "Dokuz + -uncu = dokuzuncu.",
+          "explain_kk": "Dokuz + -uncu = dokuzuncu.",
           "audio": null
         },
         {
@@ -305,9 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Цифра → слово (4/4): напишите по-турецки «10-й» (десятый):",
+          "prompt_kk": "Цифр → сөз (4/4): «10-шы» (оныншы) сөзін түрікше жазыңыз:",
           "source_text": "10.",
-          "accepted": ["onuncu"],
+          "accepted": [
+            "onuncu"
+          ],
           "explain_ru": "On + -uncu = onuncu.",
+          "explain_kk": "On + -uncu = onuncu.",
           "audio": null
         },
         {
@@ -315,13 +412,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините порядковые числительные с переводом (часть 1):",
+          "prompt_kk": "Реттік сан есімдерді аудармасымен сәйкестендіріңіз (1-бөлім):",
           "pairs": [
-            { "left": "birinci", "right": "первый" },
-            { "left": "ikinci", "right": "второй" },
-            { "left": "üçüncü", "right": "третий" },
-            { "left": "beşinci", "right": "пятый" }
+            {
+              "left": "birinci",
+              "right": "первый"
+            },
+            {
+              "left": "ikinci",
+              "right": "второй"
+            },
+            {
+              "left": "üçüncü",
+              "right": "третий"
+            },
+            {
+              "left": "beşinci",
+              "right": "пятый"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "birinci",
+              "right": "бірінші"
+            },
+            {
+              "left": "ikinci",
+              "right": "екінші"
+            },
+            {
+              "left": "üçüncü",
+              "right": "үшінші"
+            },
+            {
+              "left": "beşinci",
+              "right": "бесінші"
+            }
           ],
           "explain_ru": "Birinci (1-й), ikinci (2-й), üçüncü (3-й), beşinci (5-й).",
+          "explain_kk": "Birinci (1-ші), ikinci (2-ші), üçüncü (3-ші), beşinci (5-ші).",
           "audio": null
         },
         {
@@ -329,13 +458,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом (часть 2):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (2-бөлім):",
           "pairs": [
-            { "left": "yedinci", "right": "седьмой" },
-            { "left": "sekizinci", "right": "восьмой" },
-            { "left": "ilk", "right": "первый (по времени)" },
-            { "left": "son", "right": "последний" }
+            {
+              "left": "yedinci",
+              "right": "седьмой"
+            },
+            {
+              "left": "sekizinci",
+              "right": "восьмой"
+            },
+            {
+              "left": "ilk",
+              "right": "первый (по времени)"
+            },
+            {
+              "left": "son",
+              "right": "последний"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yedinci",
+              "right": "жетінші"
+            },
+            {
+              "left": "sekizinci",
+              "right": "сегізінші"
+            },
+            {
+              "left": "ilk",
+              "right": "алғашқы, бірінші (уақыт бойынша)"
+            },
+            {
+              "left": "son",
+              "right": "соңғы"
+            }
           ],
           "explain_ru": "Yedinci (7-й), sekizinci (8-й), ilk (первый), son (последний).",
+          "explain_kk": "Yedinci (7-ші), sekizinci (8-ші), ilk (алғашқы), son (соңғы).",
           "audio": null
         },
         {
@@ -343,9 +504,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в порядковом числительном «четвёртый» («Наш дом на четвёртом этаже»):",
+          "prompt_kk": "«Төртінші» реттік сан есіміндегі қатені түзетіңіз («Үйіміз төртінші қабатта»):",
           "buggy_text": "Evimiz dörtüncü katta.",
-          "accepted": ["Evimiz dördüncü katta."],
+          "accepted": [
+            "Evimiz dördüncü katta."
+          ],
           "explain_ru": "В слове dört конечная t перед гласным аффиксом озвончается в d: dördüncü.",
+          "explain_kk": "dört сөзіндегі соңғы t дауысты жұрнақтың алдында d болып ұяңданады: dördüncü.",
           "audio": null
         },
         {
@@ -353,10 +518,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Переговорная на шестом этаже» (katta — на этаже):",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Жиналыс бөлмесі алтыншы қабатта» (katta — қабатта):",
           "source_text": "Переговорная на шестом этаже.",
-          "bank": ["katta", "altıncı", "odası", "toplantı"],
-          "accepted": ["Toplantı odası altıncı katta"],
+          "source_text_kk": "Жиналыс бөлмесі алтыншы қабатта.",
+          "bank": [
+            "katta",
+            "altıncı",
+            "odası",
+            "toplantı"
+          ],
+          "accepted": [
+            "Toplantı odası altıncı katta"
+          ],
           "explain_ru": "Toplantı odası — переговорная (комната собраний), altıncı katta — на шестом этаже.",
+          "explain_kk": "Toplantı odası — жиналыс бөлмесі, altıncı katta — алтыншы қабатта.",
           "audio": null
         }
       ]
@@ -368,21 +543,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Офис: прочитайте текст и ответьте на вопрос (kat — этаж):",
+          "prompt_kk": "Кеңсе: мәтінді оқып, сұраққа жауап беріңіз (kat — қабат):",
           "passage": "Ofisimiz beşinci katta. Toplantı odası altıncı katta. İlk kat müşteriler için.",
           "questions": [
             {
               "question_ru": "Где находится переговорная (toplantı odası)?",
+              "question_kk": "Жиналыс бөлмесі (toplantı odası) қайда орналасқан?",
               "options": [
                 "на шестом этаже (altıncı katta)",
                 "на пятом этаже (beşinci katta)",
                 "на первом этаже (ilk kat)",
                 "на десятом этаже (onuncu katta)"
               ],
+              "options_kk": [
+                "алтыншы қабатта (altıncı katta)",
+                "бесінші қабатта (beşinci katta)",
+                "бірінші қабатта (ilk kat)",
+                "оныншы қабатта (onuncu katta)"
+              ],
               "correct_index": 0,
-              "accepted": ["на шестом этаже", "шестой этаж", "altıncı katta"]
+              "accepted": [
+                "на шестом этаже",
+                "шестой этаж",
+                "altıncı katta"
+              ],
+              "accepted_kk": [
+                "алтыншы қабатта",
+                "алтыншы қабат",
+                "altıncı katta"
+              ]
             }
           ],
           "explain_ru": "Toplantı odası altıncı katta — Переговорная на шестом этаже.",
+          "explain_kk": "Toplantı odası altıncı katta — Жиналыс бөлмесі алтыншы қабатта.",
           "audio": null
         },
         {
@@ -390,9 +583,21 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте порядковые числительные от меньшего к большему:",
-          "items_shuffled": ["yedinci", "dördüncü", "dokuzuncu", "ikinci"],
-          "correct_order": ["ikinci", "dördüncü", "yedinci", "dokuzuncu"],
+          "prompt_kk": "Реттік сан есімдерді кішісінен үлкеніне қарай ретімен қойыңыз:",
+          "items_shuffled": [
+            "yedinci",
+            "dördüncü",
+            "dokuzuncu",
+            "ikinci"
+          ],
+          "correct_order": [
+            "ikinci",
+            "dördüncü",
+            "yedinci",
+            "dokuzuncu"
+          ],
           "explain_ru": "İkinci (2-й) → dördüncü (4-й) → yedinci (7-й) → dokuzuncu (9-й).",
+          "explain_kk": "İkinci (2-ші) → dördüncü (4-ші) → yedinci (7-ші) → dokuzuncu (9-шы).",
           "audio": null
         },
         {
@@ -400,10 +605,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой антоним у слова «ilk» (первый по времени)?",
+          "prompt_kk": "«ilk» (алғашқы) сөзінің антонимі қандай?",
           "question_text": "ilk ↔ ?",
-          "options": ["son", "beşinci", "onuncu", "üçüncü"],
+          "options": [
+            "son",
+            "beşinci",
+            "onuncu",
+            "üçüncü"
+          ],
           "correct_index": 0,
           "explain_ru": "İlk (первый) ↔ son (последний).",
+          "explain_kk": "İlk (алғашқы) ↔ son (соңғы).",
           "audio": "tr/2-25/w12.mp3"
         },
         {
@@ -411,21 +623,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте объявление в отеле и ответьте на вопрос:",
+          "prompt_kk": "Қонақүйдегі хабарландыруды оқып, сұраққа жауап беріңіз:",
           "passage": "Otelimizde on kat var. Kahvaltı ikinci katta. Bizim odamız dokuzuncu katta, arkadaşımızın odası onuncu katta.",
           "questions": [
             {
               "question_ru": "На каком этаже проходит завтрак (kahvaltı)?",
+              "question_kk": "Таңғы ас (kahvaltı) нешінші қабатта беріледі?",
               "options": [
                 "на втором этаже (ikinci katta)",
                 "на девятом этаже (dokuzuncu katta)",
                 "на десятом этаже (onuncu katta)",
                 "на первом этаже (birinci katta)"
               ],
+              "options_kk": [
+                "екінші қабатта (ikinci katta)",
+                "тоғызыншы қабатта (dokuzuncu katta)",
+                "оныншы қабатта (onuncu katta)",
+                "бірінші қабатта (birinci katta)"
+              ],
               "correct_index": 0,
-              "accepted": ["на втором этаже", "второй этаж", "ikinci katta"]
+              "accepted": [
+                "на втором этаже",
+                "второй этаж",
+                "ikinci katta"
+              ],
+              "accepted_kk": [
+                "екінші қабатта",
+                "екінші қабат",
+                "ikinci katta"
+              ]
             }
           ],
           "explain_ru": "Kahvaltı ikinci katta — Завтрак на втором этаже.",
+          "explain_kk": "Kahvaltı ikinci katta — Таңғы ас екінші қабатта.",
           "audio": null
         },
         {
@@ -433,11 +663,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните исключение озвончения «dördüncü» (четвёртый):",
+          "prompt_kk": "«dördüncü» (төртінші) сөзіндегі ұяңдану ерекшелігін есте сақтаңыз:",
           "target_text": "dördüncü",
           "translation_ru": "четвёртый",
+          "translation_kk": "төртінші",
           "example_text": "Dördüncü ders çok kolay.",
           "example_ru": "Четвёртый урок очень лёгкий.",
+          "example_kk": "Төртінші сабақ өте оңай.",
           "explain_ru": "От dört (4): глухая t переходит в звонкую d перед гласной ü.",
+          "explain_kk": "dört (4) сөзінен: ü дауыстысының алдында қатаң t ұяң d-ға ауысады.",
           "audio": "tr/2-25/w04.mp3"
         },
         {
@@ -445,10 +679,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как по-турецки «седьмой»?",
+          "prompt_kk": "Түрікше «жетінші» қалай болады?",
           "question_text": "7.",
-          "options": ["yedinci", "yediinci", "yedıncı", "yedüncü"],
+          "options": [
+            "yedinci",
+            "yediinci",
+            "yedıncı",
+            "yedüncü"
+          ],
           "correct_index": 0,
           "explain_ru": "Yedi уже оканчивается на i, поэтому прибавляется -nci: yedinci.",
+          "explain_kk": "Yedi i дауыстысына аяқталып тұрғандықтан, -nci жалғанады: yedinci.",
           "audio": null
         },
         {
@@ -456,6 +697,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Bu son soru»?",
+          "prompt_kk": "«Bu son soru» нені білдіреді?",
           "question_text": "Bu son soru.",
           "options": [
             "Это последний вопрос.",
@@ -463,8 +705,15 @@
             "Это пятый вопрос.",
             "Это лёгкий ответ."
           ],
+          "options_kk": [
+            "Бұл соңғы сұрақ.",
+            "Бұл бірінші сұрақ.",
+            "Бұл бесінші сұрақ.",
+            "Бұл оңай жауап."
+          ],
           "correct_index": 0,
           "explain_ru": "Son — последний, soru — вопрос.",
+          "explain_kk": "Son — соңғы, soru — сұрақ.",
           "audio": null
         },
         {
@@ -472,9 +721,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (количественное, а не порядковое числительное):",
-          "items": ["birinci", "üçüncü", "sekizinci", "yirmi"],
+          "prompt_kk": "Артық сөзді табыңыз (реттік емес, есептік сан есім):",
+          "items": [
+            "birinci",
+            "üçüncü",
+            "sekizinci",
+            "yirmi"
+          ],
           "odd_index": 3,
           "explain_ru": "Yirmi — двадцать (количественное числительное), а birinci, üçüncü и sekizinci — порядковые.",
+          "explain_kk": "Yirmi — жиырма (есептік сан есім), ал birinci, üçüncü және sekizinci — реттік сан есімдер.",
           "audio": null
         }
       ]

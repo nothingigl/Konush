@@ -5,6 +5,7 @@
   "order": 13,
   "slug": "3-13-talk-about-how-things-are-going",
   "title_ru": "Как дела",
+  "title_kk": "Қалың қалай",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-13-w01",
       "text": "how are you",
       "ru": "как дела",
+      "kk": "қалың қалай",
       "audio": "en/3-13/w01.mp3"
     },
     {
       "id": "en-3-13-w02",
       "text": "fine",
       "ru": "хорошо",
+      "kk": "жақсы",
       "audio": "en/3-13/w02.mp3"
     },
     {
       "id": "en-3-13-w03",
       "text": "great",
       "ru": "отлично",
+      "kk": "керемет",
       "audio": "en/3-13/w03.mp3"
     },
     {
       "id": "en-3-13-w04",
       "text": "so-so",
       "ru": "так себе",
+      "kk": "онша емес, орташа",
       "audio": "en/3-13/w04.mp3"
     },
     {
       "id": "en-3-13-w05",
       "text": "not bad",
       "ru": "неплохо",
+      "kk": "жаман емес",
       "audio": "en/3-13/w05.mp3"
     },
     {
       "id": "en-3-13-w06",
       "text": "lately",
       "ru": "в последнее время",
+      "kk": "соңғы кезде",
       "audio": "en/3-13/w06.mp3"
     },
     {
       "id": "en-3-13-w07",
       "text": "still",
       "ru": "всё ещё",
+      "kk": "әлі де",
       "audio": "en/3-13/w07.mp3"
     },
     {
       "id": "en-3-13-w08",
       "text": "as usual",
       "ru": "как обычно",
+      "kk": "әдеттегідей",
       "audio": "en/3-13/w08.mp3"
     },
     {
       "id": "en-3-13-w09",
       "text": "stressed",
       "ru": "в стрессе",
+      "kk": "күйзелісте",
       "audio": "en/3-13/w09.mp3"
     },
     {
       "id": "en-3-13-w10",
       "text": "worried",
       "ru": "обеспокоенный",
+      "kk": "алаңдаулы",
       "audio": "en/3-13/w10.mp3"
     },
     {
       "id": "en-3-13-w11",
       "text": "relaxed",
       "ru": "расслабленный",
+      "kk": "жайбарақат, босаңсыған",
       "audio": "en/3-13/w11.mp3"
     },
     {
       "id": "en-3-13-w12",
       "text": "and you",
       "ru": "а у тебя",
+      "kk": "ал сен ше",
       "audio": "en/3-13/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Разговор (1/2): разыграйте приветствие и ответ:",
+          "prompt_kk": "Әңгімелесу (1/2): амандасу мен жауапты қайталаңыз:",
           "target_text": "How are you? Fine, thanks. And you?",
           "translation_ru": "Как дела? Хорошо, спасибо. А у тебя?",
+          "translation_kk": "Қалың қалай? Жақсы, рақмет. Ал сен ше?",
           "explain_ru": "How are you? — Как дела? Fine, thanks. And you? — Хорошо, спасибо. А у тебя?",
+          "explain_kk": "How are you? — Қалың қалай? Fine, thanks. And you? — Жақсы, рақмет. Ал сен ше?",
           "audio": "en/3-13/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Разговор (2/2): ответьте про дела в последнее время:",
+          "prompt_kk": "Әңгімелесу (2/2): соңғы кездегі істеріңіз туралы жауап беріңіз:",
           "target_text": "Not bad. I am busy lately. As usual!",
           "translation_ru": "Неплохо. Я занят в последнее время. Как обычно!",
+          "translation_kk": "Жаман емес. Соңғы кезде қолым бос емес. Әдеттегідей!",
           "explain_ru": "Not bad — неплохо; lately — в последнее время; as usual — как обычно.",
+          "explain_kk": "Not bad — жаман емес; lately — соңғы кезде; as usual — әдеттегідей.",
           "audio": "en/3-13/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что чувствуете себя отлично и расслабленно:",
+          "prompt_kk": "Өзіңізді керемет әрі жайбарақат сезінетініңізді айтыңыз:",
           "target_text": "I feel great and relaxed today.",
           "translation_ru": "Сегодня я чувствую себя отлично и расслабленно.",
+          "translation_kk": "Бүгін өзімді керемет әрі жайбарақат сезінемін.",
           "explain_ru": "Great — отлично, relaxed — расслабленный.",
+          "explain_kk": "Great — керемет, relaxed — жайбарақат, босаңсыған.",
           "audio": "en/3-13/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что дела так себе и вы обеспокоены из-за экзамена:",
+          "prompt_kk": "Істеріңіз орташа екенін және емтиханға алаңдап жүргеніңізді айтыңыз:",
           "target_text": "Things are so-so. I am worried about the exam.",
           "translation_ru": "Дела так себе. Я переживаю из-за экзамена.",
+          "translation_kk": "Орташа. Емтихан үшін алаңдап жүрмін.",
           "explain_ru": "So-so — так себе; worried about — обеспокоен чем-либо.",
+          "explain_kk": "So-so — орташа, онша емес; worried about — бір нәрсеге алаңдаулы.",
           "audio": "en/3-13/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в последнее время вы в стрессе на работе:",
+          "prompt_kk": "Соңғы кезде жұмыста күйзелісте жүргеніңізді айтыңыз:",
           "target_text": "I am very stressed at work lately.",
           "translation_ru": "В последнее время я в сильном стрессе на работе.",
+          "translation_kk": "Соңғы кезде жұмыста қатты күйзелісте жүрмін.",
           "explain_ru": "Stressed — в стрессе; lately обычно ставится в конце предложения.",
+          "explain_kk": "Stressed — күйзелісте; lately әдетте сөйлемнің соңында тұрады.",
           "audio": "en/3-13/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вашей семьи всё хорошо, как обычно:",
+          "prompt_kk": "Отбасыңызда бәрі әдеттегідей жақсы екенін айтыңыз:",
           "target_text": "My family is fine, as usual.",
           "translation_ru": "У моей семьи всё хорошо, как обычно.",
+          "translation_kk": "Отбасымда бәрі әдеттегідей жақсы.",
           "explain_ru": "Fine — хорошо; as usual — как обычно.",
+          "explain_kk": "Fine — жақсы; as usual — әдеттегідей.",
           "audio": "en/3-13/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш друг всё ещё обеспокоен:",
+          "prompt_kk": "Досыңыздың әлі де алаңдап жүргенін айтыңыз:",
           "target_text": "My friend is still worried about his job.",
           "translation_ru": "Мой друг всё ещё переживает из-за своей работы.",
+          "translation_kk": "Менің досым жұмысы үшін әлі де алаңдап жүр.",
           "explain_ru": "Still — всё ещё (ставится после глагола is).",
+          "explain_kk": "Still — әлі де (is етістігінен кейін қойылады).",
           "audio": "en/3-13/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поприветствуйте подругу и спросите, как у неё дела:",
+          "prompt_kk": "Құрбыңызбен амандасып, қалы қалай екенін сұраңыз:",
           "target_text": "Hello, Anna! How are you? I am great, and you?",
           "translation_ru": "Привет, Анна! Как дела? У меня отлично, а у тебя?",
+          "translation_kk": "Сәлем, Анна! Қалың қалай? Менде керемет, ал сенде ше?",
           "explain_ru": "And you? — короткий и естественный способ вернуть вопрос собеседнику.",
+          "explain_kk": "And you? — сұрақты сұхбаттасқа қайтарудың қысқа әрі табиғи тәсілі.",
           "audio": "en/3-13/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Как дела на работе? (1/2): прослушайте скрипт и ответьте, что у говорящего на работе:",
+          "prompt_kk": "Жұмыстағы жағдай қалай? (1/2): аудионы тыңдап, сөйлеушінің жұмысында не болып жатқанын таңдаңыз:",
           "transcript": "How are things? So-so. I am stressed at work, but my family is great.",
-          "options": ["стресс", "отпуск", "праздник", "переезд"],
+          "options": [
+            "стресс",
+            "отпуск",
+            "праздник",
+            "переезд"
+          ],
+          "options_kk": [
+            "күйзеліс",
+            "демалыс",
+            "мереке",
+            "көшу"
+          ],
           "correct_index": 0,
           "explain_ru": "I am stressed at work — У меня стресс на работе.",
+          "explain_kk": "I am stressed at work — Жұмыста күйзелісте жүрмін.",
           "audio": "en/3-13/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Как дела на работе? (2/2): как дела у семьи говорящего?",
+          "prompt_kk": "Жұмыстағы жағдай қалай? (2/2): сөйлеушінің отбасының жағдайы қалай?",
           "transcript": "How are things? So-so. I am stressed at work, but my family is great.",
-          "options": ["отлично", "так себе", "плохо", "неплохо"],
+          "options": [
+            "отлично",
+            "так себе",
+            "плохо",
+            "неплохо"
+          ],
+          "options_kk": [
+            "керемет",
+            "орташа",
+            "жаман",
+            "жаман емес"
+          ],
           "correct_index": 0,
           "explain_ru": "My family is great — У моей семьи всё отлично.",
+          "explain_kk": "My family is great — Отбасымның жағдайы керемет.",
           "audio": "en/3-13/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как чувствует себя Кейт в последнее время?",
+          "prompt_kk": "Кейт соңғы кезде өзін қалай сезініп жүр?",
           "transcript": "Kate is a little worried lately because she has a big exam.",
           "options": [
             "немного обеспокоена",
@@ -202,8 +266,15 @@
             "очень голодна",
             "устала от отпуска"
           ],
+          "options_kk": [
+            "аздап алаңдаулы",
+            "толықтай жайбарақат",
+            "өте аш",
+            "демалыстан шаршаған"
+          ],
           "correct_index": 0,
           "explain_ru": "Worried lately — обеспокоена в последнее время.",
+          "explain_kk": "Worried lately — соңғы кезде алаңдаулы.",
           "audio": "en/3-13/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как дела у Бена в воскресенье?",
+          "prompt_kk": "Беннің жексенбідегі жағдайы қалай?",
           "transcript": "It is Sunday, and Ben is fine and relaxed at home.",
           "options": [
             "хорошо и расслабленно",
@@ -218,8 +290,15 @@
             "он переживает из-за встречи",
             "дела так себе"
           ],
+          "options_kk": [
+            "жақсы және жайбарақат",
+            "жұмыста күйзелісте",
+            "кездесуге алаңдап жүр",
+            "орташа"
+          ],
           "correct_index": 0,
           "explain_ru": "Fine and relaxed — хорошо и расслабленно.",
+          "explain_kk": "Fine and relaxed — жақсы және жайбарақат.",
           "audio": "en/3-13/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что отвечает Мария о своей неделе?",
+          "prompt_kk": "Мария өз аптасы туралы не дейді?",
           "transcript": "My week is not bad. I work a lot, as usual.",
           "options": [
             "неплохо, много работает, как обычно",
@@ -234,8 +314,15 @@
             "отлично, она на пляже",
             "так себе, она потеряла ключи"
           ],
+          "options_kk": [
+            "жаман емес, әдеттегідей көп жұмыс істейді",
+            "өте жаман, ол ауырып қалды",
+            "керемет, ол жағажайда",
+            "орташа, ол кілттерін жоғалтып алды"
+          ],
           "correct_index": 0,
           "explain_ru": "Not bad — неплохо; as usual — как обычно.",
+          "explain_kk": "Not bad — жаман емес; as usual — әдеттегідей.",
           "audio": "en/3-13/ls-05.mp3"
         },
         {
@@ -243,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где сейчас находится Том?",
+          "prompt_kk": "Том қазір қайда?",
           "transcript": "It is eight in the evening, and Tom is still in the office.",
           "options": [
             "всё ещё в офисе",
@@ -250,8 +338,15 @@
             "в парке с собакой",
             "в ресторане с друзьями"
           ],
+          "options_kk": [
+            "әлі де кеңседе",
+            "үйде диванда",
+            "итпен саябақта",
+            "достарымен мейрамханада"
+          ],
           "correct_index": 0,
           "explain_ru": "Still in the office — всё ещё в офисе.",
+          "explain_kk": "Still in the office — әлі де кеңседе.",
           "audio": "en/3-13/ls-06.mp3"
         },
         {
@@ -259,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что спрашивает собеседник в ответ?",
+          "prompt_kk": "Сұхбаттас жауап ретінде не сұрайды?",
           "transcript": "How are you today? I am great, thanks. And you?",
           "options": [
             "а у тебя как дела?",
@@ -266,8 +362,15 @@
             "сколько тебе лет?",
             "что ты ешь?"
           ],
+          "options_kk": [
+            "ал сенің қалың қалай?",
+            "сен қайда тұрасың?",
+            "сен неше жастасың?",
+            "сен не жеп отырсың?"
+          ],
           "correct_index": 0,
           "explain_ru": "And you? — А у тебя? / А ты?",
+          "explain_kk": "And you? — Ал сенде ше? / Ал сен ше?",
           "audio": "en/3-13/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите вопрос по-английски:",
+          "prompt_kk": "Тыңдап, сұрақты ағылшынша жазыңыз:",
           "transcript": "How are you?",
-          "accepted": ["How are you?"],
+          "accepted": [
+            "How are you?"
+          ],
           "explain_ru": "How are you? — Как дела?",
+          "explain_kk": "How are you? — Қалың қалай?",
           "audio": "en/3-13/ls-08.mp3"
         }
       ]
@@ -289,10 +396,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите фразу «У меня хорошо, спасибо»:",
+          "prompt_kk": "Текшелер: «Менде жақсы, рақмет» сөйлемін құрастырыңыз:",
           "source_text": "У меня хорошо, спасибо.",
-          "bank": ["thanks", "fine", "I", "am"],
-          "accepted": ["I am fine thanks"],
+          "source_text_kk": "Менде жақсы, рақмет.",
+          "bank": [
+            "thanks",
+            "fine",
+            "I",
+            "am"
+          ],
+          "accepted": [
+            "I am fine thanks"
+          ],
           "explain_ru": "Порядок слов: I am fine thanks.",
+          "explain_kk": "Сөз тәртібі: I am fine thanks.",
           "audio": null
         },
         {
@@ -300,11 +417,19 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери антонимы (противоположные состояния):",
+          "prompt_kk": "Антонимдерді (қарама-қарсы күйлерді) сәйкестендіріңіз:",
           "pairs": [
-            { "left": "great", "right": "so-so" },
-            { "left": "relaxed", "right": "stressed" }
+            {
+              "left": "great",
+              "right": "so-so"
+            },
+            {
+              "left": "relaxed",
+              "right": "stressed"
+            }
           ],
           "explain_ru": "Great («отлично») противопоставляется so-so («так себе»), а relaxed («расслабленный») — stressed («в стрессе»).",
+          "explain_kk": "Great («керемет») сөзіне so-so («орташа, онша емес»), ал relaxed («жайбарақат») сөзіне stressed («күйзелісте») қарама-қарсы.",
           "audio": null
         },
         {
@@ -312,9 +437,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в вопросе «Как дела?»:",
+          "prompt_kk": "«Қалың қалай?» сұрағындағы қатені түзетіңіз:",
           "buggy_text": "How is you?",
-          "accepted": ["How are you?"],
+          "accepted": [
+            "How are you?"
+          ],
           "explain_ru": "С местоимением you всегда используется форма глагола are, а не is.",
+          "explain_kk": "you есімдігімен әрқашан is емес, are етістігі қолданылады.",
           "audio": null
         },
         {
@@ -322,13 +451,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините полезные выражения с переводом:",
+          "prompt_kk": "Пайдалы тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "lately", "right": "в последнее время" },
-            { "left": "still", "right": "всё ещё" },
-            { "left": "as usual", "right": "как обычно" },
-            { "left": "and you", "right": "а у тебя" }
+            {
+              "left": "lately",
+              "right": "в последнее время"
+            },
+            {
+              "left": "still",
+              "right": "всё ещё"
+            },
+            {
+              "left": "as usual",
+              "right": "как обычно"
+            },
+            {
+              "left": "and you",
+              "right": "а у тебя"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "lately",
+              "right": "соңғы кезде"
+            },
+            {
+              "left": "still",
+              "right": "әлі де"
+            },
+            {
+              "left": "as usual",
+              "right": "әдеттегідей"
+            },
+            {
+              "left": "and you",
+              "right": "ал сен ше"
+            }
           ],
           "explain_ru": "Lately — в последнее время, still — всё ещё, as usual — как обычно, and you — а у тебя.",
+          "explain_kk": "Lately — соңғы кезде, still — әлі де, as usual — әдеттегідей, and you — ал сен ше.",
           "audio": null
         },
         {
@@ -336,13 +497,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините ответы о самочувствии с переводом:",
+          "prompt_kk": "Хал-жағдай туралы жауаптарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "fine", "right": "хорошо" },
-            { "left": "not bad", "right": "неплохо" },
-            { "left": "worried", "right": "обеспокоенный" },
-            { "left": "how are you", "right": "как дела" }
+            {
+              "left": "fine",
+              "right": "хорошо"
+            },
+            {
+              "left": "not bad",
+              "right": "неплохо"
+            },
+            {
+              "left": "worried",
+              "right": "обеспокоенный"
+            },
+            {
+              "left": "how are you",
+              "right": "как дела"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "fine",
+              "right": "жақсы"
+            },
+            {
+              "left": "not bad",
+              "right": "жаман емес"
+            },
+            {
+              "left": "worried",
+              "right": "алаңдаулы"
+            },
+            {
+              "left": "how are you",
+              "right": "қалың қалай"
+            }
           ],
           "explain_ru": "Fine — хорошо, not bad — неплохо, worried — обеспокоенный, how are you — как дела.",
+          "explain_kk": "Fine — жақсы, not bad — жаман емес, worried — алаңдаулы, how are you — қалың қалай.",
           "audio": null
         },
         {
@@ -350,10 +543,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я сегодня расслаблен»:",
+          "prompt_kk": "«Мен бүгін жайбарақатпын» сөйлемін құрастырыңыз:",
           "source_text": "Я сегодня расслаблен.",
-          "bank": ["relaxed", "I", "today", "am"],
-          "accepted": ["I am relaxed today", "Today I am relaxed"],
+          "source_text_kk": "Мен бүгін жайбарақатпын.",
+          "bank": [
+            "relaxed",
+            "I",
+            "today",
+            "am"
+          ],
+          "accepted": [
+            "I am relaxed today",
+            "Today I am relaxed"
+          ],
           "explain_ru": "I am relaxed today — Я расслаблен сегодня.",
+          "explain_kk": "I am relaxed today — Мен бүгін жайбарақатпын.",
           "audio": null
         },
         {
@@ -361,9 +565,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с глаголом-связкой:",
+          "prompt_kk": "Байланыстырушы етістіктегі қатені түзетіңіз:",
           "buggy_text": "She still stressed at work.",
-          "accepted": ["She is still stressed at work."],
+          "accepted": [
+            "She is still stressed at work."
+          ],
           "explain_ru": "В английском предложении нельзя опускать глагол-связку is: She is still stressed.",
+          "explain_kk": "Ағылшын сөйлемінде is байланыстырушы етістігін түсіріп қалдыруға болмайды: She is still stressed.",
           "audio": null
         },
         {
@@ -371,9 +579,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите короткий встречный вопрос «а у тебя» на английский:",
+          "prompt_kk": "«Ал сен ше» қысқа қарсы сұрағын ағылшыншаға аударыңыз:",
           "source_text": "а у тебя",
-          "accepted": ["and you"],
+          "source_text_kk": "ал сен ше",
+          "accepted": [
+            "and you"
+          ],
           "explain_ru": "And you? — А у тебя?",
+          "explain_kk": "And you? — Ал сен ше?",
           "audio": null
         }
       ]
@@ -385,27 +598,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Звонок: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Қоңырау: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Sam is still at work. He is stressed, but his friend calls him. \"How are you?\" \"Not bad. Just tired.\"",
           "questions": [
             {
               "question_ru": "Что отвечает Сэм на вопрос друга?",
-              "options": ["неплохо", "отлично", "так себе", "как обычно"],
+              "question_kk": "Сэм досының сұрағына не деп жауап береді?",
+              "options": [
+                "неплохо",
+                "отлично",
+                "так себе",
+                "как обычно"
+              ],
+              "options_kk": [
+                "жаман емес",
+                "керемет",
+                "орташа",
+                "әдеттегідей"
+              ],
               "correct_index": 0,
-              "accepted": ["неплохо", "not bad"]
+              "accepted": [
+                "неплохо",
+                "not bad"
+              ],
+              "accepted_kk": [
+                "жаман емес",
+                "not bad"
+              ]
             },
             {
               "question_ru": "Как Сэм себя чувствует?",
+              "question_kk": "Сэм өзін қалай сезінеді?",
               "options": [
                 "устал и в стрессе",
                 "расслаблен и весел",
                 "голоден и зол",
                 "здоров и бодр"
               ],
+              "options_kk": [
+                "шаршаған және күйзелісте",
+                "жайбарақат және көңілді",
+                "аш және ашулы",
+                "сау және сергек"
+              ],
               "correct_index": 0,
-              "accepted": ["устал и в стрессе", "устал", "tired"]
+              "accepted": [
+                "устал и в стрессе",
+                "устал",
+                "tired"
+              ],
+              "accepted_kk": [
+                "шаршаған және күйзелісте",
+                "шаршаған",
+                "tired"
+              ]
             }
           ],
           "explain_ru": "Not bad — неплохо; Just tired — просто устал; He is stressed — он в стрессе.",
+          "explain_kk": "Not bad — жаман емес; Just tired — жай шаршадым; He is stressed — ол күйзелісте.",
           "audio": null
         },
         {
@@ -413,10 +663,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fine»:",
+          "prompt_kk": "«fine» сөзінің аудармасын таңдаңыз:",
           "question_text": "fine",
-          "options": ["хорошо", "так себе", "в стрессе", "обеспокоенный"],
+          "options": [
+            "хорошо",
+            "так себе",
+            "в стрессе",
+            "обеспокоенный"
+          ],
+          "options_kk": [
+            "жақсы",
+            "орташа",
+            "күйзелісте",
+            "алаңдаулы"
+          ],
           "correct_index": 0,
           "explain_ru": "Fine — хорошо.",
+          "explain_kk": "Fine — жақсы.",
           "audio": null
         },
         {
@@ -424,10 +687,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «so-so»:",
+          "prompt_kk": "«so-so» сөзінің аудармасын таңдаңыз:",
           "question_text": "so-so",
-          "options": ["так себе", "отлично", "неплохо", "как обычно"],
+          "options": [
+            "так себе",
+            "отлично",
+            "неплохо",
+            "как обычно"
+          ],
+          "options_kk": [
+            "онша емес, орташа",
+            "керемет",
+            "жаман емес",
+            "әдеттегідей"
+          ],
           "correct_index": 0,
           "explain_ru": "So-so — так себе.",
+          "explain_kk": "So-so — онша емес, орташа.",
           "audio": null
         },
         {
@@ -435,10 +711,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «lately»:",
+          "prompt_kk": "«lately» сөзінің аудармасын таңдаңыз:",
           "question_text": "lately",
-          "options": ["в последнее время", "всё ещё", "как обычно", "а у тебя"],
+          "options": [
+            "в последнее время",
+            "всё ещё",
+            "как обычно",
+            "а у тебя"
+          ],
+          "options_kk": [
+            "соңғы кезде",
+            "әлі де",
+            "әдеттегідей",
+            "ал сен ше"
+          ],
           "correct_index": 0,
           "explain_ru": "Lately — в последнее время.",
+          "explain_kk": "Lately — соңғы кезде.",
           "audio": null
         },
         {
@@ -446,10 +735,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «as usual»:",
+          "prompt_kk": "«as usual» тіркесінің аудармасын таңдаңыз:",
           "question_text": "as usual",
-          "options": ["как обычно", "в последнее время", "неплохо", "так себе"],
+          "options": [
+            "как обычно",
+            "в последнее время",
+            "неплохо",
+            "так себе"
+          ],
+          "options_kk": [
+            "әдеттегідей",
+            "соңғы кезде",
+            "жаман емес",
+            "орташа"
+          ],
           "correct_index": 0,
           "explain_ru": "As usual — как обычно.",
+          "explain_kk": "As usual — әдеттегідей.",
           "audio": null
         },
         {
@@ -457,10 +759,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «worried»:",
+          "prompt_kk": "«worried» сөзінің аудармасын таңдаңыз:",
           "question_text": "worried",
-          "options": ["обеспокоенный", "расслабленный", "дружелюбный", "голодный"],
+          "options": [
+            "обеспокоенный",
+            "расслабленный",
+            "дружелюбный",
+            "голодный"
+          ],
+          "options_kk": [
+            "алаңдаулы",
+            "жайбарақат",
+            "ақжарқын",
+            "аш"
+          ],
           "correct_index": 0,
           "explain_ru": "Worried — обеспокоенный.",
+          "explain_kk": "Worried — алаңдаулы.",
           "audio": null
         },
         {
@@ -468,9 +783,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не описывает самочувствие или настроение):",
-          "items": ["stressed", "worried", "relaxed", "balcony"],
+          "prompt_kk": "Артық сөзді табыңыз (көңіл күйді немесе жағдайды сипаттамайды):",
+          "items": [
+            "stressed",
+            "worried",
+            "relaxed",
+            "balcony"
+          ],
           "odd_index": 3,
           "explain_ru": "Balcony — «балкон», а stressed, worried и relaxed описывают состояние человека.",
+          "explain_kk": "Balcony — «балкон», ал stressed, worried және relaxed адамның күйін сипаттайды.",
           "audio": null
         },
         {
@@ -478,21 +800,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сообщение Эммы другу и ответьте на вопрос:",
+          "prompt_kk": "Эмманың досына жазған хабарламасын оқып, сұраққа жауап беріңіз:",
           "passage": "Hi Max! I am on vacation now, so I feel great and relaxed. Last week I was worried about work, but today everything is fine.",
           "questions": [
             {
               "question_ru": "Как Эмма чувствует себя сегодня?",
+              "question_kk": "Эмма бүгін өзін қалай сезініп жүр?",
               "options": [
                 "отлично и расслабленно",
                 "в стрессе и устала",
                 "обеспокоена работой",
                 "так себе"
               ],
+              "options_kk": [
+                "керемет және жайбарақат",
+                "күйзелісте және шаршаған",
+                "жұмысына алаңдаулы",
+                "орташа"
+              ],
               "correct_index": 0,
-              "accepted": ["отлично и расслабленно", "great and relaxed"]
+              "accepted": [
+                "отлично и расслабленно",
+                "great and relaxed"
+              ],
+              "accepted_kk": [
+                "керемет және жайбарақат",
+                "great and relaxed"
+              ]
             }
           ],
           "explain_ru": "I feel great and relaxed — Я чувствую себя отлично и расслабленно.",
+          "explain_kk": "I feel great and relaxed — Мен өзімді керемет әрі жайбарақат сезінемін.",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 21,
   "slug": "3-21-talk-about-cleaning",
   "title_ru": "Уборка",
+  "title_kk": "Үй жинау",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-21-w01",
       "text": "clean",
       "ru": "убирать",
+      "kk": "жинау, тазалау",
       "audio": "en/3-21/w01.mp3"
     },
     {
       "id": "en-3-21-w02",
       "text": "wash",
       "ru": "мыть",
+      "kk": "жуу",
       "audio": "en/3-21/w02.mp3"
     },
     {
       "id": "en-3-21-w03",
       "text": "vacuum",
       "ru": "пылесосить",
+      "kk": "шаңсорғышпен тазалау",
       "audio": "en/3-21/w03.mp3"
     },
     {
       "id": "en-3-21-w04",
       "text": "broom",
       "ru": "веник",
+      "kk": "сыпырғыш",
       "audio": "en/3-21/w04.mp3"
     },
     {
       "id": "en-3-21-w05",
       "text": "dust",
       "ru": "пыль, вытирать пыль",
+      "kk": "шаң, шаң сүрту",
       "audio": "en/3-21/w05.mp3"
     },
     {
       "id": "en-3-21-w06",
       "text": "trash",
       "ru": "мусор",
+      "kk": "қоқыс",
       "audio": "en/3-21/w06.mp3"
     },
     {
       "id": "en-3-21-w07",
       "text": "laundry",
       "ru": "стирка",
+      "kk": "кір жуу",
       "audio": "en/3-21/w07.mp3"
     },
     {
       "id": "en-3-21-w08",
       "text": "iron",
       "ru": "гладить",
+      "kk": "үтіктеу",
       "audio": "en/3-21/w08.mp3"
     },
     {
       "id": "en-3-21-w09",
       "text": "dishes",
       "ru": "посуда",
+      "kk": "ыдыс-аяқ",
       "audio": "en/3-21/w09.mp3"
     },
     {
       "id": "en-3-21-w10",
       "text": "mop",
       "ru": "мыть пол",
+      "kk": "еден жуу",
       "audio": "en/3-21/w10.mp3"
     },
     {
       "id": "en-3-21-w11",
       "text": "sponge",
       "ru": "губка",
+      "kk": "ысқыш (губка)",
       "audio": "en/3-21/w11.mp3"
     },
     {
       "id": "en-3-21-w12",
       "text": "tidy",
       "ru": "аккуратный",
+      "kk": "ұқыпты, жинақы",
       "audio": "en/3-21/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "День уборки: расскажите, что вы делаете в субботу:",
+          "prompt_kk": "Тазалық күні: сенбіде не істейтініңізді айтыңыз:",
           "target_text": "On Saturday I clean the house. I vacuum the carpet, wash the dishes and take out the trash.",
           "translation_ru": "В субботу я убираю дом. Я пылесошу ковёр, мою посуду и выношу мусор.",
+          "translation_kk": "Сенбіде мен үйді жинаймын. Кілемді шаңсорғышпен тазалаймын, ыдыс жуамын және қоқыс шығарамын.",
           "explain_ru": "Vacuum the carpet — пылесосить ковёр, wash the dishes — мыть посуду, take out the trash — выносить мусор.",
+          "explain_kk": "Vacuum the carpet — кілемді шаңсорғышпен тазалау, wash the dishes — ыдыс жуу, take out the trash — қоқыс шығару.",
           "audio": "en/3-21/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сначала вы вытираете пыль, а потом моете пол:",
+          "prompt_kk": "Алдымен шаң сүртіп, содан кейін еден жуатыныңызды айтыңыз:",
           "target_text": "First I dust the table, and then I mop the floor.",
           "translation_ru": "Сначала я вытираю пыль со стола, а потом мою пол.",
+          "translation_kk": "Алдымен мен үстелдің шаңын сүртемін, содан кейін еден жуамын.",
           "explain_ru": "Dust — вытирать пыль, mop the floor — мыть пол.",
+          "explain_kk": "Dust — шаң сүрту, mop the floor — еден жуу.",
           "audio": "en/3-21/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про веник и губку:",
+          "prompt_kk": "Сыпырғыш пен ысқыш туралы айтыңыз:",
           "target_text": "I use a broom in the kitchen and a sponge for the dishes.",
           "translation_ru": "Я использую веник на кухне и губку для посуды.",
+          "translation_kk": "Мен асүйде сыпырғышты, ал ыдыс-аяқ үшін ысқышты қолданамын.",
           "explain_ru": "Broom — веник, sponge — губка, dishes — посуда.",
+          "explain_kk": "Broom — сыпырғыш, sponge — ысқыш, dishes — ыдыс-аяқ.",
           "audio": "en/3-21/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о стирке и глажке в воскресенье:",
+          "prompt_kk": "Жексенбідегі кір жуу мен үтіктеу туралы айтыңыз:",
           "target_text": "On Sunday I do the laundry and iron my shirts.",
           "translation_ru": "В воскресенье я стираю и глажу свои рубашки.",
+          "translation_kk": "Жексенбіде мен кір жуамын және жейделерімді үтіктеймін.",
           "explain_ru": "Do the laundry — заниматься стиркой, iron — гладить.",
+          "explain_kk": "Do the laundry — кір жуу, iron — үтіктеу.",
           "audio": "en/3-21/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что после уборки спальня очень аккуратная:",
+          "prompt_kk": "Жинағаннан кейін жатын бөлме өте жинақы болатынын айтыңыз:",
           "target_text": "After I clean the bedroom, it is very tidy.",
           "translation_ru": "После того как я убираю спальню, она очень аккуратная.",
+          "translation_kk": "Жатын бөлмемді жинағаннан кейін ол өте жинақы болады.",
           "explain_ru": "Clean — убирать, tidy — аккуратный.",
+          "explain_kk": "Clean — жинау, тазалау, tidy — ұқыпты, жинақы.",
           "audio": "en/3-21/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите помыть посуду чистой губкой:",
+          "prompt_kk": "Ыдыс-аяқты жаңа ысқышпен жууды өтініңіз:",
           "target_text": "Please wash the dishes with a new sponge.",
           "translation_ru": "Пожалуйста, помой посуду новой губкой.",
+          "translation_kk": "Өтінемін, ыдыс-аяқты жаңа ысқышпен жушы.",
           "explain_ru": "Wash the dishes — мыть посуду, sponge — губка.",
+          "explain_kk": "Wash the dishes — ыдыс жуу, sponge — ысқыш (губка).",
           "audio": "en/3-21/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, где веник, потому что на полу пыль:",
+          "prompt_kk": "Еденде шаң бар болғандықтан, сыпырғыш қайда екенін сұраңыз:",
           "target_text": "Where is the broom? There is dust on the floor.",
           "translation_ru": "Где веник? На полу пыль.",
+          "translation_kk": "Сыпырғыш қайда? Еденде шаң бар.",
           "explain_ru": "Broom — веник, dust — пыль.",
+          "explain_kk": "Broom — сыпырғыш, dust — шаң.",
           "audio": "en/3-21/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите вынести мусор и помыть пол на кухне:",
+          "prompt_kk": "Қоқысты шығарып, асүйдің еденін жууды сұраңыз:",
           "target_text": "Can you take out the trash and mop the kitchen?",
           "translation_ru": "Ты можешь вынести мусор и помыть пол на кухне?",
+          "translation_kk": "Қоқысты шығарып, асүйдің еденін жуа аласың ба?",
           "explain_ru": "Take out the trash — вынести мусор, mop — мыть пол.",
+          "explain_kk": "Take out the trash — қоқыс шығару, mop — еден жуу.",
           "audio": "en/3-21/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Порядок: прослушайте инструкцию и ответьте, что нужно делать после пылесоса:",
+          "prompt_kk": "Тәртіп: нұсқаулықты тыңдап, шаңсорғыштан кейін не істеу керектігін таңдаңыз:",
           "transcript": "First dust, then vacuum. After that, mop the floor. Then do the laundry.",
           "options": [
             "мыть пол",
@@ -180,8 +218,15 @@
             "выносить мусор",
             "гладить рубашки"
           ],
+          "options_kk": [
+            "еден жуу",
+            "шаң сүрту",
+            "қоқыс шығару",
+            "жейделерді үтіктеу"
+          ],
           "correct_index": 0,
           "explain_ru": "First dust, then vacuum. After that, mop the floor — После пылесоса нужно мыть пол.",
+          "explain_kk": "First dust, then vacuum. After that, mop the floor — Шаңсорғыштан кейін еден жуу керек.",
           "audio": "en/3-21/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает Анна в воскресенье утром?",
+          "prompt_kk": "Анна жексенбі күні таңертең не істейді?",
           "transcript": "On Sunday morning Anna does the laundry and irons her dress for work.",
           "options": [
             "стирает и гладит платье",
@@ -196,8 +242,15 @@
             "моет посуду и окна",
             "подметает балкон"
           ],
+          "options_kk": [
+            "кір жуады және көйлегін үтіктейді",
+            "қонақ бөлмені шаңсорғышпен тазалайды",
+            "ыдыс-аяқ пен терезелерді жуады",
+            "балконды сыпырады"
+          ],
           "correct_index": 0,
           "explain_ru": "Does the laundry — стирает; irons her dress — гладит платье.",
+          "explain_kk": "Does the laundry — кір жуады; irons her dress — көйлегін үтіктейді.",
           "audio": "en/3-21/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чем Том помыл посуду?",
+          "prompt_kk": "Том ыдыс-аяқты немен жуды?",
           "transcript": "Tom washed all the dishes with a yellow sponge and cleaned the kitchen table.",
           "options": [
             "жёлтой губкой",
@@ -212,8 +266,15 @@
             "белым полотенцем",
             "холодной водой без губки"
           ],
+          "options_kk": [
+            "сары ысқышпен",
+            "жаңа сыпырғышпен",
+            "ақ сүлгімен",
+            "ысқышсыз суық сумен"
+          ],
           "correct_index": 0,
           "explain_ru": "With a yellow sponge — жёлтой губкой.",
+          "explain_kk": "With a yellow sponge — сары ысқышпен.",
           "audio": "en/3-21/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что нужно сделать сначала в гостиной?",
+          "prompt_kk": "Қонақ бөлмеде алдымен не істеу керек?",
           "transcript": "There is a lot of dust in the living room. First we need to vacuum the carpet.",
           "options": [
             "пропылесосить ковёр",
@@ -228,8 +290,15 @@
             "вынести мусор",
             "помыть посуду"
           ],
+          "options_kk": [
+            "кілемді шаңсорғышпен тазалау",
+            "перделерді жуу",
+            "қоқыс шығару",
+            "ыдыс-аяқ жуу"
+          ],
           "correct_index": 0,
           "explain_ru": "First we need to vacuum the carpet — Сначала нам нужно пропылесосить ковёр.",
+          "explain_kk": "First we need to vacuum the carpet — Алдымен кілемді шаңсорғышпен тазалауымыз керек.",
           "audio": "en/3-21/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что нужно взять для уборки на балконе?",
+          "prompt_kk": "Балконды жинау үшін не алу керек?",
           "transcript": "Please take the broom to the balcony, and then take out the trash.",
           "options": [
             "веник",
@@ -244,8 +314,15 @@
             "утюг",
             "пылесос"
           ],
+          "options_kk": [
+            "сыпырғыш",
+            "ысқыш",
+            "үтік",
+            "шаңсорғыш"
+          ],
           "correct_index": 0,
           "explain_ru": "Take the broom — возьми веник.",
+          "explain_kk": "Take the broom — сыпырғышты ал.",
           "audio": "en/3-21/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как выглядит квартира после уборки?",
+          "prompt_kk": "Жинағаннан кейін пәтер қалай көрінеді?",
           "transcript": "After we mop the floor and clean the windows, the apartment looks very tidy.",
           "options": [
             "очень аккуратной",
@@ -260,8 +338,15 @@
             "слишком тёмной",
             "необычной"
           ],
+          "options_kk": [
+            "өте жинақы",
+            "өте ескі",
+            "тым қараңғы",
+            "ерекше"
+          ],
           "correct_index": 0,
           "explain_ru": "Looks very tidy — выглядит очень аккуратной.",
+          "explain_kk": "Looks very tidy — өте жинақы көрінеді.",
           "audio": "en/3-21/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Бен предпочитает делать вместо стирки?",
+          "prompt_kk": "Бен кір жуудың орнына не істегенді артық көреді?",
           "transcript": "Ben does not like doing the laundry. He prefers to wash the dishes and vacuum.",
           "options": [
             "мыть посуду и пылесосить",
@@ -276,8 +362,15 @@
             "мыть окна и балкон",
             "вытирать пыль"
           ],
+          "options_kk": [
+            "ыдыс жуу және шаңсорғышпен тазалау",
+            "жейделерді үтіктеу",
+            "терезе мен балконды жуу",
+            "шаң сүрту"
+          ],
           "correct_index": 0,
           "explain_ru": "Prefers to wash the dishes and vacuum — предпочитает мыть посуду и пылесосить.",
+          "explain_kk": "Prefers to wash the dishes and vacuum — ыдыс жуып, шаңсорғышпен тазалағанды артық көреді.",
           "audio": "en/3-21/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите просьбу по-английски:",
+          "prompt_kk": "Тыңдап, өтінішті ағылшынша жазыңыз:",
           "transcript": "Please clean your room.",
-          "accepted": ["Please clean your room."],
+          "accepted": [
+            "Please clean your room."
+          ],
           "explain_ru": "Please clean your room — Пожалуйста, убери свою комнату.",
+          "explain_kk": "Please clean your room — Өтінемін, бөлмеңді жина.",
           "audio": "en/3-21/ls-08.mp3"
         }
       ]
@@ -299,13 +396,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери перевод для предметов и дел по дому:",
+          "prompt_kk": "Үй шаруасы мен заттарының аудармасын сәйкестендіріңіз:",
           "pairs": [
-            { "left": "broom", "right": "веник" },
-            { "left": "sponge", "right": "губка" },
-            { "left": "trash", "right": "мусор" },
-            { "left": "dishes", "right": "посуда" }
+            {
+              "left": "broom",
+              "right": "веник"
+            },
+            {
+              "left": "sponge",
+              "right": "губка"
+            },
+            {
+              "left": "trash",
+              "right": "мусор"
+            },
+            {
+              "left": "dishes",
+              "right": "посуда"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "broom",
+              "right": "сыпырғыш"
+            },
+            {
+              "left": "sponge",
+              "right": "ысқыш (губка)"
+            },
+            {
+              "left": "trash",
+              "right": "қоқыс"
+            },
+            {
+              "left": "dishes",
+              "right": "ыдыс-аяқ"
+            }
           ],
           "explain_ru": "Broom — веник, sponge — губка, trash — мусор, dishes — посуда.",
+          "explain_kk": "Broom — сыпырғыш, sponge — ысқыш, trash — қоқыс, dishes — ыдыс-аяқ.",
           "audio": null
         },
         {
@@ -313,10 +442,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите просьбу «Пожалуйста, убери свою комнату»:",
+          "prompt_kk": "Текшелер: «Өтінемін, бөлмеңді жина» өтінішін құрастырыңыз:",
           "source_text": "Пожалуйста, убери свою комнату.",
-          "bank": ["clean", "room", "your", "please"],
-          "accepted": ["Please clean your room", "Clean your room please"],
+          "source_text_kk": "Өтінемін, бөлмеңді жина.",
+          "bank": [
+            "clean",
+            "room",
+            "your",
+            "please"
+          ],
+          "accepted": [
+            "Please clean your room",
+            "Clean your room please"
+          ],
           "explain_ru": "Вежливая просьба: Please + глагол (clean) + your room.",
+          "explain_kk": "Сыпайы өтініш: Please + етістік (clean) + your room.",
           "audio": null
         },
         {
@@ -324,9 +464,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в окончании глагола:",
+          "prompt_kk": "Етістіктің жалғауындағы қатені түзетіңіз:",
           "buggy_text": "I washes the dishes.",
-          "accepted": ["I wash the dishes."],
+          "accepted": [
+            "I wash the dishes."
+          ],
           "explain_ru": "С местоимением I окончание -s / -es не добавляется: I wash.",
+          "explain_kk": "I есімдігімен -s / -es жалғауы қосылмайды: I wash.",
           "audio": null
         },
         {
@@ -334,13 +478,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините действия и прилагательное с переводом:",
+          "prompt_kk": "Әрекеттер мен сын есімді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "vacuum", "right": "пылесосить" },
-            { "left": "iron", "right": "гладить" },
-            { "left": "mop", "right": "мыть пол" },
-            { "left": "tidy", "right": "аккуратный" }
+            {
+              "left": "vacuum",
+              "right": "пылесосить"
+            },
+            {
+              "left": "iron",
+              "right": "гладить"
+            },
+            {
+              "left": "mop",
+              "right": "мыть пол"
+            },
+            {
+              "left": "tidy",
+              "right": "аккуратный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "vacuum",
+              "right": "шаңсорғышпен тазалау"
+            },
+            {
+              "left": "iron",
+              "right": "үтіктеу"
+            },
+            {
+              "left": "mop",
+              "right": "еден жуу"
+            },
+            {
+              "left": "tidy",
+              "right": "ұқыпты, жинақы"
+            }
           ],
           "explain_ru": "Vacuum — пылесосить, iron — гладить, mop — мыть пол, tidy — аккуратный.",
+          "explain_kk": "Vacuum — шаңсорғышпен тазалау, iron — үтіктеу, mop — еден жуу, tidy — ұқыпты, жинақы.",
           "audio": null
         },
         {
@@ -348,9 +524,21 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте шаги уборки в том порядке, в котором они звучали в инструкции:",
-          "items_shuffled": ["mop", "laundry", "dust", "vacuum"],
-          "correct_order": ["dust", "vacuum", "mop", "laundry"],
+          "prompt_kk": "Үй жинау қадамдарын нұсқаулықтағы ретімен орналастырыңыз:",
+          "items_shuffled": [
+            "mop",
+            "laundry",
+            "dust",
+            "vacuum"
+          ],
+          "correct_order": [
+            "dust",
+            "vacuum",
+            "mop",
+            "laundry"
+          ],
           "explain_ru": "Сначала пыль (dust), затем пылесос (vacuum), потом мытьё пола (mop) и стирка (laundry).",
+          "explain_kk": "Алдымен шаң (dust), содан кейін шаңсорғыш (vacuum), сосын еден жуу (mop) және кір жуу (laundry).",
           "audio": null
         },
         {
@@ -358,10 +546,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я выношу мусор»:",
+          "prompt_kk": "«Мен қоқыс шығарамын» сөйлемін құрастырыңыз:",
           "source_text": "Я выношу мусор.",
-          "bank": ["the", "out", "trash", "take", "I"],
-          "accepted": ["I take out the trash"],
+          "source_text_kk": "Мен қоқыс шығарамын.",
+          "bank": [
+            "the",
+            "out",
+            "trash",
+            "take",
+            "I"
+          ],
+          "accepted": [
+            "I take out the trash"
+          ],
           "explain_ru": "Take out the trash — устойчивое выражение «выносить мусор».",
+          "explain_kk": "Take out the trash — «қоқыс шығару» тұрақты тіркесі.",
           "audio": null
         },
         {
@@ -369,9 +568,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с глаголом в 3-м лице:",
+          "prompt_kk": "3-жақтағы етістік қатесін түзетіңіз:",
           "buggy_text": "Anna iron the shirts on Sunday.",
-          "accepted": ["Anna irons the shirts on Sunday."],
+          "accepted": [
+            "Anna irons the shirts on Sunday."
+          ],
           "explain_ru": "Anna = she, поэтому к глаголу добавляется -s: irons.",
+          "explain_kk": "Anna = she, сондықтан етістікке -s жалғанады: irons.",
           "audio": null
         },
         {
@@ -379,9 +582,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «губка» на английский:",
+          "prompt_kk": "«Ысқыш (губка)» сөзін ағылшыншаға аударыңыз:",
           "source_text": "губка",
-          "accepted": ["sponge"],
+          "source_text_kk": "ысқыш (губка)",
+          "accepted": [
+            "sponge"
+          ],
           "explain_ru": "Sponge — губка.",
+          "explain_kk": "Sponge — ысқыш (губка).",
           "audio": null
         }
       ]
@@ -393,32 +601,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Генеральная уборка: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Үлкен тазалық: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Today is cleaning day. Anna irons the shirts and does the laundry. Tom vacuums and takes out the trash. After that the house is tidy.",
           "questions": [
             {
               "question_ru": "Что делает Том во время уборки?",
+              "question_kk": "Том үй жинау кезінде не істейді?",
               "options": [
                 "пылесосит и выносит мусор",
                 "гладит рубашки и стирает",
                 "моет посуду и окна",
                 "вытирает пыль и готовит обед"
               ],
+              "options_kk": [
+                "шаңсорғышпен тазалап, қоқыс шығарады",
+                "жейделерді үтіктеп, кір жуады",
+                "ыдыс-аяқ пен терезелерді жуады",
+                "шаң сүртіп, түскі ас дайындайды"
+              ],
               "correct_index": 0,
-              "accepted": ["пылесосит и выносит мусор", "пылесосит, выносит мусор", "vacuums and takes out the trash"]
+              "accepted": [
+                "пылесосит и выносит мусор",
+                "пылесосит, выносит мусор",
+                "vacuums and takes out the trash"
+              ],
+              "accepted_kk": [
+                "шаңсорғышпен тазалап, қоқыс шығарады",
+                "шаңсорғышпен тазалайды, қоқыс шығарады",
+                "vacuums and takes out the trash"
+              ]
             },
             {
               "question_ru": "Какой дом в конце уборки?",
+              "question_kk": "Жинаудың соңында үй қандай болады?",
               "options": [
                 "аккуратный",
                 "шумный",
                 "пустой",
                 "тёмный"
               ],
+              "options_kk": [
+                "жинақы",
+                "шулы",
+                "бос",
+                "қараңғы"
+              ],
               "correct_index": 0,
-              "accepted": ["аккуратный", "tidy"]
+              "accepted": [
+                "аккуратный",
+                "tidy"
+              ],
+              "accepted_kk": [
+                "жинақы",
+                "ұқыпты",
+                "tidy"
+              ]
             }
           ],
           "explain_ru": "Tom vacuums and takes out the trash — Том пылесосит и выносит мусор; tidy — аккуратный.",
+          "explain_kk": "Tom vacuums and takes out the trash — Том шаңсорғышпен тазалап, қоқыс шығарады; tidy — жинақы.",
           "audio": null
         },
         {
@@ -426,10 +667,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «broom»:",
+          "prompt_kk": "«broom» сөзінің аудармасын таңдаңыз:",
           "question_text": "broom",
-          "options": ["веник", "губка", "ковёр", "мусор"],
+          "options": [
+            "веник",
+            "губка",
+            "ковёр",
+            "мусор"
+          ],
+          "options_kk": [
+            "сыпырғыш",
+            "ысқыш",
+            "кілем",
+            "қоқыс"
+          ],
           "correct_index": 0,
           "explain_ru": "Broom — веник.",
+          "explain_kk": "Broom — сыпырғыш.",
           "audio": null
         },
         {
@@ -437,10 +691,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «laundry»:",
+          "prompt_kk": "«laundry» сөзінің аудармасын таңдаңыз:",
           "question_text": "laundry",
-          "options": ["стирка", "посуда", "пыль", "глажка"],
+          "options": [
+            "стирка",
+            "посуда",
+            "пыль",
+            "глажка"
+          ],
+          "options_kk": [
+            "кір жуу",
+            "ыдыс-аяқ",
+            "шаң",
+            "үтіктеу"
+          ],
           "correct_index": 0,
           "explain_ru": "Laundry — стирка.",
+          "explain_kk": "Laundry — кір жуу.",
           "audio": null
         },
         {
@@ -448,10 +715,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tidy»:",
+          "prompt_kk": "«tidy» сөзінің аудармасын таңдаңыз:",
           "question_text": "tidy",
-          "options": ["аккуратный", "ленивый", "грязный", "уставший"],
+          "options": [
+            "аккуратный",
+            "ленивый",
+            "грязный",
+            "уставший"
+          ],
+          "options_kk": [
+            "ұқыпты, жинақы",
+            "жалқау",
+            "лас",
+            "шаршаған"
+          ],
           "correct_index": 0,
           "explain_ru": "Tidy — аккуратный.",
+          "explain_kk": "Tidy — ұқыпты, жинақы.",
           "audio": null
         },
         {
@@ -459,10 +739,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «dust»:",
+          "prompt_kk": "«dust» сөзінің аудармасын таңдаңыз:",
           "question_text": "dust",
-          "options": ["пыль, вытирать пыль", "мусор", "стирка", "мыть пол"],
+          "options": [
+            "пыль, вытирать пыль",
+            "мусор",
+            "стирка",
+            "мыть пол"
+          ],
+          "options_kk": [
+            "шаң, шаң сүрту",
+            "қоқыс",
+            "кір жуу",
+            "еден жуу"
+          ],
           "correct_index": 0,
           "explain_ru": "Dust — пыль, а также глагол «вытирать пыль».",
+          "explain_kk": "Dust — шаң, сондай-ақ «шаң сүрту» етістігі.",
           "audio": null
         },
         {
@@ -470,10 +763,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «mop»:",
+          "prompt_kk": "«mop» сөзінің аудармасын таңдаңыз:",
           "question_text": "mop",
-          "options": ["мыть пол", "гладить", "пылесосить", "стирать"],
+          "options": [
+            "мыть пол",
+            "гладить",
+            "пылесосить",
+            "стирать"
+          ],
+          "options_kk": [
+            "еден жуу",
+            "үтіктеу",
+            "шаңсорғышпен тазалау",
+            "кір жуу"
+          ],
           "correct_index": 0,
           "explain_ru": "Mop — мыть пол (шваброй).",
+          "explain_kk": "Mop — еден жуу (швабрамен).",
           "audio": null
         },
         {
@@ -481,9 +787,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не существительное):",
-          "items": ["broom", "sponge", "trash", "tidy"],
+          "prompt_kk": "Артық сөзді табыңыз (зат есім емес):",
+          "items": [
+            "broom",
+            "sponge",
+            "trash",
+            "tidy"
+          ],
           "odd_index": 3,
           "explain_ru": "Tidy — прилагательное («аккуратный»), а остальные слова — существительные.",
+          "explain_kk": "Tidy — сын есім («ұқыпты, жинақы»), ал қалған сөздер — зат есімдер.",
           "audio": null
         },
         {
@@ -491,21 +804,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку от мамы и ответьте на вопрос:",
+          "prompt_kk": "Анасынан қалған хатты оқып, сұраққа жауап беріңіз:",
           "passage": "Hi Max! Please wash the dishes with the green sponge and dust the living room. Do not forget to mop the kitchen floor. Thank you!",
           "questions": [
             {
               "question_ru": "Где нужно помыть пол?",
+              "question_kk": "Қай жердің еденін жуу керек?",
               "options": [
                 "на кухне",
                 "в спальне",
                 "на балконе",
                 "в гостиной"
               ],
+              "options_kk": [
+                "асүйдің",
+                "жатын бөлменің",
+                "балконның",
+                "қонақ бөлменің"
+              ],
               "correct_index": 0,
-              "accepted": ["на кухне", "kitchen", "the kitchen floor"]
+              "accepted": [
+                "на кухне",
+                "kitchen",
+                "the kitchen floor"
+              ],
+              "accepted_kk": [
+                "асүйдің",
+                "асүйде",
+                "kitchen",
+                "the kitchen floor"
+              ]
             }
           ],
           "explain_ru": "Mop the kitchen floor — помыть пол на кухне.",
+          "explain_kk": "Mop the kitchen floor — асүйдің еденін жуу.",
           "audio": null
         }
       ]

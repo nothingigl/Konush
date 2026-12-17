@@ -5,6 +5,7 @@
   "order": 3,
   "slug": "1-3-introduce-yourself",
   "title_ru": "Представьтесь",
+  "title_kk": "Өзіңізді таныстырыңыз",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-3-w01",
       "text": "name",
       "ru": "имя",
+      "kk": "есім, ат",
       "audio": "en/1-3/w01.mp3"
     },
     {
       "id": "en-1-3-w02",
       "text": "my name is",
       "ru": "меня зовут",
+      "kk": "менің атым",
       "audio": "en/1-3/w02.mp3"
     },
     {
       "id": "en-1-3-w03",
       "text": "nice to meet you",
       "ru": "приятно познакомиться",
+      "kk": "танысқаныма қуаныштымын",
       "audio": "en/1-3/w03.mp3"
     },
     {
       "id": "en-1-3-w04",
       "text": "you are",
       "ru": "ты есть, вы есть",
+      "kk": "сен (боласың), сіз (боласыз)",
       "audio": "en/1-3/w04.mp3"
     },
     {
       "id": "en-1-3-w05",
       "text": "he is",
       "ru": "он есть",
+      "kk": "ол (ер адам)",
       "audio": "en/1-3/w05.mp3"
     },
     {
       "id": "en-1-3-w06",
       "text": "she is",
       "ru": "она есть",
+      "kk": "ол (әйел адам)",
       "audio": "en/1-3/w06.mp3"
     },
     {
       "id": "en-1-3-w07",
       "text": "who",
       "ru": "кто",
+      "kk": "кім",
       "audio": "en/1-3/w07.mp3"
     },
     {
       "id": "en-1-3-w08",
       "text": "student",
       "ru": "студент",
+      "kk": "студент",
       "audio": "en/1-3/w08.mp3"
     },
     {
       "id": "en-1-3-w09",
       "text": "teacher",
       "ru": "учитель",
+      "kk": "мұғалім",
       "audio": "en/1-3/w09.mp3"
     },
     {
       "id": "en-1-3-w10",
       "text": "years old",
       "ru": "лет (о возрасте)",
+      "kk": "жаста",
       "audio": "en/1-3/w10.mp3"
     },
     {
       "id": "en-1-3-w11",
       "text": "how old",
       "ru": "сколько лет",
+      "kk": "неше жаста",
       "audio": "en/1-3/w11.mp3"
     },
     {
       "id": "en-1-3-w12",
       "text": "last name",
       "ru": "фамилия",
+      "kk": "тегі, фамилия",
       "audio": "en/1-3/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Знакомство (1/2): представьтесь вслух по образцу:",
+          "prompt_kk": "Танысу (1/2): үлгі бойынша өзіңізді дауыстап таныстырыңыз:",
           "target_text": "Hello! My name is Ali. I am 20 years old. I am a student.",
           "translation_ru": "Привет! Меня зовут Али. Мне 20 лет. Я студент.",
+          "translation_kk": "Сәлем! Менің атым Әли. Мен 20 жастамын. Мен студентпін.",
           "explain_ru": "О возрасте в английском говорят через «я есть»: I am 20 years old.",
+          "explain_kk": "Ағылшын тілінде жас туралы «I am ... years old» құрылымымен айтылады.",
           "audio": "en/1-3/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Знакомство (2/2): спросите собеседника про имя и возраст:",
+          "prompt_kk": "Танысу (2/2): әңгімелесушінің аты мен жасын сұраңыз:",
           "target_text": "What is your name? How old are you?",
           "translation_ru": "Как тебя зовут? Сколько тебе лет?",
+          "translation_kk": "Сенің атың кім? Неше жастасың?",
           "explain_ru": "How old are you? — стандартный вопрос о возрасте.",
+          "explain_kk": "How old are you? — жас туралы стандартты сұрақ.",
           "audio": "en/1-3/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите вежливую фразу при знакомстве:",
+          "prompt_kk": "Танысқан кезде айтылатын сыпайы тіркесті айтыңыз:",
           "target_text": "Nice to meet you!",
           "translation_ru": "Приятно познакомиться!",
+          "translation_kk": "Танысқаныма қуаныштымын!",
           "explain_ru": "Nice to meet you говорят при первой встрече.",
+          "explain_kk": "Nice to meet you алғаш кездескенде айтылады.",
           "audio": "en/1-3/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Представьте учителя и студента:",
+          "prompt_kk": "Мұғалім мен студентті таныстырыңыз:",
           "target_text": "She is a teacher. He is a student.",
           "translation_ru": "Она учитель. Он студент.",
+          "translation_kk": "Ол — мұғалім. Ол — студент.",
           "explain_ru": "Перед профессией в единственном числе ставится артикль a: a teacher, a student.",
+          "explain_kk": "Жекеше түрдегі мамандық атауының алдында a артиклі қойылады: a teacher, a student.",
           "audio": "en/1-3/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу с фамилией:",
+          "prompt_kk": "Тегіңізді атап сөйлем айтыңыз:",
           "target_text": "My name is Emma. My last name is Brown.",
           "translation_ru": "Меня зовут Эмма. Моя фамилия Браун.",
+          "translation_kk": "Менің атым Эмма. Менің тегім — Браун.",
           "explain_ru": "Name — имя, last name — фамилия.",
+          "explain_kk": "Name — есім, last name — тегі (фамилия).",
           "audio": "en/1-3/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Задайте вопрос «Кто это?» и ответьте:",
+          "prompt_kk": "«Бұл кім?» деп сұрақ қойып, жауап беріңіз:",
           "target_text": "Who is he? — He is Max.",
           "translation_ru": "Кто он? — Он Макс.",
+          "translation_kk": "Ол кім? — Ол Макс.",
           "explain_ru": "Who — кто.",
+          "explain_kk": "Who — кім.",
           "audio": "en/1-3/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите три формы глагола to be с местоимениями:",
+          "prompt_kk": "to be етістігінің үш формасын есімдіктермен бірге айтыңыз:",
           "target_text": "I am a student. You are a teacher. She is from England.",
           "translation_ru": "Я студент. Вы учитель. Она из Англии.",
+          "translation_kk": "Мен студентпін. Сіз мұғалімсіз. Ол Англиядан.",
           "explain_ru": "I am, you are, he is, she is.",
+          "explain_kk": "I am, you are, he is, she is.",
           "audio": "en/1-3/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, сколько лет собеседнику и как приятно познакомиться:",
+          "prompt_kk": "Әңгімелесушінің жасын айтып, танысқаныңызға қуанышты екеніңізді білдіріңіз:",
           "target_text": "You are 22 years old. Nice to meet you!",
           "translation_ru": "Тебе 22 года. Приятно познакомиться!",
+          "translation_kk": "Сен 22 жастасың. Танысқаныма қуаныштымын!",
           "explain_ru": "You are — ты есть / вы есть.",
+          "explain_kk": "You are — сен / сіз (боласың / боласыз).",
           "audio": "en/1-3/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто есть кто (1/2). Прослушайте аудио: кто учитель?",
+          "prompt_kk": "Кім кім? (1/2). Аудионы тыңдаңыз: мұғалім кім?",
           "transcript": "This is Anna. She is a teacher. He is Max. He is a student.",
-          "options": ["Анна (Anna)", "Макс (Max)", "Эмма", "Том"],
+          "options": [
+            "Анна (Anna)",
+            "Макс (Max)",
+            "Эмма",
+            "Том"
+          ],
+          "options_kk": [
+            "Анна (Anna)",
+            "Макс (Max)",
+            "Эмма",
+            "Том"
+          ],
           "correct_index": 0,
           "explain_ru": "This is Anna. She is a teacher — Это Анна. Она учитель.",
+          "explain_kk": "This is Anna. She is a teacher — Бұл Анна. Ол мұғалім.",
           "audio": "en/1-3/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто есть кто (2/2). Прослушайте тот же скрипт: кто студент?",
+          "prompt_kk": "Кім кім? (2/2). Сол жазбаны тыңдаңыз: студент кім?",
           "transcript": "This is Anna. She is a teacher. He is Max. He is a student.",
-          "options": ["Макс (Max)", "Анна (Anna)", "Али", "Браун"],
+          "options": [
+            "Макс (Max)",
+            "Анна (Anna)",
+            "Али",
+            "Браун"
+          ],
+          "options_kk": [
+            "Макс (Max)",
+            "Анна (Anna)",
+            "Әли",
+            "Браун"
+          ],
           "correct_index": 0,
           "explain_ru": "He is Max. He is a student — Он Макс. Он студент.",
+          "explain_kk": "He is Max. He is a student — Ол Макс. Ол студент.",
           "audio": "en/1-3/ls-01.mp3"
         },
         {
@@ -195,9 +258,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «учитель»:",
+          "prompt_kk": "Тыңдап, «мұғалім» сөзін ағылшынша жазыңыз:",
           "transcript": "teacher",
-          "accepted": ["teacher"],
+          "accepted": [
+            "teacher"
+          ],
           "explain_ru": "Teacher — учитель.",
+          "explain_kk": "Teacher — мұғалім.",
           "audio": "en/1-3/w09.mp3"
         },
         {
@@ -205,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «студент»:",
+          "prompt_kk": "Тыңдап, «студент» сөзін ағылшынша жазыңыз:",
           "transcript": "student",
-          "accepted": ["student"],
+          "accepted": [
+            "student"
+          ],
           "explain_ru": "Student — студент.",
+          "explain_kk": "Student — студент.",
           "audio": "en/1-3/w08.mp3"
         },
         {
@@ -215,6 +286,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём спрашивает собеседник?",
+          "prompt_kk": "Әңгімелесуші не туралы сұрап тұр?",
           "transcript": "What is your name? How old are you?",
           "options": [
             "Как тебя зовут и сколько тебе лет",
@@ -222,8 +294,15 @@
             "Кто учитель и кто студент",
             "Какая у тебя фамилия"
           ],
+          "options_kk": [
+            "Атың кім және неше жастасың",
+            "Қайдансың және қайда тұрасың",
+            "Кім мұғалім және кім студент",
+            "Тегің қандай"
+          ],
           "correct_index": 0,
           "explain_ru": "What is your name? — Как тебя зовут? How old are you? — Сколько тебе лет?",
+          "explain_kk": "What is your name? — Атың кім? How old are you? — Неше жастасың?",
           "audio": "en/1-3/sp-02.mp3"
         },
         {
@@ -231,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «кто»:",
+          "prompt_kk": "Тыңдап, «кім» сөзін ағылшынша жазыңыз:",
           "transcript": "who",
-          "accepted": ["who"],
+          "accepted": [
+            "who"
+          ],
           "explain_ru": "Who — кто.",
+          "explain_kk": "Who — кім.",
           "audio": "en/1-3/w07.mp3"
         },
         {
@@ -241,10 +324,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая фамилия у Эммы?",
+          "prompt_kk": "Эмманың тегі қандай?",
           "transcript": "My name is Emma. My last name is Brown.",
-          "options": ["Brown (Браун)", "Emma", "Max", "Ali"],
+          "options": [
+            "Brown (Браун)",
+            "Emma",
+            "Max",
+            "Ali"
+          ],
+          "options_kk": [
+            "Brown (Браун)",
+            "Emma",
+            "Max",
+            "Ali"
+          ],
           "correct_index": 0,
           "explain_ru": "Last name — фамилия.",
+          "explain_kk": "Last name — тегі (фамилия).",
           "audio": "en/1-3/sp-05.mp3"
         },
         {
@@ -252,9 +348,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски «приятно познакомиться»:",
+          "prompt_kk": "Тыңдап, «танысқаныма қуаныштымын» тіркесін ағылшынша жазыңыз:",
           "transcript": "Nice to meet you!",
-          "accepted": ["Nice to meet you!"],
+          "accepted": [
+            "Nice to meet you!"
+          ],
           "explain_ru": "Nice to meet you — приятно познакомиться.",
+          "explain_kk": "Nice to meet you — танысқаныма қуаныштымын.",
           "audio": "en/1-3/w03.mp3"
         }
       ]
@@ -266,9 +366,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Выбери am / is / are (1/3): «I ___ a student.»",
+          "prompt_kk": "am / is / are таңдаңыз (1/3): «I ___ a student.»",
           "source_text": "I ___ a student.",
-          "accepted": ["am"],
+          "accepted": [
+            "am"
+          ],
           "explain_ru": "С местоимением I всегда используется форма am.",
+          "explain_kk": "I есімдігімен әрқашан am формасы қолданылады.",
           "audio": null
         },
         {
@@ -276,9 +380,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Выбери am / is / are (2/3): «She ___ a teacher.»",
+          "prompt_kk": "am / is / are таңдаңыз (2/3): «She ___ a teacher.»",
           "source_text": "She ___ a teacher.",
-          "accepted": ["is"],
+          "accepted": [
+            "is"
+          ],
           "explain_ru": "С местоимениями he и she используется форма is.",
+          "explain_kk": "he және she есімдіктерімен is формасы қолданылады.",
           "audio": null
         },
         {
@@ -286,9 +394,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Выбери am / is / are (3/3): «You ___ nice.»",
+          "prompt_kk": "am / is / are таңдаңыз (3/3): «You ___ nice.»",
           "source_text": "You ___ nice.",
-          "accepted": ["are"],
+          "accepted": [
+            "are"
+          ],
           "explain_ru": "С местоимением you используется форма are.",
+          "explain_kk": "you есімдігімен are формасы қолданылады.",
           "audio": null
         },
         {
@@ -296,10 +408,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Меня зовут Али»",
+          "prompt_kk": "Текшелер: «Менің атым Әли» сөйлемін құрастырыңыз",
           "source_text": "Меня зовут Али.",
-          "bank": ["is", "name", "my", "Ali"],
-          "accepted": ["My name is Ali"],
+          "source_text_kk": "Менің атым Әли.",
+          "bank": [
+            "is",
+            "name",
+            "my",
+            "Ali"
+          ],
+          "accepted": [
+            "My name is Ali"
+          ],
           "explain_ru": "My name is Ali — Меня зовут Али.",
+          "explain_kk": "My name is Ali — Менің атым Әли.",
           "audio": null
         },
         {
@@ -307,13 +429,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините выражения с переводом",
+          "prompt_kk": "Тіркестерді аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "name", "right": "имя" },
-            { "left": "last name", "right": "фамилия" },
-            { "left": "how old", "right": "сколько лет" },
-            { "left": "years old", "right": "лет (о возрасте)" }
+            {
+              "left": "name",
+              "right": "имя"
+            },
+            {
+              "left": "last name",
+              "right": "фамилия"
+            },
+            {
+              "left": "how old",
+              "right": "сколько лет"
+            },
+            {
+              "left": "years old",
+              "right": "лет (о возрасте)"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "name",
+              "right": "есім"
+            },
+            {
+              "left": "last name",
+              "right": "тегі (фамилия)"
+            },
+            {
+              "left": "how old",
+              "right": "неше жаста"
+            },
+            {
+              "left": "years old",
+              "right": "жаста"
+            }
           ],
           "explain_ru": "Name — имя, last name — фамилия, how old — сколько лет, years old — лет.",
+          "explain_kk": "Name — есім, last name — тегі, how old — неше жаста, years old — жаста.",
           "audio": null
         },
         {
@@ -321,13 +475,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините местоимения и связки с переводом",
+          "prompt_kk": "Есімдіктер мен байланыстарды аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "you are", "right": "ты есть, вы есть" },
-            { "left": "he is", "right": "он есть" },
-            { "left": "she is", "right": "она есть" },
-            { "left": "who", "right": "кто" }
+            {
+              "left": "you are",
+              "right": "ты есть, вы есть"
+            },
+            {
+              "left": "he is",
+              "right": "он есть"
+            },
+            {
+              "left": "she is",
+              "right": "она есть"
+            },
+            {
+              "left": "who",
+              "right": "кто"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "you are",
+              "right": "сен (боласың), сіз (боласыз)"
+            },
+            {
+              "left": "he is",
+              "right": "ол (ер адам)"
+            },
+            {
+              "left": "she is",
+              "right": "ол (әйел адам)"
+            },
+            {
+              "left": "who",
+              "right": "кім"
+            }
           ],
           "explain_ru": "You are, he is, she is, who.",
+          "explain_kk": "You are, he is, she is, who.",
           "audio": null
         },
         {
@@ -335,10 +521,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите фразу «Приятно познакомиться»",
+          "prompt_kk": "«Танысқаныма қуаныштымын» тіркесін құрастырыңыз",
           "source_text": "Приятно познакомиться.",
-          "bank": ["meet", "nice", "you", "to"],
-          "accepted": ["Nice to meet you"],
+          "source_text_kk": "Танысқаныма қуаныштымын.",
+          "bank": [
+            "meet",
+            "nice",
+            "you",
+            "to"
+          ],
+          "accepted": [
+            "Nice to meet you"
+          ],
           "explain_ru": "Nice to meet you.",
+          "explain_kk": "Nice to meet you.",
           "audio": null
         },
         {
@@ -346,9 +542,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не вопросительное слово):",
-          "items": ["who", "where", "how old", "teacher"],
+          "prompt_kk": "Артық сөзді табыңыз (сұрау есімдігі емес):",
+          "items": [
+            "who",
+            "where",
+            "how old",
+            "teacher"
+          ],
           "odd_index": 3,
           "explain_ru": "Teacher — «учитель» (существительное), остальные три — вопросительные слова.",
+          "explain_kk": "Teacher — «мұғалім» (зат есім), қалған үшеуі — сұраулы сөздер.",
           "audio": null
         }
       ]
@@ -360,22 +563,40 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Анкета. Прочитайте карточку и ответьте на два вопроса (Job — занятие):",
+          "prompt_kk": "Сауалнама. Карточканы оқып, екі сұраққа жауап беріңіз (Job — мамандығы):",
           "passage": "Name: Emma.\nLast name: Brown.\nAge: 22.\nJob: student.",
           "questions": [
             {
               "question_ru": "Сколько лет Эмме?",
-              "options": ["22", "20", "25", "18"],
+              "question_kk": "Эмма неше жаста?",
+              "options": [
+                "22",
+                "20",
+                "25",
+                "18"
+              ],
               "correct_index": 0,
-              "accepted": ["22"]
+              "accepted": [
+                "22"
+              ]
             },
             {
               "question_ru": "Какая у неё фамилия (Last name)?",
-              "options": ["Brown", "Emma", "Student", "Anna"],
+              "question_kk": "Оның тегі (Last name) қандай?",
+              "options": [
+                "Brown",
+                "Emma",
+                "Student",
+                "Anna"
+              ],
               "correct_index": 0,
-              "accepted": ["Brown"]
+              "accepted": [
+                "Brown"
+              ]
             }
           ],
           "explain_ru": "Age: 22 (возраст 22), Last name: Brown (фамилия Браун).",
+          "explain_kk": "Age: 22 (жасы 22), Last name: Brown (тегі Браун).",
           "audio": null
         },
         {
@@ -383,10 +604,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какую форму глагола to be выбрать для «He ___ from Germany»?",
+          "prompt_kk": "«He ___ from Germany» сөйлемі үшін to be етістігінің қай формасын таңдау керек?",
           "question_text": "He ___ from Germany.",
-          "options": ["is", "am", "are", "who"],
+          "options": [
+            "is",
+            "am",
+            "are",
+            "who"
+          ],
           "correct_index": 0,
           "explain_ru": "С местоимением he используется is: He is from Germany.",
+          "explain_kk": "he есімдігімен is қолданылады: He is from Germany.",
           "audio": null
         },
         {
@@ -394,10 +622,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает вопрос «Who is she?»?",
+          "prompt_kk": "«Who is she?» сұрағы нені білдіреді?",
           "question_text": "Who is she?",
-          "options": ["Кто она?", "Откуда она?", "Сколько ей лет?", "Как её зовут?"],
+          "options": [
+            "Кто она?",
+            "Откуда она?",
+            "Сколько ей лет?",
+            "Как её зовут?"
+          ],
+          "options_kk": [
+            "Ол кім?",
+            "Ол қайдан?",
+            "Ол неше жаста?",
+            "Оның аты кім?"
+          ],
           "correct_index": 0,
           "explain_ru": "Who — кто, she — она.",
+          "explain_kk": "Who — кім, she — ол (әйел).",
           "audio": null
         },
         {
@@ -405,16 +646,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте диалог знакомства и ответьте на вопрос:",
+          "prompt_kk": "Танысу диалогын оқып, сұраққа жауап беріңіз:",
           "passage": "— Hello! My name is Max. Nice to meet you!\n— Nice to meet you, Max! I am Anna. I am a teacher.\n— How old are you?\n— I am 28 years old.",
           "questions": [
             {
               "question_ru": "Кем работает Анна?",
-              "options": ["учитель (a teacher)", "студентка (a student)", "водитель", "врач"],
+              "question_kk": "Анна кім болып жұмыс істейді?",
+              "options": [
+                "учитель (a teacher)",
+                "студентка (a student)",
+                "водитель",
+                "врач"
+              ],
+              "options_kk": [
+                "мұғалім (a teacher)",
+                "студент (a student)",
+                "жүргізуші",
+                "дәрігер"
+              ],
               "correct_index": 0,
-              "accepted": ["учитель", "teacher"]
+              "accepted": [
+                "учитель",
+                "teacher"
+              ],
+              "accepted_kk": [
+                "мұғалім",
+                "teacher"
+              ]
             }
           ],
           "explain_ru": "I am a teacher — Я учитель.",
+          "explain_kk": "I am a teacher — Мен мұғаліммін.",
           "audio": null
         },
         {
@@ -422,11 +684,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните фразу для представления:",
+          "prompt_kk": "Таныстыру тіркесін есте сақтаңыз:",
           "target_text": "my name is",
           "translation_ru": "меня зовут",
+          "translation_kk": "менің атым",
           "example_text": "My name is Tom.",
           "example_ru": "Меня зовут Том.",
+          "example_kk": "Менің атым Том.",
           "explain_ru": "Буквально переводится как «моё имя есть».",
+          "explain_kk": "Сөзбе-сөз аудармасы — «менің атым болып табылады».",
           "audio": "en/1-3/w02.mp3"
         },
         {
@@ -434,10 +700,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «last name»:",
+          "prompt_kk": "«last name» сөзінің аудармасын таңдаңыз:",
           "question_text": "last name",
-          "options": ["фамилия", "имя", "возраст", "страна"],
+          "options": [
+            "фамилия",
+            "имя",
+            "возраст",
+            "страна"
+          ],
+          "options_kk": [
+            "тегі (фамилия)",
+            "есім",
+            "жас",
+            "ел"
+          ],
           "correct_index": 0,
           "explain_ru": "Last name — фамилия.",
+          "explain_kk": "Last name — тегі (фамилия).",
           "audio": "en/1-3/w12.mp3"
         },
         {
@@ -445,7 +724,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Мне 22 года» по-английски?",
+          "prompt_kk": "Ағылшынша «Мен 22 жастамын» деп қалай айтады?",
           "question_text": "Мне 22 года.",
+          "question_text_kk": "Мен 22 жастамын.",
           "options": [
             "I am 22 years old.",
             "I is 22 years old.",
@@ -454,6 +735,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "С местоимением I используется am: I am 22 years old.",
+          "explain_kk": "I есімдігімен am қолданылады: I am 22 years old.",
           "audio": null
         },
         {
@@ -461,9 +743,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте фразы знакомства по порядку:",
-          "items_shuffled": ["Nice to meet you!", "Hello! My name is Emma.", "I am a student from England."],
-          "correct_order": ["Hello! My name is Emma.", "I am a student from England.", "Nice to meet you!"],
+          "prompt_kk": "Танысу тіркестерін ретпен орналастырыңыз:",
+          "items_shuffled": [
+            "Nice to meet you!",
+            "Hello! My name is Emma.",
+            "I am a student from England."
+          ],
+          "correct_order": [
+            "Hello! My name is Emma.",
+            "I am a student from England.",
+            "Nice to meet you!"
+          ],
           "explain_ru": "Приветствие и имя → коротко о себе → «Приятно познакомиться!».",
+          "explain_kk": "Сәлемдесу мен есім → өзіңіз туралы қысқаша → «Танысқаныма қуаныштымын!».",
           "audio": null
         }
       ]

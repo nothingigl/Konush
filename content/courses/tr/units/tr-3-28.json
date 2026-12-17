@@ -12,73 +12,85 @@
       "id": "tr-3-28-w01",
       "text": "kendi",
       "ru": "сам, свой",
-      "audio": "tr/3-28/w01.mp3"
+      "audio": "tr/3-28/w01.mp3",
+      "kk": "өзі, өз"
     },
     {
       "id": "tr-3-28-w02",
       "text": "kendime",
       "ru": "себе",
-      "audio": "tr/3-28/w02.mp3"
+      "audio": "tr/3-28/w02.mp3",
+      "kk": "өзіме"
     },
     {
       "id": "tr-3-28-w03",
       "text": "kendini",
       "ru": "себя",
-      "audio": "tr/3-28/w03.mp3"
+      "audio": "tr/3-28/w03.mp3",
+      "kk": "өзін, өзіңді"
     },
     {
       "id": "tr-3-28-w04",
       "text": "yıkanmak",
       "ru": "мыться",
-      "audio": "tr/3-28/w04.mp3"
+      "audio": "tr/3-28/w04.mp3",
+      "kk": "жуыну"
     },
     {
       "id": "tr-3-28-w05",
       "text": "taranmak",
       "ru": "причёсываться",
-      "audio": "tr/3-28/w05.mp3"
+      "audio": "tr/3-28/w05.mp3",
+      "kk": "тарану"
     },
     {
       "id": "tr-3-28-w06",
       "text": "soyunmak",
       "ru": "раздеваться",
-      "audio": "tr/3-28/w06.mp3"
+      "audio": "tr/3-28/w06.mp3",
+      "kk": "шешіну"
     },
     {
       "id": "tr-3-28-w07",
       "text": "sevinmek",
       "ru": "радоваться",
-      "audio": "tr/3-28/w07.mp3"
+      "audio": "tr/3-28/w07.mp3",
+      "kk": "қуану"
     },
     {
       "id": "tr-3-28-w08",
       "text": "üzülmek",
       "ru": "расстраиваться",
-      "audio": "tr/3-28/w08.mp3"
+      "audio": "tr/3-28/w08.mp3",
+      "kk": "ренжу, мұңаю"
     },
     {
       "id": "tr-3-28-w09",
       "text": "tanışmak",
       "ru": "знакомиться",
-      "audio": "tr/3-28/w09.mp3"
+      "audio": "tr/3-28/w09.mp3",
+      "kk": "танысу"
     },
     {
       "id": "tr-3-28-w10",
       "text": "görüşmek",
       "ru": "видеться",
-      "audio": "tr/3-28/w10.mp3"
+      "audio": "tr/3-28/w10.mp3",
+      "kk": "көрісу, кездесу"
     },
     {
       "id": "tr-3-28-w11",
       "text": "birbirini",
       "ru": "друг друга",
-      "audio": "tr/3-28/w11.mp3"
+      "audio": "tr/3-28/w11.mp3",
+      "kk": "бір-бірін"
     },
     {
       "id": "tr-3-28-w12",
       "text": "kendi kendine",
       "ru": "сам по себе",
-      "audio": "tr/3-28/w12.mp3"
+      "audio": "tr/3-28/w12.mp3",
+      "kk": "өздігінен, өз бетінше"
     }
   ],
   "skills": {
@@ -92,7 +104,10 @@
           "target_text": "Ben kendim yapıyorum. Kendime kahve yapıyorum. Aynada kendime bakıyorum.",
           "translation_ru": "Я делаю сам. Я делаю себе кофе. Я смотрю на себя в зеркале.",
           "explain_ru": "Kendi — сам/свой, kendim — я сам, kendime — себе / на себя (дательный падеж с bakmak).",
-          "audio": "tr/3-28/sp-01.mp3"
+          "audio": "tr/3-28/sp-01.mp3",
+          "prompt_kk": "Өзім-өзім (1/2): kendi және kendime сөздерімен сөйлемдерді дауыстап айтыңыз:",
+          "explain_kk": "Kendi — өз/өзі, kendim — өзім, kendime — өзіме (bakmak етістігі барыс септігін талап етеді).",
+          "translation_kk": "Мен өзім істеймін. Өзіме кофе дайындап жатырмын. Айнада өзіме қарап тұрмын."
         },
         {
           "id": "tr-3-28-sp-02",
@@ -102,7 +117,10 @@
           "target_text": "Ben her sabah yıkanıyorum, taranıyorum.",
           "translation_ru": "Я каждое утро моюсь и причёсываюсь.",
           "explain_ru": "Возвратные глаголы yıkanmak (мыться) и taranmak (причёсываться) образуются с помощью суффикса -n.",
-          "audio": "tr/3-28/sp-02.mp3"
+          "audio": "tr/3-28/sp-02.mp3",
+          "prompt_kk": "Өзім-өзім (2/2): таңертеңгі өздік етістегі әрекеттер туралы айтыңыз:",
+          "explain_kk": "yıkanmak (жуыну) және taranmak (тарану) өздік етістіктері қазақ тіліндегідей -n (-ын/-ін/-н) жұрнағы арқылы жасалады.",
+          "translation_kk": "Мен күн сайын таңертең жуынамын, таранамын."
         },
         {
           "id": "tr-3-28-sp-03",
@@ -112,7 +130,10 @@
           "target_text": "Kendini nasıl hissediyorsun? Çocuk uyku için soyunuyor.",
           "translation_ru": "Как ты себя чувствуешь? Ребёнок раздевается ко сну.",
           "explain_ru": "Kendini — себя (винительный падеж), soyunmak — раздеваться.",
-          "audio": "tr/3-28/sp-03.mp3"
+          "audio": "tr/3-28/sp-03.mp3",
+          "prompt_kk": "«Өзіңді» (kendini) және «шешіну» (soyunmak) сөздерімен сөйлем айтыңыз:",
+          "explain_kk": "Kendini — өзіңді / өзін (табыс септік), soyunmak — шешіну.",
+          "translation_kk": "Өзіңді қалай сезініп тұрсың? Бала ұйықтау үшін шешініп жатыр."
         },
         {
           "id": "tr-3-28-sp-04",
@@ -122,7 +143,10 @@
           "target_text": "Bu habere çok sevindim. Lütfen hiç üzülme!",
           "translation_ru": "Я очень обрадовался этой новости. Пожалуйста, совсем не расстраивайся!",
           "explain_ru": "Sevinmek — радоваться, üzülmek — расстраиваться.",
-          "audio": "tr/3-28/sp-04.mp3"
+          "audio": "tr/3-28/sp-04.mp3",
+          "prompt_kk": "Қуанғаныңызды және ренжімеу керектігін айтыңыз:",
+          "explain_kk": "Sevinmek — қуану, üzülmek — ренжу, мұңаю.",
+          "translation_kk": "Бұл хабарға қатты қуандым. Өтінемін, мүлде ренжіме!"
         },
         {
           "id": "tr-3-28-sp-05",
@@ -132,7 +156,10 @@
           "target_text": "Seninle tanışmak çok güzel. Yarın tekrar görüşelim!",
           "translation_ru": "Очень приятно с тобой познакомиться. Давай завтра снова увидимся!",
           "explain_ru": "Взаимные глаголы на -ş: tanışmak (знакомиться), görüşmek (видеться).",
-          "audio": "tr/3-28/sp-05.mp3"
+          "audio": "tr/3-28/sp-05.mp3",
+          "prompt_kk": "Танысып, ертең көрісуге келісіңіз:",
+          "explain_kk": "-ş жұрнағы арқылы жасалатын ортақ етіс: tanışmak (танысу), görüşmek (көрісу) — қазақша -ыс/-іс/-с ортақ етісімен дәл сәйкес.",
+          "translation_kk": "Сенімен танысу өте қуанышты. Ертең қайта көрісейік!"
         },
         {
           "id": "tr-3-28-sp-06",
@@ -142,7 +169,10 @@
           "target_text": "Onlar birbirini çok seviyor. Çocuk kendi kendine okuyor.",
           "translation_ru": "Они очень любят друг друга. Ребёнок читает сам по себе (самостоятельно).",
           "explain_ru": "Birbirini — друг друга, kendi kendine — сам по себе, самостоятельно.",
-          "audio": "tr/3-28/sp-06.mp3"
+          "audio": "tr/3-28/sp-06.mp3",
+          "prompt_kk": "«Олар бір-бірін қатты жақсы көреді» және «Бала өз бетінше оқиды» деп айтыңыз:",
+          "explain_kk": "Birbirini — бір-бірін, kendi kendine — өздігінен, өз бетінше.",
+          "translation_kk": "Олар бір-бірін қатты жақсы көреді. Бала өз бетінше оқып отыр."
         },
         {
           "id": "tr-3-28-sp-07",
@@ -152,7 +182,10 @@
           "target_text": "Kendi evimde kendime çay yapıyorum. Kendini iyi hisset!",
           "translation_ru": "В своём доме я делаю себе чай. Чувствуй себя хорошо!",
           "explain_ru": "Kendi — свой/сам, kendime — себе, kendini — себя.",
-          "audio": "tr/3-28/sp-07.mp3"
+          "audio": "tr/3-28/sp-07.mp3",
+          "prompt_kk": "«Өз үйімде өзіме шай дайындаймын» деп айтыңыз:",
+          "explain_kk": "Kendi — өз/өзі, kendime — өзіме, kendini — өзіңді.",
+          "translation_kk": "Өз үйімде өзіме шай дайындап жатырмын. Өзіңді жақсы сезін!"
         },
         {
           "id": "tr-3-28-sp-08",
@@ -162,7 +195,10 @@
           "target_text": "yıkanmak, taranmak, soyunmak, sevinmek, üzülmek, tanışmak, görüşmek",
           "translation_ru": "мыться, причёсываться, раздеваться, радоваться, расстраиваться, знакомиться, видеться",
           "explain_ru": "Суффикс -n/-l часто даёт возвратное значение, а -ş (tanışmak, görüşmek) — взаимное действие.",
-          "audio": "tr/3-28/sp-08.mp3"
+          "audio": "tr/3-28/sp-08.mp3",
+          "prompt_kk": "Өздік және ортақ етістегі етістіктерді бастапқы тұлғада дауыстап айтыңыз:",
+          "explain_kk": "-n/-l жұрнағы көбіне өздік етіс мағынасын, ал -ş (tanışmak, görüşmek) ортақ етіс (өзара қимыл) мағынасын береді.",
+          "translation_kk": "жуыну, тарану, шешіну, қуану, ренжу, танысу, көрісу"
         }
       ]
     },
@@ -182,7 +218,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Tanıştığımıza memnun oldum (от tanışmak — рад, что мы познакомились). Yarın görüşelim (от görüşmek — увидимся завтра).",
-          "audio": "tr/3-28/ls-01.mp3"
+          "audio": "tr/3-28/ls-01.mp3",
+          "prompt_kk": "Танысу. Диалогты тыңдап, жауап беріңіз: танысқанда не дейді және қашан көріседі?",
+          "explain_kk": "Tanıştığımıza memnun oldum (tanışmak — танысқанымызға қуаныштымын). Yarın görüşelim (görüşmek — ертең көрісейік).",
+          "options_kk": [
+            "«танысқаныма қуаныштымын» (Tanıştığımıza memnun oldum); ертең көріседі",
+            "«тез жазылыңыз»; келесі аптада көріседі",
+            "«ренжіме»; бүгін кешке көріседі",
+            "«олай болса»; саябақта көріседі"
+          ]
         },
         {
           "id": "tr-3-28-ls-02",
@@ -194,7 +238,9 @@
             "kendime"
           ],
           "explain_ru": "Kendime — себе.",
-          "audio": "tr/3-28/ls-02.mp3"
+          "audio": "tr/3-28/ls-02.mp3",
+          "prompt_kk": "Тыңдап, «өзіме» сөзін түрікше жазыңыз:",
+          "explain_kk": "Kendime — өзіме."
         },
         {
           "id": "tr-3-28-ls-03",
@@ -206,7 +252,9 @@
             "kendini"
           ],
           "explain_ru": "Kendini — себя.",
-          "audio": "tr/3-28/ls-03.mp3"
+          "audio": "tr/3-28/ls-03.mp3",
+          "prompt_kk": "Тыңдап, «өзіңді / өзін» сөзін түрікше жазыңыз:",
+          "explain_kk": "Kendini — өзіңді, өзін."
         },
         {
           "id": "tr-3-28-ls-04",
@@ -222,7 +270,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Kendi kendine giyiniyor (сам по себе одевается), soyunuyor (soyunmak — раздевается), seviniyor (sevinmek — радуется).",
-          "audio": "tr/3-28/ls-04.mp3"
+          "audio": "tr/3-28/ls-04.mp3",
+          "prompt_kk": "Кішкентай бала нені өзі істейді?",
+          "explain_kk": "Kendi kendine giyiniyor (өз бетінше киінеді), soyunuyor (soyunmak — шешінеді), seviniyor (sevinmek — қуанады).",
+          "options_kk": [
+            "өз бетінше киінеді және кешке шешінеді; анасы қатты қуанады",
+            "ренжиді және жуынғысы келмейді",
+            "айна алдында таранады және өзіне кофе дайындайды",
+            "ауладағы көршілермен танысады"
+          ]
         },
         {
           "id": "tr-3-28-ls-05",
@@ -234,7 +290,9 @@
             "sevinmek"
           ],
           "explain_ru": "Sevinmek — радоваться.",
-          "audio": "tr/3-28/ls-05.mp3"
+          "audio": "tr/3-28/ls-05.mp3",
+          "prompt_kk": "Тыңдап, «қуану» етістігін түрікше жазыңыз:",
+          "explain_kk": "Sevinmek — қуану."
         },
         {
           "id": "tr-3-28-ls-06",
@@ -246,7 +304,9 @@
             "üzülmek"
           ],
           "explain_ru": "Üzülmek — расстраиваться (обе первые гласные — ü).",
-          "audio": "tr/3-28/ls-06.mp3"
+          "audio": "tr/3-28/ls-06.mp3",
+          "prompt_kk": "Тыңдап, «ренжу / мұңаю» етістігін түрікше жазыңыз:",
+          "explain_kk": "Üzülmek — ренжу, мұңаю (алғашқы екі дауыстысы да ü)."
         },
         {
           "id": "tr-3-28-ls-07",
@@ -262,7 +322,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Tanıştı (tanışmak — познакомились), görüşüyorlar (görüşmek — видятся), birbirini (друг друга).",
-          "audio": "tr/3-28/ls-07.mp3"
+          "audio": "tr/3-28/ls-07.mp3",
+          "prompt_kk": "Екі достың қарым-қатынасы қандай?",
+          "explain_kk": "Tanıştı (tanışmak — танысты), görüşüyorlar (görüşmek — көрісіп тұрады), birbirini (бір-бірін).",
+          "options_kk": [
+            "өткен жылы танысқан, апта сайын көріседі және бір-бірін өте жақсы түсінеді",
+            "бір жылдан бері көріспеген және ренжісіп қалған",
+            "жаңа ғана вокзалда танысқан",
+            "әртүрлі елде тұрады және ешқашан көріспейді"
+          ]
         },
         {
           "id": "tr-3-28-ls-08",
@@ -274,7 +342,9 @@
             "birbirini"
           ],
           "explain_ru": "Birbirini — друг друга (винительный падеж).",
-          "audio": "tr/3-28/ls-08.mp3"
+          "audio": "tr/3-28/ls-08.mp3",
+          "prompt_kk": "Тыңдап, «бір-бірін» сөзін түрікше жазыңыз:",
+          "explain_kk": "Birbirini — бір-бірін (табыс септік)."
         }
       ]
     },
@@ -300,7 +370,9 @@
             }
           ],
           "explain_ru": "Yıkamak (мыть) → yıkanmak (мыться), taramak (причёсывать) → taranmak (причёсываться), giymek (надевать) → giyinmek (одеваться).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Өздік етістіктер: бастапқы етістікті оның өздік етіс тұлғасымен сәйкестендіріңіз:",
+          "explain_kk": "Yıkamak (жуу) → yıkanmak (жуыну), taramak (тарау) → taranmak (тарану), giymek (кию) → giyinmek (киіну)."
         },
         {
           "id": "tr-3-28-wr-02",
@@ -313,7 +385,9 @@
             "Çocuk kendi kendine giyiniyor"
           ],
           "explain_ru": "Устойчивое выражение kendi kendine — «сам по себе, самостоятельно».",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Жетіспейтін сөзді қой («Бала өз бетінше киінеді»): «Çocuk kendi ___ giyiniyor»",
+          "explain_kk": "Тұрақты тіркес: kendi kendine — «өздігінен, өз бетінше»."
         },
         {
           "id": "tr-3-28-wr-03",
@@ -325,7 +399,9 @@
             "Ali ve Ayşe birbirini seviyor."
           ],
           "explain_ru": "Sevmek управляет винительным падежом (кого?): birbirini seviyor.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: sevmek етістігі табыс септігін талап етеді («Али мен Айше бір-бірін жақсы көреді»):",
+          "explain_kk": "Sevmek табыс септігін (кімді?) меңгереді: birbirini seviyor."
         },
         {
           "id": "tr-3-28-wr-04",
@@ -351,7 +427,27 @@
             }
           ],
           "explain_ru": "Soyunmak, sevinmek, üzülmek, tanışmak.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Етістіктерді қазақша аудармасымен сәйкестендіріңіз:",
+          "explain_kk": "Soyunmak, sevinmek, üzülmek, tanışmak.",
+          "pairs_kk": [
+            {
+              "left": "soyunmak",
+              "right": "шешіну"
+            },
+            {
+              "left": "sevinmek",
+              "right": "қуану"
+            },
+            {
+              "left": "üzülmek",
+              "right": "ренжу, мұңаю"
+            },
+            {
+              "left": "tanışmak",
+              "right": "танысу"
+            }
+          ]
         },
         {
           "id": "tr-3-28-wr-05",
@@ -368,7 +464,10 @@
             "Kendime kahve yapıyorum"
           ],
           "explain_ru": "Kendime kahve yapıyorum — Я делаю себе кофе.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Өзіме кофе дайындап жатырмын» сөйлемін құрастырыңыз:",
+          "explain_kk": "Kendime kahve yapıyorum — Өзіме кофе дайындап жатырмын.",
+          "source_text_kk": "Өзіме кофе дайындап жатырмын."
         },
         {
           "id": "tr-3-28-wr-06",
@@ -381,7 +480,10 @@
             "Yarın görüşürüz"
           ],
           "explain_ru": "Yarın görüşelim («давай увидимся завтра») или Yarın görüşürüz («увидимся завтра»).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Түрікше жазыңыз: «Ертең көрісейік / көрісеміз!» (görüşmek етістігін қолданыңыз)",
+          "explain_kk": "Yarın görüşelim («ертең көрісейік») немесе Yarın görüşürüz («ертең көрісеміз»).",
+          "source_text_kk": "Ертең көрісеміз!"
         },
         {
           "id": "tr-3-28-wr-07",
@@ -400,7 +502,10 @@
             "Bunu ben kendim yapıyorum"
           ],
           "explain_ru": "Ben bunu kendim yapıyorum — Я делаю это сам.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Мен мұны өзім істеймін» сөйлемін құрастырыңыз:",
+          "explain_kk": "Ben bunu kendim yapıyorum — Мен мұны өзім істеп жатырмын.",
+          "source_text_kk": "Мен мұны өзім істеймін."
         },
         {
           "id": "tr-3-28-wr-08",
@@ -412,7 +517,9 @@
             "Aynada kendime bakıyorum."
           ],
           "explain_ru": "Глагол bakmak (смотреть на) требует дательного падежа: kendime bakıyorum.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: «Айнада өзіме қарап тұрмын» сөйлемінде bakmak етістігі барыс септігін (-e) талап етеді:",
+          "explain_kk": "bakmak (қарау) етістігі барыс септігін талап етеді: kendime bakıyorum."
         }
       ]
     },
@@ -437,11 +544,24 @@
               "accepted": [
                 "Али; Айше; не расстраивайся",
                 "обрадовался Али; расстроилась Айше; не расстраивайся"
+              ],
+              "question_kk": "Кім қуанды, кім ренжіді және Мехмет не деді?",
+              "options_kk": [
+                "Али қуанды; Айше ренжіді; Мехмет «ренжіме!» деді",
+                "Айше қуанды; Али ренжіді; Мехмет «көрісейік!» деді",
+                "Мехмет қуанды; Али ренжіді; Айше «танысқаныма қуаныштымын» деді",
+                "бәрі қуанып, саябаққа кетті"
+              ],
+              "accepted_kk": [
+                "Али; Айше; ренжіме",
+                "Али қуанды; Айше ренжіді; ренжіме"
               ]
             }
           ],
           "explain_ru": "Ali sevindi (Али обрадовался), Ayşe üzüldü (Айше расстроилась), «Üzülme!» («Не расстраивайся!»).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Жаңалық. Мәтінді оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Ali sevindi (Али қуанды), Ayşe üzüldü (Айше ренжіді), «Üzülme!» («Ренжіме!»)."
         },
         {
           "id": "tr-3-28-rd-02",
@@ -453,7 +573,11 @@
           "example_text": "Kapı rüzgârla kendi kendine kapandı.",
           "example_ru": "Дверь сама по себе закрылась от ветра.",
           "explain_ru": "Kendi kendine используется и для «сам по себе (без чужой помощи)», и для «сам с собой» (kendi kendine konuşmak).",
-          "audio": "tr/3-28/w12.mp3"
+          "audio": "tr/3-28/w12.mp3",
+          "prompt_kk": "«kendi kendine» (өздігінен, өз бетінше) тіркесін есте сақтаңыз:",
+          "explain_kk": "Kendi kendine «өздігінен (басқаның көмегінсіз)» мағынасында да, «өз-өзімен» (kendi kendine konuşmak — өз-өзімен сөйлесу) мағынасында да қолданылады.",
+          "translation_kk": "өздігінен, өз бетінше",
+          "example_kk": "Есік желмен өздігінен жабылып қалды."
         },
         {
           "id": "tr-3-28-rd-03",
@@ -469,7 +593,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yıkanmak — мыться (от yıkamak — мыть).",
-          "audio": "tr/3-28/w04.mp3"
+          "audio": "tr/3-28/w04.mp3",
+          "prompt_kk": "«yıkanmak» етістігінің аудармасын таңдаңыз:",
+          "explain_kk": "Yıkanmak — жуыну (yıkamak — жуу етістігінен).",
+          "options_kk": [
+            "жуыну",
+            "тарану",
+            "шешіну",
+            "танысу"
+          ]
         },
         {
           "id": "tr-3-28-rd-04",
@@ -485,7 +617,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Soyunmak — раздеваться (антоним giyinmek — одеваться).",
-          "audio": "tr/3-28/w06.mp3"
+          "audio": "tr/3-28/w06.mp3",
+          "prompt_kk": "«soyunmak» етістігі нені білдіреді?",
+          "explain_kk": "Soyunmak — шешіну (антонимі: giyinmek — киіну).",
+          "options_kk": [
+            "шешіну",
+            "киіну",
+            "жуыну",
+            "тарану"
+          ]
         },
         {
           "id": "tr-3-28-rd-05",
@@ -507,11 +647,25 @@
                 "вечером увидится с другом",
                 "вечером увидится с подругой",
                 "akşam arkadaşıyla görüşecek"
+              ],
+              "question_kk": "Зейнеп бүгін неге өте бақытты?",
+              "options_kk": [
+                "кешке досымен/құрбысымен көрісетін болғандықтан",
+                "жаңа айна сатып алғандықтан",
+                "жұмысқа бармағандықтан",
+                "дәрігермен танысқандықтан"
+              ],
+              "accepted_kk": [
+                "кешке досымен көріседі",
+                "кешке құрбысымен көріседі",
+                "akşam arkadaşıyla görüşecek"
               ]
             }
           ],
           "explain_ru": "Akşam arkadaşıyla görüşecek, o yüzden çok mutlu — Вечером она увидится с другом/подругой (görüşmek), поэтому очень счастлива.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қысқа әңгімені оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Akşam arkadaşıyla görüşecek, o yüzden çok mutlu — Кешке досымен көріседі (görüşmek), сондықтан өте бақытты."
         },
         {
           "id": "tr-3-28-rd-06",
@@ -527,7 +681,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Taranmak — причёсываться (от taramak — расчёсывать).",
-          "audio": "tr/3-28/w05.mp3"
+          "audio": "tr/3-28/w05.mp3",
+          "prompt_kk": "«taranmak» етістігінің аудармасын таңдаңыз:",
+          "explain_kk": "Taranmak — тарану (taramak — тарау етістігінен).",
+          "options_kk": [
+            "тарану",
+            "қуану",
+            "көрісу",
+            "ренжу"
+          ]
         },
         {
           "id": "tr-3-28-rd-07",
@@ -543,7 +705,10 @@
           ],
           "correct_index": 0,
           "explain_ru": "Görüşmek — видеться (от görmek + взаимный суффикс -üş).",
-          "audio": "tr/3-28/w10.mp3"
+          "audio": "tr/3-28/w10.mp3",
+          "prompt_kk": "Қай тұлға «көрісу, бір-бірімен кездесу» мағынасын береді?",
+          "explain_kk": "Görüşmek — көрісу (görmek + ортақ етіс жұрнағы -üş).",
+          "question_text_kk": "көрісу"
         },
         {
           "id": "tr-3-28-rd-08",
@@ -559,10 +724,14 @@
           ],
           "correct_index": 0,
           "explain_ru": "Глагол bakmak требует дательного падежа: kendine (тебе/себе) iyi bak — популярное турецкое прощание «береги себя!».",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қай сөйлем «Өзіңді күт!» / «Өзіңе жақсы қара!» дегенді дұрыс аударады?",
+          "explain_kk": "bakmak етістігі барыс септігін талап етеді: kendine (өзіңе) iyi bak — түрікше кең тараған «өзіңді күт!» қоштасу тіркесі.",
+          "question_text_kk": "Өзіңді күт / өзіңе жақсы қара:"
         }
       ]
     }
   },
-  "review": "draft"
+  "review": "draft",
+  "title_kk": "Өздік етіс және «өзі» есімдігі"
 }

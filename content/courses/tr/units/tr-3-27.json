@@ -12,73 +12,85 @@
       "id": "tr-3-27-w01",
       "text": "-erek",
       "ru": "«делая»",
-      "audio": "tr/3-27/w01.mp3"
+      "audio": "tr/3-27/w01.mp3",
+      "kk": "«істеп, -а/-е/-й»"
     },
     {
       "id": "tr-3-27-w02",
       "text": "-ip",
       "ru": "«сделав и»",
-      "audio": "tr/3-27/w02.mp3"
+      "audio": "tr/3-27/w02.mp3",
+      "kk": "«істеп, -ып/-іп/-п»"
     },
     {
       "id": "tr-3-27-w03",
       "text": "-ince",
       "ru": "«когда, как только»",
-      "audio": "tr/3-27/w03.mp3"
+      "audio": "tr/3-27/w03.mp3",
+      "kk": "«-ғанда, -ысымен»"
     },
     {
       "id": "tr-3-27-w04",
       "text": "-ken",
       "ru": "«пока»",
-      "audio": "tr/3-27/w04.mp3"
+      "audio": "tr/3-27/w04.mp3",
+      "kk": "«кезінде, -ғанша»"
     },
     {
       "id": "tr-3-27-w05",
       "text": "-dıktan sonra",
       "ru": "«после того как»",
-      "audio": "tr/3-27/w05.mp3"
+      "audio": "tr/3-27/w05.mp3",
+      "kk": "«-ғаннан кейін»"
     },
     {
       "id": "tr-3-27-w06",
       "text": "-meden önce",
       "ru": "«до того как»",
-      "audio": "tr/3-27/w06.mp3"
+      "audio": "tr/3-27/w06.mp3",
+      "kk": "«-мас бұрын, -ғанға дейін»"
     },
     {
       "id": "tr-3-27-w07",
       "text": "-meden",
       "ru": "«не делая»",
-      "audio": "tr/3-27/w07.mp3"
+      "audio": "tr/3-27/w07.mp3",
+      "kk": "«-май/-мей, істемей»"
     },
     {
       "id": "tr-3-27-w08",
       "text": "aynı anda",
       "ru": "одновременно",
-      "audio": "tr/3-27/w08.mp3"
+      "audio": "tr/3-27/w08.mp3",
+      "kk": "бір мезгілде"
     },
     {
       "id": "tr-3-27-w09",
       "text": "sırayla",
       "ru": "по очереди",
-      "audio": "tr/3-27/w09.mp3"
+      "audio": "tr/3-27/w09.mp3",
+      "kk": "кезекпен"
     },
     {
       "id": "tr-3-27-w10",
       "text": "sürekli",
       "ru": "постоянно",
-      "audio": "tr/3-27/w10.mp3"
+      "audio": "tr/3-27/w10.mp3",
+      "kk": "үнемі, үздіксіз"
     },
     {
       "id": "tr-3-27-w11",
       "text": "birlikte",
       "ru": "вместе",
-      "audio": "tr/3-27/w11.mp3"
+      "audio": "tr/3-27/w11.mp3",
+      "kk": "бірге"
     },
     {
       "id": "tr-3-27-w12",
       "text": "tek tek",
       "ru": "по одному",
-      "audio": "tr/3-27/w12.mp3"
+      "audio": "tr/3-27/w12.mp3",
+      "kk": "бір-бірден"
     }
   ],
   "skills": {
@@ -92,7 +104,10 @@
           "target_text": "Müzik dinleyerek çalışıyorum. Yürüyerek konuşuyorum. Yemek yerken televizyon izliyorum.",
           "translation_ru": "Я работаю, слушая музыку. Я говорю, прогуливаясь. Пока я ем, я смотрю телевизор.",
           "explain_ru": "Суффикс -erek/-arak отвечает на вопрос «как, делая что?», а -ken — «пока, во время чего?».",
-          "audio": "tr/3-27/sp-01.mp3"
+          "audio": "tr/3-27/sp-01.mp3",
+          "prompt_kk": "Бірден екі іс (1/2): -erek және -ken көсемшелерімен сөйлемдерді дауыстап айтыңыз:",
+          "explain_kk": "-erek/-arak жұрнағы қимылдың амалын («қалай, не істеп?»), ал -ken — мезгілін («қашан, не істеп жатқанда?») білдіреді.",
+          "translation_kk": "Музыка тыңдап жұмыс істеп жатырмын. Серуендеп жүріп сөйлесіп жатырмын. Тамақ ішіп отырғанда теледидар көремін."
         },
         {
           "id": "tr-3-27-sp-02",
@@ -102,7 +117,10 @@
           "target_text": "Yemek yedikten sonra çay içiyorum. Yatmadan önce kitap okuyorum.",
           "translation_ru": "После того как поем, я пью чай. Перед тем как лечь спать, я читаю книгу.",
           "explain_ru": "Конструкции -dıktan sonra («после того как») и -meden önce («до того как») меняют гласные по гармонии: yedikten sonra, yatmadan önce.",
-          "audio": "tr/3-27/sp-02.mp3"
+          "audio": "tr/3-27/sp-02.mp3",
+          "prompt_kk": "Бірден екі іс (2/2): -dıktan sonra және -meden önce арқылы әрекеттер ретін айтыңыз:",
+          "explain_kk": "-dıktan sonra («-ғаннан кейін») және -meden önce («-мас бұрын») құрылымдарында дауыстылар үндестік заңы бойынша өзгереді: yedikten sonra, yatmadan önce.",
+          "translation_kk": "Тамақ ішкеннен кейін шай ішемін. Ұйықтамас бұрын кітап оқимын."
         },
         {
           "id": "tr-3-27-sp-03",
@@ -112,7 +130,10 @@
           "target_text": "Aynı anda iki iş yapıyorum. Telefon sürekli çalıyor.",
           "translation_ru": "Я делаю два дела одновременно. Телефон постоянно звонит.",
           "explain_ru": "Aynı anda — одновременно, sürekli — постоянно.",
-          "audio": "tr/3-27/sp-03.mp3"
+          "audio": "tr/3-27/sp-03.mp3",
+          "prompt_kk": "Бір мезгілде және үнемі болатын әрекеттер туралы айтыңыз:",
+          "explain_kk": "Aynı anda — бір мезгілде, sürekli — үнемі, үздіксіз.",
+          "translation_kk": "Бір мезгілде екі іс істеп жатырмын. Телефон үнемі шырылдап тұр."
         },
         {
           "id": "tr-3-27-sp-04",
@@ -122,7 +143,10 @@
           "target_text": "Lütfen sırayla konuşun. İçeri tek tek girin.",
           "translation_ru": "Пожалуйста, говорите по очереди. Входите внутрь по одному.",
           "explain_ru": "Sırayla — по очереди, tek tek — по одному.",
-          "audio": "tr/3-27/sp-04.mp3"
+          "audio": "tr/3-27/sp-04.mp3",
+          "prompt_kk": "Кезекпен сөйлеуді және бір-бірден кіруді өтініңіз:",
+          "explain_kk": "Sırayla — кезекпен, tek tek — бір-бірден.",
+          "translation_kk": "Өтінемін, кезекпен сөйлеңіздер. Ішке бір-бірден кіріңіздер."
         },
         {
           "id": "tr-3-27-sp-05",
@@ -132,7 +156,10 @@
           "target_text": "Eve gidip yemek pişirelim, sonra birlikte yiyelim.",
           "translation_ru": "Пойдём домой, приготовим еду и потом поедим вместе.",
           "explain_ru": "Деепричастие -ip/-ıp/-up/-üp (gidip — пойдя и) соединяет последовательные действия; birlikte — вместе.",
-          "audio": "tr/3-27/sp-05.mp3"
+          "audio": "tr/3-27/sp-05.mp3",
+          "prompt_kk": "«birlikte» (бірге) сөзімен -ip («-ып/-іп») көсемшесін жаттықтырыңыз:",
+          "explain_kk": "-ip/-ıp/-up/-üp көсемшесі (gidip — барып) қазақша -ып/-іп/-п көсемшесі сияқты бірізді әрекеттерді байланыстырады; birlikte — бірге.",
+          "translation_kk": "Үйге барып тамақ пісірейік, сосын бірге жейік."
         },
         {
           "id": "tr-3-27-sp-06",
@@ -142,7 +169,10 @@
           "target_text": "Kahvaltı etmeden evden çıkma! Düşünmeden konuşma!",
           "translation_ru": "Не выходи из дома, не позавтракав! Не говори, не подумав!",
           "explain_ru": "Суффикс -meden/-madan без слова önce переводится как «не делая чего-либо, без чего-либо».",
-          "audio": "tr/3-27/sp-06.mp3"
+          "audio": "tr/3-27/sp-06.mp3",
+          "prompt_kk": "-meden жұрнағымен «бірдеңе істемей» деген мағынаны айтыңыз:",
+          "explain_kk": "önce сөзінсіз қолданылатын -meden/-madan жұрнағы қазақша болымсыз көсемшеге (-май/-мей) сәйкес келеді.",
+          "translation_kk": "Таңғы ас ішпей үйден шықпа! Ойланбай сөйлеме!"
         },
         {
           "id": "tr-3-27-sp-07",
@@ -152,7 +182,10 @@
           "target_text": "Eve gelince seni ararım. Duş aldıktan sonra dinlenirim.",
           "translation_ru": "Как только приду домой, я тебе позвоню. После того как приму душ, я отдохну.",
           "explain_ru": "Gelince (-ince — как только придёт), aldıktan sonra (-dıktan sonra — после того как принял).",
-          "audio": "tr/3-27/sp-07.mp3"
+          "audio": "tr/3-27/sp-07.mp3",
+          "prompt_kk": "Үйге келе салысымен не істейтініңізді (-ince) айтыңыз:",
+          "explain_kk": "Gelince (-ince — келісімен, келгенде), aldıktan sonra (-dıktan sonra — қабылдағаннан кейін).",
+          "translation_kk": "Үйге келісімен саған қоңырау шаламын. Душ қабылдағаннан кейін демаламын."
         },
         {
           "id": "tr-3-27-sp-08",
@@ -162,7 +195,10 @@
           "target_text": "aynı anda, sırayla, sürekli, birlikte, tek tek",
           "translation_ru": "одновременно, по очереди, постоянно, вместе, по одному",
           "explain_ru": "Все пять выражений часто сочетаются с деепричастиями в рассказах о распорядке дня.",
-          "audio": "tr/3-27/sp-08.mp3"
+          "audio": "tr/3-27/sp-08.mp3",
+          "prompt_kk": "Бірізділік пен бірлестікті білдіретін бес үстеуді дауыстап айтыңыз:",
+          "explain_kk": "Бұл бес тіркес күн тәртібі туралы әңгімелерде көсемшелермен жиі тіркеседі.",
+          "translation_kk": "бір мезгілде, кезекпен, үнемі, бірге, бір-бірден"
         }
       ]
     },
@@ -182,7 +218,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yatmadan önce kitap okuyorum — Перед сном я читаю книгу.",
-          "audio": "tr/3-27/ls-01.mp3"
+          "audio": "tr/3-27/ls-01.mp3",
+          "prompt_kk": "Қайсысы бұрын? Жазбаны тыңдап, жауап беріңіз: сөйлеуші ұйықтамас бұрын не істейді?",
+          "explain_kk": "Yatmadan önce kitap okuyorum — Ұйықтамас бұрын кітап оқимын.",
+          "options_kk": [
+            "кітап оқиды (kitap okuyorum)",
+            "душ қабылдайды (duş alıyorum)",
+            "шай ішеді (çay içiyorum)",
+            "теледидар көреді"
+          ]
         },
         {
           "id": "tr-3-27-ls-02",
@@ -194,7 +238,9 @@
             "sırayla"
           ],
           "explain_ru": "Sırayla — по очереди (от sıra — очередь).",
-          "audio": "tr/3-27/ls-02.mp3"
+          "audio": "tr/3-27/ls-02.mp3",
+          "prompt_kk": "Тыңдап, «кезекпен» сөзін түрікше жазыңыз:",
+          "explain_kk": "Sırayla — кезекпен (sıra — кезек сөзінен)."
         },
         {
           "id": "tr-3-27-ls-03",
@@ -206,7 +252,9 @@
             "sürekli"
           ],
           "explain_ru": "Sürekli — постоянно.",
-          "audio": "tr/3-27/ls-03.mp3"
+          "audio": "tr/3-27/ls-03.mp3",
+          "prompt_kk": "Тыңдап, «үнемі» сөзін түрікше жазыңыз:",
+          "explain_kk": "Sürekli — үнемі, үздіксіз."
         },
         {
           "id": "tr-3-27-ls-04",
@@ -222,7 +270,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Aynı anda (одновременно) konuşmuyor, sırayla (по очереди) ve tek tek (по одному) cevap veriyorlar.",
-          "audio": "tr/3-27/ls-04.mp3"
+          "audio": "tr/3-27/ls-04.mp3",
+          "prompt_kk": "Оқушылар сабақта қалай жауап береді?",
+          "explain_kk": "Aynı anda (бір мезгілде) konuşmuyor, sırayla (кезекпен) ve tek tek (бір-бірден) cevap veriyorlar.",
+          "options_kk": [
+            "Олар бір мезгілде сөйлемейді — кезекпен және бір-бірден жауап береді",
+            "Олар бәрі бір мезгілде айқайлайды",
+            "Олар үнемі үндемей отырады",
+            "Олар бәрі бірге хормен жауап береді"
+          ]
         },
         {
           "id": "tr-3-27-ls-05",
@@ -234,7 +290,9 @@
             "birlikte"
           ],
           "explain_ru": "Birlikte — вместе (синоним beraber).",
-          "audio": "tr/3-27/ls-05.mp3"
+          "audio": "tr/3-27/ls-05.mp3",
+          "prompt_kk": "Тыңдап, «бірге» сөзін түрікше жазыңыз:",
+          "explain_kk": "Birlikte — бірге (beraber сөзінің синонимі)."
         },
         {
           "id": "tr-3-27-ls-06",
@@ -246,7 +304,9 @@
             "tek tek"
           ],
           "explain_ru": "Tek tek — по одному, один за другим.",
-          "audio": "tr/3-27/ls-06.mp3"
+          "audio": "tr/3-27/ls-06.mp3",
+          "prompt_kk": "Тыңдап, «бір-бірден» тіркесін түрікше жазыңыз:",
+          "explain_kk": "Tek tek — бір-бірден, жеке-жеке."
         },
         {
           "id": "tr-3-27-ls-07",
@@ -262,7 +322,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yemek yemeden önce (-meden önce — до того как есть) ellerimizi yıkamalıyız (мы должны помыть руки).",
-          "audio": "tr/3-27/ls-07.mp3"
+          "audio": "tr/3-27/ls-07.mp3",
+          "prompt_kk": "Тамақ ішер алдында не істеу керек?",
+          "explain_kk": "Yemek yemeden önce (-meden önce — тамақ ішпес бұрын) ellerimizi yıkamalıyız (қолымызды жууымыз керек).",
+          "options_kk": [
+            "қол жуып, содан кейін бірге дастарқанға отыру керек",
+            "алдымен шай ішіп, сосын қол жуу керек",
+            "қол жумай тамақтанып, ұйықтауға кету керек",
+            "дүкенге бір-бірден бару керек"
+          ]
         },
         {
           "id": "tr-3-27-ls-08",
@@ -274,7 +342,9 @@
             "aynı anda"
           ],
           "explain_ru": "Aynı anda — одновременно, в тот же момент.",
-          "audio": "tr/3-27/ls-08.mp3"
+          "audio": "tr/3-27/ls-08.mp3",
+          "prompt_kk": "Тыңдап, «бір мезгілде» тіркесін түрікше жазыңыз:",
+          "explain_kk": "Aynı anda — бір мезгілде, дәл сол сәтте."
         }
       ]
     },
@@ -304,7 +374,9 @@
             }
           ],
           "explain_ru": "Yapıp (-ip), söyleyerek (-erek), gelince (-ince), yemeden önce (-meden önce).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Біріктір: әр сөйлемге дұрыс көсемше тұлғасын таңдаңыз:",
+          "explain_kk": "Yapıp (-ip), söyleyerek (-erek), gelince (-ince), yemeden önce (-meden önce)."
         },
         {
           "id": "tr-3-27-wr-02",
@@ -318,7 +390,9 @@
             "Yemek yemeden önce elini yıka"
           ],
           "explain_ru": "Конструкция -meden önce: yemek yemeden önce (до того как есть).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Көсемшені толықтырыңыз («Тамақ ішпес бұрын қолыңды жу»): «Yemek ye___ önce elini yıka»",
+          "explain_kk": "-meden önce құрылымы: yemek yemeden önce (тамақ ішпес бұрын)."
         },
         {
           "id": "tr-3-27-wr-03",
@@ -344,7 +418,27 @@
             }
           ],
           "explain_ru": "-erek («делая»), -ip («сделав и»), -ince («как только»), -ken («пока»).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Жұрнақтар мен құрылымдарды мағынасымен сәйкестендіріңіз:",
+          "explain_kk": "-erek («істеп, -а/-е»), -ip («-ып/-іп»), -ince («-ысымен»), -ken («кезінде»).",
+          "pairs_kk": [
+            {
+              "left": "-erek",
+              "right": "«істеп, -а/-е/-й»"
+            },
+            {
+              "left": "-ip",
+              "right": "«істеп, -ып/-іп/-п»"
+            },
+            {
+              "left": "-ince",
+              "right": "«-ғанда, -ысымен»"
+            },
+            {
+              "left": "-ken",
+              "right": "«кезінде, -ғанша»"
+            }
+          ]
         },
         {
           "id": "tr-3-27-wr-04",
@@ -366,7 +460,23 @@
             }
           ],
           "explain_ru": "-dıktan sonra («после того как»), -meden önce («до того как»), -meden («не делая»).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Мезгіл және болымсыздық құрылымдарын аудармасымен сәйкестендіріңіз:",
+          "explain_kk": "-dıktan sonra («-ғаннан кейін»), -meden önce («-мас бұрын»), -meden («-май/-мей»).",
+          "pairs_kk": [
+            {
+              "left": "-dıktan sonra",
+              "right": "«-ғаннан кейін»"
+            },
+            {
+              "left": "-meden önce",
+              "right": "«-мас бұрын»"
+            },
+            {
+              "left": "-meden",
+              "right": "«-май/-мей, істемей»"
+            }
+          ]
         },
         {
           "id": "tr-3-27-wr-05",
@@ -383,7 +493,10 @@
             "Müzik dinleyerek çalışıyorum"
           ],
           "explain_ru": "Müzik dinleyerek çalışıyorum — Я работаю, слушая музыку.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Музыка тыңдап жұмыс істеп жатырмын» сөйлемін құрастырыңыз:",
+          "explain_kk": "Müzik dinleyerek çalışıyorum — Музыка тыңдап жұмыс істеп жатырмын.",
+          "source_text_kk": "Музыка тыңдап жұмыс істеп жатырмын."
         },
         {
           "id": "tr-3-27-wr-06",
@@ -395,7 +508,9 @@
             "Yemek yedikten sonra çay içiyorum."
           ],
           "explain_ru": "«После того как» передаётся через -dıktan sonra (yedikten sonra), а -meden используется с önce («до того как»).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: «sonra» сөзінің алдында -meden емес, -dıktan/-dikten тұлғасы керек («Тамақ ішкеннен кейін шай ішемін»):",
+          "explain_kk": "«-ғаннан кейін» мағынасы -dıktan sonra (yedikten sonra) арқылы беріледі, ал -meden тек önce («бұрын») сөзімен қолданылады."
         },
         {
           "id": "tr-3-27-wr-07",
@@ -415,7 +530,9 @@
             "kitap okumak"
           ],
           "explain_ru": "Сначала душ (duş almak), потом ужин (yemek yemek), после ужина чай (çay içmek), перед сном книга (kitap okumak).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Eve gelince önce duş alıyorum. Yemek yedikten sonra çay içiyorum. Yatmadan önce kitap okuyorum» мәтіні бойынша кешкі істерді ретімен қойыңыз:",
+          "explain_kk": "Алдымен душ (duş almak), сосын кешкі ас (yemek yemek), тамақтан кейін шай (çay içmek), ұйықтамас бұрын кітап (kitap okumak)."
         },
         {
           "id": "tr-3-27-wr-08",
@@ -429,7 +546,10 @@
             "Yemek yerken konuşmuyorum"
           ],
           "explain_ru": "Суффикс -ken не подчиняется гармонии гласных и всегда пишется с e: yerken.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "-ken жұрнағын толықтырыңыз («Тамақ ішіп отырғанда сөйлемеймін»): «Yemek yer___ konuşmuyorum»",
+          "explain_kk": "-ken жұрнағы үндестік заңына бағынбайды және әрқашан e әрпімен жазылады: yerken.",
+          "source_text_kk": "Yemek yer___ (тамақ ішіп отырғанда) konuşmuyorum."
         }
       ]
     },
@@ -454,11 +574,25 @@
               "accepted": [
                 "открывает окно; завтракает",
                 "сначала открывает окно; завтракает"
+              ],
+              "question_kk": "Али алдымен не істейді және музыка тыңдап отырып не істейді?",
+              "options_kk": [
+                "алдымен терезені ашады; музыка тыңдап таңғы ас ішеді",
+                "алдымен таңғы ас ішеді; музыка тыңдап терезені ашады",
+                "алдымен душ қабылдайды; музыка тыңдап шай ішеді",
+                "алдымен кітап оқиды; музыка тыңдап кофе дайындайды"
+              ],
+              "accepted_kk": [
+                "терезені ашады; таңғы ас ішеді",
+                "алдымен терезені ашады; таңғы ас ішеді"
               ]
             }
           ],
           "explain_ru": "Kalkınca önce pencereyi açıyor (как только встаёт, открывает окно). Müzik dinleyerek kahvaltı yapıyor (завтракает, слушая музыку).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Алидің таңы. Әңгімені оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Kalkınca önce pencereyi açıyor (тұрысымен алдымен терезені ашады). Müzik dinleyerek kahvaltı yapıyor (музыка тыңдап таңғы ас ішеді).",
+          "passage_kk": "Ali kalkınca önce pencereyi açıyor. Kahve yapıp balkona (балконға) çıkıyor. Müzik dinleyerek kahvaltı yapıyor."
         },
         {
           "id": "tr-3-27-rd-02",
@@ -470,7 +604,11 @@
           "example_text": "Çalışırken müzik dinliyorum.",
           "example_ru": "Пока я работаю, я слушаю музыку.",
           "explain_ru": "Суффикс -ken всегда сохраняет форму -ken (не становится -kan): çocukken (в детстве), okurken (пока читаю), çalışırken (пока работаю).",
-          "audio": "tr/3-27/w04.mp3"
+          "audio": "tr/3-27/w04.mp3",
+          "prompt_kk": "Өзгермейтін «-ken» (кезінде, -ғанда) жұрнағын есте сақтаңыз:",
+          "explain_kk": "-ken жұрнағы әрқашан -ken күйінде сақталады (-kan болмайды): çocukken (бала кезде), okurken (оқып жатқанда), çalışırken (жұмыс істеп жатқанда).",
+          "translation_kk": "«кезінде, -ғанда»",
+          "example_kk": "Жұмыс істеп жатқанда музыка тыңдаймын."
         },
         {
           "id": "tr-3-27-rd-03",
@@ -486,7 +624,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Деепричастие -ip/-ıp («сделав и») соединяет два последовательных действия с одним подлежащим.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Yemek yapıp oturdu» сөйлемі нені білдіреді?",
+          "explain_kk": "-ip/-ıp көсемшесі бір бастауышқа қатысты екі бірізді әрекетті байланыстырады (қазақша «пісіріп отырды»).",
+          "options_kk": [
+            "Тамақ пісіріп, отырды.",
+            "Тамақ пісірмей отырды.",
+            "Отырғанда тамақ пісіреді.",
+            "Отырғаннан кейін тамақ пісіреді."
+          ]
         },
         {
           "id": "tr-3-27-rd-04",
@@ -502,7 +648,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "-meden önce — «до того как»: okula gitmeden önce.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Okula gitmeden önce kahvaltı yaparım» сөйлемінің аудармасын таңдаңыз:",
+          "explain_kk": "-meden önce — «-мас бұрын»: okula gitmeden önce.",
+          "options_kk": [
+            "Мектепке бармас бұрын таңғы ас ішемін.",
+            "Мектептен келгеннен кейін таңғы ас ішемін.",
+            "Таңғы ас ішпей мектепке барамын.",
+            "Мектепте болғанда таңғы ас ішемін."
+          ]
         },
         {
           "id": "tr-3-27-rd-05",
@@ -523,11 +677,25 @@
               "accepted": [
                 "читают по одному и отвечают по очереди",
                 "по одному и по очереди"
+              ],
+              "question_kk": "Достар сұрақтарды қалай талдайды?",
+              "options_kk": [
+                "бір-бірден оқып, кезекпен жауап береді",
+                "бір мезгілде тоқтамай жауап береді",
+                "үндемей оқып, сөйлеспейді",
+                "үйде жеке-жеке дайындалады"
+              ],
+              "accepted_kk": [
+                "бір-бірден оқып, кезекпен жауап береді",
+                "бір-бірден және кезекпен"
               ]
             }
           ],
           "explain_ru": "Soruları tek tek okuyoruz ve sırayla cevaplıyoruz — Читаем вопросы по одному и отвечаем по очереди.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Топтық жұмыс туралы жазбаны оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Soruları tek tek okuyoruz ve sırayla cevaplıyoruz — Сұрақтарды бір-бірден оқып, кезекпен жауап береміз.",
+          "passage_kk": "Biz her akşam birlikte ders çalışıyoruz. Soruları tek tek okuyoruz ve sırayla cevaplıyoruz. Sürekli pratik (тәжірибе) yaptıktan sonra Türkçe çok kolay oldu."
         },
         {
           "id": "tr-3-27-rd-06",
@@ -543,7 +711,16 @@
           ],
           "correct_index": 0,
           "explain_ru": "Суффикс -meden/-madan без слова önce означает «не делая чего-либо».",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Sözlüğe bakmadan okudum» нені білдіреді?",
+          "explain_kk": "önce сөзінсіз -meden/-madan жұрнағы «бірдеңе істемей» (-май/-мей) дегенді білдіреді.",
+          "question_text_kk": "Sözlüğe (сөздікке) bakmadan okudum.",
+          "options_kk": [
+            "Сөздікке қарамай оқыдым.",
+            "Сөздікке қарай салысымен оқыдым.",
+            "Сөздікке қарағаннан кейін оқыдым.",
+            "Сөздікке қарап отырып оқыдым."
+          ]
         },
         {
           "id": "tr-3-27-rd-07",
@@ -559,7 +736,16 @@
           ],
           "correct_index": 0,
           "explain_ru": "Gelip — деепричастие на -ip («придя и ...»).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Eve gelip çantamı bıraktım» сөйлемінің дұрыс аудармасын таңдаңыз:",
+          "explain_kk": "Gelip — -ip көсемшесі («келіп ...»).",
+          "question_text_kk": "Eve gelip çantamı bıraktım (қойып кеттім).",
+          "options_kk": [
+            "Үйге келіп, сөмкемді қойдым.",
+            "Үйге келмей, сөмкемді қойдым.",
+            "Үйге келе жатқанда сөмкемді көтеріп жүрдім.",
+            "Үйге келмес бұрын сөмкемді қойдым."
+          ]
         },
         {
           "id": "tr-3-27-rd-08",
@@ -575,10 +761,14 @@
           ],
           "correct_index": 0,
           "explain_ru": "Sürekli — постоянно, sırayla — по очереди, birlikte — вместе, aynı anda — одновременно.",
-          "audio": "tr/3-27/w10.mp3"
+          "audio": "tr/3-27/w10.mp3",
+          "prompt_kk": "Қай сөз «үнемі» дегенді білдіреді?",
+          "explain_kk": "Sürekli — үнемі, sırayla — кезекпен, birlikte — бірге, aynı anda — бір мезгілде.",
+          "question_text_kk": "үнемі"
         }
       ]
     }
   },
-  "review": "draft"
+  "review": "draft",
+  "title_kk": "Көсемшелер және бірізділік"
 }

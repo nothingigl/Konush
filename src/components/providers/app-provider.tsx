@@ -23,6 +23,7 @@ import {
   type SpeechRatePreference,
   type ThemePreference,
 } from '@/lib/db/dexie';
+import type { UiLang } from '@/lib/i18n/types';
 import { getSupabaseBrowserClient, isSupabaseConfigured } from '@/lib/supabase/client';
 import {
   deleteAccountAndLocalData,
@@ -43,6 +44,7 @@ interface CachedUiPrefs {
   theme?: ThemePreference;
   fontScale?: FontScalePreference;
   preferredCourse?: CourseId;
+  uiLang?: UiLang;
 }
 
 function writeCachedUiPrefs(prefs: CachedUiPrefs): void {
@@ -68,10 +70,23 @@ export function readCachedPreferredCourse(): CourseId | null {
   }
 }
 
+export function readCachedUiLang(): UiLang | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = window.localStorage.getItem(UI_PREFS_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as CachedUiPrefs;
+    return parsed.uiLang === 'kk' ? 'kk' : parsed.uiLang === 'ru' ? 'ru' : null;
+  } catch {
+    return null;
+  }
+}
+
 export interface AppContextValue {
   ready: boolean;
   isOnline: boolean;
   cloudSyncEnabled: boolean;
+  uiLang: UiLang;
   profile: LocalProfileRecord;
   unitProgressMap: Record<string, LocalUnitProgressRecord>;
   reviewStateMap: Record<string, LocalReviewStateRecord>;
@@ -80,6 +95,7 @@ export interface AppContextValue {
   todayXp: number;
   streakDays: number;
   syncStatus: SyncStatusReport;
+  setUiLang: (lang: UiLang) => Promise<void>;
   setPreferredCourse: (course: CourseId) => Promise<void>;
   setDailyGoalXp: (goal: DailyGoalXp) => Promise<void>;
   setDisplayName: (name: string) => Promise<void>;
@@ -141,13 +157,15 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const profileUserIdRef = useRef<string | null>(null);
   const syncInFlightRef = useRef(false);
 
-  // Apply theme (light/dark/system) and font-scale to document.documentElement
+  // Apply theme (light/dark/system), font-scale, and html lang to document.documentElement
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const root = document.documentElement;
     const theme = profile.theme ?? 'system';
     const fontScale = profile.fontScale ?? 'normal';
+    const uiLang = profile.uiLang === 'kk' ? 'kk' : 'ru';
 
+    root.lang = uiLang;
     root.setAttribute('data-font-scale', fontScale);
 
     const applyDark = (isDark: boolean) => {
@@ -172,7 +190,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     const listener = (e: MediaQueryListEvent) => applyDark(e.matches);
     media.addEventListener('change', listener);
     return () => media.removeEventListener('change', listener);
-  }, [profile.theme, profile.fontScale]);
+  }, [profile.theme, profile.fontScale, profile.uiLang]);
 
   const reloadFromDexie = useCallback(async () => {
     const db = getLocalDb();
@@ -184,15 +202,23 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       db.syncQueue.count(),
     ]);
 
-    profileUserIdRef.current = prof.userId;
+    const cachedLang = readCachedUiLang();
+    let effectiveProfile = prof;
+    if (cachedLang && cachedLang !== prof.uiLang && new Date(prof.updatedAt).getTime() === 0) {
+      effectiveProfile = { ...prof, uiLang: cachedLang };
+      await db.localProfile.put(effectiveProfile);
+    }
+
+    profileUserIdRef.current = effectiveProfile.userId;
     writeCachedUiPrefs({
-      theme: prof.theme ?? 'system',
-      fontScale: prof.fontScale ?? 'normal',
-      preferredCourse: prof.preferredCourse,
+      theme: effectiveProfile.theme ?? 'system',
+      fontScale: effectiveProfile.fontScale ?? 'normal',
+      preferredCourse: effectiveProfile.preferredCourse,
+      uiLang: effectiveProfile.uiLang === 'kk' ? 'kk' : 'ru',
     });
 
     const nowMs = Date.now();
-    setProfile(prof);
+    setProfile(effectiveProfile);
     setUnitProgressMap(Object.fromEntries(units.map((u) => [u.unitId, u])));
     setReviewStateMap(Object.fromEntries(reviews.map((r) => [r.unitId, r])));
     setDueReviews(reviews.filter((r) => new Date(r.dueAt).getTime() <= nowMs));
@@ -305,6 +331,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       unsubscribeAuth?.();
     };
   }, [cloudSyncEnabled, reloadFromDexie, triggerSync]);
+
+  const setUiLang = useCallback(
+    async (lang: UiLang) => {
+      setProfile((prev) => ({ ...prev, uiLang: lang }));
+      writeCachedUiPrefs({ uiLang: lang });
+      if (typeof document !== 'undefined') {
+        document.documentElement.lang = lang;
+      }
+      await updateLocalProfilePreferences({ uiLang: lang });
+      void triggerSync();
+    },
+    [triggerSync],
+  );
 
   const setPreferredCourse = useCallback(
     async (course: CourseId) => {
@@ -488,11 +527,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     };
   }, [dailyActivities, ready]);
 
+  const uiLang: UiLang = profile.uiLang === 'kk' ? 'kk' : 'ru';
+
   const contextValue = useMemo<AppContextValue>(
     () => ({
       ready,
       isOnline,
       cloudSyncEnabled,
+      uiLang,
       profile,
       unitProgressMap,
       reviewStateMap,
@@ -501,6 +543,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       todayXp,
       streakDays,
       syncStatus,
+      setUiLang,
       setPreferredCourse,
       setDailyGoalXp,
       setDisplayName,
@@ -523,6 +566,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       ready,
       isOnline,
       cloudSyncEnabled,
+      uiLang,
       profile,
       unitProgressMap,
       reviewStateMap,
@@ -531,6 +575,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       todayXp,
       streakDays,
       syncStatus,
+      setUiLang,
       setPreferredCourse,
       setDailyGoalXp,
       setDisplayName,

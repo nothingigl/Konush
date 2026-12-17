@@ -5,6 +5,7 @@
   "order": 14,
   "slug": "3-14-present-habits-aorist",
   "title_ru": "Привычки сейчас (-ır/-er)",
+  "title_kk": "Қазіргі әдеттер (кең шақ: -ır/-er)",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-14-w01",
       "text": "alışkanlık",
       "ru": "привычка",
+      "kk": "әдет",
       "audio": "tr/3-14/w01.mp3"
     },
     {
       "id": "tr-3-14-w02",
       "text": "düzenli",
       "ru": "регулярно",
+      "kk": "тұрақты түрде (жүйелі)",
       "audio": "tr/3-14/w02.mp3"
     },
     {
       "id": "tr-3-14-w03",
       "text": "nadiren",
       "ru": "редко",
+      "kk": "сирек",
       "audio": "tr/3-14/w03.mp3"
     },
     {
       "id": "tr-3-14-w04",
       "text": "her sabah",
       "ru": "каждое утро",
+      "kk": "әр таң сайын",
       "audio": "tr/3-14/w04.mp3"
     },
     {
       "id": "tr-3-14-w05",
       "text": "her akşam",
       "ru": "каждый вечер",
+      "kk": "әр кеш сайын",
       "audio": "tr/3-14/w05.mp3"
     },
     {
       "id": "tr-3-14-w06",
       "text": "duş almak",
       "ru": "принимать душ",
+      "kk": "душ қабылдау",
       "audio": "tr/3-14/w06.mp3"
     },
     {
       "id": "tr-3-14-w07",
       "text": "diş fırçalamak",
       "ru": "чистить зубы",
+      "kk": "тіс жуу (тазалау)",
       "audio": "tr/3-14/w07.mp3"
     },
     {
       "id": "tr-3-14-w08",
       "text": "yatmak",
       "ru": "ложиться",
+      "kk": "жату",
       "audio": "tr/3-14/w08.mp3"
     },
     {
       "id": "tr-3-14-w09",
       "text": "kalkmak",
       "ru": "вставать",
+      "kk": "тұру (ояну)",
       "audio": "tr/3-14/w09.mp3"
     },
     {
       "id": "tr-3-14-w10",
       "text": "giyinmek",
       "ru": "одеваться",
+      "kk": "киіну",
       "audio": "tr/3-14/w10.mp3"
     },
     {
       "id": "tr-3-14-w11",
       "text": "tıraş olmak",
       "ru": "бриться",
+      "kk": "қырыну",
       "audio": "tr/3-14/w11.mp3"
     },
     {
       "id": "tr-3-14-w12",
       "text": "alarm",
       "ru": "будильник",
+      "kk": "оятқыш (будильник)",
       "audio": "tr/3-14/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой ритуал (1/2): расскажите вслух о своём утре:",
+          "prompt_kk": "Менің күн тәртібім (1/2): таңғы әдетіңіз туралы дауыстап айтып беріңіз:",
           "target_text": "Her sabah alarmla kalkarım. Duş alırım. Giyinirim.",
           "translation_ru": "Каждое утро я встаю по будильнику. Принимаю душ. Одеваюсь.",
+          "translation_kk": "Әр таң сайын оятқышпен тұрамын. Душ қабылдаймын. Киінемін.",
           "explain_ru": "Настоящее-будущее время (аорист на -ar/-er/-ır/-ir) выражает регулярные привычки.",
+          "explain_kk": "Кең шақ (-ar/-er/-ır/-ir, аорист) тұрақты қайталанатын әдеттерді білдіреді (қазақша «-амын/-емін» ауыспалы осы шағы сияқты).",
           "audio": "tr/3-14/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой ритуал (2/2): расскажите о своём вечере:",
+          "prompt_kk": "Менің күн тәртібім (2/2): кешкі әдетіңіз туралы айтыңыз:",
           "target_text": "Akşam dişlerimi fırçalarım ve yatarım.",
           "translation_ru": "Вечером я чищу зубы и ложусь спать.",
+          "translation_kk": "Кешке тісімді жуамын да, жатамын.",
           "explain_ru": "Dişlerimi fırçalarım — я чищу (свои) зубы, yatarım — я ложусь (от yatmak).",
+          "explain_kk": "Dişlerimi fırçalarım — тістерімді жуамын (тазалаймын), yatarım — жатамын (yatmak етістігінен).",
           "audio": "tr/3-14/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что регулярно принимать душ и чистить зубы — хорошая привычка:",
+          "prompt_kk": "Тұрақты душ қабылдау және тіс жуу — жақсы әдет екенін айтыңыз:",
           "target_text": "Düzenli duş almak ve diş fırçalamak iyi bir alışkanlık.",
           "translation_ru": "Регулярно принимать душ и чистить зубы — хорошая привычка.",
+          "translation_kk": "Тұрақты түрде душ қабылдау және тіс жуу — жақсы әдет.",
           "explain_ru": "Düzenli — регулярно, duş almak — принимать душ, diş fırçalamak — чистить зубы, alışkanlık — привычка.",
+          "explain_kk": "Düzenli — тұрақты түрде, duş almak — душ қабылдау, diş fırçalamak — тіс жуу, alışkanlık — әдет.",
           "audio": "tr/3-14/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что каждый вечер вы читаете книгу и редко ложитесь поздно:",
+          "prompt_kk": "Әр кеш сайын кітап оқитыныңызды және сирек кеш жататыныңызды айтыңыз:",
           "target_text": "Her akşam kitap okurum ve nadiren geç yatarım.",
           "translation_ru": "Каждый вечер я читаю книгу и редко ложусь поздно.",
+          "translation_kk": "Әр кеш сайын кітап оқимын және сирек кеш жатамын.",
           "explain_ru": "Her akşam — каждый вечер, nadiren — редко.",
+          "explain_kk": "Her akşam — әр кеш сайын, nadiren — сирек.",
           "audio": "tr/3-14/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что утром вы хотите быстро одеться и побриться:",
+          "prompt_kk": "Таңертең тез киініп, қырынғыңыз келетінін айтыңыз:",
           "target_text": "Sabah hızlı giyinmek ve tıraş olmak istiyorum.",
           "translation_ru": "Утром я хочу быстро одеться и побриться.",
+          "translation_kk": "Таңертең тез киініп, қырынғым келеді.",
           "explain_ru": "Giyinmek — одеваться, tıraş olmak — бриться.",
+          "explain_kk": "Giyinmek — киіну, tıraş olmak — қырыну.",
           "audio": "tr/3-14/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что рано ложиться и рано вставать — очень хорошо:",
+          "prompt_kk": "Ерте жатып, ерте тұру өте жақсы екенін айтыңыз:",
           "target_text": "Erken yatmak ve erken kalkmak çok güzel.",
           "translation_ru": "Рано ложиться и рано вставать — очень хорошо.",
+          "translation_kk": "Ерте жату және ерте тұру өте жақсы.",
           "explain_ru": "Yatmak — ложиться, kalkmak — вставать.",
+          "explain_kk": "Yatmak — жату, kalkmak — тұру.",
           "audio": "tr/3-14/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш будильник звонит в семь утра:",
+          "prompt_kk": "Оятқышыңыз таңғы жетіде шырылдайтынын айтыңыз:",
           "target_text": "Alarm her sabah saat yedide çalar.",
           "translation_ru": "Будильник звонит каждое утро в семь часов.",
+          "translation_kk": "Оятқыш әр таң сайын сағат жетіде шырылдайды.",
           "explain_ru": "Alarm — будильник, çalar — звонит (аорист от çalmak).",
+          "explain_kk": "Alarm — оятқыш, çalar — шырылдайды (çalmak етістігінің кең шағы).",
           "audio": "tr/3-14/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы не пьёте кофе по вечерам:",
+          "prompt_kk": "Кешке кофе ішпейтініңізді айтыңыз:",
           "target_text": "Her akşam çay içerim, kahve içmem.",
           "translation_ru": "Каждый вечер я пью чай, кофе не пью.",
+          "translation_kk": "Әр кеш сайын шай ішемін, кофе ішпеймін.",
           "explain_ru": "Отрицание аориста в 1-м лице единственного числа: -mam/-mem (içmem — я не пью).",
+          "explain_kk": "Кең шақтың 1-жақ жекеше түрдегі болымсыз тұлғасы: -mam/-mem (içmem — ішпеймін).",
           "audio": "tr/3-14/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Режим Айше. Прослушайте запись и ответьте: когда встаёт Айше и как часто она поздно ложится?",
+          "prompt_kk": "Айшенің күн тәртібі. Жазбаны тыңдап, жауап беріңіз: Айше қашан тұрады және қаншалықты жиі кеш жатады?",
           "transcript": "Ayşe her sabah altıda kalkar. Düzenli spor yapar. Nadiren geç yatar.",
           "options": [
             "Встаёт в шесть, поздно ложится редко",
@@ -180,8 +218,15 @@
             "Встаёт в восемь, регулярно спит днём",
             "Встаёт в шесть, никогда не занимается спортом"
           ],
+          "options_kk": [
+            "Алтыда тұрады, сирек кеш жатады",
+            "Жетіде тұрады, күн сайын кеш жатады",
+            "Сегізде тұрады, күндіз тұрақты ұйықтайды",
+            "Алтыда тұрады, спортпен ешқашан айналыспайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Her sabah altıda kalkar — встаёт каждое утро в шесть; nadiren geç yatar — редко ложится поздно.",
+          "explain_kk": "Her sabah altıda kalkar — әр таң сайын алтыда тұрады; nadiren geç yatar — сирек кеш жатады.",
           "audio": "tr/3-14/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «привычка»:",
+          "prompt_kk": "Тыңдап, «әдет» сөзін түрікше жазыңыз:",
           "transcript": "alışkanlık",
-          "accepted": ["alışkanlık"],
+          "accepted": [
+            "alışkanlık"
+          ],
           "explain_ru": "Alışkanlık — привычка (обратите внимание на буквы ı и ş).",
+          "explain_kk": "Alışkanlık — әдет (ı және ş әріптеріне назар аударыңыз).",
           "audio": "tr/3-14/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «регулярно»:",
+          "prompt_kk": "Тыңдап, «тұрақты түрде (жүйелі)» сөзін түрікше жазыңыз:",
           "transcript": "düzenli",
-          "accepted": ["düzenli"],
+          "accepted": [
+            "düzenli"
+          ],
           "explain_ru": "Düzenli — регулярно, упорядоченно.",
+          "explain_kk": "Düzenli — тұрақты түрде, жүйелі, ретті.",
           "audio": "tr/3-14/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Али делает каждый вечер?",
+          "prompt_kk": "Әли әр кеш сайын не істейді?",
           "transcript": "Ali her akşam duş alır, dişlerini fırçalar ve saat onda yatar.",
           "options": [
             "Принимает душ, чистит зубы и ложится в десять",
@@ -216,8 +270,15 @@
             "Читает газету и пьёт кофе",
             "Ставит будильник на восемь и ужинает"
           ],
+          "options_kk": [
+            "Душ қабылдайды, тісін жуады және сағат онда жатады",
+            "Қырынады, таңғы ас ішеді және жұмысқа барады",
+            "Газет оқып, кофе ішеді",
+            "Оятқышты сегізге қойып, кешкі ас ішеді"
+          ],
           "correct_index": 0,
           "explain_ru": "Her akşam duş alır (принимает душ), dişlerini fırçalar (чистит зубы) ve saat onda yatar (ложится в 10).",
+          "explain_kk": "Her akşam duş alır (душ қабылдайды), dişlerini fırçalar (тісін жуады) ve saat onda yatar (сағат 10-да жатады).",
           "audio": "tr/3-14/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «редко»:",
+          "prompt_kk": "Тыңдап, «сирек» сөзін түрікше жазыңыз:",
           "transcript": "nadiren",
-          "accepted": ["nadiren"],
+          "accepted": [
+            "nadiren"
+          ],
           "explain_ru": "Nadiren — редко.",
+          "explain_kk": "Nadiren — сирек.",
           "audio": "tr/3-14/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «будильник»:",
+          "prompt_kk": "Тыңдап, «оятқыш (будильник)» сөзін түрікше жазыңыз:",
           "transcript": "alarm",
-          "accepted": ["alarm"],
+          "accepted": [
+            "alarm"
+          ],
           "explain_ru": "Alarm — будильник.",
+          "explain_kk": "Alarm — оятқыш (будильник).",
           "audio": "tr/3-14/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Мехмет не опаздывает на работу?",
+          "prompt_kk": "Мехмет неге жұмысқа кешікпейді?",
           "transcript": "Benim iyi bir alışkanlığım var: her sabah alarmla kalkarım, tıraş olurum ve hızlı giyinirim.",
           "options": [
             "Он встаёт по будильнику, бреется и быстро одевается",
@@ -252,8 +322,15 @@
             "Он не принимает душ утром",
             "Он редко ходит на работу"
           ],
+          "options_kk": [
+            "Ол оятқышпен тұрады, қырынады және тез киінеді",
+            "Ол үйден жұмыс істейді",
+            "Ол таңертең душ қабылдамайды",
+            "Ол жұмысқа сирек барады"
+          ],
           "correct_index": 0,
           "explain_ru": "Alarmla kalkarım (встаю по будильнику), tıraş olurum (бреюсь), hızlı giyinirim (быстро одеваюсь).",
+          "explain_kk": "Alarmla kalkarım (оятқышпен тұрамын), tıraş olurum (қырынамын), hızlı giyinirim (тез киінемін).",
           "audio": "tr/3-14/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки фразу «каждый вечер»:",
+          "prompt_kk": "Тыңдап, «әр кеш сайын» тіркесін түрікше жазыңыз:",
           "transcript": "her akşam",
-          "accepted": ["her akşam"],
+          "accepted": [
+            "her akşam"
+          ],
           "explain_ru": "Her akşam — каждый вечер.",
+          "explain_kk": "Her akşam — әр кеш сайын.",
           "audio": "tr/3-14/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Аорист: поставьте глагол «kalkmak» в форму «ben» («я встаю»):",
+          "prompt_kk": "Кең шақ (аорист): «kalkmak» етістігін «ben» жағына қойыңыз («мен тұрамын»):",
           "source_text": "kalkmak, ben → ?",
-          "accepted": ["kalkarım", "Ben kalkarım"],
+          "accepted": [
+            "kalkarım",
+            "Ben kalkarım"
+          ],
           "explain_ru": "Односложный глагол kalk- принимает аффикс -ar + -ım → kalkarım.",
+          "explain_kk": "Бір буынды kalk- етістігі -ar + -ım жұрнағын қабылдайды → kalkarım.",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Аорист: поставьте глагол «yatmak» в форму «sen» («ты ложишься»):",
+          "prompt_kk": "Кең шақ (аорист): «yatmak» етістігін «sen» жағына қойыңыз («сен жатасың»):",
           "source_text": "yatmak, sen → ?",
-          "accepted": ["yatarsın", "Sen yatarsın"],
+          "accepted": [
+            "yatarsın",
+            "Sen yatarsın"
+          ],
           "explain_ru": "Односложный глагол yat- принимает -ar + -sın → yatarsın.",
+          "explain_kk": "Бір буынды yat- етістігі -ar + -sın қабылдайды → yatarsın.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Аорист: поставьте глагол «almak» в форму «o» («он берёт / принимает»):",
+          "prompt_kk": "Кең шақ (аорист): «almak» етістігін «o» жағына қойыңыз («ол алады / қабылдайды»):",
           "source_text": "almak, o → ?",
-          "accepted": ["alır", "O alır"],
+          "accepted": [
+            "alır",
+            "O alır"
+          ],
           "explain_ru": "Глагол almak — исключение среди односложных: он принимает -ır → alır.",
+          "explain_kk": "almak етістігі — бір буындылар ішіндегі ерекшелік: ол -ır қабылдайды → alır.",
           "audio": null
         },
         {
@@ -305,9 +401,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Аорист: поставьте глагол «yapmak» в форму «biz» («мы делаем»):",
+          "prompt_kk": "Кең шақ (аорист): «yapmak» етістігін «biz» жағына қойыңыз («біз істейміз»):",
           "source_text": "yapmak, biz → ?",
-          "accepted": ["yaparız", "Biz yaparız"],
+          "accepted": [
+            "yaparız",
+            "Biz yaparız"
+          ],
           "explain_ru": "Односложный глагол yap- принимает -ar + -ız → yaparız.",
+          "explain_kk": "Бір буынды yap- етістігі -ar + -ız қабылдайды → yaparız.",
           "audio": null
         },
         {
@@ -315,9 +416,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Аорист: поставьте глагол «gitmek» в форму «onlar» («они ходят»):",
+          "prompt_kk": "Кең шақ (аорист): «gitmek» етістігін «onlar» жағына қойыңыз («олар барады»):",
           "source_text": "gitmek, onlar → ?",
-          "accepted": ["giderler", "Onlar giderler"],
+          "accepted": [
+            "giderler",
+            "Onlar giderler"
+          ],
           "explain_ru": "В gitmek происходит озвончение t → d: gid-er-ler → giderler.",
+          "explain_kk": "gitmek етістігінде t → d болып ұяңдайды: gid-er-ler → giderler.",
           "audio": null
         },
         {
@@ -325,9 +431,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Отрицание в аористе: переделайте «Ben kahve içerim» в отрицательную форму («Я не пью кофе»):",
+          "prompt_kk": "Кең шақтағы болымсыз түр: «Ben kahve içerim» сөйлемін болымсыз түрге айналдырыңыз («Мен кофе ішпеймін»):",
           "source_text": "Ben kahve içerim → отрицание",
-          "accepted": ["Ben kahve içmem", "Kahve içmem"],
+          "source_text_kk": "Ben kahve içerim → болымсыз түрі",
+          "accepted": [
+            "Ben kahve içmem",
+            "Kahve içmem"
+          ],
           "explain_ru": "В 1-м лице отрицательный аорист образуется с помощью -mam/-mem: içmem.",
+          "explain_kk": "1-жақта кең шақтың болымсыз түрі -mam/-mem арқылы жасалады: içmem.",
           "audio": null
         },
         {
@@ -335,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините ежедневные действия с их переводом:",
+          "prompt_kk": "Күнделікті іс-әрекеттерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "duş almak", "right": "принимать душ" },
-            { "left": "diş fırçalamak", "right": "чистить зубы" },
-            { "left": "giyinmek", "right": "одеваться" },
-            { "left": "tıraş olmak", "right": "бриться" }
+            {
+              "left": "duş almak",
+              "right": "принимать душ"
+            },
+            {
+              "left": "diş fırçalamak",
+              "right": "чистить зубы"
+            },
+            {
+              "left": "giyinmek",
+              "right": "одеваться"
+            },
+            {
+              "left": "tıraş olmak",
+              "right": "бриться"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "duş almak",
+              "right": "душ қабылдау"
+            },
+            {
+              "left": "diş fırçalamak",
+              "right": "тіс жуу (тазалау)"
+            },
+            {
+              "left": "giyinmek",
+              "right": "киіну"
+            },
+            {
+              "left": "tıraş olmak",
+              "right": "қырыну"
+            }
           ],
           "explain_ru": "Duş almak, diş fırçalamak, giyinmek, tıraş olmak.",
+          "explain_kk": "Duş almak, diş fırçalamak, giyinmek, tıraş olmak.",
           "audio": null
         },
         {
@@ -349,9 +493,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: исправьте аффикс аориста у глагола kalkmak («Я каждое утро встаю в шесть»):",
+          "prompt_kk": "Қатені түзе: kalkmak етістігінің кең шақ жұрнағын түзетіңіз («Мен әр таң сайын алтыда тұрамын»):",
           "buggy_text": "Ben her sabah altıda kalkırım.",
-          "accepted": ["Ben her sabah altıda kalkarım."],
+          "accepted": [
+            "Ben her sabah altıda kalkarım."
+          ],
           "explain_ru": "Односложный глагол kalkmak в аористе принимает -ar, а не -ır: kalkarım.",
+          "explain_kk": "Бір буынды kalkmak етістігі кең шақта -ır емес, -ar қабылдайды: kalkarım.",
           "audio": null
         }
       ]
@@ -363,21 +511,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Утро Мехмета. Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Мехметтің таңы. Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Mehmet her sabah erken kalkar. Duş alır, tıraş olur, giyinir. Sonra kahvaltı yapar. Nadiren geç kalır.",
           "questions": [
             {
               "question_ru": "Что Мехмет делает после душа?",
+              "question_kk": "Мехмет душтан кейін не істейді?",
               "options": [
                 "бреется и одевается (tıraş olur, giyinir)",
                 "сразу ложится спать",
                 "чистит зубы и читает книгу",
                 "занимается спортом"
               ],
+              "options_kk": [
+                "қырынады және киінеді (tıraş olur, giyinir)",
+                "бірден ұйықтауға жатады",
+                "тісін жуып, кітап оқиды",
+                "спортпен айналысады"
+              ],
               "correct_index": 0,
-              "accepted": ["бреется и одевается", "tıraş olur, giyinir", "tıraş olur ve giyinir"]
+              "accepted": [
+                "бреется и одевается",
+                "tıraş olur, giyinir",
+                "tıraş olur ve giyinir"
+              ],
+              "accepted_kk": [
+                "қырынады және киінеді",
+                "tıraş olur, giyinir",
+                "tıraş olur ve giyinir"
+              ]
             }
           ],
           "explain_ru": "Duş alır, tıraş olur, giyinir — Принимает душ, бреется, одевается.",
+          "explain_kk": "Duş alır, tıraş olur, giyinir — Душ қабылдайды, қырынады, киінеді.",
           "audio": null
         },
         {
@@ -385,11 +551,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «giyinmek»:",
+          "prompt_kk": "«giyinmek» етістігін есте сақтаңыз:",
           "target_text": "giyinmek",
           "translation_ru": "одеваться",
+          "translation_kk": "киіну",
           "example_text": "Her sabah duştan sonra hızlı giyinirim.",
           "example_ru": "Каждое утро после душа я быстро одеваюсь.",
+          "example_kk": "Әр таң сайын душтан кейін тез киінемін.",
           "explain_ru": "Многосложный глагол giyin- принимает в аористе узкую гласную -ir: giyinirim.",
+          "explain_kk": "Көп буынды giyin- етістігі кең шақта қысаң дауыстылы -ir жұрнағын қабылдайды: giyinirim.",
           "audio": "tr/3-14/w10.mp3"
         },
         {
@@ -397,10 +567,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «alışkanlık»:",
+          "prompt_kk": "«alışkanlık» сөзінің аудармасын таңдаңыз:",
           "question_text": "alışkanlık",
-          "options": ["привычка", "будильник", "завтрак", "расписание"],
+          "options": [
+            "привычка",
+            "будильник",
+            "завтрак",
+            "расписание"
+          ],
+          "options_kk": [
+            "әдет",
+            "оятқыш",
+            "таңғы ас",
+            "кесте"
+          ],
           "correct_index": 0,
           "explain_ru": "Alışkanlık — привычка.",
+          "explain_kk": "Alışkanlık — әдет.",
           "audio": "tr/3-14/w01.mp3"
         },
         {
@@ -408,10 +591,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «nadiren»?",
+          "prompt_kk": "«nadiren» сөзі нені білдіреді?",
           "question_text": "nadiren",
-          "options": ["редко", "регулярно", "каждое утро", "всегда"],
+          "options": [
+            "редко",
+            "регулярно",
+            "каждое утро",
+            "всегда"
+          ],
+          "options_kk": [
+            "сирек",
+            "тұрақты түрде",
+            "әр таң сайын",
+            "әрқашан"
+          ],
           "correct_index": 0,
           "explain_ru": "Nadiren — редко (антоним düzenli — регулярно).",
+          "explain_kk": "Nadiren — сирек (düzenli — тұрақты түрде сөзінің антонимі).",
           "audio": "tr/3-14/w03.mp3"
         },
         {
@@ -419,6 +615,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод фразы «diş fırçalamak»:",
+          "prompt_kk": "«diş fırçalamak» тіркесінің дұрыс аудармасын таңдаңыз:",
           "question_text": "diş fırçalamak",
           "options": [
             "чистить зубы",
@@ -426,8 +623,15 @@
             "бриться",
             "одеваться"
           ],
+          "options_kk": [
+            "тіс жуу (тазалау)",
+            "душ қабылдау",
+            "қырыну",
+            "киіну"
+          ],
           "correct_index": 0,
           "explain_ru": "Diş — зуб, fırçalamak — чистить щёткой.",
+          "explain_kk": "Diş — тіс, fırçalamak — щеткамен тазалау.",
           "audio": "tr/3-14/w07.mp3"
         },
         {
@@ -435,21 +639,42 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте распорядок дня Элиф и ответьте на вопрос:",
+          "prompt_kk": "Элифтің күн тәртібін оқып, сұраққа жауап беріңіз:",
           "passage": "Elif'in düzenli bir hayatı (жизнь) var. Her sabah alarmla yedide kalkar. Her akşam kitap okur ve saat on birde yatar.",
+          "passage_kk": "Elif'in düzenli bir hayatı (өмірі) var. Her sabah alarmla yedide kalkar. Her akşam kitap okur ve saat on birde yatar.",
           "questions": [
             {
               "question_ru": "Во сколько Элиф обычно ложится спать?",
+              "question_kk": "Элиф әдетте сағат нешеде ұйықтауға жатады?",
               "options": [
                 "в одиннадцать (on birde)",
                 "в семь (yedide)",
                 "в девять (dokuzda)",
                 "в десять (onda)"
               ],
+              "options_kk": [
+                "он бірде (on birde)",
+                "жетіде (yedide)",
+                "тоғызда (dokuzda)",
+                "онда (onda)"
+              ],
               "correct_index": 0,
-              "accepted": ["в одиннадцать", "в 11", "11", "on birde"]
+              "accepted": [
+                "в одиннадцать",
+                "в 11",
+                "11",
+                "on birde"
+              ],
+              "accepted_kk": [
+                "он бірде",
+                "11-де",
+                "11",
+                "on birde"
+              ]
             }
           ],
           "explain_ru": "Saat on birde yatar — Ложится в одиннадцать часов.",
+          "explain_kk": "Saat on birde yatar — Сағат он бірде жатады.",
           "audio": null
         },
         {
@@ -457,10 +682,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «tıraş olmak»:",
+          "prompt_kk": "«tıraş olmak» тіркесінің аудармасын таңдаңыз:",
           "question_text": "tıraş olmak",
-          "options": ["бриться", "вставать", "ложиться", "принимать душ"],
+          "options": [
+            "бриться",
+            "вставать",
+            "ложиться",
+            "принимать душ"
+          ],
+          "options_kk": [
+            "қырыну",
+            "тұру",
+            "жату",
+            "душ қабылдау"
+          ],
           "correct_index": 0,
           "explain_ru": "Tıraş olmak — бриться.",
+          "explain_kk": "Tıraş olmak — қырыну.",
           "audio": "tr/3-14/w11.mp3"
         },
         {
@@ -468,10 +706,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Она не пьёт молоко» в аористе (3-е лицо)?",
+          "prompt_kk": "Кең шақта «Ол сүт ішпейді» (3-жақ) деп қалай айтады?",
           "question_text": "O süt ___.",
-          "options": ["içmez", "içmem", "içer", "içmezsin"],
+          "options": [
+            "içmez",
+            "içmem",
+            "içer",
+            "içmezsin"
+          ],
           "correct_index": 0,
           "explain_ru": "В 3-м лице отрицательный аорист имеет аффикс -maz/-mez: içmez.",
+          "explain_kk": "3-жақта кең шақтың болымсыз түрі -maz/-mez жұрнағымен жасалады: içmez (қазақша «ішпес» тұлғасымен түбірлес).",
           "audio": null
         }
       ]

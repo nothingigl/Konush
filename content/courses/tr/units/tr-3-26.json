@@ -12,73 +12,85 @@
       "id": "tr-3-26-w01",
       "text": "-dığı için",
       "ru": "потому что",
-      "audio": "tr/3-26/w01.mp3"
+      "audio": "tr/3-26/w01.mp3",
+      "kk": "себебі, болғандықтан"
     },
     {
       "id": "tr-3-26-w02",
       "text": "yüzünden",
       "ru": "из-за (плохого)",
-      "audio": "tr/3-26/w02.mp3"
+      "audio": "tr/3-26/w02.mp3",
+      "kk": "кесірінен, салдарынан (жағымсыз)"
     },
     {
       "id": "tr-3-26-w03",
       "text": "sayesinde",
       "ru": "благодаря",
-      "audio": "tr/3-26/w03.mp3"
+      "audio": "tr/3-26/w03.mp3",
+      "kk": "арқасында"
     },
     {
       "id": "tr-3-26-w04",
       "text": "rağmen",
       "ru": "несмотря на",
-      "audio": "tr/3-26/w04.mp3"
+      "audio": "tr/3-26/w04.mp3",
+      "kk": "қарамастан"
     },
     {
       "id": "tr-3-26-w05",
       "text": "eğer",
       "ru": "если",
-      "audio": "tr/3-26/w05.mp3"
+      "audio": "tr/3-26/w05.mp3",
+      "kk": "егер"
     },
     {
       "id": "tr-3-26-w06",
       "text": "-sa/-se",
       "ru": "«если» (суффикс)",
-      "audio": "tr/3-26/w06.mp3"
+      "audio": "tr/3-26/w06.mp3",
+      "kk": "«егер» (шартты рай жұрнағы)"
     },
     {
       "id": "tr-3-26-w07",
       "text": "o yüzden",
       "ru": "вот почему",
-      "audio": "tr/3-26/w07.mp3"
+      "audio": "tr/3-26/w07.mp3",
+      "kk": "сондықтан, міне сол себепті"
     },
     {
       "id": "tr-3-26-w08",
       "text": "öyleyse",
       "ru": "раз так",
-      "audio": "tr/3-26/w08.mp3"
+      "audio": "tr/3-26/w08.mp3",
+      "kk": "олай болса, ендеше"
     },
     {
       "id": "tr-3-26-w09",
       "text": "sebep",
       "ru": "причина",
-      "audio": "tr/3-26/w09.mp3"
+      "audio": "tr/3-26/w09.mp3",
+      "kk": "себеп"
     },
     {
       "id": "tr-3-26-w10",
       "text": "sonuç",
       "ru": "результат",
-      "audio": "tr/3-26/w10.mp3"
+      "audio": "tr/3-26/w10.mp3",
+      "kk": "нәтиже"
     },
     {
       "id": "tr-3-26-w11",
       "text": "demek ki",
       "ru": "значит",
-      "audio": "tr/3-26/w11.mp3"
+      "audio": "tr/3-26/w11.mp3",
+      "kk": "демек, сонда"
     },
     {
       "id": "tr-3-26-w12",
       "text": "başarmak",
       "ru": "добиться",
-      "audio": "tr/3-26/w12.mp3"
+      "audio": "tr/3-26/w12.mp3",
+      "kk": "жетістікке жету, қол жеткізу"
     }
   ],
   "skills": {
@@ -92,7 +104,10 @@
           "target_text": "Neden eve gittin? Hava soğuk olduğu için. Neden gelmedin? Yağmur yüzünden. Nasıl başardın? Öğretmenim sayesinde.",
           "translation_ru": "Почему ты пошёл домой? Потому что погода холодная. Почему не пришёл? Из-за дождя. Как ты добился успеха? Благодаря моему учителю.",
           "explain_ru": "Конструкция -dığı için выражает причину («потому что»), yüzünden — негативную причину («из-за»), sayesinde — позитивную («благодаря»); başarmak — добиться.",
-          "audio": "tr/3-26/sp-01.mp3"
+          "audio": "tr/3-26/sp-01.mp3",
+          "prompt_kk": "Неге? (1/2): -dığı için, yüzünden және sayesinde сөздерін қолданып, себеп туралы сұрақтарға дауыстап жауап беріңіз:",
+          "explain_kk": "-dığı için құрылымы себепті («болғандықтан»), yüzünden — жағымсыз себепті («кесірінен»), sayesinde — жағымды себепті («арқасында») білдіреді; başarmak — қол жеткізу, жетістікке жету.",
+          "translation_kk": "Неге үйге кеттің? Күн суық болғандықтан. Неге келмедің? Жаңбырдың кесірінен. Қалай жетістікке жеттің? Мұғалімімнің арқасында."
         },
         {
           "id": "tr-3-26-sp-02",
@@ -102,7 +117,10 @@
           "target_text": "Eğer yarın hava güzel olursa parka gideriz.",
           "translation_ru": "Если завтра погода будет хорошей, мы пойдём в парк.",
           "explain_ru": "Слово eğer усиливает условие, а главный носитель значения «если» — суффикс -sa/-se (olursa).",
-          "audio": "tr/3-26/sp-02.mp3"
+          "audio": "tr/3-26/sp-02.mp3",
+          "prompt_kk": "Неге? (2/2): eğer және -sa/-se жұрнағымен шартты сөйлем айтыңыз:",
+          "explain_kk": "eğer сөзі шартты күшейтеді, ал «егер» мағынасын беретін негізгі көрсеткіш — шартты рай жұрнағы -sa/-se (olursa — болса, қазақша -са/-се сияқты).",
+          "translation_kk": "Егер ертең ауа райы жақсы болса, саябаққа барамыз."
         },
         {
           "id": "tr-3-26-sp-03",
@@ -112,7 +130,10 @@
           "target_text": "Çok çalıştım, o yüzden başardım. Sonuç iyi, demek ki doğru yoldayız.",
           "translation_ru": "Я много работал, вот почему я добился успеха. Результат хороший, значит, мы на правильном пути.",
           "explain_ru": "O yüzden — вот почему, sonuç — результат, demek ki — значит, başarmak — добиться.",
-          "audio": "tr/3-26/sp-03.mp3"
+          "audio": "tr/3-26/sp-03.mp3",
+          "prompt_kk": "«o yüzden» және «demek ki» сөздерімен себеп пен нәтиже туралы айтыңыз:",
+          "explain_kk": "O yüzden — сондықтан, sonuç — нәтиже, demek ki — демек, başarmak — жетістікке жету.",
+          "translation_kk": "Көп еңбектендім, сондықтан жетістікке жеттім. Нәтиже жақсы, демек, дұрыс жолдамыз."
         },
         {
           "id": "tr-3-26-sp-04",
@@ -122,7 +143,10 @@
           "target_text": "Yarın müsait değilsin, öyleyse başka zaman buluşalım.",
           "translation_ru": "Завтра ты не свободен, раз так — давай встретимся в другой раз.",
           "explain_ru": "Öyleyse — раз так, в таком случае.",
-          "audio": "tr/3-26/sp-04.mp3"
+          "audio": "tr/3-26/sp-04.mp3",
+          "prompt_kk": "«öyleyse» (олай болса) сөзімен қорытынды жасаңыз:",
+          "explain_kk": "Öyleyse — олай болса, ендеше.",
+          "translation_kk": "Ертең бос емессің, олай болса басқа уақытта кездесейік."
         },
         {
           "id": "tr-3-26-sp-05",
@@ -132,7 +156,10 @@
           "target_text": "Bunun sebebi ne? Her sebep bir sonuç doğurur.",
           "translation_ru": "Какова причина этого? Каждая причина порождает результат.",
           "explain_ru": "Sebep — причина (перед гласной p → b: sebebi), sonuç — результат.",
-          "audio": "tr/3-26/sp-05.mp3"
+          "audio": "tr/3-26/sp-05.mp3",
+          "prompt_kk": "Себебін сұрап, нәтижесін атаңыз:",
+          "explain_kk": "Sebep — себеп (дауысты алдында p → b: sebebi), sonuç — нәтиже.",
+          "translation_kk": "Мұның себебі не? Әр себеп бір нәтиже тудырады."
         },
         {
           "id": "tr-3-26-sp-06",
@@ -142,7 +169,10 @@
           "target_text": "Yağmura rağmen ormanda yürüdük. Ama hava çok güzeldi.",
           "translation_ru": "Несмотря на дождь, мы гуляли в лесу. Но воздух был очень хорошим.",
           "explain_ru": "Послелог rağmen требует перед собой дательного падежа -a/-e: yağmura rağmen.",
-          "audio": "tr/3-26/sp-06.mp3"
+          "audio": "tr/3-26/sp-06.mp3",
+          "prompt_kk": "«Қарамастан» (rağmen) шылауымен сөйлем айтыңыз:",
+          "explain_kk": "rağmen шылауы алдындағы сөздің барыс септікте (-a/-e) тұруын талап етеді: yağmura rağmen (жаңбырға қарамастан).",
+          "translation_kk": "Жаңбырға қарамастан орманда серуендедік. Бірақ ауа өте жақсы болды."
         },
         {
           "id": "tr-3-26-sp-07",
@@ -152,7 +182,10 @@
           "target_text": "Kar yağdığı için yol kapalı. O yüzden evde kaldık.",
           "translation_ru": "Потому что пошёл снег, дорога закрыта. Вот почему мы остались дома.",
           "explain_ru": "Yağ-dığı için — потому что пошёл (снег/дождь); o yüzden — вот почему.",
-          "audio": "tr/3-26/sp-07.mp3"
+          "audio": "tr/3-26/sp-07.mp3",
+          "prompt_kk": "«yağmak» етістігімен -dığı için құрылымын жаттықтырыңыз:",
+          "explain_kk": "Yağ-dığı için — жауғандықтан; o yüzden — сондықтан.",
+          "translation_kk": "Қар жауғандықтан жол жабық. Сондықтан үйде қалдық."
         },
         {
           "id": "tr-3-26-sp-08",
@@ -162,7 +195,10 @@
           "target_text": "Düzenli çalışırsan başarmak çok kolay. Demek ki vazgeçmemelisin.",
           "translation_ru": "Если будешь регулярно заниматься, добиться успеха очень легко. Значит, нельзя сдаваться.",
           "explain_ru": "Çalışırsan (суффикс -sa/-se + -n «ты»), başarmak — добиться, demek ki — значит.",
-          "audio": "tr/3-26/sp-08.mp3"
+          "audio": "tr/3-26/sp-08.mp3",
+          "prompt_kk": "Еңбектің арқасында жетістікке жетуге болатынын айтыңыз:",
+          "explain_kk": "Çalışırsan (-sa/-se шартты райы + -n «сен»), başarmak — жетістікке жету, demek ki — демек.",
+          "translation_kk": "Жүйелі түрде дайындалсаң, жетістікке жету өте оңай. Демек, берілмеуің керек."
         }
       ]
     },
@@ -182,7 +218,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "1) Hasta olduğum için (причина), 2) Eğer ... olursa (условие), 3) Yorgun olmama rağmen (несмотря на).",
-          "audio": "tr/3-26/ls-01.mp3"
+          "audio": "tr/3-26/ls-01.mp3",
+          "prompt_kk": "Себеп, шарт әлде «қарамастан»? Үш сөйлемді тыңдап, олардың ретін анықтаңыз:",
+          "explain_kk": "1) Hasta olduğum için (себеп), 2) Eğer ... olursa (шарт), 3) Yorgun olmama rağmen (қарамастан).",
+          "options_kk": [
+            "1) себеп, 2) шарт, 3) қарамастан",
+            "1) шарт, 2) себеп, 3) қарамастан",
+            "1) қарамастан, 2) себеп, 3) шарт",
+            "1) себеп, 2) қарамастан, 3) шарт"
+          ]
         },
         {
           "id": "tr-3-26-ls-02",
@@ -194,7 +238,9 @@
             "sebep"
           ],
           "explain_ru": "Sebep — причина.",
-          "audio": "tr/3-26/ls-02.mp3"
+          "audio": "tr/3-26/ls-02.mp3",
+          "prompt_kk": "Тыңдап, «себеп» сөзін түрікше жазыңыз:",
+          "explain_kk": "Sebep — себеп."
         },
         {
           "id": "tr-3-26-ls-03",
@@ -206,7 +252,9 @@
             "sonuç"
           ],
           "explain_ru": "Sonuç — результат.",
-          "audio": "tr/3-26/ls-03.mp3"
+          "audio": "tr/3-26/ls-03.mp3",
+          "prompt_kk": "Тыңдап, «нәтиже» сөзін түрікше жазыңыз:",
+          "explain_kk": "Sonuç — нәтиже."
         },
         {
           "id": "tr-3-26-ls-04",
@@ -222,7 +270,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Demek ki — значит, öyleyse — раз так.",
-          "audio": "tr/3-26/ls-04.mp3"
+          "audio": "tr/3-26/ls-04.mp3",
+          "prompt_kk": "Айше жаттығуға неге келмеді?",
+          "explain_kk": "Demek ki — демек, öyleyse — олай болса.",
+          "options_kk": [
+            "Демек, әлі ауырып жатыр; олай болса оған хабарлама жазайық",
+            "Ол жеңіске жетті және тойлап жатыр",
+            "Ол дауылдың кесірінен кешігіп қалды",
+            "Ол достарымен киноға кетті"
+          ]
         },
         {
           "id": "tr-3-26-ls-05",
@@ -234,7 +290,9 @@
             "o yüzden"
           ],
           "explain_ru": "O yüzden — вот почему, поэтому.",
-          "audio": "tr/3-26/ls-05.mp3"
+          "audio": "tr/3-26/ls-05.mp3",
+          "prompt_kk": "Тыңдап, «сондықтан» тіркесін түрікше жазыңыз:",
+          "explain_kk": "O yüzden — сондықтан, міне сол себепті."
         },
         {
           "id": "tr-3-26-ls-06",
@@ -246,7 +304,9 @@
             "öyleyse"
           ],
           "explain_ru": "Öyleyse — раз так, в таком случае.",
-          "audio": "tr/3-26/ls-06.mp3"
+          "audio": "tr/3-26/ls-06.mp3",
+          "prompt_kk": "Тыңдап, «олай болса» сөзін түрікше жазыңыз:",
+          "explain_kk": "Öyleyse — олай болса, ендеше."
         },
         {
           "id": "tr-3-26-ls-07",
@@ -262,7 +322,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yeni oyuncu sayesinde (благодаря новому игроку), fırtına yüzünden (из-за бури).",
-          "audio": "tr/3-26/ls-07.mp3"
+          "audio": "tr/3-26/ls-07.mp3",
+          "prompt_kk": "Команда кімнің арқасында жеңіске жетті?",
+          "explain_kk": "Yeni oyuncu sayesinde (жаңа ойыншының арқасында), fırtına yüzünden (дауылдың кесірінен).",
+          "options_kk": [
+            "жаңа ойыншының арқасында (дауылдың кесірінен ойын қиын болса да)",
+            "төрешінің арқасында",
+            "қарсылас келмегендіктен",
+            "күн ашық болғандықтан"
+          ]
         },
         {
           "id": "tr-3-26-ls-08",
@@ -274,7 +342,9 @@
             "başarmak"
           ],
           "explain_ru": "Başarmak — добиться, преуспеть.",
-          "audio": "tr/3-26/ls-08.mp3"
+          "audio": "tr/3-26/ls-08.mp3",
+          "prompt_kk": "Тыңдап, «жетістікке жету / қол жеткізу» етістігін түрікше жазыңыз:",
+          "explain_kk": "Başarmak — жетістікке жету, қол жеткізу."
         }
       ]
     },
@@ -304,7 +374,9 @@
             }
           ],
           "explain_ru": "Yüzünden — из-за (плохого), sayesinde — благодаря (хорошему), rağmen — несмотря на, eğer — если.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Сәйкестендір: әр бос орынға дұрыс көмекші сөзді таңдаңыз:",
+          "explain_kk": "Yüzünden — кесірінен (жағымсыз), sayesinde — арқасында (жағымды), rağmen — қарамастан, eğer — егер."
         },
         {
           "id": "tr-3-26-wr-02",
@@ -330,7 +402,27 @@
             }
           ],
           "explain_ru": "-dığı için (потому что), -sa/-se (суффикс условия), o yüzden (вот почему), demek ki (значит).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Шылаулар мен жұрнақтарды қазақша мағынасымен сәйкестендіріңіз:",
+          "explain_kk": "-dığı için (болғандықтан), -sa/-se (шартты рай жұрнағы), o yüzden (сондықтан), demek ki (демек).",
+          "pairs_kk": [
+            {
+              "left": "-dığı için",
+              "right": "себебі, болғандықтан"
+            },
+            {
+              "left": "-sa/-se",
+              "right": "«егер» (шартты рай жұрнағы)"
+            },
+            {
+              "left": "o yüzden",
+              "right": "сондықтан"
+            },
+            {
+              "left": "demek ki",
+              "right": "демек"
+            }
+          ]
         },
         {
           "id": "tr-3-26-wr-03",
@@ -343,7 +435,10 @@
             "Arkadaşım sayesinde işi buldum"
           ],
           "explain_ru": "Для положительной причины используется sayesinde (благодаря).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Арқасында» (sayesinde) сөзін қойыңыз: «Arkadaşım ___ işi buldum»",
+          "explain_kk": "Жағымды себеп үшін sayesinde (арқасында) сөзі қолданылады.",
+          "source_text_kk": "Arkadaşım ___ (арқасында) işi buldum."
         },
         {
           "id": "tr-3-26-wr-04",
@@ -364,7 +459,10 @@
             "Eğer yarın hava güzel olursa parka gideriz"
           ],
           "explain_ru": "Eğer yarın hava güzel olursa parka gideriz.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Егер ертең ауа райы жақсы болса, саябаққа барамыз» сөйлемін құрастырыңыз:",
+          "explain_kk": "Eğer yarın hava güzel olursa parka gideriz.",
+          "source_text_kk": "Егер ертең ауа райы жақсы болса, саябаққа барамыз."
         },
         {
           "id": "tr-3-26-wr-05",
@@ -376,7 +474,9 @@
             "Yağmur yüzünden evde kaldık."
           ],
           "explain_ru": "Sayesinde значит «благодаря» (хорошая причина), а «из-за (плохого)» — yüzünden.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: жағымсыз себеп («жаңбырдың кесірінен үйде қалдық») үшін sayesinde емес, yüzünden керек:",
+          "explain_kk": "Sayesinde «арқасында» (жағымды себеп), ал «кесірінен (жағымсыз)» — yüzünden."
         },
         {
           "id": "tr-3-26-wr-06",
@@ -389,7 +489,10 @@
             "Fırtınaya rağmen dışarı çıktı"
           ],
           "explain_ru": "Fırtınaya rağmen — несмотря на бурю.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Қарамастан» (rağmen) сөзін толықтырыңыз: «Fırtınaya ___ dışarı çıktı»",
+          "explain_kk": "Fırtınaya rağmen — дауылға қарамастан.",
+          "source_text_kk": "Fırtınaya ___ (қарамастан) dışarı çıktı."
         },
         {
           "id": "tr-3-26-wr-07",
@@ -408,7 +511,10 @@
             "Sebep belli ama sonuç ne"
           ],
           "explain_ru": "Sebep — причина (belli — ясный/известный), sonuç — результат.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Себебі белгілі, ал нәтижесі қандай?» сөйлемін құрастырыңыз:",
+          "explain_kk": "Sebep — себеп (belli — белгілі), sonuç — нәтиже.",
+          "source_text_kk": "Себебі белгілі, ал нәтижесі қандай?"
         },
         {
           "id": "tr-3-26-wr-08",
@@ -423,7 +529,9 @@
           ],
           "odd_index": 3,
           "explain_ru": "Eğer («если») вводит условие, а -dığı için, yüzünden и o yüzden связаны с причиной и следствием.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Артығын табыңыз: қай сөз себеп-салдарды емес, шартты білдіреді?",
+          "explain_kk": "Eğer («егер») шартты білдіреді, ал -dığı için, yüzünden және o yüzden себеп пен салдарға қатысты."
         }
       ]
     },
@@ -448,11 +556,24 @@
               "accepted": [
                 "болеет; если завтра выздоровеет",
                 "потому что болеет; если завтра выздоровеет"
+              ],
+              "question_kk": "Али жұмысқа неге бармады және қашан барады?",
+              "options_kk": [
+                "ауырып қалғандықтан; ертең жазылса барады",
+                "жаңбырдың кесірінен; кешке барады",
+                "демалыс күнінің арқасында; келесі аптада барады",
+                "шаршағандықтан; арғы күні барады"
+              ],
+              "accepted_kk": [
+                "ауырып қалды; ертең жазылса",
+                "ауырып қалғандықтан; ертең жазылса"
               ]
             }
           ],
           "explain_ru": "Çünkü hasta (потому что болен). Eğer yarın iyileşirse işe gidecek (если завтра выздоровеет, пойдёт на работу; суффикс -sa/-se → iyileşirse).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Неге бармады? Мәтінді оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Çünkü hasta (өйткені ауру). Eğer yarın iyileşirse işe gidecek (егер ертең жазылса, жұмысқа барады; шартты рай -sa/-se → iyileşirse)."
         },
         {
           "id": "tr-3-26-rd-02",
@@ -464,7 +585,11 @@
           "example_text": "Çok çalıştığı için sınavı kazandı.",
           "example_ru": "Потому что он много занимался, он сдал экзамен.",
           "explain_ru": "Аффикс -dık/-dik/-duk/-dük (-tık/-tik/-tuk/-tük) + притяжательный аффикс + için передаёт причину: yağdığı için, çalıştığım için, hasta olduğum için.",
-          "audio": "tr/3-26/w01.mp3"
+          "audio": "tr/3-26/w01.mp3",
+          "prompt_kk": "«-dığı için» (болғандықтан, себебі) себеп құрылымын есте сақтаңыз:",
+          "explain_kk": "-dık/-dik/-duk/-dük (-tık/-tik/-tuk/-tük) жұрнағы + тәуелдік жалғауы + için себепті білдіреді: yağdığı için, çalıştığım için, hasta olduğum için.",
+          "translation_kk": "себебі, болғандықтан",
+          "example_kk": "Көп дайындалғандықтан емтиханнан өтті."
         },
         {
           "id": "tr-3-26-rd-03",
@@ -480,7 +605,10 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yüzünden — из-за (негативная причина), sayesinde — благодаря (позитивная причина).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Кесірінен (жағымсыз)» және «арқасында (жағымды)» ретінде қай сөз жұбын есте сақтау керек?",
+          "explain_kk": "Yüzünden — кесірінен (жағымсыз себеп), sayesinde — арқасында (жағымды себеп).",
+          "question_text_kk": "кесірінен / арқасында"
         },
         {
           "id": "tr-3-26-rd-04",
@@ -496,7 +624,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Öyleyse — раз так, в таком случае.",
-          "audio": "tr/3-26/w08.mp3"
+          "audio": "tr/3-26/w08.mp3",
+          "prompt_kk": "«öyleyse» сөзі нені білдіреді?",
+          "explain_kk": "Öyleyse — олай болса, ендеше.",
+          "options_kk": [
+            "олай болса",
+            "қарамастан",
+            "арқасында",
+            "себеп"
+          ]
         },
         {
           "id": "tr-3-26-rd-05",
@@ -518,11 +654,26 @@
                 "много занималась",
                 "потому что много занималась",
                 "çok çalıştığı için"
+              ],
+              "question_kk": "Айше неге жоғары нәтиже алды?",
+              "options_kk": [
+                "көп дайындалғандықтан (çok çalıştığı için)",
+                "емтихан өте оңай болғандықтан",
+                "көршінің көмегінің арқасында",
+                "емтихан кейінге қалдырылғандықтан"
+              ],
+              "accepted_kk": [
+                "көп дайындалды",
+                "көп дайындалғандықтан",
+                "çok çalıştığı için"
               ]
             }
           ],
           "explain_ru": "Ayşe çok çalıştı. O yüzden yüksek sonuç aldı. Çok çalıştığın için başardın.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қысқа оқиғаны оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Ayşe çok çalıştı. O yüzden yüksek sonuç aldı. Çok çalıştığın için başardın.",
+          "passage_kk": "Sınav çok zordu ama Ayşe çok çalıştı. O yüzden yüksek (жоғары) sonuç aldı. Öğretmeni dedi ki: «Çok çalıştığın için başardın. Demek ki istemek ve çalışmak her zaman sonuç verir.»"
         },
         {
           "id": "tr-3-26-rd-06",
@@ -538,7 +689,10 @@
           ],
           "correct_index": 0,
           "explain_ru": "Суффикс -sa/-se добавляет значение «если»: gelirse (если придёт), yaparsan (если сделаешь).",
-          "audio": "tr/3-26/w06.mp3"
+          "audio": "tr/3-26/w06.mp3",
+          "prompt_kk": "Түрік етістігінде «егер» шартын қай жұрнақ білдіреді?",
+          "explain_kk": "-sa/-se шартты рай жұрнағы «егер» мағынасын береді: gelirse (келсе), yaparsan (жасасаң).",
+          "question_text_kk": "«егер» шарты"
         },
         {
           "id": "tr-3-26-rd-07",
@@ -554,7 +708,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Başarmak — добиться, преуспеть.",
-          "audio": "tr/3-26/w12.mp3"
+          "audio": "tr/3-26/w12.mp3",
+          "prompt_kk": "«başarmak» етістігінің аудармасын таңдаңыз:",
+          "explain_kk": "Başarmak — жетістікке жету, қол жеткізу.",
+          "options_kk": [
+            "жетістікке жету, қол жеткізу",
+            "кейінге қалдыру",
+            "бас тарту",
+            "күмәндану"
+          ]
         },
         {
           "id": "tr-3-26-rd-08",
@@ -570,10 +732,14 @@
           ],
           "correct_index": 0,
           "explain_ru": "Rağmen выражает уступку («несмотря на»): Yorgun olmama rağmen çalıştım.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қай сөйлем «Шаршағаныма қарамастан жұмыс істедім» мағынасын дұрыс береді?",
+          "explain_kk": "Rağmen қарсылықты мәнді («қарамастан») білдіреді: Yorgun olmama rağmen çalıştım.",
+          "question_text_kk": "Шаршағаныма қарамастан жұмыс істедім."
         }
       ]
     }
   },
-  "review": "draft"
+  "review": "draft",
+  "title_kk": "Себептер мен шарттар"
 }

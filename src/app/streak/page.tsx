@@ -15,9 +15,11 @@ import {
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { toLocalDayString } from '@/lib/sync/merge';
 
 const WEEKDAYS_RU = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+const WEEKDAYS_KK = ['Дс', 'Сс', 'Ср', 'Бс', 'Жм', 'Сб', 'Жс'];
 
 function computeLongestStreak(activeDays: string[]): number {
   if (activeDays.length === 0) return 0;
@@ -43,12 +45,16 @@ function computeLongestStreak(activeDays: string[]): number {
 
 export default function StreakPage() {
   const { profile, dailyActivities, todayXp, streakDays } = useAppState();
+  const { lang, pick } = useI18n();
   const todayStr = toLocalDayString();
   const [ty, tm, td] = todayStr.split('-').map((n) => Number.parseInt(n, 10));
 
   const [viewYear, setViewYear] = useState(ty!);
   const [viewMonth, setViewMonth] = useState(tm! - 1); // 0..11
   const [selectedDayStr, setSelectedDayStr] = useState<string>(todayStr);
+
+  const dateLocale = lang === 'kk' ? 'kk-KZ' : 'ru-RU';
+  const weekdays = lang === 'kk' ? WEEKDAYS_KK : WEEKDAYS_RU;
 
   const activityByDay = useMemo(
     () => new Map(dailyActivities.map((d) => [d.day, d])),
@@ -71,7 +77,7 @@ export default function StreakPage() {
   const firstOfMonth = new Date(viewYear, viewMonth, 1);
   const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
   const leadingBlanks = (firstOfMonth.getDay() + 6) % 7; // Mon=0..Sun=6
-  const monthLabel = firstOfMonth.toLocaleDateString('ru-RU', {
+  const monthLabel = firstOfMonth.toLocaleDateString(dateLocale, {
     month: 'long',
     year: 'numeric',
   });
@@ -122,28 +128,35 @@ export default function StreakPage() {
     selectedParts[0]!,
     selectedParts[1]! - 1,
     selectedParts[2]!,
-  ).toLocaleDateString('ru-RU', {
+  ).toLocaleDateString(dateLocale, {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
   });
+
+  const streakDaysLabel =
+    lang === 'kk'
+      ? `${streakDays} күн`
+      : `${streakDays} ${
+          streakDays === 1 ? 'день' : streakDays >= 2 && streakDays <= 4 ? 'дня' : 'дней'
+        }`;
 
   return (
     <main className="mx-auto flex max-w-3xl flex-col gap-4 px-3.5 py-4 sm:gap-6 sm:px-4 sm:py-8">
       <div className="flex items-center justify-between gap-2 text-sm">
         <Link
           href="/"
-          className="inline-flex items-center gap-1.5 font-bold text-[#0D7C7B] hover:underline dark:text-[#4DD0CE]"
+          className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[#0D7C7B] hover:underline dark:text-[#4DD0CE]"
         >
           <ArrowLeft className="h-4 w-4" strokeWidth={2.3} />
-          <span>Назад к карте уроков</span>
+          <span>{pick('Назад к карте уроков', 'Сабақтар картасына оралу')}</span>
         </Link>
         <Link
           href="/goal"
-          className="inline-flex items-center gap-1 text-xs font-bold text-[#5C636B] hover:text-[#1E242B] dark:text-[#A8B0B8] dark:hover:text-[#F1ECE4]"
+          className="inline-flex min-h-11 items-center gap-1 text-xs font-bold text-[#5C636B] hover:text-[#1E242B] dark:text-[#A8B0B8] dark:hover:text-[#F1ECE4]"
         >
           <Zap className="h-3.5 w-3.5 text-[#2E9E6B]" strokeWidth={2.3} />
-          <span>Цель дня</span>
+          <span>{pick('Цель дня', 'Күндік мақсат')}</span>
         </Link>
       </div>
 
@@ -156,26 +169,35 @@ export default function StreakPage() {
             </div>
             <div>
               <div className="text-xs font-extrabold uppercase tracking-wide text-[#C45526] dark:text-[#F09A72]">
-                Серия дней подряд
+                {pick('Серия дней подряд', 'Қатарынан күндер сериясы')}
               </div>
               <h1 className="mt-0.5 font-display text-3xl font-extrabold tabular-nums text-[#1E242B] sm:text-4xl dark:text-[#F1ECE4]">
-                {streakDays}{' '}
-                {streakDays === 1 ? 'день' : streakDays >= 2 && streakDays <= 4 ? 'дня' : 'дней'}
+                {streakDaysLabel}
               </h1>
               <p className="mt-1 text-xs font-semibold text-[#5C636B] dark:text-[#A8B0B8]">
                 {isTodayDone
-                  ? 'Отлично! Сегодняшний день уже засчитан в серию.'
-                  : 'Пройдите хотя бы 1 урок сегодня, чтобы продлить серию.'}
+                  ? pick(
+                      'Отлично! Сегодняшний день уже засчитан в серию.',
+                      'Тамаша! Бүгінгі күн серияға есептелді.',
+                    )
+                  : pick(
+                      'Пройдите хотя бы 1 урок сегодня, чтобы продлить серию.',
+                      'Серияны жалғастыру үшін бүгін кемінде 1 сабақ өтіңіз.',
+                    )}
               </p>
             </div>
           </div>
 
           <Link
             href="/lesson"
-            className="btn-3d inline-flex items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+            className="btn-3d inline-flex min-h-11 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
           >
             <Sparkles className="h-4 w-4" strokeWidth={2.3} />
-            <span>{isTodayDone ? 'Ещё один урок' : 'Продлить серию'}</span>
+            <span>
+              {isTodayDone
+                ? pick('Ещё один урок', 'Тағы бір сабақ')
+                : pick('Продлить серию', 'Серияны жалғастыру')}
+            </span>
             <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
           </Link>
         </div>
@@ -184,27 +206,27 @@ export default function StreakPage() {
           <div className="rounded-2xl border border-[#E06D3B]/25 bg-[#E06D3B]/8 p-3.5 dark:border-[#EB8558]/25 dark:bg-[#EB8558]/10">
             <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#C45526] dark:text-[#F09A72]">
               <Flame className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Текущая</span>
+              <span>{pick('Текущая', 'Ағымдағы')}</span>
             </div>
             <div className="mt-1 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
-              {streakDays} дн.
+              {streakDays} {pick('дн.', 'күн')}
             </div>
           </div>
 
           <div className="rounded-2xl border border-[#0D7C7B]/25 bg-[#0D7C7B]/8 p-3.5 dark:border-[#2BB3B1]/25 dark:bg-[#2BB3B1]/10">
             <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#0D7C7B] dark:text-[#4DD0CE]">
               <Trophy className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Рекорд</span>
+              <span>{pick('Рекорд', 'Рекорд')}</span>
             </div>
             <div className="mt-1 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
-              {longestStreak} дн.
+              {longestStreak} {pick('дн.', 'күн')}
             </div>
           </div>
 
           <div className="rounded-2xl border border-[#2E9E6B]/25 bg-[#2E9E6B]/8 p-3.5 dark:border-[#44B983]/25 dark:bg-[#44B983]/10">
             <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#217C52] dark:text-[#6CD1A2]">
               <CheckCircle2 className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Активных дней</span>
+              <span>{pick('Активных дней', 'Белсенді күндер')}</span>
             </div>
             <div className="mt-1 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
               {activeDayStrings.length}
@@ -229,8 +251,8 @@ export default function StreakPage() {
             <button
               type="button"
               onClick={handlePrevMonth}
-              aria-label="Предыдущий месяц"
-              className="btn-3d flex h-8 w-8 items-center justify-center rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+              aria-label={pick('Предыдущий месяц', 'Алдыңғы ай')}
+              className="btn-3d flex h-11 w-11 items-center justify-center rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] text-[#1E242B] hover:bg-[#F3ECE1] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
             >
               <ChevronLeft className="h-4 w-4" strokeWidth={2.3} />
             </button>
@@ -238,8 +260,8 @@ export default function StreakPage() {
               type="button"
               disabled={isCurrentMonth}
               onClick={handleNextMonth}
-              aria-label="Следующий месяц"
-              className="btn-3d flex h-8 w-8 items-center justify-center rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] text-[#1E242B] hover:bg-[#F3ECE1] disabled:opacity-40 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+              aria-label={pick('Следующий месяц', 'Келесі ай')}
+              className="btn-3d flex h-11 w-11 items-center justify-center rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FAF6F0] text-[#1E242B] hover:bg-[#F3ECE1] disabled:opacity-40 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
             >
               <ChevronRight className="h-4 w-4" strokeWidth={2.3} />
             </button>
@@ -248,7 +270,7 @@ export default function StreakPage() {
 
         {/* Weekday labels */}
         <div className="mt-5 grid grid-cols-7 gap-2 text-center text-[11px] font-extrabold uppercase tracking-wider text-[#838A92] dark:text-[#7D8792]">
-          {WEEKDAYS_RU.map((day) => (
+          {weekdays.map((day) => (
             <div key={day}>{day}</div>
           ))}
         </div>
@@ -302,19 +324,22 @@ export default function StreakPage() {
             </div>
             <div className="mt-0.5 text-[#5C636B] dark:text-[#A8B0B8]">
               {selectedAct && selectedAct.xp > 0
-                ? `Набрано ${selectedAct.xp} XP · пройдено уроков: ${selectedAct.lessons}`
-                : 'В этот день занятий ещё не было'}
+                ? pick(
+                    `Набрано ${selectedAct.xp} XP · пройдено уроков: ${selectedAct.lessons}`,
+                    `Жиналғаны: ${selectedAct.xp} XP · өтілген сабақ: ${selectedAct.lessons}`,
+                  )
+                : pick('В этот день занятий ещё не было', 'Бұл күні әлі жаттығу болмаған')}
             </div>
           </div>
 
           <div className="flex items-center gap-3 text-[11px] font-bold text-[#5C636B] dark:text-[#A8B0B8]">
             <span className="inline-flex items-center gap-1.5">
               <span className="h-3 w-3 rounded-md bg-[#E06D3B]" />
-              <span>Цель дня</span>
+              <span>{pick('Цель дня', 'Күндік мақсат')}</span>
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-3 w-3 rounded-md bg-[#E06D3B]/25 border border-[#E06D3B]/50" />
-              <span>Практика</span>
+              <span className="h-3 w-3 rounded-md border border-[#E06D3B]/50 bg-[#E06D3B]/25" />
+              <span>{pick('Практика', 'Жаттығу')}</span>
             </span>
           </div>
         </div>

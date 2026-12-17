@@ -5,6 +5,7 @@
   "order": 18,
   "slug": "2-18-talk-about-a-city",
   "title_ru": "Город и дорога",
+  "title_kk": "Қала және жол",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-18-w01",
       "text": "museum",
       "ru": "музей",
+      "kk": "мұражай",
       "audio": "en/2-18/w01.mp3"
     },
     {
       "id": "en-2-18-w02",
       "text": "theater",
       "ru": "театр",
+      "kk": "театр",
       "audio": "en/2-18/w02.mp3"
     },
     {
       "id": "en-2-18-w03",
       "text": "bank",
       "ru": "банк",
+      "kk": "банк",
       "audio": "en/2-18/w03.mp3"
     },
     {
       "id": "en-2-18-w04",
       "text": "post office",
       "ru": "почта",
+      "kk": "пошта",
       "audio": "en/2-18/w04.mp3"
     },
     {
       "id": "en-2-18-w05",
       "text": "market",
       "ru": "рынок",
+      "kk": "базар",
       "audio": "en/2-18/w05.mp3"
     },
     {
       "id": "en-2-18-w06",
       "text": "castle",
       "ru": "замок",
+      "kk": "қамал",
       "audio": "en/2-18/w06.mp3"
     },
     {
       "id": "en-2-18-w07",
       "text": "famous",
       "ru": "знаменитый",
+      "kk": "әйгілі",
       "audio": "en/2-18/w07.mp3"
     },
     {
       "id": "en-2-18-w08",
       "text": "old town",
       "ru": "старый город",
+      "kk": "ескі қала",
       "audio": "en/2-18/w08.mp3"
     },
     {
       "id": "en-2-18-w09",
       "text": "corner",
       "ru": "угол",
+      "kk": "бұрыш",
       "audio": "en/2-18/w09.mp3"
     },
     {
       "id": "en-2-18-w10",
       "text": "turn left",
       "ru": "повернуть налево",
+      "kk": "солға бұрылу",
       "audio": "en/2-18/w10.mp3"
     },
     {
       "id": "en-2-18-w11",
       "text": "turn right",
       "ru": "повернуть направо",
+      "kk": "оңға бұрылу",
       "audio": "en/2-18/w11.mp3"
     },
     {
       "id": "en-2-18-w12",
       "text": "straight",
       "ru": "прямо",
+      "kk": "түзу",
       "audio": "en/2-18/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Как пройти? Объясните дорогу до музея и банка:",
+          "prompt_kk": "Қалай баруға болады? Мұражай мен банкке баратын жолды түсіндіріңіз:",
           "target_text": "The museum is on the corner. Go straight, then turn left. The bank is near the post office.",
           "translation_ru": "Музей на углу. Идите прямо, затем поверните налево. Банк рядом с почтой.",
+          "translation_kk": "Мұражай бұрышта орналасқан. Түзу жүріңіз, содан кейін солға бұрылыңыз. Банк поштаның жанында.",
           "explain_ru": "On the corner — на углу; go straight — идти прямо; turn left — повернуть налево.",
+          "explain_kk": "On the corner — бұрышта; go straight — түзу жүру; turn left — солға бұрылу.",
           "audio": "en/2-18/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Объясните дорогу до театра:",
+          "prompt_kk": "Театрға баратын жолды түсіндіріңіз:",
           "target_text": "Go straight and turn right at the theater.",
           "translation_ru": "Идите прямо и поверните направо у театра.",
+          "translation_kk": "Түзу жүріп, театрдың жанынан оңға бұрылыңыз.",
           "explain_ru": "Turn right — повернуть направо; theater — театр.",
+          "explain_kk": "Turn right — оңға бұрылу; theater — театр.",
           "audio": "en/2-18/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите про знаменитый замок в старом городе:",
+          "prompt_kk": "Ескі қаладағы әйгілі қамал туралы айтып беріңіз:",
           "target_text": "There is a famous castle in the old town.",
           "translation_ru": "В старом городе есть знаменитый замок.",
+          "translation_kk": "Ескі қалада әйгілі қамал бар.",
           "explain_ru": "Famous — знаменитый; castle — замок (буква t не читается); old town — старый город.",
+          "explain_kk": "Famous — әйгілі; castle — қамал (t әрпі оқылмайды); old town — ескі қала.",
           "audio": "en/2-18/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что рынок рядом с почтой:",
+          "prompt_kk": "Базар поштаның жанында екенін айтыңыз:",
           "target_text": "The fresh market is near the post office.",
           "translation_ru": "Рынок свежих продуктов рядом с почтой.",
+          "translation_kk": "Балғын өнімдер базары поштаның жанында.",
           "explain_ru": "Market — рынок; post office — почта.",
+          "explain_kk": "Market — базар; post office — пошта.",
           "audio": "en/2-18/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, где находится знаменитый театр:",
+          "prompt_kk": "Әйгілі театр қайда орналасқанын сұраңыз:",
           "target_text": "Excuse me, where is the famous theater?",
           "translation_ru": "Простите, где находится знаменитый театр?",
+          "translation_kk": "Кешіріңіз, әйгілі театр қайда орналасқан?",
           "explain_ru": "Excuse me, where is...? — вежливый способ спросить дорогу.",
+          "explain_kk": "Excuse me, where is...? — жол сұраудың сыпайы түрі.",
           "audio": "en/2-18/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что банк на углу этой улицы:",
+          "prompt_kk": "Банк осы көшенің бұрышында екенін айтыңыз:",
           "target_text": "The bank is on the corner of this street.",
           "translation_ru": "Банк находится на углу этой улицы.",
+          "translation_kk": "Банк осы көшенің бұрышында орналасқан.",
           "explain_ru": "On the corner of... — на углу...",
+          "explain_kk": "On the corner of... — ... бұрышында.",
           "audio": "en/2-18/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Подскажите повернуть налево возле замка:",
+          "prompt_kk": "Қамалдың жанынан солға бұрылуды айтыңыз:",
           "target_text": "Turn left near the castle, then go straight.",
           "translation_ru": "Поверните налево возле замка, затем идите прямо.",
+          "translation_kk": "Қамалдың жанынан солға бұрылыңыз, содан кейін түзу жүріңіз.",
           "explain_ru": "Turn left — повернуть налево; go straight — идти прямо.",
+          "explain_kk": "Turn left — солға бұрылу; go straight — түзу жүру.",
           "audio": "en/2-18/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите гулять в старом городе:",
+          "prompt_kk": "Ескі қалада серуендегенді ұнататыныңызды айтыңыз:",
           "target_text": "I like to walk in the old town.",
           "translation_ru": "Мне нравится гулять в старом городе.",
+          "translation_kk": "Маған ескі қалада серуендеген ұнайды.",
           "explain_ru": "In the old town — в старом городе.",
+          "explain_kk": "In the old town — ескі қалада.",
           "audio": "en/2-18/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Маршрут (1/2): прослушайте скрипт и ответьте, что рядом с банком:",
+          "prompt_kk": "Бағыт (1/2): жазбаны тыңдап, банктің жанында не бар екеніне жауап беріңіз:",
           "transcript": "The bank is near the post office. The market is on the corner. Go straight and turn right.",
-          "options": ["почта", "музей", "театр", "замок"],
+          "options": [
+            "почта",
+            "музей",
+            "театр",
+            "замок"
+          ],
+          "options_kk": [
+            "пошта",
+            "мұражай",
+            "театр",
+            "қамал"
+          ],
           "correct_index": 0,
           "explain_ru": "The bank is near the post office — Банк рядом с почтой.",
+          "explain_kk": "The bank is near the post office — Банк поштаның жанында.",
           "audio": "en/2-18/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Маршрут (2/2): куда нужно повернуть?",
+          "prompt_kk": "Бағыт (2/2): қай жаққа бұрылу керек?",
           "transcript": "The bank is near the post office. The market is on the corner. Go straight and turn right.",
-          "options": ["направо", "налево", "назад", "в парк"],
+          "options": [
+            "направо",
+            "налево",
+            "назад",
+            "в парк"
+          ],
+          "options_kk": [
+            "оңға",
+            "солға",
+            "артқа",
+            "саябаққа"
+          ],
           "correct_index": 0,
           "explain_ru": "Go straight and turn right — Идите прямо и поверните направо.",
+          "explain_kk": "Go straight and turn right — Түзу жүріп, оңға бұрылыңыз.",
           "audio": "en/2-18/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что турист ищет в старом городе?",
+          "prompt_kk": "Турист ескі қалада не іздеп жүр?",
           "transcript": "Tourist: Excuse me, I am lost. Where is the famous castle in the old town?",
-          "options": ["знаменитый замок", "аптеку", "аэропорт", "вокзал"],
+          "options": [
+            "знаменитый замок",
+            "аптеку",
+            "аэропорт",
+            "вокзал"
+          ],
+          "options_kk": [
+            "әйгілі қамалды",
+            "дәріхананы",
+            "әуежайды",
+            "вокзалды"
+          ],
           "correct_index": 0,
           "explain_ru": "The famous castle — знаменитый замок.",
+          "explain_kk": "The famous castle — әйгілі қамал.",
           "audio": "en/2-18/ls-03.mp3"
         },
         {
@@ -206,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как дойти до театра?",
+          "prompt_kk": "Театрға қалай жетуге болады?",
           "transcript": "Go straight to the big square, then turn left. The theater is on the corner.",
           "options": [
             "идти прямо до площади и повернуть налево",
@@ -213,8 +290,15 @@
             "сесть на поезд",
             "перейти через мост"
           ],
+          "options_kk": [
+            "алаңға дейін түзу жүріп, солға бұрылу",
+            "банктің жанынан оңға бұрылу",
+            "пойызға отыру",
+            "көпірден өту"
+          ],
           "correct_index": 0,
           "explain_ru": "Go straight to the big square, then turn left — идти прямо до площади, затем повернуть налево.",
+          "explain_kk": "Go straight to the big square, then turn left — үлкен алаңға дейін түзу жүріп, содан кейін солға бұрылу.",
           "audio": "en/2-18/ls-04.mp3"
         },
         {
@@ -222,10 +306,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где Анна покупает свежие помидоры и фрукты?",
+          "prompt_kk": "Анна балғын қызанақтар мен жемістерді қайдан сатып алады?",
           "transcript": "Anna goes to the market in the old town. The tomatoes and fruit there are fresh and cheap.",
-          "options": ["на рынке в старом городе", "в музее", "на почте", "в банке"],
+          "options": [
+            "на рынке в старом городе",
+            "в музее",
+            "на почте",
+            "в банке"
+          ],
+          "options_kk": [
+            "ескі қаладағы базардан",
+            "мұражайдан",
+            "поштадан",
+            "банктен"
+          ],
           "correct_index": 0,
           "explain_ru": "The market in the old town — рынок в старом городе.",
+          "explain_kk": "The market in the old town — ескі қаладағы базар.",
           "audio": "en/2-18/ls-05.mp3"
         },
         {
@@ -233,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое здание рядом с музеем?",
+          "prompt_kk": "Мұражайдың жанында қандай ғимарат бар?",
           "transcript": "The museum is very famous. Next to the museum there is a small theater.",
-          "options": ["маленький театр", "большая больница", "новый отель", "университет"],
+          "options": [
+            "маленький театр",
+            "большая больница",
+            "новый отель",
+            "университет"
+          ],
+          "options_kk": [
+            "шағын театр",
+            "үлкен аурухана",
+            "жаңа қонақүй",
+            "университет"
+          ],
           "correct_index": 0,
           "explain_ru": "There is a small theater — Есть маленький театр.",
+          "explain_kk": "There is a small theater — Шағын театр бар.",
           "audio": "en/2-18/ls-06.mp3"
         },
         {
@@ -244,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда идёт Макс после банка?",
+          "prompt_kk": "Макс банктен кейін қайда барады?",
           "transcript": "Max goes to the bank first. After that he turns right and goes to the post office.",
-          "options": ["на почту", "в замок", "на пикник", "в ресторан"],
+          "options": [
+            "на почту",
+            "в замок",
+            "на пикник",
+            "в ресторан"
+          ],
+          "options_kk": [
+            "поштаға",
+            "қамалға",
+            "пикникке",
+            "мейрамханаға"
+          ],
           "correct_index": 0,
           "explain_ru": "Goes to the post office — идёт на почту.",
+          "explain_kk": "Goes to the post office — поштаға барады.",
           "audio": "en/2-18/ls-07.mp3"
         },
         {
@@ -255,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "The museum is on the corner.",
-          "accepted": ["The museum is on the corner."],
+          "accepted": [
+            "The museum is on the corner."
+          ],
           "explain_ru": "The museum is on the corner — Музей находится на углу.",
+          "explain_kk": "The museum is on the corner — Мұражай бұрышта орналасқан.",
           "audio": "en/2-18/ls-08.mp3"
         }
       ]
@@ -269,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите маршрут «Идите прямо, затем поверните налево»:",
+          "prompt_kk": "Текшелер: «Түзу жүріңіз, содан кейін солға бұрылыңыз» бағытын құрастырыңыз:",
           "source_text": "Идите прямо, затем поверните налево.",
-          "bank": ["turn", "then", "left", "straight", "go"],
-          "accepted": ["Go straight then turn left"],
+          "source_text_kk": "Түзу жүріңіз, содан кейін солға бұрылыңыз.",
+          "bank": [
+            "turn",
+            "then",
+            "left",
+            "straight",
+            "go"
+          ],
+          "accepted": [
+            "Go straight then turn left"
+          ],
           "explain_ru": "Go straight, then turn left — Идите прямо, затем поверните налево.",
+          "explain_kk": "Go straight, then turn left — Түзу жүріңіз, содан кейін солға бұрылыңыз.",
           "audio": null
         },
         {
@@ -280,9 +418,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антоним: напишите противоположное слово для left (налево):",
+          "prompt_kk": "Антоним: left (солға) сөзінің қарама-қарсы сөзін жазыңыз:",
           "source_text": "left ↔ ___",
-          "accepted": ["right"],
+          "accepted": [
+            "right"
+          ],
           "explain_ru": "Left (налево) ↔ right (направо).",
+          "explain_kk": "Left (солға) ↔ right (оңға).",
           "audio": null
         },
         {
@@ -290,9 +432,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в предлоге:",
+          "prompt_kk": "Қатені түзет: демеуліктегі қатені тауып, түзетіңіз:",
           "buggy_text": "The museum is in the corner.",
-          "accepted": ["The museum is on the corner."],
+          "accepted": [
+            "The museum is on the corner."
+          ],
           "explain_ru": "О зданиях на углу улицы говорят с предлогом on: on the corner.",
+          "explain_kk": "Көшенің бұрышындағы ғимараттар туралы on демеулігімен айтылады: on the corner.",
           "audio": null
         },
         {
@@ -300,13 +446,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините места в городе с переводом:",
+          "prompt_kk": "Қаладағы орындарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "museum", "right": "музей" },
-            { "left": "theater", "right": "театр" },
-            { "left": "bank", "right": "банк" },
-            { "left": "post office", "right": "почта" }
+            {
+              "left": "museum",
+              "right": "музей"
+            },
+            {
+              "left": "theater",
+              "right": "театр"
+            },
+            {
+              "left": "bank",
+              "right": "банк"
+            },
+            {
+              "left": "post office",
+              "right": "почта"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "museum",
+              "right": "мұражай"
+            },
+            {
+              "left": "theater",
+              "right": "театр"
+            },
+            {
+              "left": "bank",
+              "right": "банк"
+            },
+            {
+              "left": "post office",
+              "right": "пошта"
+            }
           ],
           "explain_ru": "Museum — музей, theater — театр, bank — банк, post office — почта.",
+          "explain_kk": "Museum — мұражай, theater — театр, bank — банк, post office — пошта.",
           "audio": null
         },
         {
@@ -314,13 +492,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "castle", "right": "замок" },
-            { "left": "market", "right": "рынок" },
-            { "left": "famous", "right": "знаменитый" },
-            { "left": "old town", "right": "старый город" }
+            {
+              "left": "castle",
+              "right": "замок"
+            },
+            {
+              "left": "market",
+              "right": "рынок"
+            },
+            {
+              "left": "famous",
+              "right": "знаменитый"
+            },
+            {
+              "left": "old town",
+              "right": "старый город"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "castle",
+              "right": "қамал"
+            },
+            {
+              "left": "market",
+              "right": "базар"
+            },
+            {
+              "left": "famous",
+              "right": "әйгілі"
+            },
+            {
+              "left": "old town",
+              "right": "ескі қала"
+            }
           ],
           "explain_ru": "Castle — замок, market — рынок, famous — знаменитый, old town — старый город.",
+          "explain_kk": "Castle — қамал, market — базар, famous — әйгілі, old town — ескі қала.",
           "audio": null
         },
         {
@@ -328,13 +538,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините указания маршрута с переводом:",
+          "prompt_kk": "Бағыт нұсқауларын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "turn left", "right": "повернуть налево" },
-            { "left": "turn right", "right": "повернуть направо" },
-            { "left": "straight", "right": "прямо" },
-            { "left": "corner", "right": "угол" }
+            {
+              "left": "turn left",
+              "right": "повернуть налево"
+            },
+            {
+              "left": "turn right",
+              "right": "повернуть направо"
+            },
+            {
+              "left": "straight",
+              "right": "прямо"
+            },
+            {
+              "left": "corner",
+              "right": "угол"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "turn left",
+              "right": "солға бұрылу"
+            },
+            {
+              "left": "turn right",
+              "right": "оңға бұрылу"
+            },
+            {
+              "left": "straight",
+              "right": "түзу"
+            },
+            {
+              "left": "corner",
+              "right": "бұрыш"
+            }
           ],
           "explain_ru": "Turn left — повернуть налево, turn right — повернуть направо, straight — прямо, corner — угол.",
+          "explain_kk": "Turn left — солға бұрылу, turn right — оңға бұрылу, straight — түзу, corner — бұрыш.",
           "audio": null
         },
         {
@@ -342,10 +584,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите фразу «Идите прямо и поверните направо»:",
+          "prompt_kk": "«Түзу жүріп, оңға бұрылыңыз» сөйлемін құрастырыңыз:",
           "source_text": "Идите прямо и поверните направо.",
-          "bank": ["right", "straight", "and", "go", "turn"],
-          "accepted": ["Go straight and turn right"],
+          "source_text_kk": "Түзу жүріп, оңға бұрылыңыз.",
+          "bank": [
+            "right",
+            "straight",
+            "and",
+            "go",
+            "turn"
+          ],
+          "accepted": [
+            "Go straight and turn right"
+          ],
           "explain_ru": "Go straight and turn right — Идите прямо и поверните направо.",
+          "explain_kk": "Go straight and turn right — Түзу жүріп, оңға бұрылыңыз.",
           "audio": null
         },
         {
@@ -353,9 +606,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «замок» по-английски:",
+          "prompt_kk": "«Қамал» сөзін ағылшынша аударыңыз:",
           "source_text": "замок",
-          "accepted": ["castle"],
+          "source_text_kk": "қамал",
+          "accepted": [
+            "castle"
+          ],
           "explain_ru": "Castle — замок.",
+          "explain_kk": "Castle — қамал.",
           "audio": null
         }
       ]
@@ -367,27 +625,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Старый город: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Ескі қала: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "The old town is small but beautiful. There is a castle, a museum and a market. Many tourists come here.",
           "questions": [
             {
               "question_ru": "Что есть в старом городе?",
+              "question_kk": "Ескі қалада не бар?",
               "options": [
                 "замок, музей и рынок",
                 "аэропорт и метро",
                 "университет и библиотека",
                 "больница и аптека"
               ],
+              "options_kk": [
+                "қамал, мұражай және базар",
+                "әуежай мен метро",
+                "университет пен кітапхана",
+                "аурухана мен дәріхана"
+              ],
               "correct_index": 0,
-              "accepted": ["замок, музей и рынок", "замок, музей, рынок"]
+              "accepted": [
+                "замок, музей и рынок",
+                "замок, музей, рынок"
+              ],
+              "accepted_kk": [
+                "қамал, мұражай және базар",
+                "қамал, мұражай, базар"
+              ]
             },
             {
               "question_ru": "Кто приезжает в старый город?",
-              "options": ["туристы", "врачи", "кассиры", "арендодатели"],
+              "question_kk": "Ескі қалаға кімдер келеді?",
+              "options": [
+                "туристы",
+                "врачи",
+                "кассиры",
+                "арендодатели"
+              ],
+              "options_kk": [
+                "туристер",
+                "дәрігерлер",
+                "кассирлер",
+                "жалға берушілер"
+              ],
               "correct_index": 0,
-              "accepted": ["туристы", "много туристов", "many tourists", "tourists"]
+              "accepted": [
+                "туристы",
+                "много туристов",
+                "many tourists",
+                "tourists"
+              ],
+              "accepted_kk": [
+                "туристер",
+                "көп турист",
+                "many tourists",
+                "tourists"
+              ]
             }
           ],
           "explain_ru": "There is a castle, a museum and a market — Есть замок, музей и рынок; Many tourists come here — Сюда приезжает много туристов.",
+          "explain_kk": "There is a castle, a museum and a market — Қамал, мұражай және базар бар; Many tourists come here — Мұнда көп турист келеді.",
           "audio": null
         },
         {
@@ -395,10 +692,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «post office»:",
+          "prompt_kk": "«post office» тіркесінің аудармасын таңдаңыз:",
           "question_text": "post office",
-          "options": ["почта", "банк", "офис", "рынок"],
+          "options": [
+            "почта",
+            "банк",
+            "офис",
+            "рынок"
+          ],
+          "options_kk": [
+            "пошта",
+            "банк",
+            "кеңсе",
+            "базар"
+          ],
           "correct_index": 0,
           "explain_ru": "Post office — почта.",
+          "explain_kk": "Post office — пошта.",
           "audio": null
         },
         {
@@ -406,10 +716,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «famous»:",
+          "prompt_kk": "«famous» сөзінің аудармасын таңдаңыз:",
           "question_text": "famous",
-          "options": ["знаменитый", "романтичный", "дешёвый", "свежий"],
+          "options": [
+            "знаменитый",
+            "романтичный",
+            "дешёвый",
+            "свежий"
+          ],
+          "options_kk": [
+            "әйгілі",
+            "романтикалық",
+            "арзан",
+            "балғын"
+          ],
           "correct_index": 0,
           "explain_ru": "Famous — знаменитый.",
+          "explain_kk": "Famous — әйгілі.",
           "audio": null
         },
         {
@@ -417,10 +740,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «theater»:",
+          "prompt_kk": "«theater» сөзінің аудармасын таңдаңыз:",
           "question_text": "theater",
-          "options": ["театр", "музей", "замок", "рынок"],
+          "options": [
+            "театр",
+            "музей",
+            "замок",
+            "рынок"
+          ],
+          "options_kk": [
+            "театр",
+            "мұражай",
+            "қамал",
+            "базар"
+          ],
           "correct_index": 0,
           "explain_ru": "Theater — театр.",
+          "explain_kk": "Theater — театр.",
           "audio": null
         },
         {
@@ -428,10 +764,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «corner»:",
+          "prompt_kk": "«corner» сөзінің аудармасын таңдаңыз:",
           "question_text": "corner",
-          "options": ["угол", "улица", "площадь", "мост"],
+          "options": [
+            "угол",
+            "улица",
+            "площадь",
+            "мост"
+          ],
+          "options_kk": [
+            "бұрыш",
+            "көше",
+            "алаң",
+            "көпір"
+          ],
           "correct_index": 0,
           "explain_ru": "Corner — угол.",
+          "explain_kk": "Corner — бұрыш.",
           "audio": null
         },
         {
@@ -439,10 +788,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «turn left»:",
+          "prompt_kk": "«turn left» тіркесінің аудармасын таңдаңыз:",
           "question_text": "turn left",
-          "options": ["повернуть налево", "повернуть направо", "идти прямо", "на углу"],
+          "options": [
+            "повернуть налево",
+            "повернуть направо",
+            "идти прямо",
+            "на углу"
+          ],
+          "options_kk": [
+            "солға бұрылу",
+            "оңға бұрылу",
+            "түзу жүру",
+            "бұрышта"
+          ],
           "correct_index": 0,
           "explain_ru": "Turn left — повернуть налево.",
+          "explain_kk": "Turn left — солға бұрылу.",
           "audio": null
         },
         {
@@ -450,10 +812,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «straight»:",
+          "prompt_kk": "«straight» сөзінің аудармасын таңдаңыз:",
           "question_text": "straight",
-          "options": ["прямо", "налево", "направо", "рядом"],
+          "options": [
+            "прямо",
+            "налево",
+            "направо",
+            "рядом"
+          ],
+          "options_kk": [
+            "түзу",
+            "солға",
+            "оңға",
+            "жанында"
+          ],
           "correct_index": 0,
           "explain_ru": "Straight — прямо.",
+          "explain_kk": "Straight — түзу.",
           "audio": null
         },
         {
@@ -461,16 +836,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий маршрут и ответьте на вопрос:",
+          "prompt_kk": "Қысқа бағытты оқып, сұраққа жауап беріңіз:",
           "passage": "Start at the bank. Go straight for two minutes. Turn right at the post office. The famous theater is on the corner, opposite the museum.",
           "questions": [
             {
               "question_ru": "Где нужно повернуть направо?",
-              "options": ["у почты", "у банка", "у замка", "у рынка"],
+              "question_kk": "Қай жерден оңға бұрылу керек?",
+              "options": [
+                "у почты",
+                "у банка",
+                "у замка",
+                "у рынка"
+              ],
+              "options_kk": [
+                "поштаның жанынан",
+                "банктің жанынан",
+                "қамалдың жанынан",
+                "базардың жанынан"
+              ],
               "correct_index": 0,
-              "accepted": ["у почты", "at the post office", "post office"]
+              "accepted": [
+                "у почты",
+                "at the post office",
+                "post office"
+              ],
+              "accepted_kk": [
+                "поштаның жанынан",
+                "at the post office",
+                "post office"
+              ]
             }
           ],
           "explain_ru": "Turn right at the post office — Поверните направо у почты.",
+          "explain_kk": "Turn right at the post office — Поштаның жанынан оңға бұрылыңыз.",
           "audio": null
         }
       ]

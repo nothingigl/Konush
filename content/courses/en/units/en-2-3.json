@@ -5,6 +5,7 @@
   "order": 3,
   "slug": "2-3-ask-for-help",
   "title_ru": "Просьба о помощи",
+  "title_kk": "Көмек сұрау",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-3-w01",
       "text": "help",
       "ru": "помочь, помощь",
+      "kk": "көмектесу, көмек",
       "audio": "en/2-3/w01.mp3"
     },
     {
       "id": "en-2-3-w02",
       "text": "can you",
       "ru": "можешь ли ты",
+      "kk": "сен ... аласың ба",
       "audio": "en/2-3/w02.mp3"
     },
     {
       "id": "en-2-3-w03",
       "text": "could you",
       "ru": "не могли бы вы",
+      "kk": "сіз ... аласыз ба (сыпайы)",
       "audio": "en/2-3/w03.mp3"
     },
     {
       "id": "en-2-3-w04",
       "text": "problem",
       "ru": "проблема",
+      "kk": "мәселе, проблема",
       "audio": "en/2-3/w04.mp3"
     },
     {
       "id": "en-2-3-w05",
       "text": "need",
       "ru": "нуждаться",
+      "kk": "қажетсіну, мұқтаж болу",
       "audio": "en/2-3/w05.mp3"
     },
     {
       "id": "en-2-3-w06",
       "text": "lost",
       "ru": "заблудившийся",
+      "kk": "адасып кеткен",
       "audio": "en/2-3/w06.mp3"
     },
     {
       "id": "en-2-3-w07",
       "text": "understand",
       "ru": "понимать",
+      "kk": "түсіну",
       "audio": "en/2-3/w07.mp3"
     },
     {
       "id": "en-2-3-w08",
       "text": "repeat",
       "ru": "повторять",
+      "kk": "қайталау",
       "audio": "en/2-3/w08.mp3"
     },
     {
       "id": "en-2-3-w09",
       "text": "slowly",
       "ru": "медленно",
+      "kk": "баяу",
       "audio": "en/2-3/w09.mp3"
     },
     {
       "id": "en-2-3-w10",
       "text": "speak",
       "ru": "говорить",
+      "kk": "сөйлеу",
       "audio": "en/2-3/w10.mp3"
     },
     {
       "id": "en-2-3-w11",
       "text": "again",
       "ru": "снова",
+      "kk": "қайтадан, тағы да",
       "audio": "en/2-3/w11.mp3"
     },
     {
       "id": "en-2-3-w12",
       "text": "I don't know",
       "ru": "я не знаю",
+      "kk": "мен білмеймін",
       "audio": "en/2-3/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Потерялся (1/2): попросите о помощи на улице:",
+          "prompt_kk": "Адасып қалдым (1/2): көшеде көмек сұраңыз:",
           "target_text": "Excuse me, can you help me? I am lost.",
           "translation_ru": "Простите, вы можете мне помочь? Я заблудился / заблудилась.",
+          "translation_kk": "Кешіріңіз, маған көмектесе аласыз ба? Мен адасып қалдым.",
           "explain_ru": "Excuse me — вежливое обращение; I am lost — я заблудился.",
+          "explain_kk": "Excuse me — сыпайы тіл қату; I am lost — мен адасып қалдым.",
           "audio": "en/2-3/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Потерялся (2/2): попросите говорить медленнее и повторить:",
+          "prompt_kk": "Адасып қалдым (2/2): баяуырақ сөйлеуді және қайталауды өтініңіз:",
           "target_text": "Could you speak slowly, please? Could you repeat that?",
           "translation_ru": "Не могли бы вы говорить медленно, пожалуйста? Не могли бы вы повторить это?",
+          "translation_kk": "Баяу сөйлей аласыз ба, өтінемін? Мұны қайталай аласыз ба?",
           "explain_ru": "Could you — более вежливая форма просьбы, чем Can you.",
+          "explain_kk": "Could you — Can you-ға қарағанда сыпайырақ өтініш формасы.",
           "audio": "en/2-3/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас проблема и вам нужна помощь:",
+          "prompt_kk": "Сізде мәселе барын және көмек керек екенін айтыңыз:",
           "target_text": "I have a problem. I need help.",
           "translation_ru": "У меня проблема. Мне нужна помощь.",
+          "translation_kk": "Менде мәселе бар. Маған көмек керек.",
           "explain_ru": "Problem — проблема, need — нуждаться.",
+          "explain_kk": "Problem — мәселе, need — қажетсіну.",
           "audio": "en/2-3/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы не знаете:",
+          "prompt_kk": "Білмейтініңізді айтыңыз:",
           "target_text": "Sorry, I don't know where the park is.",
           "translation_ru": "Извините, я не знаю, где парк.",
+          "translation_kk": "Кешіріңіз, саябақтың қайда екенін білмеймін.",
           "explain_ru": "I don't know — я не знаю (сокращение от I do not know).",
+          "explain_kk": "I don't know — мен білмеймін (I do not know тіркесінің қысқа түрі).",
           "audio": "en/2-3/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите повторить снова:",
+          "prompt_kk": "Қайтадан қайталауды сұраңыз:",
           "target_text": "Can you repeat that again, please?",
           "translation_ru": "Можешь повторить это снова, пожалуйста?",
+          "translation_kk": "Мұны тағы бір рет қайталай аласың ба, өтінемін?",
           "explain_ru": "Repeat — повторять, again — снова.",
+          "explain_kk": "Repeat — қайталау, again — қайтадан.",
           "audio": "en/2-3/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы не понимаете:",
+          "prompt_kk": "Түсінбейтініңізді айтыңыз:",
           "target_text": "Sorry, I do not understand. Please speak slowly.",
           "translation_ru": "Извините, я не понимаю. Пожалуйста, говорите медленно.",
+          "translation_kk": "Кешіріңіз, мен түсінбеймін. Өтінемін, баяу сөйлеңізші.",
           "explain_ru": "Understand — понимать, speak slowly — говорить медленно.",
+          "explain_kk": "Understand — түсіну, speak slowly — баяу сөйлеу.",
           "audio": "en/2-3/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Вежливо спросите, не могли бы вам помочь:",
+          "prompt_kk": "Көмектесе ала ма, жоқ па сыпайы сұраңыз:",
           "target_text": "Could you help my friend, please?",
           "translation_ru": "Не могли бы вы помочь моему другу, пожалуйста?",
+          "translation_kk": "Досыма көмектесе аласыз ба, өтінемін?",
           "explain_ru": "Could you help... — Не могли бы вы помочь...",
+          "explain_kk": "Could you help... — Көмектесе аласыз ба...",
           "audio": "en/2-3/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы понимаете сейчас, но не знаете имя:",
+          "prompt_kk": "Қазір түсінгеніңізді, бірақ атын білмейтініңізді айтыңыз:",
           "target_text": "I understand, thank you, but I don't know his name.",
           "translation_ru": "Я понимаю, спасибо, но я не знаю его имени.",
+          "translation_kk": "Мен түсінемін, рахмет, бірақ оның атын білмеймін.",
           "explain_ru": "I understand — я понимаю; I don't know — я не знаю.",
+          "explain_kk": "I understand — мен түсінемін; I don't know — мен білмеймін.",
           "audio": "en/2-3/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Просьба (1/2): прослушайте скрипт и ответьте, что нужно человеку:",
+          "prompt_kk": "Өтініш (1/2): жазбаны тыңдап, адамға не керек екенін айтыңыз:",
           "transcript": "Excuse me, I need help. I do not understand. Can you speak slowly, please?",
-          "options": ["помощь", "вода", "меню", "счёт"],
+          "options": [
+            "помощь",
+            "вода",
+            "меню",
+            "счёт"
+          ],
+          "options_kk": [
+            "көмек",
+            "су",
+            "мәзір",
+            "есепшот"
+          ],
           "correct_index": 0,
           "explain_ru": "I need help — Мне нужна помощь.",
+          "explain_kk": "I need help — Маған көмек керек.",
           "audio": "en/2-3/ls-01.mp3"
         },
         {
@@ -184,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Просьба (2/2): о чём просит человек?",
+          "prompt_kk": "Өтініш (2/2): адам нені өтініп тұр?",
           "transcript": "Excuse me, I need help. I do not understand. Can you speak slowly, please?",
           "options": [
             "говорить медленнее",
@@ -191,8 +242,15 @@
             "назвать имя",
             "покормить собаку"
           ],
+          "options_kk": [
+            "баяуырақ сөйлеуді",
+            "мейрамханаға баруды",
+            "атын айтуды",
+            "итті тамақтандыруды"
+          ],
           "correct_index": 0,
           "explain_ru": "Can you speak slowly, please? — Можете говорить медленно, пожалуйста?",
+          "explain_kk": "Can you speak slowly, please? — Баяу сөйлей аласыз ба, өтінемін?",
           "audio": "en/2-3/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что случилось с Томом?",
+          "prompt_kk": "Томға не болды?",
           "transcript": "Tom is lost in the big city. He has a problem.",
           "options": [
             "он заблудился в большом городе",
@@ -207,8 +266,15 @@
             "он ищет ресторан",
             "он опоздал в школу"
           ],
+          "options_kk": [
+            "ол үлкен қалада адасып қалды",
+            "оның қарны ашты",
+            "ол мейрамхана іздеп жүр",
+            "ол мектепке кешігіп қалды"
+          ],
           "correct_index": 0,
           "explain_ru": "Lost — заблудившийся; problem — проблема.",
+          "explain_kk": "Lost — адасып кеткен; problem — мәселе.",
           "audio": "en/2-3/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём просит Анна?",
+          "prompt_kk": "Анна нені өтініп тұр?",
           "transcript": "Could you repeat the street name again, please?",
           "options": [
             "повторить название улицы снова",
@@ -223,8 +290,15 @@
             "принести кофе",
             "показать парк"
           ],
+          "options_kk": [
+            "көше атауын тағы қайталауды",
+            "өз атын жазуды",
+            "кофе әкелуді",
+            "саябақты көрсетуді"
+          ],
           "correct_index": 0,
           "explain_ru": "Repeat ... again — повторить снова.",
+          "explain_kk": "Repeat ... again — қайтадан қайталау.",
           "audio": "en/2-3/ls-04.mp3"
         },
         {
@@ -232,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Знает ли собеседник, где больница?",
+          "prompt_kk": "Әңгімелесуші аурухананың қайда екенін біле ме?",
           "transcript": "Sorry, I don't know where the hospital is. I am not from this city.",
           "options": [
             "нет, он не знает",
@@ -239,8 +314,15 @@
             "да, он там работает",
             "нет, больницы нет"
           ],
+          "options_kk": [
+            "жоқ, ол білмейді",
+            "иә, ол саябақтың жанында",
+            "иә, ол сонда жұмыс істейді",
+            "жоқ, аурухана жоқ"
+          ],
           "correct_index": 0,
           "explain_ru": "I don't know — Я не знаю.",
+          "explain_kk": "I don't know — Мен білмеймін.",
           "audio": "en/2-3/ls-05.mp3"
         },
         {
@@ -248,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кому нужна помощь?",
+          "prompt_kk": "Кімге көмек керек?",
           "transcript": "My grandmother needs help. Can you help her?",
-          "options": ["бабушке", "дедушке", "учителю", "соседу"],
+          "options": [
+            "бабушке",
+            "дедушке",
+            "учителю",
+            "соседу"
+          ],
+          "options_kk": [
+            "әжесіне",
+            "атасына",
+            "мұғалімге",
+            "көршісіне"
+          ],
           "correct_index": 0,
           "explain_ru": "My grandmother needs help — Моей бабушке нужна помощь.",
+          "explain_kk": "My grandmother needs help — Менің әжеме көмек керек.",
           "audio": "en/2-3/ls-06.mp3"
         },
         {
@@ -259,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что отвечает учитель ученику?",
+          "prompt_kk": "Мұғалім оқушыға не деп жауап береді?",
           "transcript": "No problem! I can speak slowly and repeat it again.",
           "options": [
             "без проблем, он скажет медленно и повторит снова",
@@ -266,8 +362,15 @@
             "он не понимает",
             "он не знает ответа"
           ],
+          "options_kk": [
+            "ештеңе етпейді, ол баяу айтып, қайтадан қайталайды",
+            "оның қолы өте бос емес",
+            "ол түсінбейді",
+            "ол жауабын білмейді"
+          ],
           "correct_index": 0,
           "explain_ru": "No problem — без проблем; speak slowly — говорить медленно; repeat it again — повторить это снова.",
+          "explain_kk": "No problem — ештеңе етпейді; speak slowly — баяу сөйлеу; repeat it again — оны қайтадан қайталау.",
           "audio": "en/2-3/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I don't know.",
-          "accepted": ["I don't know."],
+          "accepted": [
+            "I don't know."
+          ],
           "explain_ru": "I don't know — Я не знаю.",
+          "explain_kk": "I don't know — Мен білмеймін.",
           "audio": "en/2-3/ls-08.mp3"
         }
       ]
@@ -289,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вежливую просьбу «Не могли бы вы повторить это, пожалуйста?»:",
+          "prompt_kk": "Текшелер: «Мұны қайталай аласыз ба, өтінемін?» сыпайы өтінішін құрастырыңыз:",
           "source_text": "Не могли бы вы повторить это, пожалуйста?",
-          "bank": ["repeat", "that", "you", "could", "please"],
-          "accepted": ["Could you repeat that please"],
+          "source_text_kk": "Мұны қайталай аласыз ба, өтінемін?",
+          "bank": [
+            "repeat",
+            "that",
+            "you",
+            "could",
+            "please"
+          ],
+          "accepted": [
+            "Could you repeat that please"
+          ],
           "explain_ru": "Вежливый вопрос строится по схеме: Could + you + глагол (repeat) + that + please.",
+          "explain_kk": "Сыпайы сұрақ мына сызба бойынша құрылады: Could + you + етістік (repeat) + that + please.",
           "audio": null
         },
         {
@@ -300,9 +418,14 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении «Я не понимаю»:",
+          "prompt_kk": "«Мен түсінбеймін» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "I no understand.",
-          "accepted": ["I do not understand.", "I don't understand."],
+          "accepted": [
+            "I do not understand.",
+            "I don't understand."
+          ],
           "explain_ru": "Отрицание с обычным глаголом строится через do not (don't), а не no.",
+          "explain_kk": "Жай етістікпен болымсыз түр no арқылы емес, do not (don't) арқылы жасалады.",
           "audio": null
         },
         {
@@ -310,9 +433,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вежливее: переделайте просьбу «Can you help me?» в более вежливую с Could you и please:",
+          "prompt_kk": "Сыпайырақ: «Can you help me?» өтінішін Could you және please арқылы сыпайырақ түрге өзгертіңіз:",
           "source_text": "Can you help me? → ___",
-          "accepted": ["Could you help me, please?"],
+          "accepted": [
+            "Could you help me, please?"
+          ],
           "explain_ru": "Could you help me, please? звучит гораздо вежливее, чем Can you help me?.",
+          "explain_kk": "Could you help me, please? тіркесі Can you help me?-ге қарағанда әлдеқайда сыпайы естіледі.",
           "audio": null
         },
         {
@@ -320,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "help", "right": "помочь, помощь" },
-            { "left": "problem", "right": "проблема" },
-            { "left": "need", "right": "нуждаться" },
-            { "left": "lost", "right": "заблудившийся" }
+            {
+              "left": "help",
+              "right": "помочь, помощь"
+            },
+            {
+              "left": "problem",
+              "right": "проблема"
+            },
+            {
+              "left": "need",
+              "right": "нуждаться"
+            },
+            {
+              "left": "lost",
+              "right": "заблудившийся"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "help",
+              "right": "көмектесу, көмек"
+            },
+            {
+              "left": "problem",
+              "right": "мәселе"
+            },
+            {
+              "left": "need",
+              "right": "қажетсіну"
+            },
+            {
+              "left": "lost",
+              "right": "адасып кеткен"
+            }
           ],
           "explain_ru": "Help — помощь, problem — проблема, need — нуждаться, lost — заблудившийся.",
+          "explain_kk": "Help — көмек, problem — мәселе, need — қажетсіну, lost — адасып кеткен.",
           "audio": null
         },
         {
@@ -334,13 +493,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова и фразы с переводом:",
+          "prompt_kk": "Сөздер мен тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "understand", "right": "понимать" },
-            { "left": "repeat", "right": "повторять" },
-            { "left": "slowly", "right": "медленно" },
-            { "left": "again", "right": "снова" }
+            {
+              "left": "understand",
+              "right": "понимать"
+            },
+            {
+              "left": "repeat",
+              "right": "повторять"
+            },
+            {
+              "left": "slowly",
+              "right": "медленно"
+            },
+            {
+              "left": "again",
+              "right": "снова"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "understand",
+              "right": "түсіну"
+            },
+            {
+              "left": "repeat",
+              "right": "қайталау"
+            },
+            {
+              "left": "slowly",
+              "right": "баяу"
+            },
+            {
+              "left": "again",
+              "right": "қайтадан"
+            }
           ],
           "explain_ru": "Understand — понимать, repeat — повторять, slowly — медленно, again — снова.",
+          "explain_kk": "Understand — түсіну, repeat — қайталау, slowly — баяу, again — қайтадан.",
           "audio": null
         },
         {
@@ -348,10 +539,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите просьбу «Можешь говорить медленно?»:",
+          "prompt_kk": "«Баяу сөйлей аласың ба?» өтінішін құрастырыңыз:",
           "source_text": "Можешь говорить медленно?",
-          "bank": ["slowly", "can", "speak", "you"],
-          "accepted": ["Can you speak slowly"],
+          "source_text_kk": "Баяу сөйлей аласың ба?",
+          "bank": [
+            "slowly",
+            "can",
+            "speak",
+            "you"
+          ],
+          "accepted": [
+            "Can you speak slowly"
+          ],
           "explain_ru": "Can you speak slowly? — Можешь говорить медленно?",
+          "explain_kk": "Can you speak slowly? — Баяу сөйлей аласың ба?",
           "audio": null
         },
         {
@@ -359,9 +560,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении «У него есть проблема»:",
+          "prompt_kk": "«Оның мәселесі бар» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "He have a problem.",
-          "accepted": ["He has a problem."],
+          "accepted": [
+            "He has a problem."
+          ],
           "explain_ru": "С he используется форма has: He has a problem.",
+          "explain_kk": "he есімдігімен has формасы қолданылады: He has a problem.",
           "audio": null
         },
         {
@@ -369,9 +574,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски «я не знаю» (в краткой форме с апострофом):",
+          "prompt_kk": "«мен білмеймін» тіркесін ағылшынша жазыңыз (апострофпен қысқа түрде):",
           "source_text": "я не знаю",
-          "accepted": ["I don't know"],
+          "source_text_kk": "мен білмеймін",
+          "accepted": [
+            "I don't know"
+          ],
           "explain_ru": "I don't know — я не знаю.",
+          "explain_kk": "I don't know — мен білмеймін.",
           "audio": null
         }
       ]
@@ -383,27 +593,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В городе: прочитайте текст (station — «вокзал», of course — «конечно», near — «рядом») и ответьте на вопросы:",
+          "prompt_kk": "Қалада: мәтінді оқып (station — «вокзал», of course — «әрине», near — «жақын»), сұрақтарға жауап беріңіз:",
           "passage": "A woman is lost in the city. She asks a man: \"Excuse me, can you help me? I need the station.\" He says: \"Yes, of course. It is near.\"",
           "questions": [
             {
               "question_ru": "Что нужно женщине?",
-              "options": ["вокзал", "школа", "больница", "ресторан"],
+              "question_kk": "Әйелге не керек?",
+              "options": [
+                "вокзал",
+                "школа",
+                "больница",
+                "ресторан"
+              ],
+              "options_kk": [
+                "вокзал",
+                "мектеп",
+                "аурухана",
+                "мейрамхана"
+              ],
               "correct_index": 0,
-              "accepted": ["вокзал", "the station", "station"]
+              "accepted": [
+                "вокзал",
+                "the station",
+                "station"
+              ],
+              "accepted_kk": [
+                "вокзал",
+                "the station",
+                "station"
+              ]
             },
             {
               "question_ru": "Что отвечает мужчина?",
+              "question_kk": "Ер адам не деп жауап береді?",
               "options": [
                 "Да, конечно, это рядом",
                 "Извините, я не знаю",
                 "Повторите, пожалуйста",
                 "Я тоже заблудился"
               ],
+              "options_kk": [
+                "Иә, әрине, ол жақын жерде",
+                "Кешіріңіз, мен білмеймін",
+                "Қайталаңызшы, өтінемін",
+                "Мен де адасып қалдым"
+              ],
               "correct_index": 0,
-              "accepted": ["Да, конечно, это рядом", "Yes, of course. It is near."]
+              "accepted": [
+                "Да, конечно, это рядом",
+                "Yes, of course. It is near."
+              ],
+              "accepted_kk": [
+                "Иә, әрине, ол жақын жерде",
+                "Yes, of course. It is near."
+              ]
             }
           ],
           "explain_ru": "I need the station — Мне нужен вокзал; Yes, of course. It is near — Да, конечно. Это рядом.",
+          "explain_kk": "I need the station — Маған вокзал керек; Yes, of course. It is near — Иә, әрине. Ол жақын жерде.",
           "audio": null
         },
         {
@@ -411,10 +658,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «can you»:",
+          "prompt_kk": "«can you» тіркесінің аудармасын таңдаңыз:",
           "question_text": "can you",
-          "options": ["можешь ли ты", "я не знаю", "повторять", "медленно"],
+          "options": [
+            "можешь ли ты",
+            "я не знаю",
+            "повторять",
+            "медленно"
+          ],
+          "options_kk": [
+            "сен ... аласың ба",
+            "мен білмеймін",
+            "қайталау",
+            "баяу"
+          ],
           "correct_index": 0,
           "explain_ru": "Can you — можешь ли ты / можете ли вы.",
+          "explain_kk": "Can you — сен ... аласың ба / сіз ... аласыз ба.",
           "audio": null
         },
         {
@@ -422,10 +682,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «could you»:",
+          "prompt_kk": "«could you» тіркесінің аудармасын таңдаңыз:",
           "question_text": "could you",
-          "options": ["не могли бы вы", "я не знаю", "нуждаться", "понимать"],
+          "options": [
+            "не могли бы вы",
+            "я не знаю",
+            "нуждаться",
+            "понимать"
+          ],
+          "options_kk": [
+            "сіз ... аласыз ба (сыпайы)",
+            "мен білмеймін",
+            "қажетсіну",
+            "түсіну"
+          ],
           "correct_index": 0,
           "explain_ru": "Could you — не могли бы вы (вежливая просьба).",
+          "explain_kk": "Could you — сіз ... аласыз ба (сыпайы өтініш).",
           "audio": null
         },
         {
@@ -433,10 +706,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «speak»:",
+          "prompt_kk": "«speak» сөзінің аудармасын таңдаңыз:",
           "question_text": "speak",
-          "options": ["говорить", "понимать", "повторять", "нуждаться"],
+          "options": [
+            "говорить",
+            "понимать",
+            "повторять",
+            "нуждаться"
+          ],
+          "options_kk": [
+            "сөйлеу",
+            "түсіну",
+            "қайталау",
+            "қажетсіну"
+          ],
           "correct_index": 0,
           "explain_ru": "Speak — говорить.",
+          "explain_kk": "Speak — сөйлеу.",
           "audio": null
         },
         {
@@ -444,10 +730,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «again»:",
+          "prompt_kk": "«again» сөзінің аудармасын таңдаңыз:",
           "question_text": "again",
-          "options": ["снова", "медленно", "вместе", "рядом"],
+          "options": [
+            "снова",
+            "медленно",
+            "вместе",
+            "рядом"
+          ],
+          "options_kk": [
+            "қайтадан",
+            "баяу",
+            "бірге",
+            "жанында"
+          ],
           "correct_index": 0,
           "explain_ru": "Again — снова, ещё раз.",
+          "explain_kk": "Again — қайтадан, тағы да.",
           "audio": null
         },
         {
@@ -455,10 +754,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «problem»:",
+          "prompt_kk": "«problem» сөзінің аудармасын таңдаңыз:",
           "question_text": "problem",
-          "options": ["проблема", "помощь", "улица", "просьба"],
+          "options": [
+            "проблема",
+            "помощь",
+            "улица",
+            "просьба"
+          ],
+          "options_kk": [
+            "мәселе",
+            "көмек",
+            "көше",
+            "өтініш"
+          ],
           "correct_index": 0,
           "explain_ru": "Problem — проблема.",
+          "explain_kk": "Problem — мәселе.",
           "audio": null
         },
         {
@@ -466,10 +778,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «I don't know»:",
+          "prompt_kk": "«I don't know» тіркесінің аудармасын таңдаңыз:",
           "question_text": "I don't know",
-          "options": ["я не знаю", "я не понимаю", "я заблудился", "мне нужна помощь"],
+          "options": [
+            "я не знаю",
+            "я не понимаю",
+            "я заблудился",
+            "мне нужна помощь"
+          ],
+          "options_kk": [
+            "мен білмеймін",
+            "мен түсінбеймін",
+            "мен адасып қалдым",
+            "маған көмек керек"
+          ],
           "correct_index": 0,
           "explain_ru": "I don't know — я не знаю.",
+          "explain_kk": "I don't know — мен білмеймін.",
           "audio": null
         },
         {
@@ -477,21 +802,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте мини-диалог и ответьте на вопрос:",
+          "prompt_kk": "Шағын диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "Ali: Excuse me, where is the shop? Max: Sorry, I don't know. Ali: Could you speak slowly, please? Max: Yes. I do not live here.",
           "questions": [
             {
               "question_ru": "Почему Макс не знает, где магазин?",
+              "question_kk": "Макс дүкеннің қайда екенін неге білмейді?",
               "options": [
                 "он здесь не живёт",
                 "он не понимает Али",
                 "магазин закрыт",
                 "он спешит домой"
               ],
+              "options_kk": [
+                "ол мұнда тұрмайды",
+                "ол Әлиді түсінбейді",
+                "дүкен жабық",
+                "ол үйіне асығып барады"
+              ],
               "correct_index": 0,
-              "accepted": ["он здесь не живёт", "I do not live here"]
+              "accepted": [
+                "он здесь не живёт",
+                "I do not live here"
+              ],
+              "accepted_kk": [
+                "ол мұнда тұрмайды",
+                "I do not live here"
+              ]
             }
           ],
           "explain_ru": "I do not live here — Я здесь не живу.",
+          "explain_kk": "I do not live here — Мен мұнда тұрмаймын.",
           "audio": null
         }
       ]

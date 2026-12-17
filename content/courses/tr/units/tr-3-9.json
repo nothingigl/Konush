@@ -5,6 +5,7 @@
   "order": 9,
   "slug": "3-9-body-parts",
   "title_ru": "Части тела",
+  "title_kk": "Дене мүшелері",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-9-w01",
       "text": "baş",
       "ru": "голова",
+      "kk": "бас",
       "audio": "tr/3-9/w01.mp3"
     },
     {
       "id": "tr-3-9-w02",
       "text": "göz",
       "ru": "глаз",
+      "kk": "көз",
       "audio": "tr/3-9/w02.mp3"
     },
     {
       "id": "tr-3-9-w03",
       "text": "kulak",
       "ru": "ухо",
+      "kk": "құлақ",
       "audio": "tr/3-9/w03.mp3"
     },
     {
       "id": "tr-3-9-w04",
       "text": "burun",
       "ru": "нос",
+      "kk": "мұрын",
       "audio": "tr/3-9/w04.mp3"
     },
     {
       "id": "tr-3-9-w05",
       "text": "ağız",
       "ru": "рот",
+      "kk": "ауыз",
       "audio": "tr/3-9/w05.mp3"
     },
     {
       "id": "tr-3-9-w06",
       "text": "diş",
       "ru": "зуб",
+      "kk": "тіс",
       "audio": "tr/3-9/w06.mp3"
     },
     {
       "id": "tr-3-9-w07",
       "text": "boyun",
       "ru": "шея",
+      "kk": "мойын",
       "audio": "tr/3-9/w07.mp3"
     },
     {
       "id": "tr-3-9-w08",
       "text": "el",
       "ru": "кисть руки",
+      "kk": "қол (білезіктен төмен, алақан)",
       "audio": "tr/3-9/w08.mp3"
     },
     {
       "id": "tr-3-9-w09",
       "text": "parmak",
       "ru": "палец",
+      "kk": "саусақ",
       "audio": "tr/3-9/w09.mp3"
     },
     {
       "id": "tr-3-9-w10",
       "text": "kol",
       "ru": "рука",
+      "kk": "қол (иықтан білезікке дейін)",
       "audio": "tr/3-9/w10.mp3"
     },
     {
       "id": "tr-3-9-w11",
       "text": "bacak",
       "ru": "нога",
+      "kk": "аяқ (сирақ, сан)",
       "audio": "tr/3-9/w11.mp3"
     },
     {
       "id": "tr-3-9-w12",
       "text": "ayak",
       "ru": "ступня",
+      "kk": "табан (аяқ басы)",
       "audio": "tr/3-9/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Саймон говорит» (1/2): показывайте на себя и называйте части головы и лица:",
+          "prompt_kk": "«Саймон айтады» (1/2): өзіңізге көрсетіп, бас пен бет мүшелерін атаңыз:",
           "target_text": "Bu benim başım. Bu gözüm. Bu kulağım. Bu burnum. Bu ağzım.",
           "translation_ru": "Это моя голова. Это мой глаз. Это моё ухо. Это мой нос. Это мой рот.",
+          "translation_kk": "Бұл менің басым. Бұл көзім. Бұл құлағым. Бұл мұрным. Бұл аузым.",
           "explain_ru": "Baş → başım, göz → gözüm, kulak → kulağım (k → ğ). В словах burun и ağız выпадает вторая узкая гласная: burnum, ağzım.",
+          "explain_kk": "Baş → başım, göz → gözüm, kulak → kulağım (қазақшадағыдай k → ğ болып ұяңдайды). Burun және ağız сөздерінде екінші қысаң дауысты түсіп қалады: burnum (мұрным), ağzım (аузым) — дәл қазақ тіліндегідей!",
           "audio": "tr/3-9/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Саймон говорит» (2/2): скажите про пальцы и ступни:",
+          "prompt_kk": "«Саймон айтады» (2/2): саусақтарыңыз бен табандарыңыз туралы айтыңыз:",
           "target_text": "Parmaklarım uzun. Ayaklarım küçük.",
           "translation_ru": "Мои пальцы длинные. Мои ступни маленькие.",
+          "translation_kk": "Саусақтарым ұзын. Табандарым кішкентай.",
           "explain_ru": "Parmak → parmaklarım (мои пальцы), ayak → ayaklarım (мои ступни). Перед -lar согласная k не озвончается.",
+          "explain_kk": "Parmak → parmaklarım (саусақтарым), ayak → ayaklarım (аяқтарым/табандарым). -lar қосымшасы алдында k дыбысы ұяңдамайды.",
           "audio": "tr/3-9/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про руки, ноги и кисти рук (el, kol, bacak):",
+          "prompt_kk": "Қол мен аяқ туралы айтыңыз (el, kol, bacak):",
           "target_text": "Ellerim temiz. Kollarım ve bacaklarım uzun.",
           "translation_ru": "Мои руки (кисти) чистые. Мои руки и ноги длинные.",
+          "translation_kk": "Қолдарым таза. Қолдарым мен аяқтарым ұзын.",
           "explain_ru": "El — кисть руки, kol — рука (от плеча до кисти), bacak — нога (от бедра до ступни).",
+          "explain_kk": "El — қол (алақан, білезіктен төмен), kol — қол (иықтан білезікке дейін), bacak — аяқ (саннан табанға дейін).",
           "audio": "tr/3-9/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про белые зубы и длинную шею (diş и boyun):",
+          "prompt_kk": "Ақ тістер мен ұзын мойын туралы айтыңыз (diş және boyun):",
           "target_text": "Dişlerim beyaz. Bu kuşun boynu çok uzun.",
           "translation_ru": "Мои зубы белые. У этой птицы очень длинная шея.",
+          "translation_kk": "Тістерім аппақ. Бұл құстың мойны өте ұзын.",
           "explain_ru": "Diş — зуб; в слове boyun (шея) перед гласным выпадает u: boynum (моя шея), boynu (его/её шея).",
+          "explain_kk": "Diş — тіс; boyun (мойын) сөзінде дауысты дыбыс жалғанғанда u түсіп қалады: boynum (мойным), boynu (мойны) — қазақшамен бірдей!",
           "audio": "tr/3-9/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите глаза и волосы друга:",
+          "prompt_kk": "Досыңыздың көзі мен шашын сипаттаңыз:",
           "target_text": "Arkadaşımın gözleri yeşil, saçları siyah.",
           "translation_ru": "У моего друга глаза зелёные, волосы чёрные.",
+          "translation_kk": "Досымның көздері жасыл, шаштары қара.",
           "explain_ru": "Göz — глаз, gözleri — его/её глаза.",
+          "explain_kk": "Göz — көз, gözleri — оның көздері.",
           "audio": "tr/3-9/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «На моей руке пять пальцев»:",
+          "prompt_kk": "«Бір қолымда бес саусақ бар» деп айтыңыз:",
           "target_text": "Bir elimde beş parmak var. İki elimde on parmak var.",
           "translation_ru": "На одной моей руке пять пальцев. На двух моих руках десять пальцев.",
+          "translation_kk": "Бір қолымда бес саусақ бар. Екі қолымда он саусақ бар.",
           "explain_ru": "После числительного существительное стоит в единственном числе: beş parmak, on parmak.",
+          "explain_kk": "Сан есімнен кейін зат есім жекеше түрде тұрады: beş parmak (бес саусақ), on parmak (он саусақ) — қазақ тіліндегідей.",
           "audio": "tr/3-9/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите котёнка с маленьким носом и большими ушами:",
+          "prompt_kk": "Кішкентай мұрынды, үлкен құлақты мысық баласын сипаттаңыз:",
           "target_text": "Bu kedinin küçük bir burnu ve büyük kulakları var.",
           "translation_ru": "У этой кошки маленький нос и большие уши.",
+          "translation_kk": "Бұл мысықтың кішкентай мұрны және үлкен құлақтары бар.",
           "explain_ru": "Burun → burnu (её нос), kulak → kulakları (её уши).",
+          "explain_kk": "Burun → burnu (оның мұрны), kulak → kulakları (оның құлақтары).",
           "audio": "tr/3-9/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите ребёнка вымыть руки перед завтраком (el и ağız):",
+          "prompt_kk": "Баладан таңғы астан бұрын қолы мен аузын жууды сұраңыз (el және ağız):",
           "target_text": "Kahvaltıdan önce ellerini ve ağzını yıka!",
           "translation_ru": "Перед завтраком помой руки и рот!",
+          "translation_kk": "Таңғы астан бұрын қолдарың мен аузыңды жу!",
           "explain_ru": "El → ellerini (твои руки, вин. падеж); ağız → ağzını (твой рот, вин. падеж).",
+          "explain_kk": "El → ellerini (қолдарыңды, табыс септігі); ağız → ağzını (аузыңды, табыс септігі).",
           "audio": "tr/3-9/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Покажи на себе: что просят закрыть, открыть и показать?",
+          "prompt_kk": "Өзіңнен көрсет: нені жабуды, ашуды және көрсетуді сұрап тұр?",
           "transcript": "Gözünü kapat. Elini aç. Ayağını göster.",
           "options": [
             "Закрыть глаза, открыть руку (ладонь), показать ногу (ступню)",
@@ -180,8 +218,15 @@
             "Закрыть дверь, открыть окно, показать пальцы",
             "Показать голову, открыть рот, закрыть уши"
           ],
+          "options_kk": [
+            "Көзді жұмуды, қолды (алақанды) ашуды, аяқты (табанды) көрсетуді",
+            "Ауызды жабуды, көзді ашуды, құлақты көрсетуді",
+            "Есікті жабуды, терезені ашуды, саусақтарды көрсетуді",
+            "Басты көрсетуді, ауызды ашуды, құлақты жабуды"
+          ],
           "correct_index": 0,
           "explain_ru": "Gözünü kapat (закрой глаз), elini aç (открой кисть руки), ayağını göster (покажи ступню).",
+          "explain_kk": "Gözünü kapat (көзіңді жұм), elini aç (қолыңды аш), ayağını göster (аяғыңды/табаныңды көрсет).",
           "audio": "tr/3-9/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «нос» в начальной форме:",
+          "prompt_kk": "Тыңдап, «мұрын» сөзін бастапқы түрінде жазыңыз:",
           "transcript": "burun",
           "accepted": [
             "burun"
           ],
           "explain_ru": "Burun — нос (при склонении: burnum — мой нос).",
+          "explain_kk": "Burun — мұрын (тәуелдік жалғауында: burnum — мұрным).",
           "audio": "tr/3-9/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «рот» в начальной форме:",
+          "prompt_kk": "Тыңдап, «ауыз» сөзін бастапқы түрінде жазыңыз:",
           "transcript": "ağız",
           "accepted": [
             "ağız"
           ],
           "explain_ru": "Ağız — рот (пишется с ğ и ı без точки; мой рот — ağzım).",
+          "explain_kk": "Ağız — ауыз (ğ және нүктесіз ı әріптерімен жазылады; менің аузым — ağzım).",
           "audio": "tr/3-9/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О каком животном идёт речь по описанию частей тела?",
+          "prompt_kk": "Дене мүшелерінің сипаттамасы бойынша қандай жануар туралы айтылған?",
           "transcript": "Bu hayvanın boynu ve bacakları çok uzun, kulakları küçük.",
           "options": [
             "О животном с очень длинной шеей, длинными ногами и маленькими ушами",
@@ -220,8 +270,15 @@
             "О животном без ног и с длинным носом",
             "О животном с большими зубами и короткой шеей"
           ],
+          "options_kk": [
+            "Мойны мен аяқтары өте ұзын, құлақтары кішкентай жануар туралы",
+            "Аяқтары қысқа, құлақтары алып жануар туралы",
+            "Аяғы жоқ, мұрны ұзын жануар туралы",
+            "Тістері үлкен, мойны қысқа жануар туралы"
+          ],
           "correct_index": 0,
           "explain_ru": "Boyun → boynu (шея), bacak → bacakları (ноги), kulak → kulakları (уши).",
+          "explain_kk": "Boyun → boynu (мойны), bacak → bacakları (аяқтары), kulak → kulakları (құлақтары).",
           "audio": "tr/3-9/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «шея» в начальной форме:",
+          "prompt_kk": "Тыңдап, «мойын» сөзін бастапқы түрінде жазыңыз:",
           "transcript": "boyun",
           "accepted": [
             "boyun"
           ],
           "explain_ru": "Boyun — шея (моя шея — boynum).",
+          "explain_kk": "Boyun — мойын (менің мойным — boynum).",
           "audio": "tr/3-9/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «палец»:",
+          "prompt_kk": "Тыңдап, «саусақ» сөзін жазыңыз:",
           "transcript": "parmak",
           "accepted": [
             "parmak"
           ],
           "explain_ru": "Parmak — палец.",
+          "explain_kk": "Parmak — саусақ (қазақша «бармақ» сөзімен түбірлес).",
           "audio": "tr/3-9/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что надевает ребёнок зимой?",
+          "prompt_kk": "Бала қыста не киеді?",
           "transcript": "Hava soğuk! Başına şapka, ellerine eldiven, ayaklarına kalın çorap giyiyor.",
           "options": [
             "Шапку на голову, перчатки на руки, тёплые носки на ноги",
@@ -260,8 +322,15 @@
             "Рубашку на руки и обувь на пальцы",
             "Пальто на плечи без перчаток"
           ],
+          "options_kk": [
+            "Басына бас киім, қолына қолғап, аяғына қалың шұлық",
+            "Көзіне көзілдірік және мойнына галстук",
+            "Қолына көйлек және саусағына аяқ киім",
+            "Қолғапсыз тек пальто"
+          ],
           "correct_index": 0,
           "explain_ru": "Baş (голова) → başına, el (кисть руки) → ellerine, ayak (ступня) → ayaklarına.",
+          "explain_kk": "Baş (бас) → başına, el (қол) → ellerine, ayak (табан) → ayaklarına.",
           "audio": "tr/3-9/ls-07.mp3"
         },
         {
@@ -269,11 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «зуб»:",
+          "prompt_kk": "Тыңдап, «тіс» сөзін жазыңыз:",
           "transcript": "diş",
           "accepted": [
             "diş"
           ],
           "explain_ru": "Diş — зуб.",
+          "explain_kk": "Diş — тіс.",
           "audio": "tr/3-9/ls-08.mp3"
         }
       ]
@@ -285,12 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Моё (1/5): образуйте форму «мой глаз» от слова «göz»:",
+          "prompt_kk": "Менікі (1/5): «göz» сөзінен «менің көзім» түрін жасаңыз:",
           "source_text": "göz → ?",
           "accepted": [
             "gözüm",
             "benim gözüm"
           ],
           "explain_ru": "После гласной ö добавляется аффикс -üm: göz → gözüm.",
+          "explain_kk": "ö дауыстысынан кейін үндестік заңымен -üm жалғанады: göz → gözüm.",
           "audio": null
         },
         {
@@ -298,12 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Моё (2/5): образуйте форму «моё ухо» от слова «kulak» (озвончение k → ğ):",
+          "prompt_kk": "Менікі (2/5): «kulak» сөзінен «менің құлағым» түрін жасаңыз (k → ğ ұяңдауы):",
           "source_text": "kulak → ?",
           "accepted": [
             "kulağım",
             "benim kulağım"
           ],
           "explain_ru": "Перед гласной буква k озвончается в ğ: kulak + -ım → kulağım.",
+          "explain_kk": "Дауысты дыбыс алдында k дыбысы ğ болып ұяңдайды: kulak + -ım → kulağım (құлақ → құлағым).",
           "audio": null
         },
         {
@@ -311,12 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Моё (3/5): образуйте форму «мой нос» от слова «burun» (выпадение гласной!):",
+          "prompt_kk": "Менікі (3/5): «burun» сөзінен «менің мұрным» түрін жасаңыз (дауысты түсіп қалады!):",
           "source_text": "burun → ?",
           "accepted": [
             "burnum",
             "benim burnum"
           ],
           "explain_ru": "В двусложном слове burun при добавлении гласной выпадает второе u: burun + -um → burnum.",
+          "explain_kk": "Екі буынды burun сөзіне дауысты дыбыс жалғанғанда екінші u түсіп қалады: burun + -um → burnum (мұрын → мұрным).",
           "audio": null
         },
         {
@@ -324,12 +401,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Моё (4/5): образуйте форму «мой рот» от слова «ağız» (выпадение гласной!):",
+          "prompt_kk": "Менікі (4/5): «ağız» сөзінен «менің аузым» түрін жасаңыз (дауысты түсіп қалады!):",
           "source_text": "ağız → ?",
           "accepted": [
             "ağzım",
             "benim ağzım"
           ],
           "explain_ru": "В слове ağız выпадает узкая гласная ı: ağız + -ım → ağzım.",
+          "explain_kk": "Ağız сөзінде қысаң ı дауыстысы түсіп қалады: ağız + -ım → ağzım (ауыз → аузым).",
           "audio": null
         },
         {
@@ -337,12 +416,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Моё (5/5): образуйте форму «мой зуб» от слова «diş»:",
+          "prompt_kk": "Менікі (5/5): «diş» сөзінен «менің тісім» түрін жасаңыз:",
           "source_text": "diş → ?",
           "accepted": [
             "dişim",
             "benim dişim"
           ],
           "explain_ru": "Diş + -im → dişim.",
+          "explain_kk": "Diş + -im → dişim.",
           "audio": null
         },
         {
@@ -350,6 +431,7 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее: какая часть тела НЕ находится на голове?",
+          "prompt_kk": "Артығын тап: қай дене мүшесі баста орналаспаған?",
           "items": [
             "baş",
             "göz",
@@ -358,6 +440,7 @@
           ],
           "odd_index": 3,
           "explain_ru": "Ayak — ступня (не на голове), а baş (голова), göz (глаз) и kulak (ухо) относятся к голове.",
+          "explain_kk": "Ayak — табан (баста емес), ал baş (бас), göz (көз) және kulak (құлақ) басқа жатады.",
           "audio": null
         },
         {
@@ -365,6 +448,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините части головы и лица с переводом:",
+          "prompt_kk": "Бас пен бет мүшелерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "baş",
@@ -391,7 +475,34 @@
               "right": "зуб"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "baş",
+              "right": "бас"
+            },
+            {
+              "left": "göz",
+              "right": "көз"
+            },
+            {
+              "left": "kulak",
+              "right": "құлақ"
+            },
+            {
+              "left": "burun",
+              "right": "мұрын"
+            },
+            {
+              "left": "ağız",
+              "right": "ауыз"
+            },
+            {
+              "left": "diş",
+              "right": "тіс"
+            }
+          ],
           "explain_ru": "Baş, göz, kulak, burun, ağız, diş.",
+          "explain_kk": "Baş, göz, kulak, burun, ağız, diş.",
           "audio": null
         },
         {
@@ -399,6 +510,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные части тела с переводом:",
+          "prompt_kk": "Қалған дене мүшелерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "boyun",
@@ -425,7 +537,34 @@
               "right": "ступня"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "boyun",
+              "right": "мойын"
+            },
+            {
+              "left": "el",
+              "right": "қол (білезіктен төмен, алақан)"
+            },
+            {
+              "left": "parmak",
+              "right": "саусақ"
+            },
+            {
+              "left": "kol",
+              "right": "қол (иықтан білезікке дейін)"
+            },
+            {
+              "left": "bacak",
+              "right": "аяқ (сирақ, сан)"
+            },
+            {
+              "left": "ayak",
+              "right": "табан (аяқ басы)"
+            }
+          ],
           "explain_ru": "Boyun, el, parmak, kol, bacak, ayak.",
+          "explain_kk": "Boyun, el, parmak, kol, bacak, ayak.",
           "audio": null
         }
       ]
@@ -437,24 +576,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Робот. Прочитайте описание и ответьте на вопрос:",
+          "prompt_kk": "Робот. Сипаттаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Robotun büyük bir başı var. İki gözü, iki kulağı ve bir burnu var. Kolları uzun, bacakları kısa.",
           "questions": [
             {
               "question_ru": "Какие у робота ноги (bacakları)?",
+              "question_kk": "Роботтың аяқтары (bacakları) қандай?",
               "options": [
                 "Короткие (kısa)",
                 "Длинные (uzun)",
                 "Большие (büyük)",
                 "У робота нет ног"
               ],
+              "options_kk": [
+                "Қысқа (kısa)",
+                "Ұзын (uzun)",
+                "Үлкен (büyük)",
+                "Роботтың аяғы жоқ"
+              ],
               "correct_index": 0,
               "accepted": [
                 "короткие",
+                "kısa"
+              ],
+              "accepted_kk": [
+                "қысқа",
                 "kısa"
               ]
             }
           ],
           "explain_ru": "Kolları uzun, bacakları kısa — Руки у него длинные, а ноги короткие.",
+          "explain_kk": "Kolları uzun, bacakları kısa — Қолдары ұзын, аяқтары қысқа.",
           "audio": null
         },
         {
@@ -462,11 +614,16 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слова с выпадением гласной на примере «burun»:",
+          "prompt_kk": "«burun» мысалында қысаң дауыстысы түсіп қалатын сөздерді есте сақтаңыз:",
           "target_text": "burun",
           "translation_ru": "нос",
+          "translation_kk": "мұрын",
           "example_text": "Kardan adamın (у снеговика) turuncu bir burnu var.",
+          "example_text_kk": "Kardan adamın (аққаланың) turuncu bir burnu var.",
           "example_ru": "У снеговика оранжевый нос.",
+          "example_kk": "Аққаланың қызғылт сары мұрны бар.",
           "explain_ru": "Три слова этого юнита теряют узкую гласную перед аффиксом на гласную: burun → burnum, ağız → ağzım, boyun → boynum.",
+          "explain_kk": "Бұл юниттегі үш сөз дауыстымен басталатын қосымша алдында қысаң дауыстысын жоғалтады: burun → burnum, ağız → ağzım, boyun → boynum (қазақшадағы мұрным, аузым, мойным сияқты).",
           "audio": "tr/3-9/w04.mp3"
         },
         {
@@ -474,6 +631,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму «моя шея» от слова «boyun»:",
+          "prompt_kk": "«boyun» сөзінен «менің мойным» деген дұрыс түрді таңдаңыз:",
           "question_text": "boyun + -um → ?",
           "options": [
             "boynum",
@@ -483,6 +641,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "В слове boyun выпадает гласная u: boynum.",
+          "explain_kk": "Boyun сөзінде u дауыстысы түсіп қалады: boynum.",
           "audio": null
         },
         {
@@ -490,15 +649,24 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются турецкие слова «el» и «kol»?",
+          "prompt_kk": "Түрік тіліндегі «el» мен «kol» сөздерінің айырмашылығы неде?",
           "question_text": "Выберите правильную пару значений:",
+          "question_text_kk": "Дұрыс мағыналар жұбын таңдаңыз:",
           "options": [
             "el — кисть руки, kol — рука (вся целиком)",
             "el — нога, kol — ступня",
             "el — палец, kol — ухо",
             "el — рука целиком, kol — кисть руки"
           ],
+          "options_kk": [
+            "el — алақан/қол басы, kol — қол (иықтан білезікке дейін)",
+            "el — аяқ, kol — табан",
+            "el — саусақ, kol — құлақ",
+            "el — бүкіл қол, kol — алақан"
+          ],
           "correct_index": 0,
           "explain_ru": "Как и в английском (hand/arm): el — кисть руки, kol — рука; аналогично ayak — ступня, bacak — нога.",
+          "explain_kk": "Ағылшын тіліндегідей (hand/arm): el — қол басы (алақан), kol — иықтан білезікке дейінгі қол; сол сияқты ayak — табан, bacak — аяқ (сирақ/сан).",
           "audio": null
         },
         {
@@ -506,6 +674,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму «моя ступня» от слова «ayak»:",
+          "prompt_kk": "«ayak» сөзінен «менің табаным (аяғым)» деген дұрыс түрді таңдаңыз:",
           "question_text": "ayak + -ım → ?",
           "options": [
             "ayağım",
@@ -515,6 +684,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Глухая согласная k между гласными озвончается в ğ: ayak → ayağım (аналогично bacak → bacağım, parmak → parmağım).",
+          "explain_kk": "Екі дауыстының арасында қатаң k дыбысы ğ болып ұяңдайды: ayak → ayağım (сол сияқты bacak → bacağım, parmak → parmağım).",
           "audio": null
         },
         {
@@ -522,6 +692,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «bacak»?",
+          "prompt_kk": "«bacak» сөзі нені білдіреді?",
           "question_text": "bacak",
           "options": [
             "нога",
@@ -529,8 +700,15 @@
             "шея",
             "палец"
           ],
+          "options_kk": [
+            "аяқ (сирақ, сан)",
+            "қол",
+            "мойын",
+            "саусақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Bacak — нога.",
+          "explain_kk": "Bacak — аяқ (сирақ, сан).",
           "audio": "tr/3-9/w11.mp3"
         },
         {
@@ -538,6 +716,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "На какую часть тела надевают перчатки (eldiven)?",
+          "prompt_kk": "Қолғапты (eldiven) қай дене мүшесіне киеді?",
           "question_text": "eldiven ↔ ?",
           "options": [
             "el (кисть руки)",
@@ -545,8 +724,15 @@
             "baş (голова)",
             "kulak (ухо)"
           ],
+          "options_kk": [
+            "el (қол басы)",
+            "ayak (табан)",
+            "baş (бас)",
+            "kulak (құлақ)"
+          ],
           "correct_index": 0,
           "explain_ru": "Слово eldiven (перчатки) прямо связано со словом el (кисть руки).",
+          "explain_kk": "Eldiven (қолғап) сөзі el (қол басы) сөзінен тікелей жасалған.",
           "audio": null
         },
         {
@@ -554,24 +740,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте загадку о животном и ответьте на вопрос:",
+          "prompt_kk": "Жануар туралы жұмбақты оқып, сұраққа жауап беріңіз:",
           "passage": "Bu hayvan büyük ve gri. Büyük kulakları ve çok uzun bir burnu var. Dört kalın bacağı ve küçük gözleri var.",
           "questions": [
             {
               "question_ru": "Какое животное описано в тексте?",
+              "question_kk": "Мәтінде қай жануар сипатталған?",
               "options": [
                 "Слон (fil)",
                 "Кролик (tavşan)",
                 "Утка (ördek)",
                 "Кошка (kedi)"
               ],
+              "options_kk": [
+                "Піл (fil)",
+                "Қоян (tavşan)",
+                "Үйрек (ördek)",
+                "Мысық (kedi)"
+              ],
               "correct_index": 0,
               "accepted": [
                 "слон",
+                "fil"
+              ],
+              "accepted_kk": [
+                "піл",
                 "fil"
               ]
             }
           ],
           "explain_ru": "Большие уши (büyük kulakları), очень длинный нос (çok uzun bir burnu), четыре толстые ноги (dört kalın bacağı) — это слон (fil).",
+          "explain_kk": "Үлкен құлақтары (büyük kulakları), өте ұзын мұрны (çok uzun bir burnu), төрт жуан аяғы (dört kalın bacağı) — бұл піл (fil).",
           "audio": null
         }
       ]

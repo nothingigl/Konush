@@ -5,6 +5,7 @@
   "order": 7,
   "slug": "3-7-talk-about-movies",
   "title_ru": "Кино",
+  "title_kk": "Кино",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-7-w01",
       "text": "movie",
       "ru": "фильм",
+      "kk": "фильм",
       "audio": "en/3-7/w01.mp3"
     },
     {
       "id": "en-3-7-w02",
       "text": "actor",
       "ru": "актёр",
+      "kk": "актёр",
       "audio": "en/3-7/w02.mp3"
     },
     {
       "id": "en-3-7-w03",
       "text": "actress",
       "ru": "актриса",
+      "kk": "актриса",
       "audio": "en/3-7/w03.mp3"
     },
     {
       "id": "en-3-7-w04",
       "text": "story",
       "ru": "сюжет, история",
+      "kk": "сюжет, оқиға",
       "audio": "en/3-7/w04.mp3"
     },
     {
       "id": "en-3-7-w05",
       "text": "scene",
       "ru": "сцена",
+      "kk": "сахна, көрініс",
       "audio": "en/3-7/w05.mp3"
     },
     {
       "id": "en-3-7-w06",
       "text": "funny",
       "ru": "смешной",
+      "kk": "күлкілі",
       "audio": "en/3-7/w06.mp3"
     },
     {
       "id": "en-3-7-w07",
       "text": "scary",
       "ru": "страшный",
+      "kk": "қорқынышты",
       "audio": "en/3-7/w07.mp3"
     },
     {
       "id": "en-3-7-w08",
       "text": "comedy",
       "ru": "комедия",
+      "kk": "комедия",
       "audio": "en/3-7/w08.mp3"
     },
     {
       "id": "en-3-7-w09",
       "text": "ending",
       "ru": "концовка",
+      "kk": "соңы, аяқталуы",
       "audio": "en/3-7/w09.mp3"
     },
     {
       "id": "en-3-7-w10",
       "text": "cinema",
       "ru": "кинотеатр",
+      "kk": "кинотеатр",
       "audio": "en/3-7/w10.mp3"
     },
     {
       "id": "en-3-7-w11",
       "text": "director",
       "ru": "режиссёр",
+      "kk": "режиссёр",
       "audio": "en/3-7/w11.mp3"
     },
     {
       "id": "en-3-7-w12",
       "text": "character",
       "ru": "персонаж",
+      "kk": "кейіпкер",
       "audio": "en/3-7/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Отзыв о фильме (1/2): расскажите о фильме, который вы видели вчера вечером (saw — видел):",
+          "prompt_kk": "Фильм туралы пікір (1/2): кеше кешке көрген фильміңіз туралы айтыңыз (saw — көрді):",
           "target_text": "Last night I saw a movie. It is a comedy.",
           "translation_ru": "Вчера вечером я видел фильм. Это комедия.",
+          "translation_kk": "Кеше кешке мен фильм көрдім. Бұл — комедия.",
           "explain_ru": "Saw — прошедшее время от see; movie — фильм; comedy — комедия.",
+          "explain_kk": "Saw — see етістігінің өткен шағы; movie — фильм; comedy — комедия.",
           "audio": "en/3-7/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Отзыв о фильме (2/2): расскажите про актёра, сюжет и концовку:",
+          "prompt_kk": "Фильм туралы пікір (2/2): актёр, сюжет және соңы туралы айтыңыз:",
           "target_text": "The actor is funny and the story is great. The ending is a surprise.",
           "translation_ru": "Актёр смешной, а сюжет отличный. Концовка — сюрприз.",
+          "translation_kk": "Актёр күлкілі, ал сюжеті керемет. Соңы — тосынсый.",
           "explain_ru": "Actor — актёр, funny — смешной, story — сюжет, ending — концовка.",
+          "explain_kk": "Actor — актёр, funny — күлкілі, story — сюжет, ending — соңы.",
           "audio": "en/3-7/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пригласите друга в кинотеатр сегодня вечером:",
+          "prompt_kk": "Досыңызды бүгін кешке кинотеатрға шақырыңыз:",
           "target_text": "Let's go to the cinema tonight.",
           "translation_ru": "Давай пойдём в кинотеатр сегодня вечером.",
+          "translation_kk": "Бүгін кешке кинотеатрға барайық.",
           "explain_ru": "Let's go to the cinema — Давай пойдём в кинотеатр.",
+          "explain_kk": "Let's go to the cinema — Кинотеатрға барайық.",
           "audio": "en/3-7/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что эта актриса очень знаменитая:",
+          "prompt_kk": "Бұл актрисаның өте атақты екенін айтыңыз:",
           "target_text": "This actress is very famous.",
           "translation_ru": "Эта актриса очень знаменитая.",
+          "translation_kk": "Бұл актриса өте атақты.",
           "explain_ru": "Actress — актриса; famous — знаменитый.",
+          "explain_kk": "Actress — актриса; famous — атақты.",
           "audio": "en/3-7/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вам не нравятся страшные фильмы:",
+          "prompt_kk": "Қорқынышты фильмдерді ұнатпайтыныңызды айтыңыз:",
           "target_text": "I do not like scary movies. I like comedy.",
           "translation_ru": "Я не люблю страшные фильмы. Я люблю комедию.",
+          "translation_kk": "Мен қорқынышты фильмдерді ұнатпаймын. Маған комедия ұнайды.",
           "explain_ru": "Scary — страшный, comedy — комедия.",
+          "explain_kk": "Scary — қорқынышты, comedy — комедия.",
           "audio": "en/3-7/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что режиссёр снял отличную сцену:",
+          "prompt_kk": "Режиссёр керемет сахна түсіргенін айтыңыз:",
           "target_text": "The director made a great scene.",
           "translation_ru": "Режиссёр снял отличную сцену.",
+          "translation_kk": "Режиссёр керемет сахна түсірді.",
           "explain_ru": "Director — режиссёр, scene — сцена.",
+          "explain_kk": "Director — режиссёр, scene — сахна, көрініс.",
           "audio": "en/3-7/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что главный персонаж очень смешной:",
+          "prompt_kk": "Басты кейіпкердің өте күлкілі екенін айтыңыз:",
           "target_text": "The main character is very funny.",
           "translation_ru": "Главный персонаж очень смешной.",
+          "translation_kk": "Басты кейіпкер өте күлкілі.",
           "explain_ru": "Main character — главный персонаж.",
+          "explain_kk": "Main character — басты кейіпкер.",
           "audio": "en/3-7/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у истории счастливая концовка:",
+          "prompt_kk": "Бұл оқиғаның соңы бақытты аяқталатынын айтыңыз:",
           "target_text": "The story has a happy ending.",
           "translation_ru": "У этой истории счастливая концовка.",
+          "translation_kk": "Бұл оқиғаның соңы бақытты.",
           "explain_ru": "Story — сюжет, история; happy ending — счастливая концовка.",
+          "explain_kk": "Story — сюжет, оқиға; happy ending — бақытты соңы.",
           "audio": "en/3-7/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Страшное кино (1/2): прослушайте отзыв и ответьте, какой это фильм:",
+          "prompt_kk": "Қорқынышты кино (1/2): пікірді тыңдап, бұл қандай фильм екенін таңдаңыз:",
           "transcript": "This movie is scary. The main character is a young girl. The director is famous.",
-          "options": ["страшный", "смешной", "романтичный", "короткий"],
+          "options": [
+            "страшный",
+            "смешной",
+            "романтичный",
+            "короткий"
+          ],
+          "options_kk": [
+            "қорқынышты",
+            "күлкілі",
+            "романтикалық",
+            "қысқа"
+          ],
           "correct_index": 0,
           "explain_ru": "This movie is scary — Этот фильм страшный.",
+          "explain_kk": "This movie is scary — Бұл фильм қорқынышты.",
           "audio": "en/3-7/ls-01.mp3"
         },
         {
@@ -184,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Страшное кино (2/2): кто главный персонаж фильма?",
+          "prompt_kk": "Қорқынышты кино (2/2): фильмнің басты кейіпкері кім?",
           "transcript": "This movie is scary. The main character is a young girl. The director is famous.",
           "options": [
             "молодая девушка",
@@ -191,8 +242,15 @@
             "пожилой режиссёр",
             "маленький мальчик"
           ],
+          "options_kk": [
+            "жас қыз",
+            "атақты актёр",
+            "қарт режиссёр",
+            "кішкентай бала"
+          ],
           "correct_index": 0,
           "explain_ru": "The main character is a young girl — Главная героиня — молодая девушка.",
+          "explain_kk": "The main character is a young girl — Басты кейіпкер — жас қыз.",
           "audio": "en/3-7/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда Анна и Том идут в пятницу вечером?",
+          "prompt_kk": "Анна мен Том жұма күні кешке қайда барады?",
           "transcript": "On Friday evening Anna and Tom go to the cinema to watch a new comedy.",
           "options": [
             "в кинотеатр на новую комедию",
@@ -207,8 +266,15 @@
             "в ресторан на ужин",
             "в музей старого города"
           ],
+          "options_kk": [
+            "жаңа комедияға кинотеатрға",
+            "концертке театрға",
+            "кешкі асқа мейрамханаға",
+            "ескі қаланың мұражайына"
+          ],
           "correct_index": 0,
           "explain_ru": "Go to the cinema to watch a new comedy — идут в кинотеатр смотреть новую комедию.",
+          "explain_kk": "Go to the cinema to watch a new comedy — жаңа комедия көру үшін кинотеатрға барады.",
           "audio": "en/3-7/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто понравился Кейт в фильме?",
+          "prompt_kk": "Кейтке фильмде кім және не ұнады?",
           "transcript": "Kate liked the actress and the first scene, but the story was long.",
           "options": [
             "актриса и первая сцена",
@@ -223,8 +290,15 @@
             "страшный персонаж",
             "только музыка"
           ],
+          "options_kk": [
+            "актриса және бірінші сахна",
+            "режиссёр және соңы",
+            "қорқынышты кейіпкер",
+            "тек музыкасы"
+          ],
           "correct_index": 0,
           "explain_ru": "Actress — актриса; scene — сцена.",
+          "explain_kk": "Actress — актриса; scene — сахна, көрініс.",
           "audio": "en/3-7/ls-04.mp3"
         },
         {
@@ -232,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорит Макс про актёра?",
+          "prompt_kk": "Макс актёр туралы не айтады?",
           "transcript": "This actor plays a funny character. Everybody smiles in the cinema.",
           "options": [
             "он играет смешного персонажа",
@@ -239,8 +314,15 @@
             "он играет страшную роль",
             "он поёт песню в финале"
           ],
+          "options_kk": [
+            "ол күлкілі кейіпкерді ойнайды",
+            "ол фильмнің режиссёрі",
+            "ол қорқынышты рөл ойнайды",
+            "ол финалда ән айтады"
+          ],
           "correct_index": 0,
           "explain_ru": "Plays a funny character — играет смешного персонажа.",
+          "explain_kk": "Plays a funny character — күлкілі кейіпкерді ойнайды.",
           "audio": "en/3-7/ls-05.mp3"
         },
         {
@@ -248,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Марии понравилась концовка?",
+          "prompt_kk": "Марияға фильмнің соңы неге ұнады?",
           "transcript": "The movie had a scary scene, but the ending was wonderful and happy.",
           "options": [
             "концовка была чудесной и счастливой",
@@ -255,8 +338,15 @@
             "в конце играла громкая музыка",
             "режиссёр появился в кадре"
           ],
+          "options_kk": [
+            "соңы ғажайып әрі бақытты болды",
+            "фильм өте тез аяқталды",
+            "соңында қатты музыка ойнады",
+            "режиссёр кадрда көрінді"
+          ],
           "correct_index": 0,
           "explain_ru": "The ending was wonderful and happy — Концовка была чудесной и счастливой.",
+          "explain_kk": "The ending was wonderful and happy — Соңы ғажайып әрі бақытты болды.",
           "audio": "en/3-7/ls-06.mp3"
         },
         {
@@ -264,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что известно о режиссёре нового фильма?",
+          "prompt_kk": "Жаңа фильмнің режиссёрі туралы не белгілі?",
           "transcript": "The director of this comedy is from England. His story is very interesting.",
           "options": [
             "он из Англии",
@@ -271,8 +362,15 @@
             "он снимает только страшные фильмы",
             "он работает в школе"
           ],
+          "options_kk": [
+            "ол Англиядан",
+            "ол Түркиядан",
+            "ол тек қорқынышты фильмдер түсіреді",
+            "ол мектепте жұмыс істейді"
+          ],
           "correct_index": 0,
           "explain_ru": "The director of this comedy is from England — Режиссёр этой комедии из Англии.",
+          "explain_kk": "The director of this comedy is from England — Бұл комедияның режиссёрі Англиядан.",
           "audio": "en/3-7/ls-07.mp3"
         },
         {
@@ -280,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "This comedy is funny.",
-          "accepted": ["This comedy is funny."],
+          "accepted": [
+            "This comedy is funny."
+          ],
           "explain_ru": "Comedy — комедия, funny — смешной.",
+          "explain_kk": "Comedy — комедия, funny — күлкілі.",
           "audio": "en/3-7/ls-08.mp3"
         }
       ]
@@ -294,9 +396,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее слово (не человек):",
-          "items": ["actor", "actress", "director", "ending"],
+          "prompt_kk": "Артық сөзді табыңыз (адам емес):",
+          "items": [
+            "actor",
+            "actress",
+            "director",
+            "ending"
+          ],
           "odd_index": 3,
           "explain_ru": "Ending («концовка») — часть фильма, а actor, actress и director — люди, которые делают кино.",
+          "explain_kk": "Ending («соңы») — фильмнің бөлігі, ал actor, actress және director — кино түсіретін адамдар.",
           "audio": null
         },
         {
@@ -304,10 +413,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Давай пойдём в кинотеатр»:",
+          "prompt_kk": "Текшелер: «Кинотеатрға барайық» сөйлемін құрастырыңыз:",
           "source_text": "Давай пойдём в кинотеатр.",
-          "bank": ["cinema", "to", "go", "let's", "the"],
-          "accepted": ["Let's go to the cinema"],
+          "source_text_kk": "Кинотеатрға барайық.",
+          "bank": [
+            "cinema",
+            "to",
+            "go",
+            "let's",
+            "the"
+          ],
+          "accepted": [
+            "Let's go to the cinema"
+          ],
           "explain_ru": "Let's go to the cinema — Давай пойдём в кинотеатр.",
+          "explain_kk": "Let's go to the cinema — Кинотеатрға барайық.",
           "audio": null
         },
         {
@@ -315,9 +435,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг с глаголом be:",
+          "prompt_kk": "be етістігіндегі қатені түзетіңіз:",
           "buggy_text": "The movie are funny",
-          "accepted": ["The movie is funny."],
+          "accepted": [
+            "The movie is funny."
+          ],
           "explain_ru": "Movie — единственное число, поэтому используется is: The movie is funny.",
+          "explain_kk": "Movie — жекеше түр, сондықтан is қолданылады: The movie is funny.",
           "audio": null
         },
         {
@@ -325,13 +449,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о кино с переводом:",
+          "prompt_kk": "Киноға қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "movie", "right": "фильм" },
-            { "left": "cinema", "right": "кинотеатр" },
-            { "left": "comedy", "right": "комедия" },
-            { "left": "character", "right": "персонаж" }
+            {
+              "left": "movie",
+              "right": "фильм"
+            },
+            {
+              "left": "cinema",
+              "right": "кинотеатр"
+            },
+            {
+              "left": "comedy",
+              "right": "комедия"
+            },
+            {
+              "left": "character",
+              "right": "персонаж"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "movie",
+              "right": "фильм"
+            },
+            {
+              "left": "cinema",
+              "right": "кинотеатр"
+            },
+            {
+              "left": "comedy",
+              "right": "комедия"
+            },
+            {
+              "left": "character",
+              "right": "кейіпкер"
+            }
           ],
           "explain_ru": "Movie — фильм, cinema — кинотеатр, comedy — комедия, character — персонаж.",
+          "explain_kk": "Movie — фильм, cinema — кинотеатр, comedy — комедия, character — кейіпкер.",
           "audio": null
         },
         {
@@ -339,13 +495,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные слова юнита с переводом:",
+          "prompt_kk": "Бөлімнің қалған сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "story", "right": "сюжет, история" },
-            { "left": "scene", "right": "сцена" },
-            { "left": "scary", "right": "страшный" },
-            { "left": "director", "right": "режиссёр" }
+            {
+              "left": "story",
+              "right": "сюжет, история"
+            },
+            {
+              "left": "scene",
+              "right": "сцена"
+            },
+            {
+              "left": "scary",
+              "right": "страшный"
+            },
+            {
+              "left": "director",
+              "right": "режиссёр"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "story",
+              "right": "сюжет, оқиға"
+            },
+            {
+              "left": "scene",
+              "right": "сахна, көрініс"
+            },
+            {
+              "left": "scary",
+              "right": "қорқынышты"
+            },
+            {
+              "left": "director",
+              "right": "режиссёр"
+            }
           ],
           "explain_ru": "Story — сюжет, история; scene — сцена; scary — страшный; director — режиссёр.",
+          "explain_kk": "Story — сюжет, оқиға; scene — сахна, көрініс; scary — қорқынышты; director — режиссёр.",
           "audio": null
         },
         {
@@ -353,10 +541,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Эта актриса знаменита»:",
+          "prompt_kk": "«Бұл актриса атақты» сөйлемін құрастырыңыз:",
           "source_text": "Эта актриса знаменита.",
-          "bank": ["actress", "famous", "this", "is"],
-          "accepted": ["This actress is famous"],
+          "source_text_kk": "Бұл актриса атақты.",
+          "bank": [
+            "actress",
+            "famous",
+            "this",
+            "is"
+          ],
+          "accepted": [
+            "This actress is famous"
+          ],
           "explain_ru": "This actress is famous — Эта актриса знаменита.",
+          "explain_kk": "This actress is famous — Бұл актриса атақты.",
           "audio": null
         },
         {
@@ -364,9 +562,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с артиклем:",
+          "prompt_kk": "Артикльдегі қатені түзетіңіз:",
           "buggy_text": "He is a actor.",
-          "accepted": ["He is an actor."],
+          "accepted": [
+            "He is an actor."
+          ],
           "explain_ru": "Слово actor начинается с гласного звука, поэтому нужен артикль an: an actor.",
+          "explain_kk": "actor сөзі дауысты дыбыстан басталады, сондықтан an артиклі керек: an actor.",
           "audio": null
         },
         {
@@ -374,9 +576,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «страшный»:",
+          "prompt_kk": "«Қорқынышты» сөзін ағылшынша жазыңыз:",
           "source_text": "страшный",
-          "accepted": ["scary"],
+          "source_text_kk": "қорқынышты",
+          "accepted": [
+            "scary"
+          ],
           "explain_ru": "Scary — страшный.",
+          "explain_kk": "Scary — қорқынышты.",
           "audio": null
         }
       ]
@@ -388,22 +595,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Новая комедия: прочитайте отзыв и ответьте на вопросы:",
+          "prompt_kk": "Жаңа комедия: пікірді оқып, сұрақтарға жауап беріңіз:",
           "passage": "The new comedy is in the cinema. The actress is famous. There is a funny scene at the beginning, and the ending is happy.",
           "questions": [
             {
               "question_ru": "Какой жанр у нового фильма?",
-              "options": ["комедия", "страшный фильм", "документальный фильм", "концерт"],
+              "question_kk": "Жаңа фильмнің жанры қандай?",
+              "options": [
+                "комедия",
+                "страшный фильм",
+                "документальный фильм",
+                "концерт"
+              ],
+              "options_kk": [
+                "комедия",
+                "қорқынышты фильм",
+                "деректі фильм",
+                "концерт"
+              ],
               "correct_index": 0,
-              "accepted": ["комедия", "comedy"]
+              "accepted": [
+                "комедия",
+                "comedy"
+              ],
+              "accepted_kk": [
+                "комедия",
+                "comedy"
+              ]
             },
             {
               "question_ru": "Какая у фильма концовка?",
-              "options": ["счастливая", "страшная", "грустная", "долгая"],
+              "question_kk": "Фильмнің соңы қандай?",
+              "options": [
+                "счастливая",
+                "страшная",
+                "грустная",
+                "долгая"
+              ],
+              "options_kk": [
+                "бақытты",
+                "қорқынышты",
+                "мұңды",
+                "ұзақ"
+              ],
               "correct_index": 0,
-              "accepted": ["счастливая", "happy"]
+              "accepted": [
+                "счастливая",
+                "happy"
+              ],
+              "accepted_kk": [
+                "бақытты",
+                "happy"
+              ]
             }
           ],
           "explain_ru": "The new comedy — новая комедия; the ending is happy — концовка счастливая.",
+          "explain_kk": "The new comedy — жаңа комедия; the ending is happy — соңы бақытты.",
           "audio": null
         },
         {
@@ -411,10 +658,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «director»:",
+          "prompt_kk": "«director» сөзінің аудармасын таңдаңыз:",
           "question_text": "director",
-          "options": ["режиссёр", "актёр", "персонаж", "сцена"],
+          "options": [
+            "режиссёр",
+            "актёр",
+            "персонаж",
+            "сцена"
+          ],
+          "options_kk": [
+            "режиссёр",
+            "актёр",
+            "кейіпкер",
+            "сахна"
+          ],
           "correct_index": 0,
           "explain_ru": "Director — режиссёр.",
+          "explain_kk": "Director — режиссёр.",
           "audio": null
         },
         {
@@ -422,10 +682,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «character»:",
+          "prompt_kk": "«character» сөзінің аудармасын таңдаңыз:",
           "question_text": "character",
-          "options": ["персонаж", "сюжет", "концовка", "актриса"],
+          "options": [
+            "персонаж",
+            "сюжет",
+            "концовка",
+            "актриса"
+          ],
+          "options_kk": [
+            "кейіпкер",
+            "сюжет",
+            "соңы",
+            "актриса"
+          ],
           "correct_index": 0,
           "explain_ru": "Character — персонаж.",
+          "explain_kk": "Character — кейіпкер.",
           "audio": null
         },
         {
@@ -433,10 +706,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «scene»:",
+          "prompt_kk": "«scene» сөзінің аудармасын таңдаңыз:",
           "question_text": "scene",
-          "options": ["сцена", "сюжет", "кинотеатр", "фильм"],
+          "options": [
+            "сцена",
+            "сюжет",
+            "кинотеатр",
+            "фильм"
+          ],
+          "options_kk": [
+            "сахна, көрініс",
+            "сюжет",
+            "кинотеатр",
+            "фильм"
+          ],
           "correct_index": 0,
           "explain_ru": "Scene — сцена (эпизод в фильме).",
+          "explain_kk": "Scene — сахна, көрініс (фильмдегі эпизод).",
           "audio": null
         },
         {
@@ -444,10 +730,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «ending»:",
+          "prompt_kk": "«ending» сөзінің аудармасын таңдаңыз:",
           "question_text": "ending",
-          "options": ["концовка", "начало", "комедия", "сюрприз"],
+          "options": [
+            "концовка",
+            "начало",
+            "комедия",
+            "сюрприз"
+          ],
+          "options_kk": [
+            "соңы, аяқталуы",
+            "басы",
+            "комедия",
+            "тосынсый"
+          ],
           "correct_index": 0,
           "explain_ru": "Ending — концовка.",
+          "explain_kk": "Ending — соңы, аяқталуы.",
           "audio": null
         },
         {
@@ -455,10 +754,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «story»:",
+          "prompt_kk": "«story» сөзінің аудармасын таңдаңыз:",
           "question_text": "story",
-          "options": ["сюжет, история", "актёр", "билет", "экран"],
+          "options": [
+            "сюжет, история",
+            "актёр",
+            "билет",
+            "экран"
+          ],
+          "options_kk": [
+            "сюжет, оқиға",
+            "актёр",
+            "билет",
+            "экран"
+          ],
           "correct_index": 0,
           "explain_ru": "Story — сюжет, история.",
+          "explain_kk": "Story — сюжет, оқиға.",
           "audio": null
         },
         {
@@ -466,9 +778,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не прилагательное):",
-          "items": ["funny", "scary", "famous", "cinema"],
+          "prompt_kk": "Артық сөзді табыңыз (сын есім емес):",
+          "items": [
+            "funny",
+            "scary",
+            "famous",
+            "cinema"
+          ],
           "odd_index": 3,
           "explain_ru": "Cinema («кинотеатр») — существительное (место), а funny, scary и famous — прилагательные.",
+          "explain_kk": "Cinema («кинотеатр») — зат есім (орын), ал funny, scary және famous — сын есімдер.",
           "audio": null
         },
         {
@@ -476,21 +795,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую афишу кинотеатра и ответьте на вопрос:",
+          "prompt_kk": "Кинотеатрдың қысқа афишасын оқып, сұраққа жауап беріңіз:",
           "passage": "Tonight at seven: Star Night. Director: Paul Green. Actors: Sam Lee and Emma White. A funny story about a friendly neighbor.",
           "questions": [
             {
               "question_ru": "О ком сюжет фильма «Star Night»?",
+              "question_kk": "«Star Night» фильмінің сюжеті кім туралы?",
               "options": [
                 "о дружелюбном соседе",
                 "о знаменитом режиссёре",
                 "о поездке в горы",
                 "о страшном замке"
               ],
+              "options_kk": [
+                "ақжарқын көрші туралы",
+                "атақты режиссёр туралы",
+                "тауға сапар туралы",
+                "қорқынышты қамал туралы"
+              ],
               "correct_index": 0,
-              "accepted": ["о дружелюбном соседе", "friendly neighbor"]
+              "accepted": [
+                "о дружелюбном соседе",
+                "friendly neighbor"
+              ],
+              "accepted_kk": [
+                "ақжарқын көрші туралы",
+                "friendly neighbor"
+              ]
             }
           ],
           "explain_ru": "A funny story about a friendly neighbor — смешная история о дружелюбном соседе.",
+          "explain_kk": "A funny story about a friendly neighbor — ақжарқын көрші туралы күлкілі оқиға.",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 29,
   "slug": "2-29-materials-and-shapes",
   "title_ru": "Описание предметов (3)",
+  "title_kk": "Заттарды сипаттау (3)",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-29-w01",
       "text": "ahşap",
       "ru": "деревянный",
+      "kk": "ағаш, ағаштан жасалған",
       "audio": "tr/2-29/w01.mp3"
     },
     {
       "id": "tr-2-29-w02",
       "text": "demir",
       "ru": "железный",
+      "kk": "темір",
       "audio": "tr/2-29/w02.mp3"
     },
     {
       "id": "tr-2-29-w03",
       "text": "cam",
       "ru": "стекло",
+      "kk": "шыны, әйнек",
       "audio": "tr/2-29/w03.mp3"
     },
     {
       "id": "tr-2-29-w04",
       "text": "kağıt",
       "ru": "бумага",
+      "kk": "қағаз",
       "audio": "tr/2-29/w04.mp3"
     },
     {
       "id": "tr-2-29-w05",
       "text": "kumaş",
       "ru": "ткань",
+      "kk": "мата",
       "audio": "tr/2-29/w05.mp3"
     },
     {
       "id": "tr-2-29-w06",
       "text": "yuvarlak",
       "ru": "круглый",
+      "kk": "дөңгелек",
       "audio": "tr/2-29/w06.mp3"
     },
     {
       "id": "tr-2-29-w07",
       "text": "kare",
       "ru": "квадратный",
+      "kk": "төртбұрышты, шаршы",
       "audio": "tr/2-29/w07.mp3"
     },
     {
       "id": "tr-2-29-w08",
       "text": "düz",
       "ru": "ровный",
+      "kk": "түзу, тегіс",
       "audio": "tr/2-29/w08.mp3"
     },
     {
       "id": "tr-2-29-w09",
       "text": "kalın",
       "ru": "толстый",
+      "kk": "қалың",
       "audio": "tr/2-29/w09.mp3"
     },
     {
       "id": "tr-2-29-w10",
       "text": "ince",
       "ru": "тонкий",
+      "kk": "жұқа, жіңішке",
       "audio": "tr/2-29/w10.mp3"
     },
     {
       "id": "tr-2-29-w11",
       "text": "geniş",
       "ru": "широкий",
+      "kk": "кең",
       "audio": "tr/2-29/w11.mp3"
     },
     {
       "id": "tr-2-29-w12",
       "text": "dar",
       "ru": "узкий",
+      "kk": "тар",
       "audio": "tr/2-29/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Ощупай и опиши: опишите вслух предметы вокруг по материалу и форме:",
+          "prompt_kk": "Ұстап көріп сипаттаңыз: айналаңыздағы заттарды материалы мен пішіні бойынша дауыстап сипаттаңыз:",
           "target_text": "Bu masa ahşap ve kare. Bu bardak cam ve yuvarlak. Bu defter kalın.",
           "translation_ru": "Этот стол деревянный и квадратный. Этот стакан стеклянный и круглый. Эта тетрадь толстая.",
+          "translation_kk": "Бұл үстел ағаш және төртбұрышты. Бұл стақан шыны және дөңгелек. Бұл дәптер қалың.",
           "explain_ru": "В турецком существительные материала (cam — стекло, demir — железо) перед другим существительным работают как определения: cam bardak (стеклянный стакан).",
+          "explain_kk": "Түрік тілінде де қазақша сияқты материал атаулары (cam — шыны, demir — темір) басқа зат есімнің алдында анықтауыш болады: cam bardak (шыны стақан).",
           "audio": "tr/2-29/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Эта дорога широкая и ровная, а та улица узкая»:",
+          "prompt_kk": "«Бұл жол кең және тегіс, ал ана көше тар» деп айтыңыз:",
           "target_text": "Bu yol geniş ve düz ama şu sokak dar.",
           "translation_ru": "Эта дорога широкая и ровная, а та улица узкая.",
+          "translation_kk": "Бұл жол кең және тегіс, ал ана көше тар.",
           "explain_ru": "Geniş — широкий, düz — ровный, dar — узкий.",
+          "explain_kk": "Geniş — кең, düz — түзу/тегіс, dar — тар.",
           "audio": "tr/2-29/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Эта книга толстая, а бумага тонкая»:",
+          "prompt_kk": "«Бұл кітап қалың, ал қағаз жұқа» деп айтыңыз:",
           "target_text": "Bu kitap kalın ama kağıt ince.",
           "translation_ru": "Эта книга толстая, но бумага тонкая.",
+          "translation_kk": "Бұл кітап қалың, бірақ қағаз жұқа.",
           "explain_ru": "Kalın — толстый, ince — тонкий, kağıt — бумага.",
+          "explain_kk": "Kalın — қалың, ince — жұқа, kağıt — қағаз.",
           "audio": "tr/2-29/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Железная дверь тяжёлая, а деревянный стул лёгкий»:",
+          "prompt_kk": "«Темір есік ауыр, ал ағаш орындық жеңіл» деп айтыңыз:",
           "target_text": "Demir kapı ağır ama ahşap sandalye hafif.",
           "translation_ru": "Железная дверь тяжёлая, а деревянный стул лёгкий.",
+          "translation_kk": "Темір есік ауыр, ал ағаш орындық жеңіл.",
           "explain_ru": "Demir — железный, ahşap — деревянный.",
+          "explain_kk": "Demir — темір, ahşap — ағаш (ағаштан жасалған).",
           "audio": "tr/2-29/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Эта ткань мягкая и тонкая, она для рубашки» (yumuşak — мягкий):",
+          "prompt_kk": "«Бұл мата жұмсақ және жұқа, ол көйлекке арналған» (yumuşak — жұмсақ) деп айтыңыз:",
           "target_text": "Bu kumaş yumuşak ve ince, gömlek için.",
           "translation_ru": "Эта ткань мягкая и тонкая, она для рубашки.",
+          "translation_kk": "Бұл мата жұмсақ және жұқа, көйлек үшін.",
           "explain_ru": "Kumaş — ткань, ince — тонкий.",
+          "explain_kk": "Kumaş — мата, ince — жұқа.",
           "audio": "tr/2-29/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Зеркало круглое, а ковёр квадратный»:",
+          "prompt_kk": "«Айна дөңгелек, ал кілем төртбұрышты» деп айтыңыз:",
           "target_text": "Ayna yuvarlak ama halı kare.",
           "translation_ru": "Зеркало круглое, а ковёр квадратный.",
+          "translation_kk": "Айна дөңгелек, ал кілем төртбұрышты.",
           "explain_ru": "Yuvarlak — круглый, kare — квадратный.",
+          "explain_kk": "Yuvarlak — дөңгелек, kare — төртбұрышты (шаршы).",
           "audio": "tr/2-29/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Эти брюки узкие, я хочу широкие брюки»:",
+          "prompt_kk": "«Бұл шалбар тар, мен кең шалбар қалаймын» деп айтыңыз:",
           "target_text": "Bu pantolon dar, geniş bir pantolon istiyorum.",
           "translation_ru": "Эти брюки узкие, я хочу широкие брюки.",
+          "translation_kk": "Бұл шалбар тар, кең шалбар қалаймын.",
           "explain_ru": "Dar — узкий, geniş — широкий.",
+          "explain_kk": "Dar — тар, geniş — кең.",
           "audio": "tr/2-29/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «У меня белая бумага и ровная линейка» (cetvel — линейка):",
+          "prompt_kk": "«Менде ақ қағаз және түзу сызғыш бар» (cetvel — сызғыш) деп айтыңыз:",
           "target_text": "Benim beyaz bir kağıt ve düz bir cetvelim var.",
           "translation_ru": "У меня есть белая бумага и ровная линейка.",
+          "translation_kk": "Менде ақ қағаз және түзу сызғыш бар.",
           "explain_ru": "Kağıt — бумага, düz — ровный/прямой.",
+          "explain_kk": "Kağıt — қағаз, düz — түзу/тегіс.",
           "audio": "tr/2-29/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Дверь и окно: прослушайте скрипт и ответьте, какая дверь (pencere — окно):",
+          "prompt_kk": "Есік пен терезе: аудионы тыңдап, есіктің қандай екенін табыңыз (pencere — терезе):",
           "transcript": "Bu kapı demir, ağır ve kalın. Şu pencere cam, ince ve geniş.",
           "options": [
             "железная, тяжёлая и толстая (demir, ağır ve kalın)",
@@ -180,8 +218,15 @@
             "деревянная, лёгкая и узкая",
             "круглая и ровная"
           ],
+          "options_kk": [
+            "темір, ауыр және қалың (demir, ağır ve kalın)",
+            "шыны, жұқа және кең",
+            "ағаш, жеңіл және тар",
+            "дөңгелек және тегіс"
+          ],
           "correct_index": 0,
           "explain_ru": "Bu kapı demir, ağır ve kalın — Эта дверь железная, тяжёлая и толстая.",
+          "explain_kk": "Bu kapı demir, ağır ve kalın — Бұл есік темір, ауыр және қалың.",
           "audio": "tr/2-29/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «круглый» по-турецки:",
+          "prompt_kk": "«Дөңгелек» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "yuvarlak",
-          "accepted": ["yuvarlak"],
+          "accepted": [
+            "yuvarlak"
+          ],
           "explain_ru": "Yuvarlak — круглый.",
+          "explain_kk": "Yuvarlak — дөңгелек.",
           "audio": "tr/2-29/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «ткань» по-турецки:",
+          "prompt_kk": "«Мата» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "kumaş",
-          "accepted": ["kumaş"],
+          "accepted": [
+            "kumaş"
+          ],
           "explain_ru": "Kumaş — ткань.",
+          "explain_kk": "Kumaş — мата.",
           "audio": "tr/2-29/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано про свитер и рубашку?",
+          "prompt_kk": "Жемпір мен көйлек туралы не айтылған?",
           "transcript": "Bu kazak kalın ve sıcak. Şu gömlek ince kumaş.",
           "options": [
             "Свитер толстый и тёплый, а рубашка из тонкой ткани",
@@ -216,8 +270,15 @@
             "Обе вещи узкие и короткие",
             "Свитер железный, а рубашка бумажная"
           ],
+          "options_kk": [
+            "Жемпір қалың әрі жылы, ал көйлек жұқа матадан",
+            "Жемпір жұқа, ал көйлек қалың",
+            "Екі зат та тар және қысқа",
+            "Жемпір темір, ал көйлек қағаздан"
+          ],
           "correct_index": 0,
           "explain_ru": "Kalın — толстый, ince kumaş — тонкая ткань.",
+          "explain_kk": "Kalın — қалың, ince kumaş — жұқа мата.",
           "audio": "tr/2-29/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «ровный» по-турецки:",
+          "prompt_kk": "«Түзу / тегіс» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "düz",
-          "accepted": ["düz"],
+          "accepted": [
+            "düz"
+          ],
           "explain_ru": "Düz — ровный, прямой.",
+          "explain_kk": "Düz — түзу, тегіс.",
           "audio": "tr/2-29/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «деревянный» по-турецки:",
+          "prompt_kk": "«Ағаш (ағаштан жасалған)» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "ahşap",
-          "accepted": ["ahşap"],
+          "accepted": [
+            "ahşap"
+          ],
           "explain_ru": "Ahşap — деревянный.",
+          "explain_kk": "Ahşap — ағаш, ағаштан жасалған.",
           "audio": "tr/2-29/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая улица и какая дорога описаны в скрипте?",
+          "prompt_kk": "Скриптте қандай көше мен қандай жол сипатталған?",
           "transcript": "Köyde yol dar ama şehirde yol geniş ve düz.",
           "options": [
             "В деревне дорога узкая, а в городе широкая и ровная",
@@ -252,8 +322,15 @@
             "В деревне дорога стеклянная",
             "Обе дороги очень узкие"
           ],
+          "options_kk": [
+            "Ауылда жол тар, ал қалада жол кең және тегіс",
+            "Ауылда жол кең, ал қалада тар",
+            "Ауылда жол шыныдан",
+            "Екі жол да өте тар"
+          ],
           "correct_index": 0,
           "explain_ru": "Dar — узкий, geniş — широкий, düz — ровный.",
+          "explain_kk": "Dar — тар, geniş — кең, düz — тегіс/түзу.",
           "audio": "tr/2-29/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «квадратный» по-турецки:",
+          "prompt_kk": "«Төртбұрышты / шаршы» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "kare",
-          "accepted": ["kare"],
+          "accepted": [
+            "kare"
+          ],
           "explain_ru": "Kare — квадратный, квадрат.",
+          "explain_kk": "Kare — төртбұрышты, шаршы.",
           "audio": "tr/2-29/ls-08.mp3"
         }
       ]
@@ -275,13 +356,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Из чего? Соедините каждый предмет с его материалом:",
+          "prompt_kk": "Неден жасалған? Әр затты материалымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "bardak", "right": "cam" },
-            { "left": "masa", "right": "ahşap" },
-            { "left": "defter", "right": "kağıt" },
-            { "left": "gömlek", "right": "kumaş" }
+            {
+              "left": "bardak",
+              "right": "cam"
+            },
+            {
+              "left": "masa",
+              "right": "ahşap"
+            },
+            {
+              "left": "defter",
+              "right": "kağıt"
+            },
+            {
+              "left": "gömlek",
+              "right": "kumaş"
+            }
           ],
           "explain_ru": "Стакан (bardak) — стекло (cam), стол (masa) — дерево (ahşap), тетрадь (defter) — бумага (kağıt), рубашка (gömlek) — ткань (kumaş).",
+          "explain_kk": "Стақан (bardak) — шыны (cam), үстел (masa) — ағаш (ahşap), дәптер (defter) — қағаз (kağıt), көйлек (gömlek) — мата (kumaş).",
           "audio": null
         },
         {
@@ -289,9 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антонимы (1/2): напишите антоним к слову «geniş» (широкий):",
+          "prompt_kk": "Антонимдер (1/2): «geniş» (кең) сөзінің антонимін жазыңыз:",
           "source_text": "geniş ↔ ?",
-          "accepted": ["dar"],
+          "accepted": [
+            "dar"
+          ],
           "explain_ru": "Geniş (широкий) ↔ dar (узкий).",
+          "explain_kk": "Geniş (кең) ↔ dar (тар).",
           "audio": null
         },
         {
@@ -299,9 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антонимы (2/2): напишите антоним к слову «kalın» (толстый):",
+          "prompt_kk": "Антонимдер (2/2): «kalın» (қалың) сөзінің антонимін жазыңыз:",
           "source_text": "kalın ↔ ?",
-          "accepted": ["ince"],
+          "accepted": [
+            "ince"
+          ],
           "explain_ru": "Kalın (толстый) ↔ ince (тонкий).",
+          "explain_kk": "Kalın (қалың) ↔ ince (жұқа).",
           "audio": null
         },
         {
@@ -309,13 +412,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините формы и свойства с переводом:",
+          "prompt_kk": "Пішіндер мен қасиеттерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "yuvarlak", "right": "круглый" },
-            { "left": "kare", "right": "квадратный" },
-            { "left": "düz", "right": "ровный" },
-            { "left": "demir", "right": "железный" }
+            {
+              "left": "yuvarlak",
+              "right": "круглый"
+            },
+            {
+              "left": "kare",
+              "right": "квадратный"
+            },
+            {
+              "left": "düz",
+              "right": "ровный"
+            },
+            {
+              "left": "demir",
+              "right": "железный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yuvarlak",
+              "right": "дөңгелек"
+            },
+            {
+              "left": "kare",
+              "right": "төртбұрышты, шаршы"
+            },
+            {
+              "left": "düz",
+              "right": "түзу, тегіс"
+            },
+            {
+              "left": "demir",
+              "right": "темір"
+            }
           ],
           "explain_ru": "Yuvarlak — круглый, kare — квадратный, düz — ровный, demir — железный.",
+          "explain_kk": "Yuvarlak — дөңгелек, kare — төртбұрышты, düz — түзу/тегіс, demir — темір.",
           "audio": null
         },
         {
@@ -323,13 +458,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините прилагательные размера с переводом:",
+          "prompt_kk": "Өлшем сын есімдерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kalın", "right": "толстый" },
-            { "left": "ince", "right": "тонкий" },
-            { "left": "geniş", "right": "широкий" },
-            { "left": "dar", "right": "узкий" }
+            {
+              "left": "kalın",
+              "right": "толстый"
+            },
+            {
+              "left": "ince",
+              "right": "тонкий"
+            },
+            {
+              "left": "geniş",
+              "right": "широкий"
+            },
+            {
+              "left": "dar",
+              "right": "узкий"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kalın",
+              "right": "қалың"
+            },
+            {
+              "left": "ince",
+              "right": "жұқа, жіңішке"
+            },
+            {
+              "left": "geniş",
+              "right": "кең"
+            },
+            {
+              "left": "dar",
+              "right": "тар"
+            }
           ],
           "explain_ru": "Kalın ↔ ince, geniş ↔ dar.",
+          "explain_kk": "Kalın ↔ ince, geniş ↔ dar.",
           "audio": null
         },
         {
@@ -337,10 +504,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Этот деревянный стол очень широкий»:",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Бұл ағаш үстел өте кең»:",
           "source_text": "Этот деревянный стол очень широкий.",
-          "bank": ["geniş", "ahşap", "çok", "masa", "bu"],
-          "accepted": ["Bu ahşap masa çok geniş"],
+          "source_text_kk": "Бұл ағаш үстел өте кең.",
+          "bank": [
+            "geniş",
+            "ahşap",
+            "çok",
+            "masa",
+            "bu"
+          ],
+          "accepted": [
+            "Bu ahşap masa çok geniş"
+          ],
           "explain_ru": "Bu ahşap masa — этот деревянный стол, çok geniş — очень широкий.",
+          "explain_kk": "Bu ahşap masa — бұл ағаш үстел, çok geniş — өте кең.",
           "audio": null
         },
         {
@@ -348,9 +526,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки слово «стекло»:",
+          "prompt_kk": "«Шыны / әйнек» сөзін түрікше жазыңыз:",
           "source_text": "стекло",
-          "accepted": ["cam"],
+          "source_text_kk": "шыны",
+          "accepted": [
+            "cam"
+          ],
           "explain_ru": "Cam — стекло (читается «джам»).",
+          "explain_kk": "Cam — шыны, әйнек («джам» деп оқылады).",
           "audio": null
         },
         {
@@ -358,9 +541,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (форма, а не материал):",
-          "items": ["ahşap", "demir", "kağıt", "yuvarlak"],
+          "prompt_kk": "Артық сөзді табыңыз (материал емес, пішін):",
+          "items": [
+            "ahşap",
+            "demir",
+            "kağıt",
+            "yuvarlak"
+          ],
           "odd_index": 3,
           "explain_ru": "Yuvarlak — круглый (форма), а ahşap, demir и kağıt — материалы.",
+          "explain_kk": "Yuvarlak — дөңгелек (пішін), ал ahşap, demir және kağıt — материалдар.",
           "audio": null
         }
       ]
@@ -372,21 +562,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Новый дом: прочитайте текст и ответьте на вопрос (pencereleri — его окна):",
+          "prompt_kk": "Жаңа үй: мәтінді оқып, сұраққа жауап беріңіз (pencereleri — оның терезелері):",
           "passage": "Yeni evimizin kapısı ahşap. Pencereleri geniş. Mutfağın masası yuvarlak.",
           "questions": [
             {
               "question_ru": "Какой стол на кухне (mutfağın masası)?",
+              "question_kk": "Асүйдегі үстел (mutfağın masası) қандай?",
               "options": [
                 "круглый (yuvarlak)",
                 "квадратный (kare)",
                 "узкий (dar)",
                 "железный (demir)"
               ],
+              "options_kk": [
+                "дөңгелек (yuvarlak)",
+                "төртбұрышты (kare)",
+                "тар (dar)",
+                "темір (demir)"
+              ],
               "correct_index": 0,
-              "accepted": ["круглый", "yuvarlak"]
+              "accepted": [
+                "круглый",
+                "yuvarlak"
+              ],
+              "accepted_kk": [
+                "дөңгелек",
+                "yuvarlak"
+              ]
             }
           ],
           "explain_ru": "Mutfağın masası yuvarlak — Стол на кухне круглый.",
+          "explain_kk": "Mutfağın masası yuvarlak — Асүйдегі үстел дөңгелек.",
           "audio": null
         },
         {
@@ -394,10 +600,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Из какого материала обычно делают ключи (anahtar) и ложки?",
+          "prompt_kk": "Кілттер (anahtar) мен қасықтарды әдетте қандай материалдан жасайды?",
           "question_text": "Anahtar neden yapılır?",
-          "options": ["demir", "kağıt", "kumaş", "cam"],
+          "options": [
+            "demir",
+            "kağıt",
+            "kumaş",
+            "cam"
+          ],
           "correct_index": 0,
           "explain_ru": "Demir — железо / железный.",
+          "explain_kk": "Demir — темір.",
           "audio": "tr/2-29/w02.mp3"
         },
         {
@@ -405,10 +618,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «kumaş»?",
+          "prompt_kk": "«kumaş» сөзі нені білдіреді?",
           "question_text": "kumaş",
-          "options": ["ткань", "бумага", "стекло", "дерево"],
+          "options": [
+            "ткань",
+            "бумага",
+            "стекло",
+            "дерево"
+          ],
+          "options_kk": [
+            "мата",
+            "қағаз",
+            "шыны",
+            "ағаш"
+          ],
           "correct_index": 0,
           "explain_ru": "Kumaş — ткань.",
+          "explain_kk": "Kumaş — мата.",
           "audio": "tr/2-29/w05.mp3"
         },
         {
@@ -416,21 +642,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание комнаты и ответьте на вопрос:",
+          "prompt_kk": "Бөлменің сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Odamız dar ama çok temiz. Masamız kare ve ahşap. Masanın üstünde kalın bir kitap, ince bir kağıt ve cam bir bardak var.",
           "questions": [
             {
               "question_ru": "Какая форма у стола (masa)?",
+              "question_kk": "Үстелдің (masa) пішіні қандай?",
               "options": [
                 "квадратная (kare)",
                 "круглая (yuvarlak)",
                 "узкая (dar)",
                 "тонкая (ince)"
               ],
+              "options_kk": [
+                "төртбұрышты (kare)",
+                "дөңгелек (yuvarlak)",
+                "тар (dar)",
+                "жұқа (ince)"
+              ],
               "correct_index": 0,
-              "accepted": ["квадратная", "квадратный", "kare"]
+              "accepted": [
+                "квадратная",
+                "квадратный",
+                "kare"
+              ],
+              "accepted_kk": [
+                "төртбұрышты",
+                "шаршы",
+                "kare"
+              ]
             }
           ],
           "explain_ru": "Masamız kare ve ahşap — Наш стол квадратный и деревянный.",
+          "explain_kk": "Masamız kare ve ahşap — Үстеліміз төртбұрышты және ағаш.",
           "audio": null
         },
         {
@@ -438,11 +682,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «kağıt» (бумага):",
+          "prompt_kk": "«kağıt» (қағаз) сөзін есте сақтаңыз:",
           "target_text": "kağıt",
           "translation_ru": "бумага",
+          "translation_kk": "қағаз",
           "example_text": "Bu kağıt çok ince ve beyaz.",
           "example_ru": "Эта бумага очень тонкая и белая.",
+          "example_kk": "Бұл қағаз өте жұқа және ақ.",
           "explain_ru": "В турецком языке встречается написание kağıt (и традиционное kâğıt); в этом курсе пишем kağıt.",
+          "explain_kk": "Түрік тілінде kağıt (және дәстүрлі kâğıt) жазылуы кездеседі; бұл курста kağıt деп жазамыз.",
           "audio": "tr/2-29/w04.mp3"
         },
         {
@@ -450,6 +698,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как перевести «Bu sokak çok dar, araba giremiyor»?",
+          "prompt_kk": "«Bu sokak çok dar, araba giremiyor» қалай аударылады?",
           "question_text": "Bu sokak çok dar.",
           "options": [
             "Эта улица очень узкая.",
@@ -457,8 +706,15 @@
             "Эта улица очень длинная.",
             "Эта улица очень ровная."
           ],
+          "options_kk": [
+            "Бұл көше өте тар.",
+            "Бұл көше өте кең.",
+            "Бұл көше өте ұзын.",
+            "Бұл көше өте тегіс."
+          ],
           "correct_index": 0,
           "explain_ru": "Dar — узкий, sokak — улица.",
+          "explain_kk": "Dar — тар, sokak — көше.",
           "audio": null
         },
         {
@@ -466,6 +722,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Düz bir yol»?",
+          "prompt_kk": "«Düz bir yol» нені білдіреді?",
           "question_text": "düz bir yol",
           "options": [
             "ровная (прямая) дорога",
@@ -473,8 +730,15 @@
             "стеклянная дверь",
             "круглая тарелка"
           ],
+          "options_kk": [
+            "тегіс (түзу) жол",
+            "қалың кітап",
+            "шыны есік",
+            "дөңгелек тәрелке"
+          ],
           "correct_index": 0,
           "explain_ru": "Düz — ровный/прямой, yol — дорога.",
+          "explain_kk": "Düz — түзу/тегіс, yol — жол.",
           "audio": null
         },
         {
@@ -482,10 +746,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним к «ince» (тонкий):",
+          "prompt_kk": "«ince» (жұқа) сөзінің антонимін таңдаңыз:",
           "question_text": "ince ↔ ?",
-          "options": ["kalın", "dar", "düz", "kare"],
+          "options": [
+            "kalın",
+            "dar",
+            "düz",
+            "kare"
+          ],
           "correct_index": 0,
           "explain_ru": "İnce (тонкий) ↔ kalın (толстый).",
+          "explain_kk": "İnce (жұқа) ↔ kalın (қалың).",
           "audio": null
         }
       ]

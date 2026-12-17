@@ -5,6 +5,7 @@
   "order": 4,
   "slug": "1-4-food-2",
   "title_ru": "Еда (продолжение)",
+  "title_kk": "Тағам (жалғасы)",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-4-w01",
       "text": "et",
       "ru": "мясо",
+      "kk": "ет",
       "audio": "tr/1-4/w01.mp3"
     },
     {
       "id": "tr-1-4-w02",
       "text": "tavuk",
       "ru": "курица",
+      "kk": "тауық еті",
       "audio": "tr/1-4/w02.mp3"
     },
     {
       "id": "tr-1-4-w03",
       "text": "balık",
       "ru": "рыба",
+      "kk": "балық",
       "audio": "tr/1-4/w03.mp3"
     },
     {
       "id": "tr-1-4-w04",
       "text": "pilav",
       "ru": "рис",
+      "kk": "күріш / палау",
       "audio": "tr/1-4/w04.mp3"
     },
     {
       "id": "tr-1-4-w05",
       "text": "makarna",
       "ru": "макароны",
+      "kk": "макарон",
       "audio": "tr/1-4/w05.mp3"
     },
     {
       "id": "tr-1-4-w06",
       "text": "salata",
       "ru": "салат",
+      "kk": "салат",
       "audio": "tr/1-4/w06.mp3"
     },
     {
       "id": "tr-1-4-w07",
       "text": "sebze",
       "ru": "овощи",
+      "kk": "көкөніс",
       "audio": "tr/1-4/w07.mp3"
     },
     {
       "id": "tr-1-4-w08",
       "text": "meyve",
       "ru": "фрукты",
+      "kk": "жеміс-жидек",
       "audio": "tr/1-4/w08.mp3"
     },
     {
       "id": "tr-1-4-w09",
       "text": "domates",
       "ru": "помидор",
+      "kk": "қызанақ",
       "audio": "tr/1-4/w09.mp3"
     },
     {
       "id": "tr-1-4-w10",
       "text": "patates",
       "ru": "картофель",
+      "kk": "картоп",
       "audio": "tr/1-4/w10.mp3"
     },
     {
       "id": "tr-1-4-w11",
       "text": "kahvaltı",
       "ru": "завтрак",
+      "kk": "таңғы ас",
       "audio": "tr/1-4/w11.mp3"
     },
     {
       "id": "tr-1-4-w12",
       "text": "lezzetli",
       "ru": "вкусный",
+      "kk": "дәмді",
       "audio": "tr/1-4/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Шеф-повар (1/3): объявите блюдо из трёх ингредиентов вслух:",
+          "prompt_kk": "Бас аспаз (1/3): үш өнімнен тұратын тағамды дауыстап жариялаңыз:",
           "target_text": "Ben tavuk, pilav ve salata yapıyorum.",
           "translation_ru": "Я готовлю курицу, рис и салат.",
+          "translation_kk": "Мен тауық еті, күріш және салат дайындаймын.",
           "explain_ru": "Yapıyorum — я делаю / готовлю.",
+          "explain_kk": "Yapıyorum — жасаймын / дайындаймын.",
           "audio": "tr/1-4/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Шеф-повар (2/3): объявите второе блюдо с мясом, картофелем и помидорами:",
+          "prompt_kk": "Бас аспаз (2/3): ет, картоп және қызанақтан тұратын екінші тағамды жариялаңыз:",
           "target_text": "Ben et, patates ve domates yapıyorum.",
           "translation_ru": "Я готовлю мясо, картофель и помидоры.",
+          "translation_kk": "Мен ет, картоп және қызанақ дайындаймын.",
           "explain_ru": "Et — мясо, patates — картофель, domates — помидор.",
+          "explain_kk": "Et — ет, patates — картоп, domates — қызанақ.",
           "audio": "tr/1-4/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Шеф-повар (3/3): объявите третье блюдо с рыбой, макаронами и овощами:",
+          "prompt_kk": "Бас аспаз (3/3): балық, макарон және көкөністен тұратын үшінші тағамды жариялаңыз:",
           "target_text": "Ben balık, makarna ve sebze yapıyorum.",
           "translation_ru": "Я готовлю рыбу, макароны и овощи.",
+          "translation_kk": "Мен балық, макарон және көкөніс дайындаймын.",
           "explain_ru": "Balık — рыба, makarna — макароны, sebze — овощи.",
+          "explain_kk": "Balık — балық, makarna — макарон, sebze — көкөніс.",
           "audio": "tr/1-4/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Похвалите завтрак:",
+          "prompt_kk": "Таңғы асты мақтаңыз:",
           "target_text": "Kahvaltı çok lezzetli!",
           "translation_ru": "Завтрак очень вкусный!",
+          "translation_kk": "Таңғы ас өте дәмді!",
           "explain_ru": "Kahvaltı — завтрак, lezzetli — вкусный.",
+          "explain_kk": "Kahvaltı — таңғы ас, lezzetli — дәмді.",
           "audio": "tr/1-4/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы хотите фрукты и овощи:",
+          "prompt_kk": "Жеміс пен көкөніс қалайтыныңызды айтыңыз:",
           "target_text": "Ben meyve ve sebze istiyorum.",
           "translation_ru": "Я хочу фрукты и овощи.",
+          "translation_kk": "Мен жеміс және көкөніс қалаймын.",
           "explain_ru": "Meyve — фрукты, sebze — овощи.",
+          "explain_kk": "Meyve — жеміс, sebze — көкөніс.",
           "audio": "tr/1-4/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу про рыбу и салат:",
+          "prompt_kk": "Балық пен салат туралы сөйлемді айтыңыз:",
           "target_text": "Balık ve salata lezzetli.",
           "translation_ru": "Рыба и салат вкусные.",
+          "translation_kk": "Балық пен салат дәмді.",
           "explain_ru": "Balık — рыба (с твёрдой буквой ı).",
+          "explain_kk": "Balık — балық (жуан ı әрпімен).",
           "audio": "tr/1-4/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу про помидор и картофель:",
+          "prompt_kk": "Қызанақ пен картоп туралы сөйлемді айтыңыз:",
           "target_text": "Domates ve patates ucuz.",
           "translation_ru": "Помидоры и картофель дешёвые.",
+          "translation_kk": "Қызанақ пен картоп арзан.",
           "explain_ru": "Ucuz — дешёвый (из юнита 1.3).",
+          "explain_kk": "Ucuz — арзан (1.3-юниттен).",
           "audio": "tr/1-4/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите заказ с мясом, курицей и рисом:",
+          "prompt_kk": "Ет, тауық еті, күріш және макаронға тапсырысты айтыңыз:",
           "target_text": "Et, tavuk, pilav ve makarna lütfen.",
           "translation_ru": "Мясо, курицу, рис и макароны, пожалуйста.",
+          "translation_kk": "Ет, тауық еті, күріш және макарон, өтінемін.",
           "explain_ru": "Lütfen — пожалуйста (из юнита 1.2).",
+          "explain_kk": "Lütfen — өтінемін (1.2-юниттен).",
           "audio": "tr/1-4/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Меню на слух. Прослушайте аудио: что сегодня есть, а чего нет?",
+          "prompt_kk": "Мәзірді тыңдап түсіну. Аудионы тыңдаңыз: бүгін не бар, не жоқ?",
           "transcript": "Bugün tavuk, pilav ve salata var. Balık yok.",
           "options": [
             "Есть курица, рис и салат; рыбы нет",
@@ -180,8 +218,15 @@
             "Есть только суп и хлеб",
             "Есть мясо и картофель; салата нет"
           ],
+          "options_kk": [
+            "Тауық еті, күріш және салат бар; балық жоқ",
+            "Балық пен макарон бар; тауық еті жоқ",
+            "Тек сорпа мен нан бар",
+            "Ет пен картоп бар; салат жоқ"
+          ],
           "correct_index": 0,
           "explain_ru": "Var — есть в наличии, yok — нет в наличии. Tavuk, pilav ve salata var. Balık yok.",
+          "explain_kk": "Var — бар, yok — жоқ (қазақ тіліндегідей). Tavuk, pilav ve salata var. Balık yok.",
           "audio": "tr/1-4/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки слово «завтрак»:",
+          "prompt_kk": "Тыңдап, «таңғы ас» сөзін түрікше жазыңыз:",
           "transcript": "kahvaltı",
-          "accepted": ["kahvaltı"],
+          "accepted": [
+            "kahvaltı"
+          ],
           "explain_ru": "Kahvaltı — завтрак (буквально «перед кофе»).",
+          "explain_kk": "Kahvaltı — таңғы ас (сөзбе-сөз «кофе алдында»).",
           "audio": "tr/1-4/w11.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки слово «вкусный»:",
+          "prompt_kk": "Тыңдап, «дәмді» сөзін түрікше жазыңыз:",
           "transcript": "lezzetli",
-          "accepted": ["lezzetli"],
+          "accepted": [
+            "lezzetli"
+          ],
           "explain_ru": "Lezzetli — вкусный.",
+          "explain_kk": "Lezzetli — дәмді.",
           "audio": "tr/1-4/w12.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что готовит шеф-повар?",
+          "prompt_kk": "Бас аспаз не дайындап жатыр?",
           "transcript": "Ben et, patates ve domates yapıyorum.",
           "options": [
             "мясо, картофель и помидоры",
@@ -216,8 +270,15 @@
             "рыбу, сыр и хлеб",
             "яблоко и апельсин"
           ],
+          "options_kk": [
+            "ет, картоп және қызанақ",
+            "тауық еті, күріш және сүт",
+            "балық, ірімшік және нан",
+            "алма және апельсин"
+          ],
           "correct_index": 0,
           "explain_ru": "Et — мясо, patates — картофель, domates — помидор.",
+          "explain_kk": "Et — ет, patates — картоп, domates — қызанақ.",
           "audio": "tr/1-4/sp-02.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки слово «овощи»:",
+          "prompt_kk": "Тыңдап, «көкөніс» сөзін түрікше жазыңыз:",
           "transcript": "sebze",
-          "accepted": ["sebze"],
+          "accepted": [
+            "sebze"
+          ],
           "explain_ru": "Sebze — овощи.",
+          "explain_kk": "Sebze — көкөніс.",
           "audio": "tr/1-4/w07.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки слово «фрукты»:",
+          "prompt_kk": "Тыңдап, «жеміс» сөзін түрікше жазыңыз:",
           "transcript": "meyve",
-          "accepted": ["meyve"],
+          "accepted": [
+            "meyve"
+          ],
           "explain_ru": "Meyve — фрукты.",
+          "explain_kk": "Meyve — жеміс.",
           "audio": "tr/1-4/w08.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие продукты прозвучали в заказе?",
+          "prompt_kk": "Тапсырыста қандай өнімдер аталды?",
           "transcript": "Ben balık, makarna ve sebze yapıyorum.",
           "options": [
             "рыба, макароны и овощи",
@@ -252,8 +322,15 @@
             "мясо, хлеб и соль",
             "кофе и яйцо"
           ],
+          "options_kk": [
+            "балық, макарон және көкөніс",
+            "шай, қант және сүт",
+            "ет, нан және тұз",
+            "кофе және жұмыртқа"
+          ],
           "correct_index": 0,
           "explain_ru": "Balık — рыба, makarna — макароны, sebze — овощи.",
+          "explain_kk": "Balık — балық, makarna — макарон, sebze — көкөніс.",
           "audio": "tr/1-4/sp-03.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки «Завтрак вкусный»:",
+          "prompt_kk": "Тыңдап, «Таңғы ас дәмді» сөйлемін түрікше жазыңыз:",
           "transcript": "Kahvaltı lezzetli.",
-          "accepted": ["Kahvaltı lezzetli."],
+          "accepted": [
+            "Kahvaltı lezzetli."
+          ],
           "explain_ru": "Kahvaltı lezzetli — Завтрак вкусный.",
+          "explain_kk": "Kahvaltı lezzetli — Таңғы ас дәмді.",
           "audio": "tr/1-4/sp-04.mp3"
         }
       ]
@@ -275,9 +356,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее (1/2): выберите слово, которое не относится к мясу/рыбе:",
-          "items": ["et", "tavuk", "balık", "domates"],
+          "prompt_kk": "Артығын тап (1/2): ет/балық тобына жатпайтын сөзді таңдаңыз:",
+          "items": [
+            "et",
+            "tavuk",
+            "balık",
+            "domates"
+          ],
           "odd_index": 3,
           "explain_ru": "Domates (помидор) — овощ, а et (мясо), tavuk (курица) и balık (рыба) — мясные/рыбные продукты.",
+          "explain_kk": "Domates (қызанақ) — көкөніс, ал et (ет), tavuk (тауық) және balık (балық) — ет/балық өнімдері.",
           "audio": null
         },
         {
@@ -285,9 +373,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее (2/2): выберите слово, которое не относится к фруктам:",
-          "items": ["elma", "portakal", "makarna", "meyve"],
+          "prompt_kk": "Артығын тап (2/2): жемістер тобына жатпайтын сөзді таңдаңыз:",
+          "items": [
+            "elma",
+            "portakal",
+            "makarna",
+            "meyve"
+          ],
           "odd_index": 2,
           "explain_ru": "Makarna — макароны, а elma (яблоко), portakal (апельсин) и meyve (фрукты) — фруктовая группа.",
+          "explain_kk": "Makarna — макарон, ал elma (алма), portakal (апельсин) және meyve (жеміс) — жемістер тобы.",
           "audio": null
         },
         {
@@ -295,9 +390,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на турецкий: «Завтрак вкусный.»",
+          "prompt_kk": "Түрікшеге аударыңыз: «Таңғы ас дәмді.»",
           "source_text": "Завтрак вкусный.",
-          "accepted": ["Kahvaltı lezzetli."],
+          "source_text_kk": "Таңғы ас дәмді.",
+          "accepted": [
+            "Kahvaltı lezzetli."
+          ],
           "explain_ru": "Kahvaltı — завтрак, lezzetli — вкусный.",
+          "explain_kk": "Kahvaltı — таңғы ас, lezzetli — дәмді.",
           "audio": null
         },
         {
@@ -305,13 +405,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините блюда с переводом:",
+          "prompt_kk": "Тағамдарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "et", "right": "мясо" },
-            { "left": "tavuk", "right": "курица" },
-            { "left": "balık", "right": "рыба" },
-            { "left": "pilav", "right": "рис" }
+            {
+              "left": "et",
+              "right": "мясо"
+            },
+            {
+              "left": "tavuk",
+              "right": "курица"
+            },
+            {
+              "left": "balık",
+              "right": "рыба"
+            },
+            {
+              "left": "pilav",
+              "right": "рис"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "et",
+              "right": "ет"
+            },
+            {
+              "left": "tavuk",
+              "right": "тауық еті"
+            },
+            {
+              "left": "balık",
+              "right": "балық"
+            },
+            {
+              "left": "pilav",
+              "right": "күріш"
+            }
           ],
           "explain_ru": "Et — мясо, tavuk — курица, balık — рыба, pilav — рис.",
+          "explain_kk": "Et — ет, tavuk — тауық еті, balık — балық, pilav — күріш.",
           "audio": null
         },
         {
@@ -319,13 +451,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините продукты с переводом",
+          "prompt_kk": "Өнімдерді аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "makarna", "right": "макароны" },
-            { "left": "salata", "right": "салат" },
-            { "left": "domates", "right": "помидор" },
-            { "left": "patates", "right": "картофель" }
+            {
+              "left": "makarna",
+              "right": "макароны"
+            },
+            {
+              "left": "salata",
+              "right": "салат"
+            },
+            {
+              "left": "domates",
+              "right": "помидор"
+            },
+            {
+              "left": "patates",
+              "right": "картофель"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "makarna",
+              "right": "макарон"
+            },
+            {
+              "left": "salata",
+              "right": "салат"
+            },
+            {
+              "left": "domates",
+              "right": "қызанақ"
+            },
+            {
+              "left": "patates",
+              "right": "картоп"
+            }
           ],
           "explain_ru": "Makarna, salata, domates, patates легко запоминаются.",
+          "explain_kk": "Makarna, salata, domates, patates оңай есте сақталады.",
           "audio": null
         },
         {
@@ -333,10 +497,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я хочу курицу, рис и салат»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Мен тауық еті, күріш және салат қалаймын»",
           "source_text": "Я хочу курицу, рис и салат.",
-          "bank": ["istiyorum", "tavuk", "ben", "pilav", "ve", "salata"],
-          "accepted": ["Ben tavuk pilav ve salata istiyorum"],
+          "source_text_kk": "Мен тауық еті, күріш және салат қалаймын.",
+          "bank": [
+            "istiyorum",
+            "tavuk",
+            "ben",
+            "pilav",
+            "ve",
+            "salata"
+          ],
+          "accepted": [
+            "Ben tavuk pilav ve salata istiyorum"
+          ],
           "explain_ru": "Подлежащее Ben в начале, глагол istiyorum в конце.",
+          "explain_kk": "Бастауыш Ben басында, етістік istiyorum соңында тұрады.",
           "audio": null
         },
         {
@@ -344,9 +520,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на турецкий: «овощи и фрукты»",
+          "prompt_kk": "Түрікшеге аударыңыз: «көкөніс және жеміс»",
           "source_text": "овощи и фрукты",
-          "accepted": ["sebze ve meyve", "meyve ve sebze"],
+          "source_text_kk": "көкөніс және жеміс",
+          "accepted": [
+            "sebze ve meyve",
+            "meyve ve sebze"
+          ],
           "explain_ru": "Sebze — овощи, meyve — фрукты.",
+          "explain_kk": "Sebze — көкөніс, meyve — жеміс.",
           "audio": null
         },
         {
@@ -354,10 +536,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Картофель и помидор вкусные.»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Картоп пен қызанақ дәмді.»",
           "source_text": "Картофель и помидор вкусные.",
-          "bank": ["lezzetli", "patates", "ve", "domates"],
-          "accepted": ["Patates ve domates lezzetli.", "Domates ve patates lezzetli."],
+          "source_text_kk": "Картоп пен қызанақ дәмді.",
+          "bank": [
+            "lezzetli",
+            "patates",
+            "ve",
+            "domates"
+          ],
+          "accepted": [
+            "Patates ve domates lezzetli.",
+            "Domates ve patates lezzetli."
+          ],
           "explain_ru": "Lezzetli ставится в конце как сказуемое.",
+          "explain_kk": "Lezzetli сөйлем соңында баяндауыш ретінде келеді.",
           "audio": null
         }
       ]
@@ -369,21 +562,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Отзыв о ресторане. Прочитайте текст и ответьте на вопрос (soğuk — холодный):",
+          "prompt_kk": "Мейрамхана туралы пікір. Мәтінді оқып, сұраққа жауап беріңіз (soğuk — суық):",
           "passage": "Bu restoranda balık lezzetli. Salata da lezzetli. Ama pilav soğuk.",
           "questions": [
             {
               "question_ru": "Что автору отзыва не понравилось?",
+              "question_kk": "Пікір авторына не ұнамады?",
               "options": [
                 "рис холодный (pilav soğuk)",
                 "рыба невкусная",
                 "салат слишком дорогой",
                 "нет курицы"
               ],
+              "options_kk": [
+                "күріш суық (pilav soğuk)",
+                "балық дәмсіз",
+                "салат тым қымбат",
+                "тауық еті жоқ"
+              ],
               "correct_index": 0,
-              "accepted": ["рис холодный", "рис", "pilav soğuk"]
+              "accepted": [
+                "рис холодный",
+                "рис",
+                "pilav soğuk"
+              ],
+              "accepted_kk": [
+                "күріш суық",
+                "күріш",
+                "pilav soğuk"
+              ]
             }
           ],
           "explain_ru": "Ama pilav soğuk — «Но рис холодный». Частица da означает «тоже» (Salata da lezzetli — салат тоже вкусный).",
+          "explain_kk": "Ama pilav soğuk — «Бірақ күріш суық». da шылауы «да/де» дегенді білдіреді (Salata da lezzetli — салат та дәмді).",
           "audio": null
         },
         {
@@ -391,10 +602,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «kahvaltı»?",
+          "prompt_kk": "«kahvaltı» сөзі нені білдіреді?",
           "question_text": "kahvaltı",
-          "options": ["завтрак", "кофе", "картофель", "курица"],
+          "options": [
+            "завтрак",
+            "кофе",
+            "картофель",
+            "курица"
+          ],
+          "options_kk": [
+            "таңғы ас",
+            "кофе",
+            "картоп",
+            "тауық еті"
+          ],
           "correct_index": 0,
           "explain_ru": "Kahvaltı — завтрак.",
+          "explain_kk": "Kahvaltı — таңғы ас.",
           "audio": "tr/1-4/w11.mp3"
         },
         {
@@ -402,10 +626,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «sebze»:",
+          "prompt_kk": "«sebze» сөзінің аудармасын таңдаңыз:",
           "question_text": "sebze",
-          "options": ["овощи", "фрукты", "макароны", "мясо"],
+          "options": [
+            "овощи",
+            "фрукты",
+            "макароны",
+            "мясо"
+          ],
+          "options_kk": [
+            "көкөніс",
+            "жеміс",
+            "макарон",
+            "ет"
+          ],
           "correct_index": 0,
           "explain_ru": "Sebze — овощи, meyve — фрукты.",
+          "explain_kk": "Sebze — көкөніс, meyve — жеміс.",
           "audio": "tr/1-4/w07.mp3"
         },
         {
@@ -413,16 +650,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте меню завтрака и обеда:",
+          "prompt_kk": "Таңғы және түскі ас мәзірін оқыңыз:",
           "passage": "Kahvaltı: ekmek, peynir, yumurta, domates ve çay. Öğle: et, makarna, patates ve meyve.",
           "questions": [
             {
               "question_ru": "Какой овощ входит в завтрак (Kahvaltı)?",
-              "options": ["помидор (domates)", "картофель (patates)", "рис (pilav)", "рыба (balık)"],
+              "question_kk": "Таңғы асқа (Kahvaltı) қандай көкөніс кіреді?",
+              "options": [
+                "помидор (domates)",
+                "картофель (patates)",
+                "рис (pilav)",
+                "рыба (balık)"
+              ],
+              "options_kk": [
+                "қызанақ (domates)",
+                "картоп (patates)",
+                "күріш (pilav)",
+                "балық (balık)"
+              ],
               "correct_index": 0,
-              "accepted": ["помидор", "domates"]
+              "accepted": [
+                "помидор",
+                "domates"
+              ],
+              "accepted_kk": [
+                "қызанақ",
+                "domates"
+              ]
             }
           ],
           "explain_ru": "В строке Kahvaltı указан domates (помидор).",
+          "explain_kk": "Kahvaltı жолында domates (қызанақ) көрсетілген.",
           "audio": null
         },
         {
@@ -430,11 +688,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните полезное прилагательное для еды:",
+          "prompt_kk": "Тағамға қатысты пайдалы сын есімді есте сақтаңыз:",
           "target_text": "lezzetli",
           "translation_ru": "вкусный",
+          "translation_kk": "дәмді",
           "example_text": "Tavuk ve pilav çok lezzetli.",
           "example_ru": "Курица и рис очень вкусные.",
+          "example_kk": "Тауық еті мен күріш өте дәмді.",
           "explain_ru": "Lezzetli происходит от слова lezzet (вкус).",
+          "explain_kk": "Lezzetli сөзі lezzet (дәм, ләззат) сөзінен жасалған.",
           "audio": "tr/1-4/w12.mp3"
         },
         {
@@ -442,6 +704,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Et pahalı ama tavuk ucuz»?",
+          "prompt_kk": "«Et pahalı ama tavuk ucuz» нені білдіреді?",
           "question_text": "Et pahalı ama tavuk ucuz.",
           "options": [
             "Мясо дорогое, но курица дешёвая.",
@@ -449,8 +712,15 @@
             "Мясо и курица очень вкусные.",
             "Завтрак новый и красивый."
           ],
+          "options_kk": [
+            "Ет қымбат, бірақ тауық еті арзан.",
+            "Тауық еті қымбат, бірақ балық арзан.",
+            "Ет пен тауық еті өте дәмді.",
+            "Таңғы ас жаңа және әдемі."
+          ],
           "correct_index": 0,
           "explain_ru": "Et — мясо, pahalı — дорогое, tavuk — курица, ucuz — дешёвая.",
+          "explain_kk": "Et — ет, pahalı — қымбат, tavuk — тауық еті, ucuz — арзан.",
           "audio": null
         },
         {
@@ -458,10 +728,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово переводится как «рыба»?",
+          "prompt_kk": "Қай сөз «балық» деп аударылады?",
           "question_text": "рыба",
-          "options": ["balık", "pilav", "salata", "meyve"],
+          "question_text_kk": "балық",
+          "options": [
+            "balık",
+            "pilav",
+            "salata",
+            "meyve"
+          ],
           "correct_index": 0,
           "explain_ru": "Balık — рыба.",
+          "explain_kk": "Balık — балық.",
           "audio": null
         },
         {
@@ -469,9 +747,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте блюда в порядке «курица, рис, салат»:",
-          "items_shuffled": ["salata", "tavuk", "pilav"],
-          "correct_order": ["tavuk", "pilav", "salata"],
+          "prompt_kk": "Тағамдарды «тауық еті, күріш, салат» ретімен орналастырыңыз:",
+          "items_shuffled": [
+            "salata",
+            "tavuk",
+            "pilav"
+          ],
+          "correct_order": [
+            "tavuk",
+            "pilav",
+            "salata"
+          ],
           "explain_ru": "Tavuk (курица) → pilav (рис) → salata (салат).",
+          "explain_kk": "Tavuk (тауық еті) → pilav (күріш) → salata (салат).",
           "audio": null
         }
       ]

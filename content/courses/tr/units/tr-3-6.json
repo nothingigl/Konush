@@ -5,6 +5,7 @@
   "order": 6,
   "slug": "3-6-invitations",
   "title_ru": "Приглашения",
+  "title_kk": "Шақырулар",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-6-w01",
       "text": "davet",
       "ru": "приглашение",
+      "kk": "шақыру",
       "audio": "tr/3-6/w01.mp3"
     },
     {
       "id": "tr-3-6-w02",
       "text": "davet etmek",
       "ru": "приглашать",
+      "kk": "шақыру (етістік)",
       "audio": "tr/3-6/w02.mp3"
     },
     {
       "id": "tr-3-6-w03",
       "text": "parti",
       "ru": "вечеринка",
+      "kk": "кеш / ойын-сауық",
       "audio": "tr/3-6/w03.mp3"
     },
     {
       "id": "tr-3-6-w04",
       "text": "doğum günü",
       "ru": "день рождения",
+      "kk": "туған күн",
       "audio": "tr/3-6/w04.mp3"
     },
     {
       "id": "tr-3-6-w05",
       "text": "kutlamak",
       "ru": "праздновать",
+      "kk": "тойлау / құттықтау",
       "audio": "tr/3-6/w05.mp3"
     },
     {
       "id": "tr-3-6-w06",
       "text": "pasta",
       "ru": "торт",
+      "kk": "торт",
       "audio": "tr/3-6/w06.mp3"
     },
     {
       "id": "tr-3-6-w07",
       "text": "adres",
       "ru": "адрес",
+      "kk": "мекенжай",
       "audio": "tr/3-6/w07.mp3"
     },
     {
       "id": "tr-3-6-w08",
       "text": "bizimle",
       "ru": "с нами",
+      "kk": "бізбен бірге",
       "audio": "tr/3-6/w08.mp3"
     },
     {
       "id": "tr-3-6-w09",
       "text": "bize",
       "ru": "к нам",
+      "kk": "бізге",
       "audio": "tr/3-6/w09.mp3"
     },
     {
       "id": "tr-3-6-w10",
       "text": "beraber",
       "ru": "вместе",
+      "kk": "бірге",
       "audio": "tr/3-6/w10.mp3"
     },
     {
       "id": "tr-3-6-w11",
       "text": "saat kaçta",
       "ru": "во сколько",
+      "kk": "сағат нешеде",
       "audio": "tr/3-6/w11.mp3"
     },
     {
       "id": "tr-3-6-w12",
       "text": "düğün",
       "ru": "свадьба",
+      "kk": "той",
       "audio": "tr/3-6/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Звонок-приглашение» (1/2): разыграйте вслух приглашение на день рождения:",
+          "prompt_kk": "«Шақыру қоңырауы» (1/2): туған күнге шақыру диалогын дауыстап ойнап шығыңыз:",
           "target_text": "Yarın doğum günüm. Bize gelir misin? Tabii! Saat kaçta? Saat yedide. Adres ne?",
           "translation_ru": "Завтра мой день рождения. Придёшь к нам? Конечно! Во сколько? В семь часов. Какой адрес?",
+          "translation_kk": "Ертең менің туған күнім. Бізге келесің бе? Әрине! Сағат нешеде? Сағат жетіде. Мекенжай қандай?",
           "explain_ru": "Doğum günü (день рождения) → doğum günüm (мой день рождения). Bize — к нам, saat kaçta — во сколько, adres — адрес.",
+          "explain_kk": "Doğum günü (туған күн) → doğum günüm (менің туған күнім). Bize — бізге, saat kaçta — сағат нешеде, adres — мекенжай.",
           "audio": "tr/3-6/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Звонок-приглашение» (2/2): пригласите друга на вечеринку (parti) и свадьбу (düğün):",
+          "prompt_kk": "«Шақыру қоңырауы» (2/2): досыңызды кешке (parti) және тойға (düğün) шақырыңыз:",
           "target_text": "Cumartesi partiye gelir misin? Haftaya düğünümüze gelir misin?",
           "translation_ru": "Придёшь в субботу на вечеринку? Придёшь на следующей неделе на нашу свадьбу?",
+          "translation_kk": "Сенбіде кешке келесің бе? Келесі аптада тойымызға келесің бе?",
           "explain_ru": "Parti → partiye (на вечеринку), düğün → düğünümüze (на нашу свадьбу). Cumartesi — суббота.",
+          "explain_kk": "Parti → partiye (кешке), düğün → düğünümüze (тойымызға). Cumartesi — сенбі.",
           "audio": "tr/3-6/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пригласите друга пойти с вами в ресторан (bizimle и beraber):",
+          "prompt_kk": "Досыңызды өзіңізбен бірге мейрамханаға баруға шақырыңыз (bizimle және beraber):",
           "target_text": "Akşam bizimle restorana gelir misin? Beraber yemek yiyelim.",
           "translation_ru": "Пойдёшь вечером с нами в ресторан? Поедим вместе.",
+          "translation_kk": "Кешке бізбен бірге мейрамханаға келесің бе? Бірге тамақ ішейік.",
           "explain_ru": "Bizimle — с нами, beraber — вместе.",
+          "explain_kk": "Bizimle — бізбен бірге, beraber — бірге.",
           "audio": "tr/3-6/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы приглашаете всех друзей праздновать день рождения:",
+          "prompt_kk": "Барлық достарыңызды туған күніңізді тойлауға шақырып жатқаныңызды айтыңыз:",
           "target_text": "Bütün arkadaşlarımı davet ediyorum. Doğum günümü beraber kutlayalım!",
           "translation_ru": "Я приглашаю всех своих друзей. Давайте отпразднуем мой день рождения вместе!",
+          "translation_kk": "Барлық достарымды шақырып жатырмын. Туған күнімді бірге тойлайық!",
           "explain_ru": "Davet etmek (приглашать) → davet ediyorum (t → d перед гласной); kutlamak (праздновать) → kutlayalım.",
+          "explain_kk": "Davet etmek (шақыру) → davet ediyorum (дауысты алдында t → d); kutlamak (тойлау) → kutlayalım.",
           "audio": "tr/3-6/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про вкусный торт и приглашение:",
+          "prompt_kk": "Дәмді торт және шақыру туралы айтыңыз:",
           "target_text": "Çok lezzetli bir pasta yaptım. Davet için teşekkürler!",
           "translation_ru": "Я испекла очень вкусный торт. Спасибо за приглашение!",
+          "translation_kk": "Өте дәмді торт пісірдім. Шақырғаныңызға рақмет!",
           "explain_ru": "Pasta — торт (не макароны! Макароны по-турецки — makarna); davet — приглашение.",
+          "explain_kk": "Pasta — торт (макарон емес! Түрікше макарон — makarna); davet — шақыру.",
           "audio": "tr/3-6/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите про время и адрес вечеринки:",
+          "prompt_kk": "Кештің уақыты мен мекенжайын сұраңыз:",
           "target_text": "Parti saat kaçta başlıyor? Bana adresi mesaj atar mısın?",
           "translation_ru": "Во сколько начинается вечеринка? Скинешь мне адрес в сообщении?",
+          "translation_kk": "Кеш сағат нешеде басталады? Маған мекенжайды хабарламамен жібересің бе?",
           "explain_ru": "Saat kaçta — во сколько; adres — адрес.",
+          "explain_kk": "Saat kaçta — сағат нешеде; adres — мекенжай.",
           "audio": "tr/3-6/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы хотим вместе отпраздновать свадьбу»:",
+          "prompt_kk": "«Біз бұл әдемі тойды бірге тойлағымыз келеді» деп айтыңыз:",
           "target_text": "Bu güzel düğünü beraber kutlamak istiyoruz.",
           "translation_ru": "Мы хотим вместе отпраздновать эту красивую свадьбу.",
+          "translation_kk": "Біз бұл әдемі тойды бірге тойлағымыз келеді.",
           "explain_ru": "Düğün — свадьба, kutlamak — праздновать, beraber — вместе.",
+          "explain_kk": "Düğün — той, kutlamak — тойлау, beraber — бірге.",
           "audio": "tr/3-6/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Приходите к нам завтра вечером, поедим торт»:",
+          "prompt_kk": "«Ертең кешке бізге келіңіздер, бірге торт жеп, шай ішейік» деп айтыңыз:",
           "target_text": "Yarın akşam bize gelin, beraber pasta yiyelim ve çay içelim.",
           "translation_ru": "Приходите к нам завтра вечером, вместе поедим торт и выпьем чаю.",
+          "translation_kk": "Ертең кешке бізге келіңіздер, бірге торт жейік және шай ішейік.",
           "explain_ru": "Bize — к нам (вежливая просьба: gelin — приходите).",
+          "explain_kk": "Bize — бізге (сыпайы өтініш: gelin — келіңіздер).",
           "audio": "tr/3-6/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Приглашение: когда и во сколько встреча, и кто готовит торт?",
+          "prompt_kk": "Шақыру: кездесу қашан және сағат нешеде, ал тортты кім дайындайды?",
           "transcript": "Cumartesi akşamı bizimle yemeğe gelir misin? Saat yedide, bizim evde. Pasta ben yapıyorum.",
           "options": [
             "В субботу вечером в 19:00; торт готовит говорящий",
@@ -180,8 +218,15 @@
             "В воскресенье в 18:00; торт готовит друг",
             "В субботу днём; торта не будет"
           ],
+          "options_kk": [
+            "Сенбі кешке сағат 19:00-де; тортты сөйлеуші дайындайды",
+            "Жұма таңертең сағат 7:00-де; тортты дүкеннен сатып алады",
+            "Жексенбі сағат 18:00-де; тортты досы дайындайды",
+            "Сенбі күндіз; торт болмайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Cumartesi (суббота) akşamı saat yedide (вечером в семь = 19:00). Pasta ben yapıyorum — торт делаю я.",
+          "explain_kk": "Cumartesi (сенбі) akşamı saat yedide (кешке сағат жетіде = 19:00). Pasta ben yapıyorum — тортты мен пісіремін.",
           "audio": "tr/3-6/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «приглашение»:",
+          "prompt_kk": "Тыңдаңыз және «шақыру» сөзін жазыңыз:",
           "transcript": "davet",
-          "accepted": ["davet"],
+          "accepted": [
+            "davet"
+          ],
           "explain_ru": "Davet — приглашение.",
+          "explain_kk": "Davet — шақыру.",
           "audio": "tr/3-6/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «свадьба»:",
+          "prompt_kk": "Тыңдаңыз және «той» сөзін жазыңыз:",
           "transcript": "düğün",
-          "accepted": ["düğün"],
+          "accepted": [
+            "düğün"
+          ],
           "explain_ru": "Düğün — свадьба (обратите внимание на ü и мягкое ğ).",
+          "explain_kk": "Düğün — той (ü және жұмсақ ğ әріптеріне назар аударыңыз).",
           "audio": "tr/3-6/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что и где празднуют друзья?",
+          "prompt_kk": "Достар нені және қайда тойлайды?",
           "transcript": "Yarın Ali'nin doğum günü. Saat sekizde bizim evde kutluyoruz. Sen de bize gel!",
           "options": [
             "Завтра день рождения Али, празднуют дома у говорящего в восемь",
@@ -216,8 +270,15 @@
             "Завтра вечеринка в парке в семь",
             "Через неделю день рождения Айше в отеле"
           ],
+          "options_kk": [
+            "Ертең Әлидің туған күні, сағат сегізде сөйлеушінің үйінде тойлайды",
+            "Бүгін мейрамханада сағат сегізде Әлидің тойы",
+            "Ертең сағат жетіде саябақта кеш",
+            "Бір аптадан кейін қонақүйде Айшенің туған күні"
+          ],
           "correct_index": 0,
           "explain_ru": "Doğum günü — день рождения; kutluyoruz — празднуем (от kutlamak); bize gel — приходи к нам.",
+          "explain_kk": "Doğum günü — туған күн; kutluyoruz — тойлаймыз (kutlamak етістігінен); bize gel — бізге кел.",
           "audio": "tr/3-6/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите вопрос «во сколько»:",
+          "prompt_kk": "Тыңдаңыз және «сағат нешеде» сұрағын жазыңыз:",
           "transcript": "saat kaçta",
-          "accepted": ["saat kaçta"],
+          "accepted": [
+            "saat kaçta"
+          ],
           "explain_ru": "Saat kaçta — во сколько (в котором часу).",
+          "explain_kk": "Saat kaçta — сағат нешеде.",
           "audio": "tr/3-6/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «вместе»:",
+          "prompt_kk": "Тыңдаңыз және «бірге» сөзін жазыңыз:",
           "transcript": "beraber",
-          "accepted": ["beraber"],
+          "accepted": [
+            "beraber"
+          ],
           "explain_ru": "Beraber — вместе.",
+          "explain_kk": "Beraber — бірге.",
           "audio": "tr/3-6/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что просит прислать гость?",
+          "prompt_kk": "Қонақ нені білмейтінін айтады?",
           "transcript": "Davet için çok teşekkürler! Partiye geliyorum ama yeni adresinizi bilmiyorum.",
           "options": [
             "Он придёт на вечеринку, но не знает нового адреса",
@@ -252,8 +322,15 @@
             "Он спрашивает, какой торт принести",
             "Он спрашивает, во сколько начинается свадьба"
           ],
+          "options_kk": [
+            "Ол кешке келеді, бірақ жаңа мекенжайды білмейді",
+            "Ол кешке келе алмайды",
+            "Ол қандай торт әкелу керектігін сұрайды",
+            "Ол тойдың сағат нешеде басталатынын сұрайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Yeni adresinizi bilmiyorum — Я не знаю вашего нового адреса.",
+          "explain_kk": "Yeni adresinizi bilmiyorum — Мен сіздердің жаңа мекенжайларыңызды білмеймін.",
           "audio": "tr/3-6/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «торт»:",
+          "prompt_kk": "Тыңдаңыз және «торт» сөзін жазыңыз:",
           "transcript": "pasta",
-          "accepted": ["pasta"],
+          "accepted": [
+            "pasta"
+          ],
           "explain_ru": "Pasta — торт, пирожное.",
+          "explain_kk": "Pasta — торт, бәліш.",
           "audio": "tr/3-6/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши (1/2): вставьте пропущенное слово в «Seni doğum günüme ___ ediyorum» («Я приглашаю тебя на мой день рождения»):",
+          "prompt_kk": "Толықтыр (1/2): «Seni doğum günüme ___ ediyorum» («Сені туған күніме шақырамын») сөйлеміндегі бос орынды толтырыңыз:",
           "source_text": "Seni doğum günüme ___ ediyorum.",
-          "accepted": ["davet", "Seni doğum günüme davet ediyorum"],
+          "accepted": [
+            "davet",
+            "Seni doğum günüme davet ediyorum"
+          ],
           "explain_ru": "Davet etmek — приглашать. Seni doğum günüme davet ediyorum.",
+          "explain_kk": "Davet etmek — шақыру. Seni doğum günüme davet ediyorum.",
           "audio": null
         },
         {
@@ -285,9 +371,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши (2/2): допишите форму глагола в «Bize gel___ misin?» («Придёшь к нам?»):",
+          "prompt_kk": "Толықтыр (2/2): «Bize gel___ misin?» («Бізге келесің бе?») сөйлеміндегі етістік түрін аяқтаңыз:",
           "source_text": "Bize gel___ misin?",
-          "accepted": ["gelir", "ir", "Bize gelir misin"],
+          "accepted": [
+            "gelir",
+            "ir",
+            "Bize gelir misin"
+          ],
           "explain_ru": "Для вежливых приглашений используется широкое время: gel + -ir → gelir misin?",
+          "explain_kk": "Сыпайы шақыру үшін ауыспалы осы-келер шақ (кең шақ) қолданылады: gel + -ir → gelir misin?",
           "audio": null
         },
         {
@@ -295,10 +387,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Пойдёшь с нами?»:",
+          "prompt_kk": "Текшелер: «Бізбен бірге келесің бе?» сұрағын құрастырыңыз:",
           "source_text": "Пойдёшь с нами?",
-          "bank": ["gelir", "misin", "bizimle"],
-          "accepted": ["Bizimle gelir misin"],
+          "source_text_kk": "Бізбен бірге келесің бе?",
+          "bank": [
+            "gelir",
+            "misin",
+            "bizimle"
+          ],
+          "accepted": [
+            "Bizimle gelir misin"
+          ],
           "explain_ru": "Bizimle gelir misin? — Пойдёшь с нами?",
+          "explain_kk": "Bizimle gelir misin? — Бізбен бірге келесің бе?",
           "audio": null
         },
         {
@@ -306,15 +407,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова праздника и приглашения с переводом:",
+          "prompt_kk": "Мереке және шақыру сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "davet", "right": "приглашение" },
-            { "left": "davet etmek", "right": "приглашать" },
-            { "left": "parti", "right": "вечеринка" },
-            { "left": "doğum günü", "right": "день рождения" },
-            { "left": "kutlamak", "right": "праздновать" },
-            { "left": "pasta", "right": "торт" }
+            {
+              "left": "davet",
+              "right": "приглашение"
+            },
+            {
+              "left": "davet etmek",
+              "right": "приглашать"
+            },
+            {
+              "left": "parti",
+              "right": "вечеринка"
+            },
+            {
+              "left": "doğum günü",
+              "right": "день рождения"
+            },
+            {
+              "left": "kutlamak",
+              "right": "праздновать"
+            },
+            {
+              "left": "pasta",
+              "right": "торт"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "davet",
+              "right": "шақыру"
+            },
+            {
+              "left": "davet etmek",
+              "right": "шақыру (етістік)"
+            },
+            {
+              "left": "parti",
+              "right": "кеш / ойын-сауық"
+            },
+            {
+              "left": "doğum günü",
+              "right": "туған күн"
+            },
+            {
+              "left": "kutlamak",
+              "right": "тойлау / құттықтау"
+            },
+            {
+              "left": "pasta",
+              "right": "торт"
+            }
           ],
           "explain_ru": "Davet, davet etmek, parti, doğum günü, kutlamak, pasta.",
+          "explain_kk": "Davet, davet etmek, parti, doğum günü, kutlamak, pasta.",
           "audio": null
         },
         {
@@ -322,15 +469,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные слова юнита с переводом:",
+          "prompt_kk": "Бөлімнің қалған сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "adres", "right": "адрес" },
-            { "left": "bizimle", "right": "с нами" },
-            { "left": "bize", "right": "к нам" },
-            { "left": "beraber", "right": "вместе" },
-            { "left": "saat kaçta", "right": "во сколько" },
-            { "left": "düğün", "right": "свадьба" }
+            {
+              "left": "adres",
+              "right": "адрес"
+            },
+            {
+              "left": "bizimle",
+              "right": "с нами"
+            },
+            {
+              "left": "bize",
+              "right": "к нам"
+            },
+            {
+              "left": "beraber",
+              "right": "вместе"
+            },
+            {
+              "left": "saat kaçta",
+              "right": "во сколько"
+            },
+            {
+              "left": "düğün",
+              "right": "свадьба"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "adres",
+              "right": "мекенжай"
+            },
+            {
+              "left": "bizimle",
+              "right": "бізбен бірге"
+            },
+            {
+              "left": "bize",
+              "right": "бізге"
+            },
+            {
+              "left": "beraber",
+              "right": "бірге"
+            },
+            {
+              "left": "saat kaçta",
+              "right": "сағат нешеде"
+            },
+            {
+              "left": "düğün",
+              "right": "той"
+            }
           ],
           "explain_ru": "Adres, bizimle, bize, beraber, saat kaçta, düğün.",
+          "explain_kk": "Adres, bizimle, bize, beraber, saat kaçta, düğün.",
           "audio": null
         },
         {
@@ -338,10 +531,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите предложение «Давай вместе отпразднуем день рождения»:",
+          "prompt_kk": "Текшелер: «Туған күніңді бірге тойлайық» сөйлемін құрастырыңыз:",
           "source_text": "Давай вместе отпразднуем твой день рождения.",
-          "bank": ["kutlayalım", "doğum", "beraber", "gününü"],
-          "accepted": ["Doğum gününü beraber kutlayalım"],
+          "source_text_kk": "Туған күніңді бірге тойлайық.",
+          "bank": [
+            "kutlayalım",
+            "doğum",
+            "beraber",
+            "gününü"
+          ],
+          "accepted": [
+            "Doğum gününü beraber kutlayalım"
+          ],
           "explain_ru": "Doğum gününü beraber kutlayalım (kutlamak → kutlayalım).",
+          "explain_kk": "Doğum gününü beraber kutlayalım (kutlamak → kutlayalım).",
           "audio": null
         },
         {
@@ -349,9 +552,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки вопрос «Во сколько?»:",
+          "prompt_kk": "«Сағат нешеде?» сұрағын түрікше жазыңыз:",
           "source_text": "Во сколько?",
-          "accepted": ["Saat kaçta"],
+          "source_text_kk": "Сағат нешеде?",
+          "accepted": [
+            "Saat kaçta"
+          ],
           "explain_ru": "Saat kaçta — во сколько (ср.: Saat kaç? — Который час?).",
+          "explain_kk": "Saat kaçta — сағат нешеде (салыстырыңыз: Saat kaç? — Сағат неше?).",
           "audio": null
         },
         {
@@ -359,9 +567,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: с существительным «davet» используется вспомогательный глагол etmek, а не yapmak:",
+          "prompt_kk": "Қатені түзет: «davet» зат есімімен yapmak емес, etmek көмекші етістігі қолданылады:",
           "buggy_text": "Seni partiye davet yapıyorum.",
-          "accepted": ["Seni partiye davet ediyorum."],
+          "accepted": [
+            "Seni partiye davet ediyorum."
+          ],
           "explain_ru": "Правильно: davet etmek → davet ediyorum (Я приглашаю).",
+          "explain_kk": "Дұрысы: davet etmek → davet ediyorum (Мен шақырамын).",
           "audio": null
         }
       ]
@@ -373,21 +585,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Свадьба. Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Той. Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Ayşe düğününe herkesi davet ediyor. Düğün cumartesi (в субботу) saat altıda. Adres kartta (на открытке) yazıyor.",
+          "passage_kk": "Ayşe düğününe herkesi davet ediyor. Düğün cumartesi (сенбі күні) saat altıda. Adres kartta (ашықхатта) yazıyor.",
           "questions": [
             {
               "question_ru": "Что написано на открытке (kartta)?",
+              "question_kk": "Ашықхатта (kartta) не жазылған?",
               "options": [
                 "Адрес",
                 "Список подарков",
                 "Название торта",
                 "Телефон Айше"
               ],
+              "options_kk": [
+                "Мекенжай",
+                "Сыйлықтар тізімі",
+                "Торттың атауы",
+                "Айшенің телефоны"
+              ],
               "correct_index": 0,
-              "accepted": ["адрес", "adres"]
+              "accepted": [
+                "адрес",
+                "adres"
+              ],
+              "accepted_kk": [
+                "мекенжай",
+                "adres"
+              ]
             }
           ],
           "explain_ru": "Adres kartta yazıyor — Адрес написан на открытке.",
+          "explain_kk": "Adres kartta yazıyor — Мекенжай ашықхатта жазылған.",
           "audio": null
         },
         {
@@ -395,11 +624,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните составной глагол «приглашать»:",
+          "prompt_kk": "«Шақыру» күрделі етістігін есте сақтаңыз:",
           "target_text": "davet etmek",
           "translation_ru": "приглашать",
+          "translation_kk": "шақыру (етістік)",
           "example_text": "Sizi akşam yemeğine davet etmek istiyorum.",
           "example_ru": "Я хочу пригласить вас на ужин.",
+          "example_kk": "Мен сізді кешкі асқа шақырғым келеді.",
           "explain_ru": "Кого приглашаем — винительный падеж (seni, sizi), куда — дательный падеж (partiye, düğüne).",
+          "explain_kk": "Кімді шақырамыз — табыс септігі (seni, sizi), қайда — барыс септігі (partiye, düğüne).",
           "audio": "tr/3-6/w02.mp3"
         },
         {
@@ -407,10 +640,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Осторожно, ложный друг переводчика! Что значит турецкое слово «pasta»?",
+          "prompt_kk": "Абай болыңыз, жалған балама! Түрікше «pasta» сөзі нені білдіреді?",
           "question_text": "pasta",
-          "options": ["торт", "макароны", "суп", "подарок"],
+          "options": [
+            "торт",
+            "макароны",
+            "суп",
+            "подарок"
+          ],
+          "options_kk": [
+            "торт",
+            "макарон",
+            "сорпа",
+            "сыйлық"
+          ],
           "correct_index": 0,
           "explain_ru": "Pasta — торт или пирожное (макароны по-турецки — makarna).",
+          "explain_kk": "Pasta — торт немесе тәтті бәліш (түрікше макарон — makarna).",
           "audio": "tr/3-6/w06.mp3"
         },
         {
@@ -418,15 +664,24 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются слова «bize» и «bizimle»?",
+          "prompt_kk": "«bize» және «bizimle» сөздерінің айырмашылығы неде?",
           "question_text": "Выберите правильную пару значений:",
+          "question_text_kk": "Дұрыс мағыналар жұбын таңдаңыз:",
           "options": [
             "bize — «к нам», bizimle — «с нами»",
             "bize — «с нами», bizimle — «к нам»",
             "Оба слова значат «вместе»",
             "bize — «у нас», bizimle — «от нас»"
           ],
+          "options_kk": [
+            "bize — «бізге», bizimle — «бізбен бірге»",
+            "bize — «бізбен бірге», bizimle — «бізге»",
+            "Екі сөз де «бірге» дегенді білдіреді",
+            "bize — «бізде», bizimle — «бізден»"
+          ],
           "correct_index": 0,
           "explain_ru": "Bize (дательный падеж: к нам) — Bize gel! Bizimle (с нами) — Bizimle gel!",
+          "explain_kk": "Bize (барыс септігі: бізге) — Bize gel! Bizimle (бізбен бірге) — Bizimle gel!",
           "audio": null
         },
         {
@@ -434,10 +689,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «kutlamak»?",
+          "prompt_kk": "«kutlamak» етістігі нені білдіреді?",
           "question_text": "kutlamak",
-          "options": ["праздновать", "приглашать", "встречаться", "отдыхать"],
+          "options": [
+            "праздновать",
+            "приглашать",
+            "встречаться",
+            "отдыхать"
+          ],
+          "options_kk": [
+            "тойлау / құттықтау",
+            "шақыру",
+            "кездесу",
+            "демалу"
+          ],
           "correct_index": 0,
           "explain_ru": "Kutlamak — праздновать, поздравлять.",
+          "explain_kk": "Kutlamak — тойлау, құттықтау.",
           "audio": "tr/3-6/w05.mp3"
         },
         {
@@ -445,10 +713,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой вопрос уместно задать, получив приглашение на вечеринку?",
+          "prompt_kk": "Кешке шақыру алғанда қай сұрақты қою орынды?",
           "question_text": "Parti ___ başlıyor?",
-          "options": ["saat kaçta", "kimse", "hiçbir yer", "neden değil"],
+          "options": [
+            "saat kaçta",
+            "kimse",
+            "hiçbir yer",
+            "neden değil"
+          ],
           "correct_index": 0,
           "explain_ru": "Saat kaçta — во сколько (в котором часу).",
+          "explain_kk": "Saat kaçta — сағат нешеде.",
           "audio": null
         },
         {
@@ -456,10 +731,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод «Вместе»:",
+          "prompt_kk": "«Бірге» сөзінің дұрыс аудармасын таңдаңыз:",
           "question_text": "Выберите синоним к «birlikte» из этого юнита:",
-          "options": ["beraber", "bize", "davet", "adres"],
+          "question_text_kk": "Осы бөлімнен «birlikte» сөзінің синонимін таңдаңыз:",
+          "options": [
+            "beraber",
+            "bize",
+            "davet",
+            "adres"
+          ],
           "correct_index": 0,
           "explain_ru": "Beraber — вместе.",
+          "explain_kk": "Beraber — бірге.",
           "audio": "tr/3-6/w10.mp3"
         },
         {
@@ -467,21 +750,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте приглашение от друга и ответьте на вопрос:",
+          "prompt_kk": "Досыңыздан келген шақыруды оқып, сұраққа жауап беріңіз:",
           "passage": "Merhaba! Cuma (в пятницу) akşamı saat sekizde küçük bir parti yapıyoruz. Doğum günümü beraber kutlamak istiyoruz. Bize gelir misin? Büyük bir pasta var!",
+          "passage_kk": "Merhaba! Cuma (жұма күні) akşamı saat sekizde küçük bir parti yapıyoruz. Doğum günümü beraber kutlamak istiyoruz. Bize gelir misin? Büyük bir pasta var!",
           "questions": [
             {
               "question_ru": "По какому поводу устраивают вечеринку?",
+              "question_kk": "Кеш қандай себеппен ұйымдастырылып жатыр?",
               "options": [
                 "День рождения друга",
                 "Свадьба",
                 "Новый год",
                 "Переезд в новый дом"
               ],
+              "options_kk": [
+                "Досының туған күні",
+                "Той",
+                "Жаңа жыл",
+                "Жаңа үйге көшу"
+              ],
               "correct_index": 0,
-              "accepted": ["день рождения", "doğum günü"]
+              "accepted": [
+                "день рождения",
+                "doğum günü"
+              ],
+              "accepted_kk": [
+                "туған күн",
+                "doğum günü"
+              ]
             }
           ],
           "explain_ru": "Doğum günümü beraber kutlamak istiyoruz — Мы хотим вместе отпраздновать мой день рождения.",
+          "explain_kk": "Doğum günümü beraber kutlamak istiyoruz — Туған күнімді бірге тойлағымыз келеді.",
           "audio": null
         }
       ]

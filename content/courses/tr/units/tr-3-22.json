@@ -12,73 +12,85 @@
       "id": "tr-3-22-w01",
       "text": "mevsim",
       "ru": "время года",
-      "audio": "tr/3-22/w01.mp3"
+      "audio": "tr/3-22/w01.mp3",
+      "kk": "жыл мезгілі"
     },
     {
       "id": "tr-3-22-w02",
       "text": "ilkbahar",
       "ru": "весна",
-      "audio": "tr/3-22/w02.mp3"
+      "audio": "tr/3-22/w02.mp3",
+      "kk": "көктем"
     },
     {
       "id": "tr-3-22-w03",
       "text": "yaz",
       "ru": "лето",
-      "audio": "tr/3-22/w03.mp3"
+      "audio": "tr/3-22/w03.mp3",
+      "kk": "жаз"
     },
     {
       "id": "tr-3-22-w04",
       "text": "sonbahar",
       "ru": "осень",
-      "audio": "tr/3-22/w04.mp3"
+      "audio": "tr/3-22/w04.mp3",
+      "kk": "күз"
     },
     {
       "id": "tr-3-22-w05",
       "text": "kış",
       "ru": "зима",
-      "audio": "tr/3-22/w05.mp3"
+      "audio": "tr/3-22/w05.mp3",
+      "kk": "қыс"
     },
     {
       "id": "tr-3-22-w06",
       "text": "derece",
       "ru": "градус",
-      "audio": "tr/3-22/w06.mp3"
+      "audio": "tr/3-22/w06.mp3",
+      "kk": "градус"
     },
     {
       "id": "tr-3-22-w07",
       "text": "güneşli",
       "ru": "солнечный",
-      "audio": "tr/3-22/w07.mp3"
+      "audio": "tr/3-22/w07.mp3",
+      "kk": "күн ашық, шуақты"
     },
     {
       "id": "tr-3-22-w08",
       "text": "nemli",
       "ru": "влажный",
-      "audio": "tr/3-22/w08.mp3"
+      "audio": "tr/3-22/w08.mp3",
+      "kk": "ылғалды"
     },
     {
       "id": "tr-3-22-w09",
       "text": "fırtına",
       "ru": "буря",
-      "audio": "tr/3-22/w09.mp3"
+      "audio": "tr/3-22/w09.mp3",
+      "kk": "дауыл"
     },
     {
       "id": "tr-3-22-w10",
       "text": "sis",
       "ru": "туман",
-      "audio": "tr/3-22/w10.mp3"
+      "audio": "tr/3-22/w10.mp3",
+      "kk": "тұман"
     },
     {
       "id": "tr-3-22-w11",
       "text": "buz",
       "ru": "лёд",
-      "audio": "tr/3-22/w11.mp3"
+      "audio": "tr/3-22/w11.mp3",
+      "kk": "мұз"
     },
     {
       "id": "tr-3-22-w12",
       "text": "hava durumu",
       "ru": "прогноз погоды",
-      "audio": "tr/3-22/w12.mp3"
+      "audio": "tr/3-22/w12.mp3",
+      "kk": "ауа райы болжамы"
     }
   ],
   "skills": {
@@ -92,7 +104,10 @@
           "target_text": "Bugün hava güneşli. Sıcaklık yirmi derece.",
           "translation_ru": "Сегодня погода солнечная. Температура (sıcaklık) двадцать градусов.",
           "explain_ru": "Güneşli — солнечный (güneş + -li), derece — градус.",
-          "audio": "tr/3-22/sp-01.mp3"
+          "audio": "tr/3-22/sp-01.mp3",
+          "prompt_kk": "Болжам-шоу (1/2): бүгінгі ауа райы мен температураны дауыстап айтыңыз:",
+          "explain_kk": "Güneşli — күн ашық, шуақты (güneş + -li), derece — градус.",
+          "translation_kk": "Бүгін күн ашық. Температура (sıcaklık) жиырма градус."
         },
         {
           "id": "tr-3-22-sp-02",
@@ -102,7 +117,10 @@
           "target_text": "Yarın yağmur yağacak. Hafta sonu fırtına var.",
           "translation_ru": "Завтра пойдёт дождь. На выходных будет буря.",
           "explain_ru": "Yağmur yağacak — пойдёт дождь (будущее время), fırtına — буря.",
-          "audio": "tr/3-22/sp-02.mp3"
+          "audio": "tr/3-22/sp-02.mp3",
+          "prompt_kk": "Болжам-шоу (2/2): ертеңгі және демалыс күндерінің ауа райын айтыңыз:",
+          "explain_kk": "Yağmur yağacak — жаңбыр жауады (келер шақ), fırtına — дауыл.",
+          "translation_kk": "Ертең жаңбыр жауады. Демалыс күндері дауыл болады."
         },
         {
           "id": "tr-3-22-sp-03",
@@ -112,7 +130,10 @@
           "target_text": "Bir yılda dört mevsim var: ilkbahar, yaz, sonbahar ve kış.",
           "translation_ru": "В году четыре времени года: весна, лето, осень и зима.",
           "explain_ru": "Mevsim — время года; ilkbahar (весна), yaz (лето), sonbahar (осень), kış (зима).",
-          "audio": "tr/3-22/sp-03.mp3"
+          "audio": "tr/3-22/sp-03.mp3",
+          "prompt_kk": "Төрт жыл мезгілін ретімен атаңыз:",
+          "explain_kk": "Mevsim — жыл мезгілі; ilkbahar (көктем), yaz (жаз), sonbahar (күз), kış (қыс).",
+          "translation_kk": "Бір жылда төрт мезгіл бар: көктем, жаз, күз және қыс."
         },
         {
           "id": "tr-3-22-sp-04",
@@ -122,7 +143,10 @@
           "target_text": "Sabah sis var ve hava çok nemli.",
           "translation_ru": "Утром туман, и воздух очень влажный.",
           "explain_ru": "Sis — туман, nemli — влажный.",
-          "audio": "tr/3-22/sp-04.mp3"
+          "audio": "tr/3-22/sp-04.mp3",
+          "prompt_kk": "Таңертең тұман бар, ал ауа ылғалды деп айтыңыз:",
+          "explain_kk": "Sis — тұман, nemli — ылғалды.",
+          "translation_kk": "Таңертең тұман бар, ауа өте ылғалды."
         },
         {
           "id": "tr-3-22-sp-05",
@@ -132,7 +156,10 @@
           "target_text": "Kışın hava soğuk, yolda buz var. Dikkat et!",
           "translation_ru": "Зимой погода холодная, на дороге лёд. Осторожно!",
           "explain_ru": "Kışın — зимой (наречие от kış), buz — лёд.",
-          "audio": "tr/3-22/sp-05.mp3"
+          "audio": "tr/3-22/sp-05.mp3",
+          "prompt_kk": "Жолда мұз бар қысқы ауа райын сипаттаңыз:",
+          "explain_kk": "Kışın — қыста (kış сөзінен жасалған үстеу), buz — мұз.",
+          "translation_kk": "Қыста күн суық, жолда мұз бар. Абай бол!"
         },
         {
           "id": "tr-3-22-sp-06",
@@ -142,7 +169,10 @@
           "target_text": "Yarın hava durumu nasıl? Hava güneşli mi?",
           "translation_ru": "Какой завтра прогноз погоды? Погода солнечная?",
           "explain_ru": "Hava durumu — прогноз погоды (буквально «состояние погоды»).",
-          "audio": "tr/3-22/sp-06.mp3"
+          "audio": "tr/3-22/sp-06.mp3",
+          "prompt_kk": "Ертеңгі ауа райы болжамын сұраңыз:",
+          "explain_kk": "Hava durumu — ауа райы болжамы (сөзбе-сөз «ауа жағдайы»).",
+          "translation_kk": "Ертең ауа райы болжамы қандай? Күн ашық па?"
         },
         {
           "id": "tr-3-22-sp-07",
@@ -152,7 +182,10 @@
           "target_text": "En sevdiğim mevsim ilkbahar. Hava sıcak değil, çok güzel.",
           "translation_ru": "Моё любимое время года — весна. Погода не жаркая, очень хорошая.",
           "explain_ru": "Mevsim — время года, ilkbahar — весна.",
-          "audio": "tr/3-22/sp-07.mp3"
+          "audio": "tr/3-22/sp-07.mp3",
+          "prompt_kk": "Өзіңіздің сүйікті жыл мезгіліңіз — көктем туралы айтыңыз:",
+          "explain_kk": "Mevsim — жыл мезгілі, ilkbahar — көктем.",
+          "translation_kk": "Ең сүйікті жыл мезгілім — көктем. Күн ыстық емес, өте жақсы."
         },
         {
           "id": "tr-3-22-sp-08",
@@ -162,7 +195,10 @@
           "target_text": "Yazın hava sıcak ve güneşli, sonbaharda yağmurlu ve nemli.",
           "translation_ru": "Летом погода жаркая и солнечная, а осенью дождливая и влажная.",
           "explain_ru": "Yazın — летом, sonbaharda — осенью, nemli — влажный.",
-          "audio": "tr/3-22/sp-08.mp3"
+          "audio": "tr/3-22/sp-08.mp3",
+          "prompt_kk": "Жаз бен күзді салыстырыңыз:",
+          "explain_kk": "Yazın — жазда, sonbaharda — күзде, nemli — ылғалды.",
+          "translation_kk": "Жазда күн ыстық әрі ашық, ал күзде жаңбырлы әрі ылғалды."
         }
       ]
     },
@@ -182,7 +218,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Öğlen güneşli (в полдень солнечно), sıcaklık on beş derece (температура 15 градусов); sisli — туманно.",
-          "audio": "tr/3-22/ls-01.mp3"
+          "audio": "tr/3-22/ls-01.mp3",
+          "prompt_kk": "Болжам. Мәліметті тыңдап, жауап беріңіз: түсте ауа райы қандай және неше градус?",
+          "explain_kk": "Öğlen güneşli (түсте күн ашық), sıcaklık on beş derece (температура 15 градус); sisli — тұманды.",
+          "options_kk": [
+            "түсте күн ашық; 15 градус",
+            "түсте тұманды; 20 градус",
+            "түсте дауыл; 15 градус",
+            "түсте күн ашық; 5 градус"
+          ]
         },
         {
           "id": "tr-3-22-ls-02",
@@ -194,7 +238,9 @@
             "mevsim"
           ],
           "explain_ru": "Mevsim — время года.",
-          "audio": "tr/3-22/ls-02.mp3"
+          "audio": "tr/3-22/ls-02.mp3",
+          "prompt_kk": "Тыңдап, «жыл мезгілі» сөзін түрікше жазыңыз:",
+          "explain_kk": "Mevsim — жыл мезгілі."
         },
         {
           "id": "tr-3-22-ls-03",
@@ -206,7 +252,9 @@
             "fırtına"
           ],
           "explain_ru": "Fırtına — буря (обе гласные в середине — ı без точки).",
-          "audio": "tr/3-22/ls-03.mp3"
+          "audio": "tr/3-22/ls-03.mp3",
+          "prompt_kk": "Тыңдап, «дауыл» сөзін түрікше жазыңыз:",
+          "explain_kk": "Fırtına — дауыл (ортасындағы екі дауысты дыбыс та нүктесіз ı)."
         },
         {
           "id": "tr-3-22-ls-04",
@@ -222,7 +270,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Çok nemli (очень влажно) ve otuz derece (и тридцать градусов).",
-          "audio": "tr/3-22/ls-04.mp3"
+          "audio": "tr/3-22/ls-04.mp3",
+          "prompt_kk": "Бүгін теңіз жағасында ауа райы қандай?",
+          "explain_kk": "Çok nemli (өте ылғалды) ve otuz derece (және отыз градус).",
+          "options_kk": [
+            "өте ылғалды және отыз градус",
+            "суық, тұман және мұз",
+            "он бес градус және дауыл",
+            "күн ашық және он градус"
+          ]
         },
         {
           "id": "tr-3-22-ls-05",
@@ -234,7 +290,9 @@
             "sis"
           ],
           "explain_ru": "Sis — туман.",
-          "audio": "tr/3-22/ls-05.mp3"
+          "audio": "tr/3-22/ls-05.mp3",
+          "prompt_kk": "Тыңдап, «тұман» сөзін түрікше жазыңыз:",
+          "explain_kk": "Sis — тұман."
         },
         {
           "id": "tr-3-22-ls-06",
@@ -246,7 +304,9 @@
             "buz"
           ],
           "explain_ru": "Buz — лёд.",
-          "audio": "tr/3-22/ls-06.mp3"
+          "audio": "tr/3-22/ls-06.mp3",
+          "prompt_kk": "Тыңдап, «мұз» сөзін түрікше жазыңыз:",
+          "explain_kk": "Buz — мұз."
         },
         {
           "id": "tr-3-22-ls-07",
@@ -262,7 +322,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Sonbahar — осень (падают листья, идут дожди, прохладно).",
-          "audio": "tr/3-22/ls-07.mp3"
+          "audio": "tr/3-22/ls-07.mp3",
+          "prompt_kk": "Диктор қай жыл мезгілі туралы айтып тұр?",
+          "explain_kk": "Sonbahar — күз (жапырақтар түсіп жатыр, жаңбыр жауып тұр, күн салқын).",
+          "options_kk": [
+            "күз (sonbahar)",
+            "жаз (yaz)",
+            "қыс (kış)",
+            "көктем (ilkbahar)"
+          ]
         },
         {
           "id": "tr-3-22-ls-08",
@@ -274,7 +342,9 @@
             "hava durumu"
           ],
           "explain_ru": "Hava durumu — прогноз погоды.",
-          "audio": "tr/3-22/ls-08.mp3"
+          "audio": "tr/3-22/ls-08.mp3",
+          "prompt_kk": "Тыңдап, «ауа райы болжамы» тіркесін түрікше жазыңыз:",
+          "explain_kk": "Hava durumu — ауа райы болжамы."
         }
       ]
     },
@@ -298,7 +368,9 @@
             "kış"
           ],
           "explain_ru": "Правильный порядок: ilkbahar (весна) → yaz (лето) → sonbahar (осень) → kış (зима).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Мезгілдер реті: жыл мезгілдерін көктемнен бастап ретімен қойыңыз:",
+          "explain_kk": "Дұрыс реті: ilkbahar (көктем) → yaz (жаз) → sonbahar (күз) → kış (қыс)."
         },
         {
           "id": "tr-3-22-wr-02",
@@ -324,7 +396,9 @@
             }
           ],
           "explain_ru": "❄️ kış (зима), 🌸 ilkbahar (весна), ☀️ yaz (лето), 🍂 sonbahar (осень).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Эмодзи → мезгіл: әр белгіні тиісті жыл мезгілімен сәйкестендіріңіз:",
+          "explain_kk": "❄️ kış (қыс), 🌸 ilkbahar (көктем), ☀️ yaz (жаз), 🍂 sonbahar (күз)."
         },
         {
           "id": "tr-3-22-wr-03",
@@ -350,7 +424,27 @@
             }
           ],
           "explain_ru": "Güneşli, nemli, fırtına, sis.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Ауа райына қатысты сөздерді аудармасымен сәйкестендіріңіз:",
+          "explain_kk": "Güneşli, nemli, fırtına, sis.",
+          "pairs_kk": [
+            {
+              "left": "güneşli",
+              "right": "күн ашық, шуақты"
+            },
+            {
+              "left": "nemli",
+              "right": "ылғалды"
+            },
+            {
+              "left": "fırtına",
+              "right": "дауыл"
+            },
+            {
+              "left": "sis",
+              "right": "тұман"
+            }
+          ]
         },
         {
           "id": "tr-3-22-wr-04",
@@ -367,7 +461,10 @@
             "Bugün hava güneşli"
           ],
           "explain_ru": "Bugün hava güneşli — Сегодня погода солнечная.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Бүгін күн ашық» сөйлемін құрастырыңыз:",
+          "explain_kk": "Bugün hava güneşli — Бүгін күн ашық.",
+          "source_text_kk": "Бүгін күн ашық."
         },
         {
           "id": "tr-3-22-wr-05",
@@ -380,7 +477,10 @@
             "20 derece"
           ],
           "explain_ru": "После числительного существительное в турецком стоит в единственном числе: yirmi derece (без -ler).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Түрікше жазыңыз: «Жиырма градус»",
+          "explain_kk": "Түрік тілінде де қазақ тіліндегідей сан есімнен кейін зат есім жекеше түрде тұрады: yirmi derece (-ler жалғанбайды).",
+          "source_text_kk": "Жиырма градус."
         },
         {
           "id": "tr-3-22-wr-06",
@@ -392,7 +492,9 @@
             "Bugün on beş derece."
           ],
           "explain_ru": "После числительных аффикс множественного числа -lar/-ler не ставится: on beş derece.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: сан есімнен кейінгі зат есімнің тұлғасын тексеріңіз («Бүгін он бес градус»):",
+          "explain_kk": "Сан есімнен кейін -lar/-ler көптік жалғауы қойылмайды: on beş derece."
         },
         {
           "id": "tr-3-22-wr-07",
@@ -410,7 +512,10 @@
             "Hafta sonu fırtına var"
           ],
           "explain_ru": "Hafta sonu fırtına var — На выходных (есть/будет) буря.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Демалыс күндері дауыл болады» сөйлемін құрастырыңыз:",
+          "explain_kk": "Hafta sonu fırtına var — Демалыс күндері дауыл бар / болады.",
+          "source_text_kk": "Демалыс күндері дауыл болады."
         },
         {
           "id": "tr-3-22-wr-08",
@@ -425,7 +530,10 @@
             "Televizyonda hava durumunu izliyorum"
           ],
           "explain_ru": "Hava durumu — прогноз погоды.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Ауа райы болжамы» тіркесін толықтырыңыз: «Televizyonda ___ izliyorum»",
+          "explain_kk": "Hava durumu — ауа райы болжамы.",
+          "source_text_kk": "Televizyonda ___ (ауа райы болжамы) izliyorum."
         }
       ]
     },
@@ -451,11 +559,25 @@
                 "зима",
                 "зима: холодно и лёд",
                 "зима, потому что холодно и лёд"
+              ],
+              "question_kk": "Авторға қай жыл мезгілі ұнамайды және неге?",
+              "options_kk": [
+                "қыс: суық және мұз бар",
+                "жаз: тым ылғалды және дауыл бар",
+                "күз: қалың тұман бар",
+                "көктем: жаңбыр жауады"
+              ],
+              "accepted_kk": [
+                "қыс",
+                "қыс: суық және мұз бар",
+                "қыс, өйткені суық және мұз бар"
               ]
             }
           ],
           "explain_ru": "Kışı sevmiyorum çünkü hava soğuk ve buz var — Я не люблю зиму, потому что холодно и есть лёд.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Сүйікті жыл мезгілі. Мәтінді оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Kışı sevmiyorum çünkü hava soğuk ve buz var — Мен қысты ұнатпаймын, өйткені күн суық және мұз бар."
         },
         {
           "id": "tr-3-22-rd-02",
@@ -467,7 +589,12 @@
           "example_text": "Hava durumu bugün güneşli gösteriyor (показывает).",
           "example_ru": "Прогноз погоды показывает, что сегодня солнечно.",
           "explain_ru": "Hava — погода, durum — состояние; изафет hava durumu означает «прогноз погоды».",
-          "audio": "tr/3-22/w12.mp3"
+          "audio": "tr/3-22/w12.mp3",
+          "prompt_kk": "«hava durumu» (ауа райы болжамы) тіркесін есте сақтаңыз:",
+          "explain_kk": "Hava — ауа, durum — жағдай; hava durumu матаса байланысқан тіркесі «ауа райы болжамы» дегенді білдіреді.",
+          "translation_kk": "ауа райы болжамы",
+          "example_kk": "Ауа райы болжамы бүгін күн ашық болатынын көрсетіп тұр.",
+          "example_text_kk": "Hava durumu bugün güneşli gösteriyor (көрсетіп тұр)."
         },
         {
           "id": "tr-3-22-rd-03",
@@ -483,7 +610,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Nemli — влажный (от nem — влага).",
-          "audio": "tr/3-22/w08.mp3"
+          "audio": "tr/3-22/w08.mp3",
+          "prompt_kk": "«nemli» сөзінің аудармасын таңдаңыз:",
+          "explain_kk": "Nemli — ылғалды (nem — ылғал сөзінен).",
+          "options_kk": [
+            "ылғалды",
+            "шуақты",
+            "суық",
+            "құрғақ"
+          ]
         },
         {
           "id": "tr-3-22-rd-04",
@@ -499,7 +634,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Derece — градус. Sıcaklık on derece — Температура десять градусов.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«derece» сөзі нені білдіреді?",
+          "explain_kk": "Derece — градус. Sıcaklık on derece — Температура он градус.",
+          "options_kk": [
+            "градус",
+            "тұман",
+            "дауыл",
+            "мұз"
+          ]
         },
         {
           "id": "tr-3-22-rd-05",
@@ -521,11 +664,26 @@
                 "в среду утром",
                 "в среду",
                 "Çarşamba sabah"
+              ],
+              "question_kk": "Тұман қашан күтіледі?",
+              "options_kk": [
+                "сәрсенбі таңертең (Çarşamba sabah)",
+                "дүйсенбі күндіз",
+                "жұма кешке",
+                "сенбі түнде"
+              ],
+              "accepted_kk": [
+                "сәрсенбі таңертең",
+                "сәрсенбіде",
+                "Çarşamba sabah"
               ]
             }
           ],
           "explain_ru": "Çarşamba sabah yoğun sis var — В среду утром густой туман.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Апталық ауа райы болжамын оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Çarşamba sabah yoğun sis var — Сәрсенбі таңертең қалың тұман бар.",
+          "passage_kk": "Bu hafta hava çok değişiyor (өзгеріп жатыр). Pazartesi güneşli ve yirmi derece. Çarşamba sabah yoğun (қалың) sis var. Cuma akşamı denizde fırtına bekleniyor (күтілуде)."
         },
         {
           "id": "tr-3-22-rd-06",
@@ -541,7 +699,9 @@
           ],
           "correct_index": 0,
           "explain_ru": "Mevsim — время года, сезон.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "ilkbahar, yaz, sonbahar және kış сөздерін қай сөз біріктіреді?",
+          "explain_kk": "Mevsim — жыл мезгілі, маусым."
         },
         {
           "id": "tr-3-22-rd-07",
@@ -557,7 +717,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Зимой (kış) бывает лёд (buz) и холод.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Жыл мезгілі — белгі» дұрыс жұбын таңдаңыз:",
+          "explain_kk": "Қыста (kış) мұз (buz) және суық болады.",
+          "options_kk": [
+            "buz (мұз)",
+            "otuz derece (30 градус)",
+            "sıcak deniz (жылы теңіз)",
+            "yaz tatili (жазғы демалыс)"
+          ]
         },
         {
           "id": "tr-3-22-rd-08",
@@ -573,10 +741,14 @@
           ],
           "correct_index": 0,
           "explain_ru": "Слова ilkbahar и sonbahar оканчиваются на звонкую r после гласной заднего ряда a → -da.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Көктемде» және «күзде» деп қалай айтылады?",
+          "explain_kk": "ilkbahar және sonbahar сөздері жуан a дауыстысынан кейін ұяң r дыбысына аяқталатындықтан, үндестік заңы бойынша -da жалғанады.",
+          "question_text_kk": "көктемде / күзде"
         }
       ]
     }
   },
-  "review": "draft"
+  "review": "draft",
+  "title_kk": "Ауа райы және жыл мезгілдері"
 }

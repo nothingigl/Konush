@@ -5,6 +5,7 @@
   "order": 3,
   "slug": "3-3-nothing-nobody-nowhere",
   "title_ru": "«Ничего, никто, нигде»",
+  "title_kk": "«Ештеңе, ешкім, ешқайда»",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-3-w01",
       "text": "hiçbir şey",
       "ru": "ничего",
+      "kk": "ештеңе",
       "audio": "tr/3-3/w01.mp3"
     },
     {
       "id": "tr-3-3-w02",
       "text": "hiç kimse",
       "ru": "никто",
+      "kk": "ешкім",
       "audio": "tr/3-3/w02.mp3"
     },
     {
       "id": "tr-3-3-w03",
       "text": "hiçbir yer",
       "ru": "нигде/никуда",
+      "kk": "ешжерде / ешқайда",
       "audio": "tr/3-3/w03.mp3"
     },
     {
       "id": "tr-3-3-w04",
       "text": "hiçbir zaman",
       "ru": "никогда",
+      "kk": "ешқашан",
       "audio": "tr/3-3/w04.mp3"
     },
     {
       "id": "tr-3-3-w05",
       "text": "hiçbiri",
       "ru": "ни один",
+      "kk": "ешқайсысы",
       "audio": "tr/3-3/w05.mp3"
     },
     {
       "id": "tr-3-3-w06",
       "text": "her şey",
       "ru": "всё",
+      "kk": "бәрі",
       "audio": "tr/3-3/w06.mp3"
     },
     {
       "id": "tr-3-3-w07",
       "text": "her yer",
       "ru": "везде",
+      "kk": "барлық жер",
       "audio": "tr/3-3/w07.mp3"
     },
     {
       "id": "tr-3-3-w08",
       "text": "bir şey",
       "ru": "что-то",
+      "kk": "бірдеңе / бір нәрсе",
       "audio": "tr/3-3/w08.mp3"
     },
     {
       "id": "tr-3-3-w09",
       "text": "biri",
       "ru": "кто-то",
+      "kk": "біреу",
       "audio": "tr/3-3/w09.mp3"
     },
     {
       "id": "tr-3-3-w10",
       "text": "bir yer",
       "ru": "где-то",
+      "kk": "бір жерде",
       "audio": "tr/3-3/w10.mp3"
     },
     {
       "id": "tr-3-3-w11",
       "text": "bazı",
       "ru": "некоторые",
+      "kk": "кейбір",
       "audio": "tr/3-3/w11.mp3"
     },
     {
       "id": "tr-3-3-w12",
       "text": "bütün",
       "ru": "весь",
+      "kk": "бүкіл / барлық",
       "audio": "tr/3-3/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Всё или ничего» (1/2): произнесите контрастные пары с her şey, hiçbir şey и hiç kimse:",
+          "prompt_kk": "«Бәрі немесе ештеңе» (1/2): her şey, hiçbir şey және hiç kimse сөздерімен қарама-қарсы жұптарды айтыңыз:",
           "target_text": "Her şey var. Hiçbir şey yok. Herkes burada. Hiç kimse yok.",
           "translation_ru": "Всё есть. Ничего нет. Все здесь. Никого нет.",
+          "translation_kk": "Бәрі бар. Ештеңе жоқ. Бәрі осында. Ешкім жоқ.",
           "explain_ru": "Отрицательные местоимения hiçbir şey (ничего) и hiç kimse (никто) в турецком всегда требуют отрицательного сказуемого (yok / -ma-).",
+          "explain_kk": "Hiçbir şey (ештеңе) және hiç kimse (ешкім) болымсыздық есімдіктері қазақ тіліндегідей әрқашан болымсыз баяндауышты (yok / -ma-) талап етеді.",
           "audio": "tr/3-3/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Всё или ничего» (2/2): произнесите пару про места и добавьте ещё одну пару с bütün и hiçbiri:",
+          "prompt_kk": "«Бәрі немесе ештеңе» (2/2): орындар туралы жұпты айтып, bütün және hiçbiri сөздерімен тағы бір жұп қосыңыз:",
           "target_text": "Her yerde arıyorum. Hiçbir yerde yok. Bütün kitaplar burada. Hiçbiri yok.",
           "translation_ru": "Ищу везде. Нигде нет. Все книги здесь. Ни одной нет.",
+          "translation_kk": "Барлық жерден іздеп жатырмын. Ешжерде жоқ. Бүкіл кітаптар осында. Ешқайсысы жоқ.",
           "explain_ru": "Her yer (везде) → her yerde; hiçbir yer (нигде/никуда) → hiçbir yerde. Bütün — весь/все, hiçbiri — ни один.",
+          "explain_kk": "Her yer (барлық жер) → her yerde; hiçbir yer (ешжерде/ешқайда) → hiçbir yerde. Bütün — бүкіл/барлық, hiçbiri — ешқайсысы.",
           "audio": "tr/3-3/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы никогда не опаздываете (с hiçbir zaman):",
+          "prompt_kk": "Ешқашан кешікпейтініңізді айтыңыз (hiçbir zaman сөзімен):",
           "target_text": "Ben hiçbir zaman geç kalmıyorum.",
           "translation_ru": "Я никогда не опаздываю.",
+          "translation_kk": "Мен ешқашан кешікпеймін.",
           "explain_ru": "Hiçbir zaman — никогда. Глагол обязательно стоит в отрицательной форме (kalmıyorum).",
+          "explain_kk": "Hiçbir zaman — ешқашан. Етістік міндетті түрде болымсыз түрде тұрады (kalmıyorum).",
           "audio": "tr/3-3/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите о чём-то, ком-то и где-то (bir şey, biri, bir yer):",
+          "prompt_kk": "Бірдеңе, біреу және бір жер туралы айтыңыз (bir şey, biri, bir yer):",
           "target_text": "Çantada bir şey var. Kapıda biri bekliyor. Anahtar bir yerde.",
           "translation_ru": "В сумке что-то есть. У двери кто-то ждёт. Ключ где-то (лежит).",
+          "translation_kk": "Сөмкеде бірдеңе бар. Есік алдында біреу күтіп тұр. Кілт бір жерде (жатыр).",
           "explain_ru": "Bir şey — что-то, biri — кто-то, bir yer — где-то (bir yerde — в каком-то месте).",
+          "explain_kk": "Bir şey — бірдеңе, biri — біреу, bir yer — бір жер (bir yerde — бір жерде).",
           "audio": "tr/3-3/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Сравните «некоторые» (bazı) и «весь/все» (bütün):",
+          "prompt_kk": "«Кейбір» (bazı) және «бүкіл/барлық» (bütün) сөздерін салыстырыңыз:",
           "target_text": "Bazı öğrenciler burada, ama bütün sınıf henüz gelmedi.",
           "translation_ru": "Некоторые ученики здесь, но весь класс ещё не пришёл.",
+          "translation_kk": "Кейбір оқушылар осында, бірақ бүкіл сынып әлі келмеді.",
           "explain_ru": "После bazı существительное обычно во множественном числе (bazı öğrenciler), а bütün значит «весь» (bütün sınıf — весь класс; sınıf — класс).",
+          "explain_kk": "Bazı сөзінен кейін зат есім әдетте көпше түрде келеді (bazı öğrenciler), ал bütün «бүкіл» дегенді білдіреді (bütün sınıf — бүкіл сынып; sınıf — сынып).",
           "audio": "tr/3-3/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что никто не знает ответа и ни один друг не звонил:",
+          "prompt_kk": "Жауапты ешкім білмейтінін және достарыңыздың ешқайсысы телефон шалмағанын айтыңыз:",
           "target_text": "Hiç kimse cevabı bilmiyor. Arkadaşlarımın hiçbiri telefon etmedi.",
           "translation_ru": "Никто не знает ответа. Ни один из моих друзей не позвонил.",
+          "translation_kk": "Ешкім жауапты білмейді. Достарымның ешқайсысы телефон шалмады.",
           "explain_ru": "Hiç kimse — никто; hiçbiri — ни один (из них).",
+          "explain_kk": "Hiç kimse — ешкім; hiçbiri — ешқайсысы (олардың ішінен).",
           "audio": "tr/3-3/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы весь день искали очки везде:",
+          "prompt_kk": "Күні бойы көзілдірігіңізді барлық жерден іздегеніңізді айтыңыз:",
           "target_text": "Bütün gün gözlüğümü her yerde aradım.",
           "translation_ru": "Весь день я искал свои очки везде.",
+          "translation_kk": "Күні бойы көзілдірігімді барлық жерден іздедім.",
           "explain_ru": "Bütün gün — весь день, her yerde — везде.",
+          "explain_kk": "Bütün gün — күні бойы / бүкіл күн, her yerde — барлық жерде.",
           "audio": "tr/3-3/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я хочу пойти в тихое место, где нет никого»:",
+          "prompt_kk": "«Мен ешкім жоқ тыныш жерге барғым келеді» деп айтыңыз:",
           "target_text": "Ben sakin bir yere gitmek istiyorum. Orada hiç kimse yok.",
           "translation_ru": "Я хочу пойти в тихое место. Там никого нет.",
+          "translation_kk": "Мен тыныш бір жерге барғым келеді. Онда ешкім жоқ.",
           "explain_ru": "Bir yer + дательный падеж -e → bir yere (куда-то, в какое-то место).",
+          "explain_kk": "Bir yer + барыс септігі -e → bir yere (бір жерге).",
           "audio": "tr/3-3/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Пустой дом: есть ли кто-то дома и куда идёт говорящий?",
+          "prompt_kk": "Бос үй: үйде біреу бар ма және сөйлеуші қайда бара жатыр?",
           "transcript": "Evde kimse yok. Mutfakta hiçbir şey yok. Ben hiçbir yere gitmiyorum.",
           "options": [
             "Дома никого нет; говорящий никуда не идёт",
@@ -180,8 +218,15 @@
             "Дома вся семья; на кухне много еды",
             "Дома никого нет; говорящий идёт на кухню"
           ],
+          "options_kk": [
+            "Үйде ешкім жоқ; сөйлеуші ешқайда бармайды",
+            "Үйде біреу бар; сөйлеуші дүкенге бара жатыр",
+            "Үйде бүкіл отбасы бар; асүйде тамақ көп",
+            "Үйде ешкім жоқ; сөйлеуші асүйге бара жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Evde kimse yok (дома никого нет), hiçbir yere gitmiyorum (никуда не иду).",
+          "explain_kk": "Evde kimse yok (үйде ешкім жоқ), hiçbir yere gitmiyorum (ешқайда бармаймын).",
           "audio": "tr/3-3/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «никогда» (два слова):",
+          "prompt_kk": "Тыңдаңыз және «ешқашан» тіркесін (екі сөз) жазыңыз:",
           "transcript": "hiçbir zaman",
           "accepted": [
             "hiçbir zaman"
           ],
           "explain_ru": "Hiçbir zaman — никогда (hiçbir пишется слитно, zaman — отдельно).",
+          "explain_kk": "Hiçbir zaman — ешқашан (hiçbir бірге жазылады, zaman — бөлек).",
           "audio": "tr/3-3/ls-02.mp3"
         },
         {
@@ -201,6 +248,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что произошло с книгами?",
+          "prompt_kk": "Кітаптармен не болды?",
           "transcript": "Masada üç kitap vardı ama ben hiçbirini beğenmedim.",
           "options": [
             "На столе было три книги, но ни одна не понравилась",
@@ -208,8 +256,15 @@
             "На столе не было ни одной книги",
             "Ему понравились некоторые книги"
           ],
+          "options_kk": [
+            "Үстелде үш кітап болды, бірақ ешқайсысы ұнамады",
+            "Ол үстелдегі үш кітаптың бәрін сатып алды",
+            "Үстелде бірде-бір кітап болмады",
+            "Оған кейбір кітаптар ұнады"
+          ],
           "correct_index": 0,
           "explain_ru": "Hiçbiri — ни один; в винительном падеже hiçbirini (ни одну из них).",
+          "explain_kk": "Hiçbiri — ешқайсысы; табыс септігінде hiçbirini (ешқайсысын).",
           "audio": "tr/3-3/ls-03.mp3"
         },
         {
@@ -217,11 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «некоторые»:",
+          "prompt_kk": "Тыңдаңыз және «кейбір» сөзін жазыңыз:",
           "transcript": "bazı",
           "accepted": [
             "bazı"
           ],
           "explain_ru": "Bazı — некоторые (пишется с ı без точки).",
+          "explain_kk": "Bazı — кейбір (нүктесіз ı әрпімен жазылады).",
           "audio": "tr/3-3/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «весь»:",
+          "prompt_kk": "Тыңдаңыз және «бүкіл / барлық» сөзін жазыңыз:",
           "transcript": "bütün",
           "accepted": [
             "bütün"
           ],
           "explain_ru": "Bütün — весь, целый (обе гласные — ü).",
+          "explain_kk": "Bütün — бүкіл, тұтас (екі дауыстысы да — ü).",
           "audio": "tr/3-3/ls-05.mp3"
         },
         {
@@ -241,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто звонил говорящему?",
+          "prompt_kk": "Сөйлеушіге кім қоңырау шалды?",
           "transcript": "Az önce biri beni aradı ama adını duymadım.",
           "options": [
             "Только что кто-то позвонил, но имя он не расслышал",
@@ -248,8 +308,15 @@
             "Позвонил Али и сказал своё имя",
             "Все друзья позвонили одновременно"
           ],
+          "options_kk": [
+            "Жаңа ғана біреу қоңырау шалды, бірақ есімін ести алмады",
+            "Күні бойы ешкім қоңырау шалмады",
+            "Әли қоңырау шалып, өз есімін айтты",
+            "Барлық достары бір мезгілде қоңырау шалды"
+          ],
           "correct_index": 0,
           "explain_ru": "Biri — кто-то; az önce — только что; duymadım — не услышал.",
+          "explain_kk": "Biri — біреу; az önce — жаңа ғана; duymadım — естімедім.",
           "audio": "tr/3-3/ls-06.mp3"
         },
         {
@@ -257,11 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «всё» (два слова):",
+          "prompt_kk": "Тыңдаңыз және «бәрі» тіркесін (екі сөз) жазыңыз:",
           "transcript": "her şey",
           "accepted": [
             "her şey"
           ],
           "explain_ru": "Her şey — всё (в турецком şey всегда пишется отдельно!).",
+          "explain_kk": "Her şey — бәрі (түрік тілінде şey сөзі әрқашан бөлек жазылады!).",
           "audio": "tr/3-3/ls-07.mp3"
         },
         {
@@ -269,6 +338,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая погода сегодня по всему городу?",
+          "prompt_kk": "Бүгін бүкіл қалада ауа райы қандай?",
           "transcript": "Bugün her yer çok güzel, güneş parlıyor. Bazı sokaklar kalabalık.",
           "options": [
             "Везде очень красиво, светит солнце, на некоторых улицах людно",
@@ -276,8 +346,15 @@
             "Все улицы пустые, никого нет",
             "Где-то идёт снег"
           ],
+          "options_kk": [
+            "Барлық жерде өте әдемі, күн жарқырап тұр, кейбір көшелерде адам көп",
+            "Ешжерде күн жоқ, барлық жерде жаңбыр жауып тұр",
+            "Барлық көшелер бос, ешкім жоқ",
+            "Бір жерде қар жауып тұр"
+          ],
           "correct_index": 0,
           "explain_ru": "Her yer — везде; bazı sokaklar — некоторые улицы.",
+          "explain_kk": "Her yer — барлық жер; bazı sokaklar — кейбір көшелер.",
           "audio": "tr/3-3/ls-08.mp3"
         }
       ]
@@ -289,7 +366,9 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери слово (1/4): вставьте слово со значением «никого» в «Evde ___ yok»:",
+          "prompt_kk": "Сөзді тап (1/4): «Evde ___ yok» сөйлеміне «ешкім» мағынасындағы сөзді қойыңыз:",
           "source_text": "Evde ___ yok («никого»)",
+          "source_text_kk": "Evde ___ yok («ешкім»)",
           "accepted": [
             "kimse",
             "hiç kimse",
@@ -297,6 +376,7 @@
             "Evde hiç kimse yok"
           ],
           "explain_ru": "Evde kimse yok (или Evde hiç kimse yok) — Дома никого нет.",
+          "explain_kk": "Evde kimse yok (немесе Evde hiç kimse yok) — Үйде ешкім жоқ.",
           "audio": null
         },
         {
@@ -304,12 +384,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери слово (2/4): вставьте «ничего» в «Çantada ___ yok»:",
+          "prompt_kk": "Сөзді тап (2/4): «Çantada ___ yok» сөйлеміне «ештеңе» сөзін қойыңыз:",
           "source_text": "Çantada ___ yok («ничего»)",
+          "source_text_kk": "Çantada ___ yok («ештеңе»)",
           "accepted": [
             "hiçbir şey",
             "Çantada hiçbir şey yok"
           ],
           "explain_ru": "Hiçbir şey — ничего. Çantada hiçbir şey yok — В сумке ничего нет.",
+          "explain_kk": "Hiçbir şey — ештеңе. Çantada hiçbir şey yok — Сөмкеде ештеңе жоқ.",
           "audio": null
         },
         {
@@ -317,12 +400,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери слово (3/4): вставьте слово в «Ben ___ yere gitmiyorum» («Я никуда не иду»):",
+          "prompt_kk": "Сөзді тап (3/4): «Ben ___ yere gitmiyorum» («Мен ешқайда бармаймын») сөйлеміне сөз қойыңыз:",
           "source_text": "Ben ___ yere gitmiyorum («никуда»)",
+          "source_text_kk": "Ben ___ yere gitmiyorum («ешқайда»)",
           "accepted": [
             "hiçbir",
             "Ben hiçbir yere gitmiyorum"
           ],
           "explain_ru": "Hiçbir yer — нигде/никуда. С дательным падежом: hiçbir yere gitmiyorum.",
+          "explain_kk": "Hiçbir yer — ешжерде/ешқайда. Барыс септігімен: hiçbir yere gitmiyorum.",
           "audio": null
         },
         {
@@ -330,12 +416,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери слово (4/4): вставьте слово в «___ şey var» («Что-то есть»):",
+          "prompt_kk": "Сөзді тап (4/4): «___ şey var» («Бірдеңе бар») сөйлеміне сөз қойыңыз:",
           "source_text": "___ şey var («что-то»)",
+          "source_text_kk": "___ şey var («бірдеңе»)",
           "accepted": [
             "Bir",
             "Bir şey var"
           ],
           "explain_ru": "Bir şey — что-то. Bir şey var — Что-то есть.",
+          "explain_kk": "Bir şey — бірдеңе. Bir şey var — Бірдеңе бар.",
           "audio": null
         },
         {
@@ -343,7 +432,9 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я никуда не ходил»:",
+          "prompt_kk": "Текшелер: «Мен ешқайда бармадым» сөйлемін құрастырыңыз:",
           "source_text": "Я никуда не ходил.",
+          "source_text_kk": "Мен ешқайда бармадым.",
           "bank": [
             "gitmedim",
             "hiçbir",
@@ -354,6 +445,7 @@
             "Ben hiçbir yere gitmedim"
           ],
           "explain_ru": "Ben hiçbir yere gitmedim — Я никуда не ходил.",
+          "explain_kk": "Ben hiçbir yere gitmedim — Мен ешқайда бармадым.",
           "audio": null
         },
         {
@@ -361,6 +453,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините отрицательные местоимения и «всё» с переводом:",
+          "prompt_kk": "Болымсыздық есімдіктері мен «бәрі» сөзін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "hiçbir şey",
@@ -387,7 +480,34 @@
               "right": "всё"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "hiçbir şey",
+              "right": "ештеңе"
+            },
+            {
+              "left": "hiç kimse",
+              "right": "ешкім"
+            },
+            {
+              "left": "hiçbir yer",
+              "right": "ешжерде / ешқайда"
+            },
+            {
+              "left": "hiçbir zaman",
+              "right": "ешқашан"
+            },
+            {
+              "left": "hiçbiri",
+              "right": "ешқайсысы"
+            },
+            {
+              "left": "her şey",
+              "right": "бәрі"
+            }
+          ],
           "explain_ru": "Обратите внимание: hiçbir пишется слитно, а şey, yer, zaman — отдельно; hiçbiri — одно слово.",
+          "explain_kk": "Назар аударыңыз: hiçbir бірге жазылады, ал şey, yer, zaman — бөлек; hiçbiri — бір сөз.",
           "audio": null
         },
         {
@@ -395,6 +515,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините неопределённые и определительные слова с переводом:",
+          "prompt_kk": "Белгісіздік және жалпылау есімдіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "her yer",
@@ -421,7 +542,34 @@
               "right": "весь"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "her yer",
+              "right": "барлық жер"
+            },
+            {
+              "left": "bir şey",
+              "right": "бірдеңе / бір нәрсе"
+            },
+            {
+              "left": "biri",
+              "right": "біреу"
+            },
+            {
+              "left": "bir yer",
+              "right": "бір жерде"
+            },
+            {
+              "left": "bazı",
+              "right": "кейбір"
+            },
+            {
+              "left": "bütün",
+              "right": "бүкіл / барлық"
+            }
+          ],
           "explain_ru": "Her yer, bir şey, biri, bir yer, bazı, bütün.",
+          "explain_kk": "Her yer, bir şey, biri, bir yer, bazı, bütün.",
           "audio": null
         },
         {
@@ -429,11 +577,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: со словом «hiçbir zaman» глагол должен быть в отрицательной форме:",
+          "prompt_kk": "Қатені түзет: «hiçbir zaman» сөзімен етістік болымсыз түрде тұруы керек:",
           "buggy_text": "Ben hiçbir zaman kahve içiyorum.",
           "accepted": [
             "Ben hiçbir zaman kahve içmiyorum."
           ],
           "explain_ru": "В турецком со словами hiçbir zaman, hiçbir şey, hiç kimse глагол обязательно стоит в отрицании: içmiyorum.",
+          "explain_kk": "Түрік тілінде hiçbir zaman, hiçbir şey, hiç kimse сөздерімен етістік міндетті түрде болымсыз түрде болады: içmiyorum.",
           "audio": null
         }
       ]
@@ -445,38 +595,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Куда делся ключ? Прочитайте историю и ответьте на вопросы:",
+          "prompt_kk": "Кілт қайда кетті? Оқиғаны оқып, сұрақтарға жауап беріңіз:",
           "passage": "Ayşe anahtarını arıyor. Çantada hiçbir şey yok. Kimse anahtarı görmedi. Sonunda (наконец) biri anahtarı masada buluyor.",
+          "passage_kk": "Ayşe anahtarını arıyor. Çantada hiçbir şey yok. Kimse anahtarı görmedi. Sonunda (ақыры) biri anahtarı masada buluyor.",
           "questions": [
             {
               "question_ru": "Кто нашёл ключ?",
+              "question_kk": "Кілтті кім тапты?",
               "options": [
                 "Кто-то (biri)",
                 "Никто (hiç kimse)",
                 "Али",
                 "Мама Айше"
               ],
+              "options_kk": [
+                "Біреу (biri)",
+                "Ешкім (hiç kimse)",
+                "Әли",
+                "Айшенің анасы"
+              ],
               "correct_index": 0,
               "accepted": [
                 "кто-то",
+                "biri"
+              ],
+              "accepted_kk": [
+                "біреу",
                 "biri"
               ]
             },
             {
               "question_ru": "Где нашли ключ?",
+              "question_kk": "Кілтті қайдан тапты?",
               "options": [
                 "На столе (masada)",
                 "В сумке (çantada)",
                 "На улице (sokakta)",
                 "В машине (arabada)"
               ],
+              "options_kk": [
+                "Үстелден (masada)",
+                "Сөмкеден (çantada)",
+                "Көшеден (sokakta)",
+                "Көліктен (arabada)"
+              ],
               "correct_index": 0,
               "accepted": [
                 "на столе",
+                "masada"
+              ],
+              "accepted_kk": [
+                "үстелден",
+                "үстелде",
                 "masada"
               ]
             }
           ],
           "explain_ru": "Sonunda biri anahtarı masada buluyor — Наконец кто-то находит ключ на столе.",
+          "explain_kk": "Sonunda biri anahtarı masada buluyor — Ақыры біреу кілтті үстелден табады.",
           "audio": null
         },
         {
@@ -484,11 +660,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните двойное отрицание со словом «hiçbiri»:",
+          "prompt_kk": "«hiçbiri» сөзімен қосарланған болымсыздықты есте сақтаңыз:",
           "target_text": "hiçbiri",
           "translation_ru": "ни один",
+          "translation_kk": "ешқайсысы",
           "example_text": "Bu filmlerin hiçbiri komik değil.",
           "example_ru": "Ни один из этих фильмов не смешной.",
+          "example_kk": "Бұл фильмдердің ешқайсысы күлкілі емес.",
           "explain_ru": "Hiçbiri всегда сочетается с отрицанием (değil, yok или глагол с -ma/-me).",
+          "explain_kk": "Hiçbiri әрқашан болымсыздықпен тіркеседі (değil, yok немесе -ma/-me жұрнақты етістік).",
           "audio": "tr/3-3/w05.mp3"
         },
         {
@@ -496,7 +676,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое предложение написано грамматически правильно?",
+          "prompt_kk": "Қай сөйлем грамматикалық тұрғыдан дұрыс жазылған?",
           "question_text": "Выберите правильный перевод «Никто не пришёл»:",
+          "question_text_kk": "«Ешкім келмеді» сөйлемінің дұрыс аудармасын таңдаңыз:",
           "options": [
             "Hiç kimse gelmedi.",
             "Hiç kimse geldi.",
@@ -505,6 +687,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Hiç kimse (никто) всегда требует отрицательного глагола: gelmedi.",
+          "explain_kk": "Hiç kimse (ешкім) әрқашан болымсыз етістікті талап етеді: gelmedi.",
           "audio": null
         },
         {
@@ -512,6 +695,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод слова «bir yer»:",
+          "prompt_kk": "«bir yer» тіркесінің дұрыс аудармасын таңдаңыз:",
           "question_text": "bir yer",
           "options": [
             "где-то",
@@ -519,8 +703,15 @@
             "нигде/никуда",
             "кто-то"
           ],
+          "options_kk": [
+            "бір жерде",
+            "барлық жер",
+            "ешжерде / ешқайда",
+            "біреу"
+          ],
           "correct_index": 0,
           "explain_ru": "Bir yer — где-то, какое-то место (her yer — везде, hiçbir yer — нигде/никуда).",
+          "explain_kk": "Bir yer — бір жерде, қандай да бір орын (her yer — барлық жер, hiçbir yer — ешжерде/ешқайда).",
           "audio": "tr/3-3/w10.mp3"
         },
         {
@@ -528,6 +719,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово подходит в пропуск: «___ insanlar erken kalkıyor» («Некоторые люди встают рано»)?",
+          "prompt_kk": "Бос орынға қай сөз сәйкес келеді: «___ insanlar erken kalkıyor» («Кейбір адамдар ерте тұрады»)?",
           "question_text": "___ insanlar erken kalkıyor.",
           "options": [
             "Bazı",
@@ -537,6 +729,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Bazı — некоторые (bazı insanlar — некоторые люди).",
+          "explain_kk": "Bazı — кейбір (bazı insanlar — кейбір адамдар).",
           "audio": null
         },
         {
@@ -544,6 +737,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает выражение «bütün gün»?",
+          "prompt_kk": "«bütün gün» тіркесі нені білдіреді?",
           "question_text": "bütün gün",
           "options": [
             "весь день",
@@ -551,8 +745,15 @@
             "никогда",
             "некоторые дни"
           ],
+          "options_kk": [
+            "күні бойы / бүкіл күн",
+            "әр жолы",
+            "ешқашан",
+            "кейбір күндер"
+          ],
           "correct_index": 0,
           "explain_ru": "Bütün — весь, целый; gün — день.",
+          "explain_kk": "Bütün — бүкіл, тұтас; gün — күн.",
           "audio": null
         },
         {
@@ -560,6 +761,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним к выражению «her şey» («всё»):",
+          "prompt_kk": "«her şey» («бәрі») тіркесінің антонимін таңдаңыз:",
           "question_text": "her şey ↔ ?",
           "options": [
             "hiçbir şey",
@@ -569,6 +771,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Her şey (всё) ↔ hiçbir şey (ничего).",
+          "explain_kk": "Her şey (бәрі) ↔ hiçbir şey (ештеңе).",
           "audio": null
         },
         {
@@ -576,24 +779,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку и ответьте на вопрос:",
+          "prompt_kk": "Жазбаны оқып, сұраққа жауап беріңіз:",
           "passage": "Bütün hafta çok çalıştım ve hiçbir yere gitmedim. Bazı günler hiç kimse ile konuşmadım. Şimdi güzel bir yer bulmak ve dinlenmek (отдыхать) istiyorum.",
+          "passage_kk": "Bütün hafta çok çalıştım ve hiçbir yere gitmedim. Bazı günler hiç kimse ile konuşmadım. Şimdi güzel bir yer bulmak ve dinlenmek (демалу) istiyorum.",
           "questions": [
             {
               "question_ru": "Куда ходил автор всю неделю?",
+              "question_kk": "Автор апта бойы қайда барды?",
               "options": [
                 "Никуда (hiçbir yere gitmedim)",
                 "В парк с друзьями",
                 "В разные места каждый день",
                 "К соседям"
               ],
+              "options_kk": [
+                "Ешқайда (hiçbir yere gitmedim)",
+                "Достарымен саябаққа",
+                "Күн сайын әртүрлі жерлерге",
+                "Көршілеріне"
+              ],
               "correct_index": 0,
               "accepted": [
                 "никуда",
                 "нигде не был"
+              ],
+              "accepted_kk": [
+                "ешқайда",
+                "ешжерге бармады"
               ]
             }
           ],
           "explain_ru": "Bütün hafta hiçbir yere gitmedim — Всю неделю я никуда не ходил.",
+          "explain_kk": "Bütün hafta hiçbir yere gitmedim — Апта бойы ешқайда бармадым.",
           "audio": null
         }
       ]

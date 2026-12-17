@@ -8,14 +8,14 @@ import messages from '../../messages/ru.json';
 import './globals.css';
 
 const onest = Onest({
-  subsets: ['latin', 'latin-ext', 'cyrillic'],
+  subsets: ['latin', 'latin-ext', 'cyrillic', 'cyrillic-ext'],
   weight: ['400', '500', '600', '700', '800'],
   variable: '--font-sans',
   display: 'swap',
 });
 
 const nunito = Nunito({
-  subsets: ['latin', 'latin-ext', 'cyrillic'],
+  subsets: ['latin', 'latin-ext', 'cyrillic', 'cyrillic-ext'],
   weight: ['600', '700', '800', '900'],
   variable: '--font-display',
   display: 'swap',
@@ -70,7 +70,7 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
 };
 
-const PREHYDRATION_UI_SCRIPT = `(function(){try{var raw=localStorage.getItem('konush_ui_prefs_v1');var p=raw?JSON.parse(raw):{};var t=p.theme||'system';var fs=p.fontScale||'normal';var r=document.documentElement;r.setAttribute('data-font-scale',fs);var dark=t==='dark'||(t==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(dark){r.classList.add('dark');}else{r.classList.remove('dark');}}catch(e){}})();`;
+const PREHYDRATION_UI_SCRIPT = `(function(){try{var raw=localStorage.getItem('konush_ui_prefs_v1');var p=raw?JSON.parse(raw):{};var t=p.theme||'system';var fs=p.fontScale||'normal';var lang=p.uiLang==='kk'?'kk':'ru';var r=document.documentElement;r.lang=lang;r.setAttribute('data-font-scale',fs);var dark=t==='dark'||(t==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(dark){r.classList.add('dark');}else{r.classList.remove('dark');}}catch(e){}})();`;
 
 export default function RootLayout({
   children,

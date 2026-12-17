@@ -5,6 +5,7 @@
   "order": 1,
   "slug": "3-1-present-negation",
   "title_ru": "Отрицание: настоящее время",
+  "title_kk": "Болымсыздық: осы шақ",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-1-w01",
       "text": "değil",
       "ru": "не (именное сказуемое)",
+      "kk": "емес (есім баяндауыш)",
       "audio": "tr/3-1/w01.mp3"
     },
     {
       "id": "tr-3-1-w02",
       "text": "-mıyor",
       "ru": "не (глагол, наст.)",
+      "kk": "емес / -май/-мей (етістік, осы шақ)",
       "audio": "tr/3-1/w02.mp3"
     },
     {
       "id": "tr-3-1-w03",
       "text": "duymak",
       "ru": "слышать",
+      "kk": "есту",
       "audio": "tr/3-1/w03.mp3"
     },
     {
       "id": "tr-3-1-w04",
       "text": "beğenmek",
       "ru": "одобрять",
+      "kk": "ұнату / құптау",
       "audio": "tr/3-1/w04.mp3"
     },
     {
       "id": "tr-3-1-w05",
       "text": "içmek",
       "ru": "пить",
+      "kk": "ішу",
       "audio": "tr/3-1/w05.mp3"
     },
     {
       "id": "tr-3-1-w06",
       "text": "yemek",
       "ru": "есть",
+      "kk": "жеу",
       "audio": "tr/3-1/w06.mp3"
     },
     {
       "id": "tr-3-1-w07",
       "text": "bilmek",
       "ru": "знать",
+      "kk": "білу",
       "audio": "tr/3-1/w07.mp3"
     },
     {
       "id": "tr-3-1-w08",
       "text": "istemek",
       "ru": "хотеть",
+      "kk": "қалау",
       "audio": "tr/3-1/w08.mp3"
     },
     {
       "id": "tr-3-1-w09",
       "text": "henüz",
       "ru": "ещё (не)",
+      "kk": "әлі (емес)",
       "audio": "tr/3-1/w09.mp3"
     },
     {
       "id": "tr-3-1-w10",
       "text": "artık",
       "ru": "больше (не)",
+      "kk": "енді / бұдан былай (емес)",
       "audio": "tr/3-1/w10.mp3"
     },
     {
       "id": "tr-3-1-w11",
       "text": "asla",
       "ru": "никогда",
+      "kk": "ешқашан",
       "audio": "tr/3-1/w11.mp3"
     },
     {
       "id": "tr-3-1-w12",
       "text": "ne… ne de",
       "ru": "ни… ни",
+      "kk": "не… не",
       "audio": "tr/3-1/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Нет-нет-нет» (1/3): ответьте отказом вслух с глаголами içmek и yemek:",
+          "prompt_kk": "«Жоқ-жоқ-жоқ» (1/3): içmek және yemek етістіктерімен дауыстап бас тартып жауап беріңіз:",
           "target_text": "Kahve içiyor musun? Hayır, içmiyorum. Et yiyor musun? Hayır, yemiyorum.",
           "translation_ru": "Ты пьёшь кофе? Нет, не пью. Ты ешь мясо? Нет, не ем.",
+          "translation_kk": "Сен кофе ішесің бе? Жоқ, ішпеймін. Сен ет жейсің бе? Жоқ, жемеймін.",
           "explain_ru": "Отрицание глаголов в настоящем времени строится с аффиксом -mıyor/-miyor/-muyor/-müyor: içmek → içmiyorum, yemek → yemiyorum.",
+          "explain_kk": "Осы шақтағы етістіктің болымсыз түрі -mıyor/-miyor/-muyor/-müyor жұрнағы арқылы жасалады: içmek → içmiyorum, yemek → yemiyorum.",
           "audio": "tr/3-1/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Нет-нет-нет» (2/3): ответьте отказом с глаголами bilmek и istemek:",
+          "prompt_kk": "«Жоқ-жоқ-жоқ» (2/3): bilmek және istemek етістіктерімен болымсыз жауап беріңіз:",
           "target_text": "Türkçe biliyor musun? Henüz bilmiyorum. Şeker istiyor musun? Hayır, istemiyorum.",
           "translation_ru": "Ты знаешь турецкий? Ещё не знаю. Ты хочешь сахар? Нет, не хочу.",
+          "translation_kk": "Сен түрікше білесің бе? Әлі білмеймін. Қант қалайсың ба? Жоқ, қаламаймын.",
           "explain_ru": "Henüz — ещё (не). Глаголы bilmek (знать) и istemek (хотеть) в отрицании: bilmiyorum, istemiyorum.",
+          "explain_kk": "Henüz — әлі (емес). Bilmek (білу) және istemek (қалау) етістіктерінің болымсыз түрі: bilmiyorum, istemiyorum.",
           "audio": "tr/3-1/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Нет-нет-нет» (3/3): откажите с глаголами duymak и beğenmek:",
+          "prompt_kk": "«Жоқ-жоқ-жоқ» (3/3): duymak және beğenmek етістіктерімен болымсыз жауап беріңіз:",
           "target_text": "Beni duyuyor musun? Hayır, duymuyorum. Bu filmi beğeniyor musun? Hayır, beğenmiyorum.",
           "translation_ru": "Ты меня слышишь? Нет, не слышу. Тебе нравится этот фильм? Нет, не нравится.",
+          "translation_kk": "Мені естіп тұрсың ба? Жоқ, естімеймін. Саған бұл фильм ұнай ма? Жоқ, ұнамайды.",
           "explain_ru": "Duymak (слышать) → duymuyorum (после u идёт -muyor); beğenmek (одобрять, нравиться) → beğenmiyorum.",
+          "explain_kk": "Duymak (есту) → duymuyorum (u дыбысынан кейін үндестік заңы бойынша -muyor жалғанады); beğenmek (ұнату, құптау) → beğenmiyorum.",
           "audio": "tr/3-1/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите именное отрицание со словом değil:",
+          "prompt_kk": "Değil сөзімен есім сөйлемнің болымсыз түрін айтыңыз:",
           "target_text": "Bu çay sıcak değil. Bu soru zor değil.",
           "translation_ru": "Этот чай не горячий. Этот вопрос не трудный.",
+          "translation_kk": "Бұл шай ыстық емес. Бұл сұрақ қиын емес.",
           "explain_ru": "Слово değil (не) всегда ставится ПОСЛЕ прилагательного или существительного: sıcak değil, zor değil.",
+          "explain_kk": "Değil (емес) сөзі қазақ тіліндегідей әрқашан сын есімнен немесе зат есімнен КЕЙІН қойылады: sıcak değil, zor değil.",
           "audio": "tr/3-1/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите о привычках со словами artık и asla:",
+          "prompt_kk": "Artık және asla сөздерімен әдеттеріңіз туралы айтыңыз:",
           "target_text": "Artık şeker yemiyorum. Asla kahve içmiyorum.",
           "translation_ru": "Я больше не ем сахар. Я никогда не пью кофе.",
+          "translation_kk": "Мен енді қант жемеймін. Мен ешқашан кофе ішпеймін.",
           "explain_ru": "Artık — больше (не), asla — никогда. Оба наречия усиливают отрицание глагола.",
+          "explain_kk": "Artık — енді / бұдан былай (емес), asla — ешқашан. Екі үстеу де етістіктің болымсыздығын күшейтеді.",
           "audio": "tr/3-1/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу с конструкцией «ne… ne de» («ни… ни»):",
+          "prompt_kk": "«ne… ne de» («не… не») құрылымымен сөйлемді дауыстап айтыңыз:",
           "target_text": "Ben ne et ne de balık yiyorum.",
           "translation_ru": "Я не ем ни мясо, ни рыбу.",
+          "translation_kk": "Мен не ет, не балық жемеймін.",
           "explain_ru": "После конструкции ne… ne de глагол в разговорном турецком часто стоит в утвердительной форме (yiyorum), так как отрицание уже передано союзом.",
+          "explain_kk": "Ауызекі түрік тілінде ne… ne de құрылымынан кейін етістік көбіне болымды түрде (yiyorum) тұрады, себебі болымсыздық мағынасы жалғаулықтың өзінде бар.",
           "audio": "tr/3-1/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы ещё не готовы и не спешите (используйте değil и henüz):",
+          "prompt_kk": "Әлі дайын емес екеніңізді және үйге кетпейтініңізді айтыңыз (değil және henüz қолданыңыз):",
           "target_text": "Henüz hazır değilim. Ben şimdi eve gitmiyorum.",
           "translation_ru": "Я ещё не готов. Я сейчас не иду домой.",
+          "translation_kk": "Мен әлі дайын емеспін. Мен қазір үйге бармаймын.",
           "explain_ru": "Değil принимает личные окончания: değilim (я не…), değilsin (ты не…). Hazır — готовый.",
+          "explain_kk": "Değil жіктік жалғауларын қабылдайды: değilim (мен емеспін), değilsin (сен емессің). Hazır — дайын.",
           "audio": "tr/3-1/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Повторите фразу о том, что друг не слышит и не понимает:",
+          "prompt_kk": "Досыңыздың естімейтінін және түсінбейтінін білдіретін сөйлемді қайталаңыз:",
           "target_text": "Ali beni duymuyor ve bu dersi anlamıyor.",
           "translation_ru": "Али меня не слышит и не понимает этот урок.",
+          "translation_kk": "Әли мені естімейді және бұл сабақты түсінбейді.",
           "explain_ru": "В 3-м лице ед. числа: anlamak → anlamıyor (аффикс -mıyor после a/ı), duymak → duymuyor.",
+          "explain_kk": "3-жақ жекеше түрде: anlamak → anlamıyor (a/ı дыбыстарынан кейін -mıyor), duymak → duymuyor.",
           "audio": "tr/3-1/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ловец «нет»: кто не хочет кофе и что не нравится «нам»?",
+          "prompt_kk": "«Жоқ» аулаушы: кім кофе қаламайды және «бізге» не ұнамайды?",
           "transcript": "Ben çay içmiyorum. Ali kahve istemiyor. Biz bu filmi beğenmiyoruz.",
           "options": [
             "Али не хочет кофе; нам не нравится этот фильм",
@@ -180,8 +218,15 @@
             "Али не пьёт чай; мы хотим кофе",
             "Мы не любим кофе; Али не смотрит фильм"
           ],
+          "options_kk": [
+            "Әли кофе қаламайды; бізге бұл фильм ұнамайды",
+            "Мен кофе қаламаймын; Әлиге шай ұнамайды",
+            "Әли шай ішпейді; біз кофе қалаймыз",
+            "Біз кофені жақсы көрмейміз; Әли фильм көрмейді"
+          ],
           "correct_index": 0,
           "explain_ru": "Ali kahve istemiyor (Али не хочет кофе). Biz bu filmi beğenmiyoruz (Нам не нравится этот фильм).",
+          "explain_kk": "Ali kahve istemiyor (Әли кофе қаламайды). Biz bu filmi beğenmiyoruz (Бізге бұл фильм ұнамайды).",
           "audio": "tr/3-1/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово отрицания для именного сказуемого («не»):",
+          "prompt_kk": "Тыңдаңыз және есім баяндауыштың болымсыз сөзін («емес») жазыңыз:",
           "transcript": "değil",
-          "accepted": ["değil"],
+          "accepted": [
+            "değil"
+          ],
           "explain_ru": "Değil — не (используется с существительными и прилагательными).",
+          "explain_kk": "Değil — емес (зат есімдермен және сын есімдермен қолданылады).",
           "audio": "tr/3-1/ls-02.mp3"
         },
         {
@@ -199,6 +248,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорящий говорит о турецком языке?",
+          "prompt_kk": "Сөйлеуші түрік тілі туралы не дейді?",
           "transcript": "Ben henüz Türkçe bilmiyorum ama öğrenmek istiyorum.",
           "options": [
             "Он ещё не знает турецкий, но хочет учить",
@@ -206,8 +256,15 @@
             "Он больше не хочет учить турецкий",
             "Он никогда не слышал турецкий язык"
           ],
+          "options_kk": [
+            "Ол түрікше әлі білмейді, бірақ үйренгісі келеді",
+            "Ол түрікше еркін сөйлейді",
+            "Ол енді түрік тілін үйренгісі келмейді",
+            "Ол түрік тілін ешқашан естімеген"
+          ],
           "correct_index": 0,
           "explain_ru": "Henüz Türkçe bilmiyorum — ещё не знаю турецкий (от bilmek — знать).",
+          "explain_kk": "Henüz Türkçe bilmiyorum — түрікше әлі білмеймін (bilmek — білу етістігінен).",
           "audio": "tr/3-1/ls-03.mp3"
         },
         {
@@ -215,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите наречие «никогда»:",
+          "prompt_kk": "Тыңдаңыз және «ешқашан» үстеуін жазыңыз:",
           "transcript": "asla",
-          "accepted": ["asla"],
+          "accepted": [
+            "asla"
+          ],
           "explain_ru": "Asla — никогда.",
+          "explain_kk": "Asla — ешқашан.",
           "audio": "tr/3-1/ls-04.mp3"
         },
         {
@@ -225,6 +286,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Айше не ест в этом ресторане?",
+          "prompt_kk": "Айше неге бұл мейрамханада тамақ ішпейді?",
           "transcript": "Ayşe bu restoranı beğenmiyor. Yemekler lezzetli değil.",
           "options": [
             "Ей не нравится этот ресторан, еда невкусная",
@@ -232,8 +294,15 @@
             "Ресторан сейчас закрыт",
             "Она уже пообедала дома"
           ],
+          "options_kk": [
+            "Оған бұл мейрамхана ұнамайды, тамақтары дәмсіз",
+            "Оның мейрамханаға ақшасы жоқ",
+            "Мейрамхана қазір жабық",
+            "Ол үйде түскі ас ішіп қойған"
+          ],
           "correct_index": 0,
           "explain_ru": "Beğenmiyor (от beğenmek — одобрять, нравиться); lezzetli değil — невкусные.",
+          "explain_kk": "Beğenmiyor (beğenmek — ұнату, құптау етістігінен); lezzetli değil — дәмді емес.",
           "audio": "tr/3-1/ls-05.mp3"
         },
         {
@@ -241,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «больше (не)»:",
+          "prompt_kk": "Тыңдаңыз және «енді / бұдан былай (емес)» сөзін жазыңыз:",
           "transcript": "artık",
-          "accepted": ["artık"],
+          "accepted": [
+            "artık"
+          ],
           "explain_ru": "Artık — больше (не), уже (пишется с буквой ı без точки).",
+          "explain_kk": "Artık — енді (емес), бұдан былай (нүктесіз ı әрпімен жазылады).",
           "audio": "tr/3-1/ls-06.mp3"
         },
         {
@@ -251,6 +324,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что НЕ ест и НЕ пьёт говорящий?",
+          "prompt_kk": "Сөйлеуші НЕ ішпейді?",
           "transcript": "Ben ne süt ne de kahve içiyorum. Sadece su içiyorum.",
           "options": [
             "Ни молоко, ни кофе (пьёт только воду)",
@@ -258,8 +332,15 @@
             "Только кофе без молока",
             "И молоко, и кофе, и воду"
           ],
+          "options_kk": [
+            "Не сүт, не кофе (тек су ішеді)",
+            "Не шай, не су (тек сүт ішеді)",
+            "Тек сүтсіз кофе",
+            "Сүт те, кофе де, су да"
+          ],
           "correct_index": 0,
           "explain_ru": "Ne süt ne de kahve — ни молоко, ни кофе (sadece — только).",
+          "explain_kk": "Ne süt ne de kahve — не сүт, не кофе (sadece — тек).",
           "audio": "tr/3-1/ls-07.mp3"
         },
         {
@@ -267,9 +348,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите фразу «Я не слышу»:",
+          "prompt_kk": "Тыңдаңыз және «Мен естімеймін» сөйлемін жазыңыз:",
           "transcript": "Duymuyorum.",
-          "accepted": ["Duymuyorum"],
+          "accepted": [
+            "Duymuyorum"
+          ],
           "explain_ru": "Duymuyorum — я не слышу (от duymak — слышать).",
+          "explain_kk": "Duymuyorum — мен естімеймін (duymak — есту етістігінен).",
           "audio": "tr/3-1/ls-08.mp3"
         }
       ]
@@ -281,9 +366,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Сделай отрицание (1/4): превратите «Ben su içiyorum» в отрицательное предложение:",
+          "prompt_kk": "Болымсыз түр жаса (1/4): «Ben su içiyorum» сөйлемін болымсыз сөйлемге айналдырыңыз:",
           "source_text": "Ben su içiyorum → ?",
-          "accepted": ["Ben su içmiyorum", "Su içmiyorum"],
+          "accepted": [
+            "Ben su içmiyorum",
+            "Su içmiyorum"
+          ],
           "explain_ru": "İçmek (пить): основа iç + -miyor + -um → içmiyorum.",
+          "explain_kk": "İçmek (ішу): түбір iç + -miyor + -um → içmiyorum.",
           "audio": null
         },
         {
@@ -291,9 +381,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Сделай отрицание (2/4): превратите «Sen beni duyuyorsun» в отрицательное предложение:",
+          "prompt_kk": "Болымсыз түр жаса (2/4): «Sen beni duyuyorsun» сөйлемін болымсыз сөйлемге айналдырыңыз:",
           "source_text": "Sen beni duyuyorsun → ?",
-          "accepted": ["Sen beni duymuyorsun", "Beni duymuyorsun"],
+          "accepted": [
+            "Sen beni duymuyorsun",
+            "Beni duymuyorsun"
+          ],
           "explain_ru": "Duymak (слышать): основа duy + -muyor + -sun → duymuyorsun.",
+          "explain_kk": "Duymak (есту): түбір duy + -muyor + -sun → duymuyorsun.",
           "audio": null
         },
         {
@@ -301,9 +396,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Сделай отрицание (3/4): превратите «O Türkçe biliyor» в отрицательное предложение:",
+          "prompt_kk": "Болымсыз түр жаса (3/4): «O Türkçe biliyor» сөйлемін болымсыз сөйлемге айналдырыңыз:",
           "source_text": "O Türkçe biliyor → ?",
-          "accepted": ["O Türkçe bilmiyor", "Türkçe bilmiyor"],
+          "accepted": [
+            "O Türkçe bilmiyor",
+            "Türkçe bilmiyor"
+          ],
           "explain_ru": "Bilmek (знать): основа bil + -miyor → bilmiyor.",
+          "explain_kk": "Bilmek (білу): түбір bil + -miyor → bilmiyor.",
           "audio": null
         },
         {
@@ -311,9 +411,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Сделай отрицание (4/4): превратите «Biz et yiyoruz» в отрицательное предложение:",
+          "prompt_kk": "Болымсыз түр жаса (4/4): «Biz et yiyoruz» сөйлемін болымсыз сөйлемге айналдырыңыз:",
           "source_text": "Biz et yiyoruz → ?",
-          "accepted": ["Biz et yemiyoruz", "Et yemiyoruz"],
+          "accepted": [
+            "Biz et yemiyoruz",
+            "Et yemiyoruz"
+          ],
           "explain_ru": "Yemek (есть): в отрицании основа ye сохраняет гласную e → yemiyoruz.",
+          "explain_kk": "Yemek (жеу): болымсыз түрде ye түбірі e дауыстысын сақтайды → yemiyoruz.",
           "audio": null
         },
         {
@@ -321,9 +426,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: поставьте слово değil на правильное место в предложении:",
+          "prompt_kk": "Қатені түзет: değil сөзін сөйлемдегі дұрыс орнына қойыңыз:",
           "buggy_text": "Bu kitap değil güzel.",
-          "accepted": ["Bu kitap güzel değil."],
+          "accepted": [
+            "Bu kitap güzel değil."
+          ],
           "explain_ru": "В турецком değil всегда стоит в конце именного сказуемого: Bu kitap güzel değil.",
+          "explain_kk": "Түрік тілінде değil әрқашан есім баяндауыштың соңында тұрады: Bu kitap güzel değil.",
           "audio": null
         },
         {
@@ -331,15 +440,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова отрицания и наречия с их переводом:",
+          "prompt_kk": "Болымсыздық сөздері мен үстеулерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "değil", "right": "не (именное сказуемое)" },
-            { "left": "-mıyor", "right": "не (глагол, наст.)" },
-            { "left": "henüz", "right": "ещё (не)" },
-            { "left": "artık", "right": "больше (не)" },
-            { "left": "asla", "right": "никогда" },
-            { "left": "ne… ne de", "right": "ни… ни" }
+            {
+              "left": "değil",
+              "right": "не (именное сказуемое)"
+            },
+            {
+              "left": "-mıyor",
+              "right": "не (глагол, наст.)"
+            },
+            {
+              "left": "henüz",
+              "right": "ещё (не)"
+            },
+            {
+              "left": "artık",
+              "right": "больше (не)"
+            },
+            {
+              "left": "asla",
+              "right": "никогда"
+            },
+            {
+              "left": "ne… ne de",
+              "right": "ни… ни"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "değil",
+              "right": "емес (есім баяндауыш)"
+            },
+            {
+              "left": "-mıyor",
+              "right": "емес / -май/-мей (етістік, осы шақ)"
+            },
+            {
+              "left": "henüz",
+              "right": "әлі (емес)"
+            },
+            {
+              "left": "artık",
+              "right": "енді / бұдан былай (емес)"
+            },
+            {
+              "left": "asla",
+              "right": "ешқашан"
+            },
+            {
+              "left": "ne… ne de",
+              "right": "не… не"
+            }
           ],
           "explain_ru": "Запомните ключевые маркеры отрицания: değil, -mıyor, henüz, artık, asla, ne… ne de.",
+          "explain_kk": "Болымсыздықтың негізгі көрсеткіштерін есте сақтаңыз: değil, -mıyor, henüz, artık, asla, ne… ne de.",
           "audio": null
         },
         {
@@ -347,15 +502,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы юнита с их русским переводом:",
+          "prompt_kk": "Бөлім етістіктерін қазақша аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "duymak", "right": "слышать" },
-            { "left": "beğenmek", "right": "одобрять" },
-            { "left": "içmek", "right": "пить" },
-            { "left": "yemek", "right": "есть" },
-            { "left": "bilmek", "right": "знать" },
-            { "left": "istemek", "right": "хотеть" }
+            {
+              "left": "duymak",
+              "right": "слышать"
+            },
+            {
+              "left": "beğenmek",
+              "right": "одобрять"
+            },
+            {
+              "left": "içmek",
+              "right": "пить"
+            },
+            {
+              "left": "yemek",
+              "right": "есть"
+            },
+            {
+              "left": "bilmek",
+              "right": "знать"
+            },
+            {
+              "left": "istemek",
+              "right": "хотеть"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "duymak",
+              "right": "есту"
+            },
+            {
+              "left": "beğenmek",
+              "right": "ұнату / құптау"
+            },
+            {
+              "left": "içmek",
+              "right": "ішу"
+            },
+            {
+              "left": "yemek",
+              "right": "жеу"
+            },
+            {
+              "left": "bilmek",
+              "right": "білу"
+            },
+            {
+              "left": "istemek",
+              "right": "қалау"
+            }
           ],
           "explain_ru": "Основные глаголы этого юнита: duymak, beğenmek, içmek, yemek, bilmek, istemek.",
+          "explain_kk": "Осы бөлімнің негізгі етістіктері: duymak, beğenmek, içmek, yemek, bilmek, istemek.",
           "audio": null
         },
         {
@@ -363,10 +564,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите предложение «Я никогда не пью кофе»:",
+          "prompt_kk": "Текшелер: «Мен ешқашан кофе ішпеймін» сөйлемін құрастырыңыз:",
           "source_text": "Я никогда не пью кофе.",
-          "bank": ["asla", "kahve", "ben", "içmiyorum"],
-          "accepted": ["Ben asla kahve içmiyorum"],
+          "source_text_kk": "Мен ешқашан кофе ішпеймін.",
+          "bank": [
+            "asla",
+            "kahve",
+            "ben",
+            "içmiyorum"
+          ],
+          "accepted": [
+            "Ben asla kahve içmiyorum"
+          ],
           "explain_ru": "Ben asla kahve içmiyorum — Я никогда не пью кофе.",
+          "explain_kk": "Ben asla kahve içmiyorum — Мен ешқашан кофе ішпеймін.",
           "audio": null
         }
       ]
@@ -378,32 +589,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Диета Али. Прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Әлидің диетасы. Мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Ali artık şeker yemiyor. Çay içiyor ama kahve içmiyor. Ne et ne de balık yiyor.",
           "questions": [
             {
               "question_ru": "Что Али пьёт, а что не пьёт?",
+              "question_kk": "Әли не ішеді, ал не ішпейді?",
               "options": [
                 "Пьёт чай, но не пьёт кофе",
                 "Пьёт кофе, но не пьёт чай",
                 "Не пьёт ни чай, ни кофе",
                 "Пьёт только воду с сахаром"
               ],
+              "options_kk": [
+                "Шай ішеді, бірақ кофе ішпейді",
+                "Кофе ішеді, бірақ шай ішпейді",
+                "Не шай, не кофе ішпейді",
+                "Тек қантты су ішеді"
+              ],
               "correct_index": 0,
-              "accepted": ["пьёт чай, не пьёт кофе", "чай пьёт, кофе нет"]
+              "accepted": [
+                "пьёт чай, не пьёт кофе",
+                "чай пьёт, кофе нет"
+              ],
+              "accepted_kk": [
+                "шай ішеді, кофе ішпейді",
+                "шай ішеді, кофе жоқ"
+              ]
             },
             {
               "question_ru": "Ест ли Али рыбу?",
+              "question_kk": "Әли балық жей ме?",
               "options": [
                 "Нет (он не ест ни мясо, ни рыбу)",
                 "Да, он ест только рыбу",
                 "Да, он ест и мясо, и рыбу",
                 "В тексте об этом не говорится"
               ],
+              "options_kk": [
+                "Жоқ (ол не ет, не балық жемейді)",
+                "Иә, ол тек балық жейді",
+                "Иә, ол ет те, балық та жейді",
+                "Мәтінде бұл туралы айтылмаған"
+              ],
               "correct_index": 0,
-              "accepted": ["нет", "не ест"]
+              "accepted": [
+                "нет",
+                "не ест"
+              ],
+              "accepted_kk": [
+                "жоқ",
+                "жемейді"
+              ]
             }
           ],
           "explain_ru": "Çay içiyor ama kahve içmiyor — пьёт чай, но не пьёт кофе. Ne et ne de balık yiyor — не ест ни мясо, ни рыбу.",
+          "explain_kk": "Çay içiyor ama kahve içmiyor — шай ішеді, бірақ кофе ішпейді. Ne et ne de balık yiyor — не ет, не балық жемейді.",
           "audio": null
         },
         {
@@ -411,11 +652,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните отрицательный аффикс настоящего времени (-mıyor/-miyor/-muyor/-müyor):",
+          "prompt_kk": "Осы шақтың болымсыздық жұрнағын (-mıyor/-miyor/-muyor/-müyor) есте сақтаңыз:",
           "target_text": "-mıyor",
           "translation_ru": "не (глагол, наст.)",
+          "translation_kk": "емес / -май/-мей (етістік, осы шақ)",
           "example_text": "O bu dersi anlamıyor.",
           "example_ru": "Он не понимает этот урок.",
+          "example_kk": "Ол бұл сабақты түсінбейді.",
           "explain_ru": "Перед -yor гласная отрицания сужается по гармонии на 4: a/ı → -mıyor, e/i → -miyor, o/u → -muyor, ö/ü → -müyor.",
+          "explain_kk": "-yor жұрнағының алдында болымсыздық дауыстысы 4-тік үндестік заңы бойынша қысаңданады: a/ı → -mıyor, e/i → -miyor, o/u → -muyor, ö/ü → -müyor.",
           "audio": "tr/3-1/w02.mp3"
         },
         {
@@ -423,11 +668,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните парный союз «ни… ни»:",
+          "prompt_kk": "«Не… не» жұп жалғаулығын есте сақтаңыз:",
           "target_text": "ne… ne de",
           "translation_ru": "ни… ни",
+          "translation_kk": "не… не",
           "example_text": "Ne çay ne de kahve istiyorum.",
           "example_ru": "Я не хочу ни чая, ни кофе.",
+          "example_kk": "Мен не шай, не кофе қаламаймын.",
           "explain_ru": "Союз ne… ne de сам несёт отрицание; глагол чаще ставят в утвердительной форме (istiyorum).",
+          "explain_kk": "Ne… ne de жалғаулығының өзі болымсыздық береді; етістік көбіне болымды түрде (istiyorum) қойылады.",
           "audio": "tr/3-1/w12.mp3"
         },
         {
@@ -435,10 +684,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму отрицания от глагола «istemek» («он не хочет»):",
+          "prompt_kk": "«istemek» етістігінің дұрыс болымсыз түрін («ол қаламайды») таңдаңыз:",
           "question_text": "Ali süt ___ .",
-          "options": ["istemiyor", "istemıyor", "isteymiyor", "istemuyor"],
+          "options": [
+            "istemiyor",
+            "istemıyor",
+            "isteymiyor",
+            "istemuyor"
+          ],
           "correct_index": 0,
           "explain_ru": "От istemek: основа iste → перед -yor гласная отрицания даёт форму istemiyor.",
+          "explain_kk": "İstemek етістігінен: түбір iste → -yor алдындағы болымсыздық дауыстысы istemiyor түрін береді.",
           "audio": null
         },
         {
@@ -446,10 +702,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «henüz» в предложении «Henüz bilmiyorum»?",
+          "prompt_kk": "«Henüz bilmiyorum» сөйлеміндегі «henüz» сөзі нені білдіреді?",
           "question_text": "henüz",
-          "options": ["ещё (не)", "больше (не)", "никогда", "всегда"],
+          "options": [
+            "ещё (не)",
+            "больше (не)",
+            "никогда",
+            "всегда"
+          ],
+          "options_kk": [
+            "әлі (емес)",
+            "енді (емес)",
+            "ешқашан",
+            "әрқашан"
+          ],
           "correct_index": 0,
           "explain_ru": "Henüz — ещё (не). Henüz bilmiyorum — Я ещё не знаю.",
+          "explain_kk": "Henüz — әлі (емес). Henüz bilmiyorum — Мен әлі білмеймін.",
           "audio": "tr/3-1/w09.mp3"
         },
         {
@@ -457,10 +726,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Он не одобряет этот план» с глаголом beğenmek?",
+          "prompt_kk": "Beğenmek етістігімен «Ол бұл жоспарды құптамайды» деп қалай айтуға болады?",
           "question_text": "O bu planı ___ .",
-          "options": ["beğenmiyor", "beğenmıyor", "beğen değil", "beğenmuyor"],
+          "options": [
+            "beğenmiyor",
+            "beğenmıyor",
+            "beğen değil",
+            "beğenmuyor"
+          ],
           "correct_index": 0,
           "explain_ru": "Beğenmek — одобрять, нравиться. После гласной e ставится -miyor → beğenmiyor.",
+          "explain_kk": "Beğenmek — ұнату, құптау. e дауыстысынан кейін -miyor жалғанады → beğenmiyor.",
           "audio": null
         },
         {
@@ -468,7 +744,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое предложение грамматически верно?",
+          "prompt_kk": "Қай сөйлем грамматикалық тұрғыдан дұрыс?",
           "question_text": "Выберите верный вариант для «Этот фильм не старый»:",
+          "question_text_kk": "«Бұл фильм ескі емес» сөйлеміне дұрыс нұсқаны таңдаңыз:",
           "options": [
             "Bu film eski değil.",
             "Bu film değil eski.",
@@ -477,6 +755,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "С прилагательными используется değil после прилагательного: Bu film eski değil.",
+          "explain_kk": "Сын есімдермен değil сөзі сын есімнен кейін қойылады: Bu film eski değil.",
           "audio": null
         },
         {
@@ -484,21 +763,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог и ответьте на вопрос:",
+          "prompt_kk": "Қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Ayşe, bu müziği beğeniyor musun? — Hayır, pek beğenmiyorum. Ayrıca (кроме того) seni iyi duymuyorum, burası çok kalabalık.",
+          "passage_kk": "— Ayşe, bu müziği beğeniyor musun? — Hayır, pek beğenmiyorum. Ayrıca (сонымен қатар) seni iyi duymuyorum, burası çok kalabalık.",
           "questions": [
             {
               "question_ru": "Нравится ли Айше музыка и хорошо ли она слышит собеседника?",
+              "question_kk": "Айшеге музыка ұнай ма және ол сұхбаттасын жақсы ести ме?",
               "options": [
                 "Музыка не очень нравится, и она плохо слышит",
                 "Музыка очень нравится, но она не слышит",
                 "Она хорошо слышит, и музыка ей нравится",
                 "Она больше не слушает музыку"
               ],
+              "options_kk": [
+                "Музыка аса ұнамайды, әрі ол нашар естіп тұр",
+                "Музыка өте ұнайды, бірақ ол естімей тұр",
+                "Ол жақсы естіп тұр және музыка оған ұнайды",
+                "Ол енді музыка тыңдамайды"
+              ],
               "correct_index": 0,
-              "accepted": ["музыка не нравится, плохо слышит", "нет"]
+              "accepted": [
+                "музыка не нравится, плохо слышит",
+                "нет"
+              ],
+              "accepted_kk": [
+                "музыка ұнамайды, нашар естиді",
+                "жоқ"
+              ]
             }
           ],
           "explain_ru": "Pek beğenmiyorum — не очень нравится (pek — очень); seni iyi duymuyorum — плохо тебя слышу (от duymak).",
+          "explain_kk": "Pek beğenmiyorum — аса ұнамайды (pek — өте); seni iyi duymuyorum — сені жақсы естімей тұрмын (duymak етістігінен).",
           "audio": null
         }
       ]

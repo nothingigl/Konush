@@ -5,6 +5,7 @@
   "order": 9,
   "slug": "2-9-describe-a-big-city",
   "title_ru": "Большой город",
+  "title_kk": "Үлкен қала",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-9-w01",
       "text": "traffic",
       "ru": "движение, пробки",
+      "kk": "қозғалыс, кептеліс",
       "audio": "en/2-9/w01.mp3"
     },
     {
       "id": "en-2-9-w02",
       "text": "building",
       "ru": "здание",
+      "kk": "ғимарат",
       "audio": "en/2-9/w02.mp3"
     },
     {
       "id": "en-2-9-w03",
       "text": "bridge",
       "ru": "мост",
+      "kk": "көпір",
       "audio": "en/2-9/w03.mp3"
     },
     {
       "id": "en-2-9-w04",
       "text": "subway",
       "ru": "метро",
+      "kk": "метро",
       "audio": "en/2-9/w04.mp3"
     },
     {
       "id": "en-2-9-w05",
       "text": "crowded",
       "ru": "многолюдный",
+      "kk": "адам көп (лық толы)",
       "audio": "en/2-9/w05.mp3"
     },
     {
       "id": "en-2-9-w06",
       "text": "noisy",
       "ru": "шумный",
+      "kk": "шулы",
       "audio": "en/2-9/w06.mp3"
     },
     {
       "id": "en-2-9-w07",
       "text": "tall",
       "ru": "высокий",
+      "kk": "биік",
       "audio": "en/2-9/w07.mp3"
     },
     {
       "id": "en-2-9-w08",
       "text": "busy",
       "ru": "оживлённый",
+      "kk": "қызу, жанды",
       "audio": "en/2-9/w08.mp3"
     },
     {
       "id": "en-2-9-w09",
       "text": "downtown",
       "ru": "центр города",
+      "kk": "қала орталығы",
       "audio": "en/2-9/w09.mp3"
     },
     {
       "id": "en-2-9-w10",
       "text": "square",
       "ru": "площадь",
+      "kk": "алаң",
       "audio": "en/2-9/w10.mp3"
     },
     {
       "id": "en-2-9-w11",
       "text": "tower",
       "ru": "башня",
+      "kk": "мұнара",
       "audio": "en/2-9/w11.mp3"
     },
     {
       "id": "en-2-9-w12",
       "text": "skyscraper",
       "ru": "небоскрёб",
+      "kk": "зәулім ғимарат",
       "audio": "en/2-9/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой город (1/2): опишите шум и движение (a lot of — «много»):",
+          "prompt_kk": "Менің қалам (1/2): шу мен қозғалысты сипаттаңыз (a lot of — «көп»):",
           "target_text": "My city is big and noisy. There is a lot of traffic.",
           "translation_ru": "Мой город большой и шумный. Там много пробок / сильное движение.",
+          "translation_kk": "Менің қалам үлкен әрі шулы. Онда кептеліс көп / қозғалыс өте тығыз.",
           "explain_ru": "Noisy — шумный; traffic — движение, пробки (неисчисляемое, поэтому There is).",
+          "explain_kk": "Noisy — шулы; traffic — қозғалыс, кептеліс (саналмайтын зат есім, сондықтан There is).",
           "audio": "en/2-9/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой город (2/2): расскажите про центр города:",
+          "prompt_kk": "Менің қалам (2/2): қала орталығы туралы айтыңыз:",
           "target_text": "Downtown there are tall buildings and a big square.",
           "translation_ru": "В центре города есть высокие здания и большая площадь.",
+          "translation_kk": "Қала орталығында биік ғимараттар мен үлкен алаң бар.",
           "explain_ru": "Downtown — центр города, tall — высокий, building — здание, square — площадь.",
+          "explain_kk": "Downtown — қала орталығы, tall — биік, building — ғимарат, square — алаң.",
           "audio": "en/2-9/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про старую башню и высокий небоскрёб (old — «старый»):",
+          "prompt_kk": "Ескі мұнара мен биік зәулім ғимарат туралы айтыңыз (old — «ескі»):",
           "target_text": "There is an old tower and a tall skyscraper.",
           "translation_ru": "Там есть старая башня и высокий небоскрёб.",
+          "translation_kk": "Онда ескі мұнара мен биік зәулім ғимарат бар.",
           "explain_ru": "Tower — башня, skyscraper — небоскрёб.",
+          "explain_kk": "Tower — мұнара, skyscraper — зәулім ғимарат.",
           "audio": "en/2-9/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что метро многолюдное утром:",
+          "prompt_kk": "Таңертең метрода адам көп екенін айтыңыз:",
           "target_text": "The subway is very crowded in the morning.",
           "translation_ru": "Метро очень многолюдное утром.",
+          "translation_kk": "Таңертең метрода адам өте көп.",
           "explain_ru": "Subway — метро, crowded — многолюдный.",
+          "explain_kk": "Subway — метро, crowded — адам көп (лық толы).",
           "audio": "en/2-9/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про мост в городе:",
+          "prompt_kk": "Қаладағы көпір туралы айтыңыз:",
           "target_text": "There is a big bridge near the park.",
           "translation_ru": "Рядом с парком есть большой мост.",
+          "translation_kk": "Саябақтың жанында үлкен көпір бар.",
           "explain_ru": "Bridge — мост.",
+          "explain_kk": "Bridge — көпір.",
           "audio": "en/2-9/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что центр города оживлённый вечером:",
+          "prompt_kk": "Кешке қала орталығы қызу (жанды) екенін айтыңыз:",
           "target_text": "Downtown is busy in the evening.",
           "translation_ru": "Центр города оживлённый вечером.",
+          "translation_kk": "Кешке қала орталығы қызу (жанды) болады.",
           "explain_ru": "В значении про город busy переводится как «оживлённый».",
+          "explain_kk": "Қалаға қатысты busy сөзі «қызу, жанды» деп аударылады.",
           "audio": "en/2-9/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про здание рядом с площадью:",
+          "prompt_kk": "Алаңның жанындағы ғимарат туралы айтыңыз:",
           "target_text": "My office is in a tall building near the square.",
           "translation_ru": "Мой офис находится в высоком здании рядом с площадью.",
+          "translation_kk": "Менің кеңсем алаңның жанындағы биік ғимаратта орналасқан.",
           "explain_ru": "Building — здание, square — площадь.",
+          "explain_kk": "Building — ғимарат, square — алаң.",
           "audio": "en/2-9/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы едете в центр на метро:",
+          "prompt_kk": "Орталыққа метромен баратыныңызды айтыңыз:",
           "target_text": "I take the subway downtown every morning.",
           "translation_ru": "Я езжу в центр на метро каждое утро.",
+          "translation_kk": "Мен күн сайын таңертең орталыққа метромен барамын.",
           "explain_ru": "Take the subway — ездить на метро; перед downtown предлог to обычно не ставится.",
+          "explain_kk": "Take the subway — метромен жүру; downtown алдында әдетте to предлогы қойылмайды.",
           "audio": "en/2-9/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Нью-Йорк (1/2): прослушайте скрипт и ответьте, что есть в городе:",
+          "prompt_kk": "Нью-Йорк (1/2): жазбаны тыңдап, қалада не барын айтыңыз:",
           "transcript": "New York is a big city. There are many skyscrapers. The subway is crowded.",
-          "options": ["небоскрёбы", "маленькие дома", "только парки", "лошади"],
+          "options": [
+            "небоскрёбы",
+            "маленькие дома",
+            "только парки",
+            "лошади"
+          ],
+          "options_kk": [
+            "зәулім ғимараттар",
+            "кішкентай үйлер",
+            "тек саябақтар",
+            "жылқылар"
+          ],
           "correct_index": 0,
           "explain_ru": "There are many skyscrapers — Там много небоскрёбов.",
+          "explain_kk": "There are many skyscrapers — Онда көп зәулім ғимараттар бар.",
           "audio": "en/2-9/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Нью-Йорк (2/2): какое метро в Нью-Йорке?",
+          "prompt_kk": "Нью-Йорк (2/2): Нью-Йорктегі метро қандай?",
           "transcript": "New York is a big city. There are many skyscrapers. The subway is crowded.",
-          "options": ["многолюдное", "пустое", "маленькое", "тихое"],
+          "options": [
+            "многолюдное",
+            "пустое",
+            "маленькое",
+            "тихое"
+          ],
+          "options_kk": [
+            "адам көп (лық толы)",
+            "бос",
+            "кішкентай",
+            "тыныш"
+          ],
           "correct_index": 0,
           "explain_ru": "The subway is crowded — Метро многолюдное.",
+          "explain_kk": "The subway is crowded — Метрода адам көп.",
           "audio": "en/2-9/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Том едет на метро, а не на автобусе?",
+          "prompt_kk": "Том неге автобуспен емес, метромен барады?",
           "transcript": "There is a lot of traffic today, so Tom takes the subway.",
           "options": [
             "сегодня большие пробки",
@@ -202,8 +266,15 @@
             "метро пустое",
             "он потерял билет"
           ],
+          "options_kk": [
+            "бүгін үлкен кептеліс бар",
+            "автобус жұмыс істемейді",
+            "метро бос",
+            "ол билетін жоғалтып алды"
+          ],
           "correct_index": 0,
           "explain_ru": "There is a lot of traffic today — Сегодня сильные пробки.",
+          "explain_kk": "There is a lot of traffic today — Бүгін кептеліс өте көп.",
           "audio": "en/2-9/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что фотографирует турист (takes photos of — «фотографирует»)?",
+          "prompt_kk": "Турист нені суретке түсіріп жатыр (takes photos of — «суретке түсіреді»)?",
           "transcript": "The tourist likes photography. He takes photos of the bridge and the tall tower.",
           "options": [
             "мост и высокую башню",
@@ -218,8 +290,15 @@
             "отель и ресторан",
             "парк и школу"
           ],
+          "options_kk": [
+            "көпір мен биік мұнараны",
+            "метро мен автобусты",
+            "қонақүй мен мейрамхананы",
+            "саябақ пен мектепті"
+          ],
           "correct_index": 0,
           "explain_ru": "The bridge and the tall tower — мост и высокая башня.",
+          "explain_kk": "The bridge and the tall tower — көпір мен биік мұнара.",
           "audio": "en/2-9/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где находится отель Анны?",
+          "prompt_kk": "Аннаның қонақүйі қайда орналасқан?",
           "transcript": "Anna's hotel is downtown, near the big square. It is noisy at night.",
           "options": [
             "в центре города, рядом с большой площадью",
@@ -234,8 +314,15 @@
             "на тихой улице у парка",
             "рядом со школой"
           ],
+          "options_kk": [
+            "қала орталығында, үлкен алаңның жанында",
+            "әуежайдың жанында",
+            "саябақ жанындағы тыныш көшеде",
+            "мектептің жанында"
+          ],
           "correct_index": 0,
           "explain_ru": "Downtown, near the big square — в центре города, рядом с большой площадью.",
+          "explain_kk": "Downtown, near the big square — қала орталығында, үлкен алаңның жанында.",
           "audio": "en/2-9/ls-05.mp3"
         },
         {
@@ -243,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое здание нравится Кейт?",
+          "prompt_kk": "Кейтке қандай ғимарат ұнайды?",
           "transcript": "Kate works in a busy building downtown. It is a very tall skyscraper.",
           "options": [
             "очень высокий небоскрёб",
@@ -250,8 +338,15 @@
             "старый мост",
             "тихий магазин"
           ],
+          "options_kk": [
+            "өте биік зәулім ғимарат",
+            "кішкентай үй",
+            "ескі көпір",
+            "тыныш дүкен"
+          ],
           "correct_index": 0,
           "explain_ru": "A very tall skyscraper — очень высокий небоскрёб.",
+          "explain_kk": "A very tall skyscraper — өте биік зәулім ғимарат.",
           "audio": "en/2-9/ls-06.mp3"
         },
         {
@@ -259,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая улица у Али?",
+          "prompt_kk": "Әлидің көшесі қандай?",
           "transcript": "Downtown is crowded and noisy, but Ali's street is small and nice.",
           "options": [
             "маленькая и приятная",
@@ -266,8 +362,15 @@
             "большая и оживлённая",
             "длинная с пробками"
           ],
+          "options_kk": [
+            "кішкентай әрі жағымды",
+            "шулы әрі адам көп",
+            "үлкен әрі қызу",
+            "кептелісі көп ұзын көше"
+          ],
           "correct_index": 0,
           "explain_ru": "Ali's street is small and nice — Улица Али маленькая и приятная.",
+          "explain_kk": "Ali's street is small and nice — Әлидің көшесі кішкентай әрі жағымды.",
           "audio": "en/2-9/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "The city is noisy.",
-          "accepted": ["The city is noisy."],
+          "accepted": [
+            "The city is noisy."
+          ],
           "explain_ru": "The city is noisy — Город шумный.",
+          "explain_kk": "The city is noisy — Қала шулы.",
           "audio": "en/2-9/ls-08.mp3"
         }
       ]
@@ -289,13 +396,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Антонимы: соедините прилагательные с противоположными по смыслу (quiet — «тихий», empty — «пустой»):",
+          "prompt_kk": "Антонимдер: сын есімдерді мағынасы қарама-қарсы сөздермен сәйкестендіріңіз (quiet — «тыныш», empty — «бос»):",
           "pairs": [
-            { "left": "noisy", "right": "quiet" },
-            { "left": "big", "right": "small" },
-            { "left": "crowded", "right": "empty" },
-            { "left": "early", "right": "late" }
+            {
+              "left": "noisy",
+              "right": "quiet"
+            },
+            {
+              "left": "big",
+              "right": "small"
+            },
+            {
+              "left": "crowded",
+              "right": "empty"
+            },
+            {
+              "left": "early",
+              "right": "late"
+            }
           ],
           "explain_ru": "Noisy ↔ quiet (шумный ↔ тихий), big ↔ small (большой ↔ маленький), crowded ↔ empty (многолюдный ↔ пустой).",
+          "explain_kk": "Noisy ↔ quiet (шулы ↔ тыныш), big ↔ small (үлкен ↔ кішкентай), crowded ↔ empty (адам көп ↔ бос).",
           "audio": null
         },
         {
@@ -303,10 +424,22 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Там много пробок / сильное движение»:",
+          "prompt_kk": "Текшелер: «Онда кептеліс көп / қозғалыс тығыз» сөйлемін құрастырыңыз:",
           "source_text": "Там сильное движение.",
-          "bank": ["lot", "traffic", "there", "is", "a", "of"],
-          "accepted": ["There is a lot of traffic"],
+          "source_text_kk": "Онда қозғалыс тығыз.",
+          "bank": [
+            "lot",
+            "traffic",
+            "there",
+            "is",
+            "a",
+            "of"
+          ],
+          "accepted": [
+            "There is a lot of traffic"
+          ],
           "explain_ru": "There is a lot of traffic — Там сильное движение (a lot of — «много»).",
+          "explain_kk": "There is a lot of traffic — Онда қозғалыс тығыз (a lot of — «көп»).",
           "audio": null
         },
         {
@@ -314,9 +447,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении «Там много зданий»:",
+          "prompt_kk": "«Онда көп ғимараттар бар» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "There is many buildings.",
-          "accepted": ["There are many buildings."],
+          "accepted": [
+            "There are many buildings."
+          ],
           "explain_ru": "Перед существительным во множественном числе (many buildings) используется There are.",
+          "explain_kk": "Көпше түрдегі зат есімнің алдында (many buildings) There are қолданылады.",
           "audio": null
         },
         {
@@ -324,13 +461,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините городские объекты с переводом:",
+          "prompt_kk": "Қала нысандарын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "building", "right": "здание" },
-            { "left": "bridge", "right": "мост" },
-            { "left": "tower", "right": "башня" },
-            { "left": "skyscraper", "right": "небоскрёб" }
+            {
+              "left": "building",
+              "right": "здание"
+            },
+            {
+              "left": "bridge",
+              "right": "мост"
+            },
+            {
+              "left": "tower",
+              "right": "башня"
+            },
+            {
+              "left": "skyscraper",
+              "right": "небоскрёб"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "building",
+              "right": "ғимарат"
+            },
+            {
+              "left": "bridge",
+              "right": "көпір"
+            },
+            {
+              "left": "tower",
+              "right": "мұнара"
+            },
+            {
+              "left": "skyscraper",
+              "right": "зәулім ғимарат"
+            }
           ],
           "explain_ru": "Building — здание, bridge — мост, tower — башня, skyscraper — небоскрёб.",
+          "explain_kk": "Building — ғимарат, bridge — көпір, tower — мұнара, skyscraper — зәулім ғимарат.",
           "audio": null
         },
         {
@@ -338,13 +507,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова города с переводом:",
+          "prompt_kk": "Қала сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "subway", "right": "метро" },
-            { "left": "downtown", "right": "центр города" },
-            { "left": "square", "right": "площадь" },
-            { "left": "traffic", "right": "движение, пробки" }
+            {
+              "left": "subway",
+              "right": "метро"
+            },
+            {
+              "left": "downtown",
+              "right": "центр города"
+            },
+            {
+              "left": "square",
+              "right": "площадь"
+            },
+            {
+              "left": "traffic",
+              "right": "движение, пробки"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "subway",
+              "right": "метро"
+            },
+            {
+              "left": "downtown",
+              "right": "қала орталығы"
+            },
+            {
+              "left": "square",
+              "right": "алаң"
+            },
+            {
+              "left": "traffic",
+              "right": "қозғалыс, кептеліс"
+            }
           ],
           "explain_ru": "Subway — метро, downtown — центр города, square — площадь, traffic — движение, пробки.",
+          "explain_kk": "Subway — метро, downtown — қала орталығы, square — алаң, traffic — қозғалыс, кептеліс.",
           "audio": null
         },
         {
@@ -352,10 +553,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Башня очень высокая»:",
+          "prompt_kk": "«Мұнара өте биік» сөйлемін құрастырыңыз:",
           "source_text": "Башня очень высокая.",
-          "bank": ["tall", "the", "very", "tower", "is"],
-          "accepted": ["The tower is very tall"],
+          "source_text_kk": "Мұнара өте биік.",
+          "bank": [
+            "tall",
+            "the",
+            "very",
+            "tower",
+            "is"
+          ],
+          "accepted": [
+            "The tower is very tall"
+          ],
           "explain_ru": "The tower is very tall — Башня очень высокая.",
+          "explain_kk": "The tower is very tall — Мұнара өте биік.",
           "audio": null
         },
         {
@@ -363,9 +575,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении «Центр города оживлённый»:",
+          "prompt_kk": "«Қала орталығы қызу» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "Downtown are busy.",
-          "accepted": ["Downtown is busy."],
+          "accepted": [
+            "Downtown is busy."
+          ],
           "explain_ru": "Downtown — единственное число, поэтому нужен глагол is: Downtown is busy.",
+          "explain_kk": "Downtown — жекеше түр, сондықтан is етістігі керек: Downtown is busy.",
           "audio": null
         },
         {
@@ -373,9 +589,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «мост» на английский:",
+          "prompt_kk": "«көпір» сөзін ағылшыншаға аударыңыз:",
           "source_text": "мост",
-          "accepted": ["bridge"],
+          "source_text_kk": "көпір",
+          "accepted": [
+            "bridge"
+          ],
           "explain_ru": "Bridge — мост.",
+          "explain_kk": "Bridge — көпір.",
           "audio": null
         }
       ]
@@ -387,22 +608,63 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Центр и моя улица: прочитайте текст (river — «река», fast — «быстрый», quiet — «тихий») и ответьте на вопросы:",
+          "prompt_kk": "Орталық және менің көшем: мәтінді оқып (river — «өзен», fast — «жылдам», quiet — «тыныш»), сұрақтарға жауап беріңіз:",
           "passage": "The city has a river and a bridge. The subway is fast. Downtown is busy, but my street is quiet.",
           "questions": [
             {
               "question_ru": "Какой центр города?",
-              "options": ["оживлённый", "тихий", "пустой", "маленький"],
+              "question_kk": "Қала орталығы қандай?",
+              "options": [
+                "оживлённый",
+                "тихий",
+                "пустой",
+                "маленький"
+              ],
+              "options_kk": [
+                "қызу (жанды)",
+                "тыныш",
+                "бос",
+                "кішкентай"
+              ],
               "correct_index": 0,
-              "accepted": ["оживлённый", "busy"]
+              "accepted": [
+                "оживлённый",
+                "busy"
+              ],
+              "accepted_kk": [
+                "қызу",
+                "жанды",
+                "busy"
+              ]
             },
             {
               "question_ru": "Какая улица у автора?",
-              "options": ["тихая", "шумная", "многолюдная", "оживлённая"],
+              "question_kk": "Автордың көшесі қандай?",
+              "options": [
+                "тихая",
+                "шумная",
+                "многолюдная",
+                "оживлённая"
+              ],
+              "options_kk": [
+                "тыныш",
+                "шулы",
+                "адам көп",
+                "қызу"
+              ],
               "correct_index": 0,
-              "accepted": ["тихая", "quiet"]
+              "accepted": [
+                "тихая",
+                "quiet"
+              ],
+              "accepted_kk": [
+                "тыныш",
+                "quiet"
+              ]
             }
           ],
           "explain_ru": "Downtown is busy — Центр оживлённый; my street is quiet — моя улица тихая.",
+          "explain_kk": "Downtown is busy — Орталық қызу; my street is quiet — менің көшем тыныш.",
           "audio": null
         },
         {
@@ -410,10 +672,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «skyscraper»:",
+          "prompt_kk": "«skyscraper» сөзінің аудармасын таңдаңыз:",
           "question_text": "skyscraper",
-          "options": ["небоскрёб", "мост", "площадь", "метро"],
+          "options": [
+            "небоскрёб",
+            "мост",
+            "площадь",
+            "метро"
+          ],
+          "options_kk": [
+            "зәулім ғимарат",
+            "көпір",
+            "алаң",
+            "метро"
+          ],
           "correct_index": 0,
           "explain_ru": "Skyscraper — небоскрёб.",
+          "explain_kk": "Skyscraper — зәулім ғимарат.",
           "audio": null
         },
         {
@@ -421,10 +696,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tower»:",
+          "prompt_kk": "«tower» сөзінің аудармасын таңдаңыз:",
           "question_text": "tower",
-          "options": ["башня", "мост", "здание", "улица"],
+          "options": [
+            "башня",
+            "мост",
+            "здание",
+            "улица"
+          ],
+          "options_kk": [
+            "мұнара",
+            "көпір",
+            "ғимарат",
+            "көше"
+          ],
           "correct_index": 0,
           "explain_ru": "Tower — башня.",
+          "explain_kk": "Tower — мұнара.",
           "audio": null
         },
         {
@@ -432,10 +720,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «crowded»:",
+          "prompt_kk": "«crowded» сөзінің аудармасын таңдаңыз:",
           "question_text": "crowded",
-          "options": ["многолюдный", "шумный", "высокий", "оживлённый"],
+          "options": [
+            "многолюдный",
+            "шумный",
+            "высокий",
+            "оживлённый"
+          ],
+          "options_kk": [
+            "адам көп (лық толы)",
+            "шулы",
+            "биік",
+            "қызу"
+          ],
           "correct_index": 0,
           "explain_ru": "Crowded — многолюдный.",
+          "explain_kk": "Crowded — адам көп (лық толы).",
           "audio": null
         },
         {
@@ -443,10 +744,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «downtown»:",
+          "prompt_kk": "«downtown» сөзінің аудармасын таңдаңыз:",
           "question_text": "downtown",
-          "options": ["центр города", "площадь", "аэропорт", "парк"],
+          "options": [
+            "центр города",
+            "площадь",
+            "аэропорт",
+            "парк"
+          ],
+          "options_kk": [
+            "қала орталығы",
+            "алаң",
+            "әуежай",
+            "саябақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Downtown — центр города.",
+          "explain_kk": "Downtown — қала орталығы.",
           "audio": null
         },
         {
@@ -454,10 +768,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tall»:",
+          "prompt_kk": "«tall» сөзінің аудармасын таңдаңыз:",
           "question_text": "tall",
-          "options": ["высокий", "шумный", "многолюдный", "большой"],
+          "options": [
+            "высокий",
+            "шумный",
+            "многолюдный",
+            "большой"
+          ],
+          "options_kk": [
+            "биік",
+            "шулы",
+            "адам көп",
+            "үлкен"
+          ],
           "correct_index": 0,
           "explain_ru": "Tall — высокий (о зданиях, башнях, людях, деревьях).",
+          "explain_kk": "Tall — биік (ғимараттар, мұнаралар, адамдар, ағаштар туралы).",
           "audio": null
         },
         {
@@ -465,10 +792,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «square»:",
+          "prompt_kk": "«square» сөзінің аудармасын таңдаңыз:",
           "question_text": "square",
-          "options": ["площадь", "мост", "метро", "пробки"],
+          "options": [
+            "площадь",
+            "мост",
+            "метро",
+            "пробки"
+          ],
+          "options_kk": [
+            "алаң",
+            "көпір",
+            "метро",
+            "кептеліс"
+          ],
           "correct_index": 0,
           "explain_ru": "Square — площадь (в городе).",
+          "explain_kk": "Square — алаң (қаладағы).",
           "audio": null
         },
         {
@@ -476,16 +816,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте открытку от друга и ответьте на вопрос:",
+          "prompt_kk": "Досыңыздан келген ашықхатты оқып, сұраққа жауап беріңіз:",
           "passage": "Hello from Istanbul! The city is very busy. There is a famous bridge and an old tower. Every day I walk in a big square and take the subway.",
           "questions": [
             {
               "question_ru": "Каким транспортом пользуется друг каждый день (famous — «знаменитый»)?",
-              "options": ["метро", "автобусом", "такси", "поездом"],
+              "question_kk": "Досы күн сайын қандай көлікті пайдаланады (famous — «әйгілі»)?",
+              "options": [
+                "метро",
+                "автобусом",
+                "такси",
+                "поездом"
+              ],
+              "options_kk": [
+                "метроны",
+                "автобусты",
+                "таксиді",
+                "пойызды"
+              ],
               "correct_index": 0,
-              "accepted": ["метро", "subway", "the subway"]
+              "accepted": [
+                "метро",
+                "subway",
+                "the subway"
+              ],
+              "accepted_kk": [
+                "метро",
+                "метроны",
+                "subway",
+                "the subway"
+              ]
             }
           ],
           "explain_ru": "Take the subway — ездить на метро.",
+          "explain_kk": "Take the subway — метромен жүру.",
           "audio": null
         }
       ]

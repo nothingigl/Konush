@@ -5,6 +5,7 @@
   "order": 6,
   "slug": "3-6-prepare-for-a-holiday",
   "title_ru": "Подготовка к празднику",
+  "title_kk": "Мерекеге дайындық",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-6-w01",
       "text": "holiday",
       "ru": "праздник",
+      "kk": "мереке",
       "audio": "en/3-6/w01.mp3"
     },
     {
       "id": "en-3-6-w02",
       "text": "decorate",
       "ru": "украшать",
+      "kk": "безендіру",
       "audio": "en/3-6/w02.mp3"
     },
     {
       "id": "en-3-6-w03",
       "text": "New Year",
       "ru": "Новый год",
+      "kk": "Жаңа жыл",
       "audio": "en/3-6/w03.mp3"
     },
     {
       "id": "en-3-6-w04",
       "text": "fireworks",
       "ru": "салют",
+      "kk": "отшашу",
       "audio": "en/3-6/w04.mp3"
     },
     {
       "id": "en-3-6-w05",
       "text": "gifts",
       "ru": "подарки",
+      "kk": "сыйлықтар",
       "audio": "en/3-6/w05.mp3"
     },
     {
       "id": "en-3-6-w06",
       "text": "wrap",
       "ru": "упаковывать",
+      "kk": "орау, қаптау",
       "audio": "en/3-6/w06.mp3"
     },
     {
       "id": "en-3-6-w07",
       "text": "tradition",
       "ru": "традиция",
+      "kk": "дәстүр",
       "audio": "en/3-6/w07.mp3"
     },
     {
       "id": "en-3-6-w08",
       "text": "prepare",
       "ru": "готовить(ся)",
+      "kk": "дайындау, дайындалу",
       "audio": "en/3-6/w08.mp3"
     },
     {
       "id": "en-3-6-w09",
       "text": "shopping list",
       "ru": "список покупок",
+      "kk": "сатып алу тізімі",
       "audio": "en/3-6/w09.mp3"
     },
     {
       "id": "en-3-6-w10",
       "text": "midnight",
       "ru": "полночь",
+      "kk": "түн ортасы",
       "audio": "en/3-6/w10.mp3"
     },
     {
       "id": "en-3-6-w11",
       "text": "lights",
       "ru": "гирлянды, огни",
+      "kk": "шамдар, гирлянда",
       "audio": "en/3-6/w11.mp3"
     },
     {
       "id": "en-3-6-w12",
       "text": "cozy",
       "ru": "уютный",
+      "kk": "жайлы",
       "audio": "en/3-6/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Готовимся (1/2): расскажите, как вы готовитесь к Новому году и украшаете дом:",
+          "prompt_kk": "Дайындаламыз (1/2): Жаңа жылға қалай дайындалатыныңызды және үйді қалай безендіретініңізді айтыңыз:",
           "target_text": "We prepare for the New Year. We decorate the house with lights.",
           "translation_ru": "Мы готовимся к Новому году. Мы украшаем дом гирляндами.",
+          "translation_kk": "Біз Жаңа жылға дайындалып жатырмыз. Үйді гирляндамен безендіреміз.",
           "explain_ru": "Prepare for — готовиться к; decorate with lights — украшать огнями / гирляндами.",
+          "explain_kk": "Prepare for — дайындалу; decorate with lights — шамдармен / гирляндамен безендіру.",
           "audio": "en/3-6/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Готовимся (2/2): расскажите про подарки и семейную традицию:",
+          "prompt_kk": "Дайындаламыз (2/2): сыйлықтар мен отбасылық дәстүр туралы айтыңыз:",
           "target_text": "I wrap the gifts. Our tradition is a big family dinner.",
           "translation_ru": "Я упаковываю подарки. Наша традиция — большой семейный ужин.",
+          "translation_kk": "Мен сыйлықтарды орап жатырмын. Біздің дәстүріміз — үлкен отбасылық кешкі ас.",
           "explain_ru": "Wrap the gifts — упаковывать подарки; tradition — традиция.",
+          "explain_kk": "Wrap the gifts — сыйлықтарды орау; tradition — дәстүр.",
           "audio": "en/3-6/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы пишете список покупок к празднику:",
+          "prompt_kk": "Мерекеге сатып алу тізімін жазып жатқаныңызды айтыңыз:",
           "target_text": "I write a shopping list for the holiday.",
           "translation_ru": "Я пишу список покупок к празднику.",
+          "translation_kk": "Мен мерекеге сатып алу тізімін жазып жатырмын.",
           "explain_ru": "Shopping list — список покупок; holiday — праздник.",
+          "explain_kk": "Shopping list — сатып алу тізімі; holiday — мереке.",
           "audio": "en/3-6/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в полночь вы смотрите салют:",
+          "prompt_kk": "Түн ортасында отшашу көретініңізді айтыңыз:",
           "target_text": "At midnight we watch the fireworks.",
           "translation_ru": "В полночь мы смотрим салют.",
+          "translation_kk": "Түн ортасында біз отшашу көреміз.",
           "explain_ru": "С временем midnight используется предлог at: at midnight — в полночь; fireworks — салют.",
+          "explain_kk": "midnight сөзімен at предлогы қолданылады: at midnight — түн ортасында; fireworks — отшашу.",
           "audio": "en/3-6/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша комната уютная и тёплая:",
+          "prompt_kk": "Бөлмеңіздің жайлы әрі жылы екенін айтыңыз:",
           "target_text": "Our room is warm and cozy with these lights.",
           "translation_ru": "Наша комната тёплая и уютная с этими гирляндами.",
+          "translation_kk": "Бұл гирляндалармен біздің бөлмеміз жылы әрі жайлы.",
           "explain_ru": "Cozy — уютный, lights — гирлянды, огни.",
+          "explain_kk": "Cozy — жайлы, lights — шамдар, гирлянда.",
           "audio": "en/3-6/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что Новый год — ваш любимый праздник:",
+          "prompt_kk": "Жаңа жыл — сіздің сүйікті мерекеңіз екенін айтыңыз:",
           "target_text": "New Year is my favorite holiday.",
           "translation_ru": "Новый год — мой любимый праздник.",
+          "translation_kk": "Жаңа жыл — менің сүйікті мерекем.",
           "explain_ru": "New Year — Новый год, holiday — праздник.",
+          "explain_kk": "New Year — Жаңа жыл, holiday — мереке.",
           "audio": "en/3-6/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы покупаете подарки для всех родственников:",
+          "prompt_kk": "Барлық туыстарыңызға сыйлық сатып алатыныңызды айтыңыз:",
           "target_text": "We buy gifts for all our relatives.",
           "translation_ru": "Мы покупаем подарки для всех наших родственников.",
+          "translation_kk": "Біз барлық туыстарымызға сыйлықтар сатып аламыз.",
           "explain_ru": "Gifts — подарки, relatives — родственники.",
+          "explain_kk": "Gifts — сыйлықтар, relatives — туыстар.",
           "audio": "en/3-6/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите семейную традицию украшать дерево:",
+          "prompt_kk": "Шыршаны бірге безендіру дәстүрін жақсы көретініңізді айтыңыз:",
           "target_text": "I love our tradition to decorate the tree together.",
           "translation_ru": "Я люблю нашу традицию украшать дерево вместе.",
+          "translation_kk": "Мен ағашты бірге безендіру дәстүрімізді жақсы көремін.",
           "explain_ru": "Tradition — традиция, decorate — украшать.",
+          "explain_kk": "Tradition — дәстүр, decorate — безендіру.",
           "audio": "en/3-6/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Полночь (1/2): прослушайте описание праздника и ответьте, что делают в полночь:",
+          "prompt_kk": "Түн ортасы (1/2): мереке сипаттамасын тыңдап, түн ортасында не істейтіндерін таңдаңыз:",
           "transcript": "At midnight we watch the fireworks. The house is cozy, and the table is full of food.",
           "options": [
             "смотрят салют",
@@ -180,8 +218,15 @@
             "пишут список покупок",
             "идут спать"
           ],
+          "options_kk": [
+            "отшашу көреді",
+            "сыйлықтарды орайды",
+            "сатып алу тізімін жазады",
+            "ұйықтауға жатады"
+          ],
           "correct_index": 0,
           "explain_ru": "At midnight we watch the fireworks — В полночь мы смотрим салют.",
+          "explain_kk": "At midnight we watch the fireworks — Түн ортасында біз отшашу көреміз.",
           "audio": "en/3-6/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Полночь (2/2): какой дом у героев?",
+          "prompt_kk": "Түн ортасы (2/2): кейіпкерлердің үйі қандай?",
           "transcript": "At midnight we watch the fireworks. The house is cozy, and the table is full of food.",
-          "options": ["уютный", "шумный", "пустой", "холодный"],
+          "options": [
+            "уютный",
+            "шумный",
+            "пустой",
+            "холодный"
+          ],
+          "options_kk": [
+            "жайлы",
+            "шулы",
+            "бос",
+            "суық"
+          ],
           "correct_index": 0,
           "explain_ru": "The house is cozy — Дом уютный.",
+          "explain_kk": "The house is cozy — Үй жайлы.",
           "audio": "en/3-6/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна берёт с собой в магазин?",
+          "prompt_kk": "Анна дүкенге өзімен бірге не алады?",
           "transcript": "Anna takes her shopping list to the store. She buys fruit, cheese and gifts.",
           "options": [
             "список покупок",
@@ -207,8 +266,15 @@
             "приглашение",
             "чемодан"
           ],
+          "options_kk": [
+            "сатып алу тізімін",
+            "гирлянданы",
+            "шақыруды",
+            "шабаданды"
+          ],
           "correct_index": 0,
           "explain_ru": "Shopping list — список покупок.",
+          "explain_kk": "Shopping list — сатып алу тізімі.",
           "audio": "en/3-6/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как дети помогают перед Новым годом?",
+          "prompt_kk": "Балалар Жаңа жыл алдында қалай көмектеседі?",
           "transcript": "Before New Year the children decorate the room with lights and wrap small gifts.",
           "options": [
             "украшают комнату гирляндами и упаковывают подарки",
@@ -223,8 +290,15 @@
             "моют машину во дворе",
             "делают домашнее задание"
           ],
+          "options_kk": [
+            "бөлмені гирляндамен безендіріп, сыйлықтарды орайды",
+            "сорпа мен салат дайындайды",
+            "аулада көлік жуады",
+            "үй тапсырмасын орындайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Decorate the room with lights and wrap small gifts — украшают комнату гирляндами и упаковывают маленькие подарки.",
+          "explain_kk": "Decorate the room with lights and wrap small gifts — бөлмені гирляндамен безендіріп, шағын сыйлықтарды орайды.",
           "audio": "en/3-6/ls-04.mp3"
         },
         {
@@ -232,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая традиция есть у семьи Бена?",
+          "prompt_kk": "Беннің отбасында қандай дәстүр бар?",
           "transcript": "In Ben's family it is a tradition to cook a big cake for the holiday.",
           "options": [
             "печь большой торт к празднику",
@@ -239,8 +314,15 @@
             "смотреть кино в кинотеатре",
             "дарить только книги"
           ],
+          "options_kk": [
+            "мерекеге үлкен торт пісіру",
+            "пойызбен тауға бару",
+            "кинотеатрда кино көру",
+            "тек кітап сыйлау"
+          ],
           "correct_index": 0,
           "explain_ru": "It is a tradition to cook a big cake — Это традиция — готовить большой торт.",
+          "explain_kk": "It is a tradition to cook a big cake — Үлкен торт пісіру — дәстүр.",
           "audio": "en/3-6/ls-05.mp3"
         },
         {
@@ -248,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Во сколько начинается салют на площади?",
+          "prompt_kk": "Алаңдағы отшашу сағат нешеде басталады?",
           "transcript": "Many people go to the big square. The fireworks start at midnight.",
-          "options": ["в полночь", "в восемь вечера", "в девять утра", "в полдень"],
+          "options": [
+            "в полночь",
+            "в восемь вечера",
+            "в девять утра",
+            "в полдень"
+          ],
+          "options_kk": [
+            "түн ортасында",
+            "кешкі сегізде",
+            "таңғы тоғызда",
+            "тал түсте"
+          ],
           "correct_index": 0,
           "explain_ru": "The fireworks start at midnight — Салют начинается в полночь.",
+          "explain_kk": "The fireworks start at midnight — Отшашу түн ортасында басталады.",
           "audio": "en/3-6/ls-06.mp3"
         },
         {
@@ -259,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Том и Кейт делают сегодня вечером?",
+          "prompt_kk": "Том мен Кейт бүгін кешке не істейді?",
           "transcript": "Tonight Tom and Kate prepare dinner together. Their apartment looks very cozy.",
           "options": [
             "вместе готовят ужин в уютной квартире",
@@ -266,8 +362,15 @@
             "покупают мебель",
             "учат новые слова"
           ],
+          "options_kk": [
+            "жайлы пәтерде бірге кешкі ас дайындайды",
+            "концертке барады",
+            "жиһаз сатып алады",
+            "жаңа сөздер жаттайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Prepare dinner — готовят ужин; cozy — уютный.",
+          "explain_kk": "Prepare dinner — кешкі ас дайындайды; cozy — жайлы.",
           "audio": "en/3-6/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "The house is cozy.",
-          "accepted": ["The house is cozy."],
+          "accepted": [
+            "The house is cozy."
+          ],
           "explain_ru": "Cozy — уютный.",
+          "explain_kk": "Cozy — жайлы.",
           "audio": "en/3-6/ls-08.mp3"
         }
       ]
@@ -289,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Мы готовимся к празднику»:",
+          "prompt_kk": "Текшелер: «Біз мерекеге дайындалып жатырмыз» сөйлемін құрастырыңыз:",
           "source_text": "Мы готовимся к празднику.",
-          "bank": ["prepare", "we", "holiday", "the", "for"],
-          "accepted": ["We prepare for the holiday"],
+          "source_text_kk": "Біз мерекеге дайындалып жатырмыз.",
+          "bank": [
+            "prepare",
+            "we",
+            "holiday",
+            "the",
+            "for"
+          ],
+          "accepted": [
+            "We prepare for the holiday"
+          ],
           "explain_ru": "Prepare for the holiday — готовиться к празднику.",
+          "explain_kk": "Prepare for the holiday — мерекеге дайындалу.",
           "audio": null
         },
         {
@@ -300,9 +418,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в глаголе:",
+          "prompt_kk": "Етістіктегі қатені түзетіңіз:",
           "buggy_text": "We decorates the house",
-          "accepted": ["We decorate the house."],
+          "accepted": [
+            "We decorate the house."
+          ],
           "explain_ru": "С местоимением we окончание -s к глаголу не добавляется: We decorate the house.",
+          "explain_kk": "we есімдігімен етістікке -s жалғауы қосылмайды: We decorate the house.",
           "audio": null
         },
         {
@@ -310,10 +432,23 @@
           "type": "multiple_choice",
           "origin": "source",
           "prompt_ru": "Подбери перевод слова «gifts»:",
+          "prompt_kk": "«gifts» сөзінің аудармасын таңдаңыз:",
           "question_text": "gifts",
-          "options": ["подарки", "гирлянды", "традиции", "гости"],
+          "options": [
+            "подарки",
+            "гирлянды",
+            "традиции",
+            "гости"
+          ],
+          "options_kk": [
+            "сыйлықтар",
+            "гирляндалар",
+            "дәстүрлер",
+            "қонақтар"
+          ],
           "correct_index": 0,
           "explain_ru": "Gifts — подарки.",
+          "explain_kk": "Gifts — сыйлықтар.",
           "audio": null
         },
         {
@@ -321,13 +456,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините праздничные слова с переводом:",
+          "prompt_kk": "Мерекелік сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "New Year", "right": "Новый год" },
-            { "left": "fireworks", "right": "салют" },
-            { "left": "midnight", "right": "полночь" },
-            { "left": "lights", "right": "гирлянды, огни" }
+            {
+              "left": "New Year",
+              "right": "Новый год"
+            },
+            {
+              "left": "fireworks",
+              "right": "салют"
+            },
+            {
+              "left": "midnight",
+              "right": "полночь"
+            },
+            {
+              "left": "lights",
+              "right": "гирлянды, огни"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "New Year",
+              "right": "Жаңа жыл"
+            },
+            {
+              "left": "fireworks",
+              "right": "отшашу"
+            },
+            {
+              "left": "midnight",
+              "right": "түн ортасы"
+            },
+            {
+              "left": "lights",
+              "right": "шамдар, гирлянда"
+            }
           ],
           "explain_ru": "New Year — Новый год, fireworks — салют, midnight — полночь, lights — гирлянды, огни.",
+          "explain_kk": "New Year — Жаңа жыл, fireworks — отшашу, midnight — түн ортасы, lights — шамдар, гирлянда.",
           "audio": null
         },
         {
@@ -335,13 +502,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные слова юнита с переводом:",
+          "prompt_kk": "Бөлімнің қалған сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "wrap", "right": "упаковывать" },
-            { "left": "tradition", "right": "традиция" },
-            { "left": "shopping list", "right": "список покупок" },
-            { "left": "cozy", "right": "уютный" }
+            {
+              "left": "wrap",
+              "right": "упаковывать"
+            },
+            {
+              "left": "tradition",
+              "right": "традиция"
+            },
+            {
+              "left": "shopping list",
+              "right": "список покупок"
+            },
+            {
+              "left": "cozy",
+              "right": "уютный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "wrap",
+              "right": "орау, қаптау"
+            },
+            {
+              "left": "tradition",
+              "right": "дәстүр"
+            },
+            {
+              "left": "shopping list",
+              "right": "сатып алу тізімі"
+            },
+            {
+              "left": "cozy",
+              "right": "жайлы"
+            }
           ],
           "explain_ru": "Wrap — упаковывать, tradition — традиция, shopping list — список покупок, cozy — уютный.",
+          "explain_kk": "Wrap — орау, қаптау, tradition — дәстүр, shopping list — сатып алу тізімі, cozy — жайлы.",
           "audio": null
         },
         {
@@ -349,10 +548,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я упаковываю подарки»:",
+          "prompt_kk": "«Мен сыйлықтарды орап жатырмын» сөйлемін құрастырыңыз:",
           "source_text": "Я упаковываю подарки.",
-          "bank": ["gifts", "wrap", "the", "I"],
-          "accepted": ["I wrap the gifts"],
+          "source_text_kk": "Мен сыйлықтарды орап жатырмын.",
+          "bank": [
+            "gifts",
+            "wrap",
+            "the",
+            "I"
+          ],
+          "accepted": [
+            "I wrap the gifts"
+          ],
           "explain_ru": "I wrap the gifts — Я упаковываю подарки.",
+          "explain_kk": "I wrap the gifts — Мен сыйлықтарды ораймын.",
           "audio": null
         },
         {
@@ -360,9 +569,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с предлогом времени:",
+          "prompt_kk": "Уақыт предлогындағы қатені түзетіңіз:",
           "buggy_text": "In midnight we watch fireworks.",
-          "accepted": ["At midnight we watch fireworks."],
+          "accepted": [
+            "At midnight we watch fireworks."
+          ],
           "explain_ru": "Со словом midnight используется предлог at: at midnight — в полночь.",
+          "explain_kk": "midnight сөзімен at предлогы қолданылады: at midnight — түн ортасында.",
           "audio": null
         },
         {
@@ -370,9 +583,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «салют»:",
+          "prompt_kk": "«Отшашу» сөзін ағылшынша жазыңыз:",
           "source_text": "салют",
-          "accepted": ["fireworks"],
+          "source_text_kk": "отшашу",
+          "accepted": [
+            "fireworks"
+          ],
           "explain_ru": "Fireworks — салют, фейерверк.",
+          "explain_kk": "Fireworks — отшашу, салют.",
           "audio": null
         }
       ]
@@ -384,32 +602,63 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Список Марии: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Марияның тізімі: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Maria writes a shopping list for the holiday dinner. Then she buys gifts and wraps them. In the evening the family decorates the house.",
           "questions": [
             {
               "question_ru": "Что пишет Мария?",
+              "question_kk": "Мария не жазады?",
               "options": [
                 "список покупок",
                 "письмо другу",
                 "заявление в банк",
                 "рецепт торта"
               ],
+              "options_kk": [
+                "сатып алу тізімін",
+                "досына хат",
+                "банкке өтініш",
+                "торт рецептін"
+              ],
               "correct_index": 0,
-              "accepted": ["список покупок", "shopping list"]
+              "accepted": [
+                "список покупок",
+                "shopping list"
+              ],
+              "accepted_kk": [
+                "сатып алу тізімін",
+                "сатып алу тізімі",
+                "shopping list"
+              ]
             },
             {
               "question_ru": "Что делает семья вечером?",
+              "question_kk": "Отбасы кешке не істейді?",
               "options": [
                 "украшает дом",
                 "смотрит салют",
                 "едет в аэропорт",
                 "идёт в ресторан"
               ],
+              "options_kk": [
+                "үйді безендіреді",
+                "отшашу көреді",
+                "әуежайға барады",
+                "мейрамханаға барады"
+              ],
               "correct_index": 0,
-              "accepted": ["украшает дом", "decorates the house"]
+              "accepted": [
+                "украшает дом",
+                "decorates the house"
+              ],
+              "accepted_kk": [
+                "үйді безендіреді",
+                "decorates the house"
+              ]
             }
           ],
           "explain_ru": "Writes a shopping list — пишет список покупок; decorates the house — украшает дом.",
+          "explain_kk": "Writes a shopping list — сатып алу тізімін жазады; decorates the house — үйді безендіреді.",
           "audio": null
         },
         {
@@ -417,10 +666,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «wrap»:",
+          "prompt_kk": "«wrap» сөзінің аудармасын таңдаңыз:",
           "question_text": "wrap",
-          "options": ["упаковывать", "украшать", "готовиться", "праздновать"],
+          "options": [
+            "упаковывать",
+            "украшать",
+            "готовиться",
+            "праздновать"
+          ],
+          "options_kk": [
+            "орау, қаптау",
+            "безендіру",
+            "дайындалу",
+            "тойлау"
+          ],
           "correct_index": 0,
           "explain_ru": "Wrap — упаковывать (подарки).",
+          "explain_kk": "Wrap — орау, қаптау (сыйлықтарды).",
           "audio": null
         },
         {
@@ -428,10 +690,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «midnight»:",
+          "prompt_kk": "«midnight» сөзінің аудармасын таңдаңыз:",
           "question_text": "midnight",
-          "options": ["полночь", "полдень", "вечер", "утро"],
+          "options": [
+            "полночь",
+            "полдень",
+            "вечер",
+            "утро"
+          ],
+          "options_kk": [
+            "түн ортасы",
+            "тал түс",
+            "кеш",
+            "таң"
+          ],
           "correct_index": 0,
           "explain_ru": "Midnight — полночь.",
+          "explain_kk": "Midnight — түн ортасы.",
           "audio": null
         },
         {
@@ -439,10 +714,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tradition»:",
+          "prompt_kk": "«tradition» сөзінің аудармасын таңдаңыз:",
           "question_text": "tradition",
-          "options": ["традиция", "праздник", "сюрприз", "желание"],
+          "options": [
+            "традиция",
+            "праздник",
+            "сюрприз",
+            "желание"
+          ],
+          "options_kk": [
+            "дәстүр",
+            "мереке",
+            "тосынсый",
+            "тілек"
+          ],
           "correct_index": 0,
           "explain_ru": "Tradition — традиция.",
+          "explain_kk": "Tradition — дәстүр.",
           "audio": null
         },
         {
@@ -450,10 +738,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «lights»:",
+          "prompt_kk": "«lights» сөзінің аудармасын таңдаңыз:",
           "question_text": "lights",
-          "options": ["гирлянды, огни", "свечи", "салют", "подарки"],
+          "options": [
+            "гирлянды, огни",
+            "свечи",
+            "салют",
+            "подарки"
+          ],
+          "options_kk": [
+            "шамдар, гирлянда",
+            "майшамдар",
+            "отшашу",
+            "сыйлықтар"
+          ],
           "correct_index": 0,
           "explain_ru": "Lights — гирлянды, огни.",
+          "explain_kk": "Lights — шамдар, гирлянда.",
           "audio": null
         },
         {
@@ -461,10 +762,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «shopping list»:",
+          "prompt_kk": "«shopping list» тіркесінің аудармасын таңдаңыз:",
           "question_text": "shopping list",
-          "options": ["список покупок", "торговый центр", "чек из магазина", "распродажа"],
+          "options": [
+            "список покупок",
+            "торговый центр",
+            "чек из магазина",
+            "распродажа"
+          ],
+          "options_kk": [
+            "сатып алу тізімі",
+            "сауда орталығы",
+            "дүкен түбіртегі",
+            "жеңілдікпен сату"
+          ],
           "correct_index": 0,
           "explain_ru": "Shopping list — список покупок.",
+          "explain_kk": "Shopping list — сатып алу тізімі.",
           "audio": null
         },
         {
@@ -472,9 +786,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не глагол):",
-          "items": ["decorate", "wrap", "prepare", "holiday"],
+          "prompt_kk": "Артық сөзді табыңыз (етістік емес):",
+          "items": [
+            "decorate",
+            "wrap",
+            "prepare",
+            "holiday"
+          ],
           "odd_index": 3,
           "explain_ru": "Holiday («праздник») — существительное, а decorate, wrap и prepare — глаголы.",
+          "explain_kk": "Holiday («мереке») — зат есім, ал decorate, wrap және prepare — етістіктер.",
           "audio": null
         },
         {
@@ -482,21 +803,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сообщение от друга и ответьте на вопрос:",
+          "prompt_kk": "Досыңыздан келген хабарламаны оқып, сұраққа жауап беріңіз:",
           "passage": "Happy New Year! Our house is full of lights and candles. At midnight we go to the yard to see the fireworks. Come to our cozy party!",
           "questions": [
             {
               "question_ru": "Куда друзья выйдут в полночь?",
+              "question_kk": "Достар түн ортасында қайда шығады?",
               "options": [
                 "во двор, чтобы посмотреть салют",
                 "в магазин за подарками",
                 "на площадь в центре",
                 "на парковку"
               ],
+              "options_kk": [
+                "отшашу көру үшін аулаға",
+                "сыйлық алуға дүкенге",
+                "орталықтағы алаңға",
+                "тұраққа"
+              ],
               "correct_index": 0,
-              "accepted": ["во двор", "во двор, чтобы посмотреть салют"]
+              "accepted": [
+                "во двор",
+                "во двор, чтобы посмотреть салют"
+              ],
+              "accepted_kk": [
+                "отшашу көру үшін аулаға",
+                "аулаға"
+              ]
             }
           ],
           "explain_ru": "At midnight we go to the yard to see the fireworks — В полночь мы идём во двор смотреть салют.",
+          "explain_kk": "At midnight we go to the yard to see the fireworks — Түн ортасында біз отшашу көру үшін аулаға шығамыз.",
           "audio": null
         }
       ]

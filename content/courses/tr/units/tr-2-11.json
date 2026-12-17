@@ -5,6 +5,7 @@
   "order": 11,
   "slug": "2-11-dative-case",
   "title_ru": "Дательный падеж (-a/-e)",
+  "title_kk": "Барыс септігі (-a/-e)",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-11-w01",
       "text": "binmek",
       "ru": "садиться (в транспорт)",
+      "kk": "міну (көлікке)",
       "audio": "tr/2-11/w01.mp3"
     },
     {
       "id": "tr-2-11-w02",
       "text": "girmek",
       "ru": "входить",
+      "kk": "кіру",
       "audio": "tr/2-11/w02.mp3"
     },
     {
       "id": "tr-2-11-w03",
       "text": "varmak",
       "ru": "прибывать",
+      "kk": "жету, келу",
       "audio": "tr/2-11/w03.mp3"
     },
     {
       "id": "tr-2-11-w04",
       "text": "başlamak",
       "ru": "начинать",
+      "kk": "бастау",
       "audio": "tr/2-11/w04.mp3"
     },
     {
       "id": "tr-2-11-w05",
       "text": "benzemek",
       "ru": "быть похожим",
+      "kk": "ұқсау",
       "audio": "tr/2-11/w05.mp3"
     },
     {
       "id": "tr-2-11-w06",
       "text": "inanmak",
       "ru": "верить",
+      "kk": "сену",
       "audio": "tr/2-11/w06.mp3"
     },
     {
       "id": "tr-2-11-w07",
       "text": "gülmek",
       "ru": "смеяться",
+      "kk": "күлу",
       "audio": "tr/2-11/w07.mp3"
     },
     {
       "id": "tr-2-11-w08",
       "text": "katılmak",
       "ru": "присоединяться",
+      "kk": "қосылу, қатысу",
       "audio": "tr/2-11/w08.mp3"
     },
     {
       "id": "tr-2-11-w09",
       "text": "alışmak",
       "ru": "привыкать",
+      "kk": "үйрену, дағдылану",
       "audio": "tr/2-11/w09.mp3"
     },
     {
       "id": "tr-2-11-w10",
       "text": "teşekkür etmek",
       "ru": "благодарить",
+      "kk": "алғыс айту, рақмет айту",
       "audio": "tr/2-11/w10.mp3"
     },
     {
       "id": "tr-2-11-w11",
       "text": "otobüs",
       "ru": "автобус",
+      "kk": "автобус",
       "audio": "tr/2-11/w11.mp3"
     },
     {
       "id": "tr-2-11-w12",
       "text": "tren",
       "ru": "поезд",
+      "kk": "пойыз",
       "audio": "tr/2-11/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Маршрут (1/2): расскажите дорогу вслух с глаголами binmek и varmak:",
+          "prompt_kk": "Бағыт (1/2): binmek және varmak етістіктерімен жолыңызды дауыстап айтып беріңіз:",
           "target_text": "Otobüse biniyorum. İstasyona varıyorum. Trene biniyorum.",
           "translation_ru": "Я сажусь в автобус. Прибываю на вокзал. Сажусь в поезд.",
+          "translation_kk": "Мен автобусқа мінемін. Вокзалға жетемін. Пойызға мінемін.",
           "explain_ru": "Глаголы binmek (садиться в транспорт) и varmak (прибывать) требуют дательного падежа -a/-e: otobüse, istasyona, trene.",
+          "explain_kk": "binmek (көлікке міну) және varmak (жету) етістіктері барыс септігін (-a/-e) талап етеді: otobüse, istasyona, trene — дәл қазақшадағыдай («автобусқа», «вокзалға»).",
           "audio": "tr/2-11/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Маршрут (2/2): добавьте фразу о начале урока (ders — урок):",
+          "prompt_kk": "Бағыт (2/2): сабақтың басталуы туралы сөйлем қосыңыз (ders — сабақ):",
           "target_text": "Derse başlıyorum.",
           "translation_ru": "Я начинаю урок.",
+          "translation_kk": "Мен сабақты бастаймын.",
           "explain_ru": "От глагола başlamak (начинать): перед -iyor конечная a сужается в ı → başlıyorum. Ders + e → derse.",
+          "explain_kk": "başlamak (бастау) етістігінен: -iyor жалғауының алдында соңғы a дыбысы ı болып тарылады → başlıyorum. Ders + e → derse.",
           "audio": "tr/2-11/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы входите в комнату и привыкаете к новому городу:",
+          "prompt_kk": "Бөлмеге кіретініңізді және жаңа қалаға үйреніп жатқаныңызды айтыңыз:",
           "target_text": "Odaya giriyorum. Yeni şehre alışıyorum.",
           "translation_ru": "Я вхожу в комнату. Я привыкаю к новому городу.",
+          "translation_kk": "Мен бөлмеге кіремін. Жаңа қалаға үйреніп жатырмын.",
           "explain_ru": "От глаголов girmek (входить) и alışmak (привыкать). После гласной в oda вставляется буферная y: odaya. В şehir выпадает i: şehre.",
+          "explain_kk": "girmek (кіру) және alışmak (үйрену) етістіктерінен. oda дауыстыға аяқталғандықтан, y дәнекер дыбысы қосылады: odaya. şehir сөзінде i түсіп қалады: şehre.",
           "audio": "tr/2-11/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы верите другу и благодарите его:",
+          "prompt_kk": "Досыңызға сенетініңізді және оған алғыс айтатыныңызды айтыңыз:",
           "target_text": "Arkadaşıma inanıyorum ve ona teşekkür ediyorum.",
           "translation_ru": "Я верю моему другу и благодарю его.",
+          "translation_kk": "Мен досыма сенемін және оған рақмет айтамын.",
           "explain_ru": "Глаголы inanmak (верить) и teşekkür etmek (благодарить) управляют дательным падежом. В etmek перед гласной t озвончается в d: ediyorum.",
+          "explain_kk": "inanmak (сену) және teşekkür etmek (алғыс айту) етістіктері барыс септігін меңгереді. etmek етістігінде дауысты дыбыс алдында t ұяңданып d-ға айналады: ediyorum.",
           "audio": "tr/2-11/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы похожи на папу (babam — мой папа) и смеётесь над этим вопросом:",
+          "prompt_kk": "Әкеңізге ұқсайтыныңызды (babam — менің әкем) және осы сұраққа күлетініңізді айтыңыз:",
           "target_text": "Ben babama benziyorum. Bu soruya gülüyorum.",
           "translation_ru": "Я похож(а) на моего папу. Я смеюсь над этим вопросом.",
+          "translation_kk": "Мен әкеме ұқсаймын. Мен бұл сұраққа күлемін.",
           "explain_ru": "От глаголов benzemek (быть похожим; e → i: benziyorum) и gülmek (смеяться). Soru + y + a → soruya.",
+          "explain_kk": "benzemek (ұқсау; e → i: benziyorum) және gülmek (күлу) етістіктерінен. Soru + y + a → soruya.",
           "audio": "tr/2-11/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы присоединяетесь к уроку и садитесь в поезд:",
+          "prompt_kk": "Сабаққа қосылатыныңызды, содан кейін пойызға мінетініңізді айтыңыз:",
           "target_text": "Derse katılıyorum, sonra trene biniyorum.",
           "translation_ru": "Я присоединяюсь к уроку, потом сажусь в поезд.",
+          "translation_kk": "Мен сабаққа қосыламын, сосын пойызға мінемін.",
           "explain_ru": "Katılmak (присоединяться) требует дательного падежа: derse katılıyorum.",
+          "explain_kk": "Katılmak (қосылу, қатысу) барыс септігін талап етеді: derse katılıyorum.",
           "audio": "tr/2-11/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите названия транспорта в начальной форме и в дательном падеже:",
+          "prompt_kk": "Көлік атауларын атау және барыс септігінде дауыстап айтыңыз:",
           "target_text": "otobüs — otobüse, tren — trene",
           "translation_ru": "автобус — в автобус, поезд — в поезд",
+          "translation_kk": "автобус — автобусқа, пойыз — пойызға",
           "explain_ru": "Оба слова с передними гласными (ü, e), поэтому дательный падеж принимает -e.",
+          "explain_kk": "Екі сөзде де жіңішке дауыстылар (ü, e) болғандықтан, үндестік заңы бойынша барыс септігі -e жалғауын алады.",
           "audio": "tr/2-11/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы прибываем в отель и входим в ресторан»:",
+          "prompt_kk": "«Біз қонақүйге жетеміз және мейрамханаға кіреміз» деп айтыңыз:",
           "target_text": "Otele varıyoruz ve restorana giriyoruz.",
           "translation_ru": "Мы прибываем в отель и входим в ресторан.",
+          "translation_kk": "Біз қонақүйге жетеміз және мейрамханаға кіреміз.",
           "explain_ru": "Otel → otele (e — передняя гласная), restoran → restorana (a — задняя гласная).",
+          "explain_kk": "Otel → otele (e — жіңішке дауысты), restoran → restorana (a — жуан дауысты).",
           "audio": "tr/2-11/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Путь Айше: прослушайте скрипт и выберите правильный порядок действий:",
+          "prompt_kk": "Айшенің жолы: аудионы тыңдап, әрекеттердің дұрыс ретін таңдаңыз:",
           "transcript": "Ayşe otobüse biniyor. Okula varıyor. Derse başlıyor.",
           "options": [
             "садится в автобус, приезжает в школу, начинает урок",
@@ -180,8 +218,15 @@
             "выходит из автобуса, идёт в магазин, читает книгу",
             "приезжает на вокзал, входит в отель, отдыхает"
           ],
+          "options_kk": [
+            "автобусқа мінеді, мектепке жетеді, сабақты бастайды",
+            "пойызға мінеді, саябаққа барады, музыка тыңдайды",
+            "автобустан түседі, дүкенге барады, кітап оқиды",
+            "вокзалға келеді, қонақүйге кіреді, демалады"
+          ],
           "correct_index": 0,
           "explain_ru": "Otobüse biniyor (садится в автобус) → okula varıyor (прибывает в школу) → derse başlıyor (начинает урок).",
+          "explain_kk": "Otobüse biniyor (автобусқа мінеді) → okula varıyor (мектепке жетеді) → derse başlıyor (сабақты бастайды).",
           "audio": "tr/2-11/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «автобус»:",
+          "prompt_kk": "«Автобус» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "otobüs",
-          "accepted": ["otobüs"],
+          "accepted": [
+            "otobüs"
+          ],
           "explain_ru": "Otobüs — автобус.",
+          "explain_kk": "Otobüs — автобус.",
           "audio": "tr/2-11/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «поезд»:",
+          "prompt_kk": "«Пойыз» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "tren",
-          "accepted": ["tren"],
+          "accepted": [
+            "tren"
+          ],
           "explain_ru": "Tren — поезд.",
+          "explain_kk": "Tren — пойыз.",
           "audio": "tr/2-11/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает говорящий?",
+          "prompt_kk": "Сөйлеуші не істеп жатыр?",
           "transcript": "Yeni okula alışıyorum ve arkadaşlarıma teşekkür ediyorum.",
           "options": [
             "привыкает к новой школе и благодарит друзей",
@@ -216,8 +270,15 @@
             "смеётся над друзьями и входит в комнату",
             "верит учителю и бежит в парк"
           ],
+          "options_kk": [
+            "жаңа мектепке үйреніп жатыр және достарына алғыс айтады",
+            "мектептен кетеді және пойыз күтеді",
+            "достарына күледі және бөлмеге кіреді",
+            "мұғалімге сенеді және саябаққа жүгіреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Yeni okula alışıyorum (привыкаю к новой школе, от alışmak) и arkadaşlarıma teşekkür ediyorum (благодарю друзей, от teşekkür etmek).",
+          "explain_kk": "Yeni okula alışıyorum (жаңа мектепке үйреніп жатырмын, alışmak етістігінен) және arkadaşlarıma teşekkür ediyorum (достарыма алғыс айтамын, teşekkür etmek етістігінен).",
           "audio": "tr/2-11/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «верить»:",
+          "prompt_kk": "«Сену» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "inanmak",
-          "accepted": ["inanmak"],
+          "accepted": [
+            "inanmak"
+          ],
           "explain_ru": "İnanmak — верить (кому-чему: дательный падеж -a/-e).",
+          "explain_kk": "İnanmak — сену (кімге/неге: барыс септігі -a/-e).",
           "audio": "tr/2-11/ls-05.mp3"
         },
         {
@@ -235,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём говорится в реплике?",
+          "prompt_kk": "Репликада не туралы айтылған?",
           "transcript": "Ali babasına benziyor. Kardeşi de çok gülüyor.",
           "options": [
             "Али похож на своего папу, а его брат/сестра много смеётся",
@@ -242,8 +308,15 @@
             "Али входит в дом и начинает урок",
             "Али ждёт поезд на вокзале"
           ],
+          "options_kk": [
+            "Әли әкесіне ұқсайды, ал оның бауыры көп күледі",
+            "Әли әкесіне алғыс айтады және автобусқа мінеді",
+            "Әли үйге кіреді және сабақты бастайды",
+            "Әли вокзалда пойыз күтеді"
+          ],
           "correct_index": 0,
           "explain_ru": "Babasına benziyor (похож на папу, от benzemek), çok gülüyor (много смеётся, от gülmek).",
+          "explain_kk": "Babasına benziyor (әкесіне ұқсайды, benzemek етістігінен), çok gülüyor (көп күледі, gülmek етістігінен).",
           "audio": "tr/2-11/ls-06.mp3"
         },
         {
@@ -251,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите фразу «в поезд» (в дательном падеже):",
+          "prompt_kk": "«Пойызға» (барыс септігінде) сөзін тыңдап, жазыңыз:",
           "transcript": "trene",
-          "accepted": ["trene"],
+          "accepted": [
+            "trene"
+          ],
           "explain_ru": "Tren + e → trene (в поезд / на поезд).",
+          "explain_kk": "Tren + e → trene (пойызға).",
           "audio": "tr/2-11/ls-07.mp3"
         },
         {
@@ -261,6 +338,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда присоединяется и куда входит Мехмет?",
+          "prompt_kk": "Мехмет неге қосылады және қайда кіреді?",
           "transcript": "Mehmet derse katılıyor, sonra kütüphaneye giriyor.",
           "options": [
             "присоединяется к уроку, потом входит в библиотеку",
@@ -268,8 +346,15 @@
             "привыкает к городу, потом идёт в банк",
             "благодарит друга, потом выходит из дома"
           ],
+          "options_kk": [
+            "сабаққа қосылады, сосын кітапханаға кіреді",
+            "автобусқа мінеді, сосын вокзалға барады",
+            "қалаға үйренеді, сосын банкке барады",
+            "досына алғыс айтады, сосын үйден шығады"
+          ],
           "correct_index": 0,
           "explain_ru": "Derse katılıyor (от katılmak — присоединяться), kütüphaneye giriyor (от girmek — входить).",
+          "explain_kk": "Derse katılıyor (katılmak — қосылу/қатысу), kütüphaneye giriyor (girmek — кіру).",
           "audio": "tr/2-11/ls-08.mp3"
         }
       ]
@@ -281,9 +366,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите -a/-e: «Tren___ biniyorum» (введите слово целиком с окончанием):",
+          "prompt_kk": "-a/-e жалғауын қосыңыз: «Tren___ biniyorum» (сөзді жалғауымен толық жазыңыз):",
           "source_text": "Tren___ biniyorum",
-          "accepted": ["trene", "Trene biniyorum"],
+          "accepted": [
+            "trene",
+            "Trene biniyorum"
+          ],
           "explain_ru": "Tren заканчивается на согласную после передней гласной e → trene.",
+          "explain_kk": "Tren сөзі жіңішке e дауыстысынан кейін дауыссызға аяқталады → trene.",
           "audio": null
         },
         {
@@ -291,9 +381,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите -a/-e: «Oda___ giriyorum» (введите слово с окончанием):",
+          "prompt_kk": "-a/-e жалғауын қосыңыз: «Oda___ giriyorum» (сөзді жалғауымен жазыңыз):",
           "source_text": "Oda___ giriyorum",
-          "accepted": ["odaya", "Odaya giriyorum"],
+          "accepted": [
+            "odaya",
+            "Odaya giriyorum"
+          ],
           "explain_ru": "Oda заканчивается на гласную a, поэтому перед -a вставляется соединительная y → odaya.",
+          "explain_kk": "Oda сөзі a дауыстысына аяқталатындықтан, -a алдында y дәнекер дыбысы қойылады → odaya.",
           "audio": null
         },
         {
@@ -301,9 +396,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите -a/-e: «Ders___ başlıyoruz» (введите слово с окончанием):",
+          "prompt_kk": "-a/-e жалғауын қосыңыз: «Ders___ başlıyoruz» (сөзді жалғауымен жазыңыз):",
           "source_text": "Ders___ başlıyoruz",
-          "accepted": ["derse", "Derse başlıyoruz"],
+          "accepted": [
+            "derse",
+            "Derse başlıyoruz"
+          ],
           "explain_ru": "Ders имеет переднюю гласную e → derse (начинаем урок).",
+          "explain_kk": "Ders сөзінде жіңішке e дауыстысы бар → derse (сабақты бастаймыз).",
           "audio": null
         },
         {
@@ -311,9 +411,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите -a/-e: «Ben babam___ benziyorum» (введите слово с окончанием):",
+          "prompt_kk": "-a/-e жалғауын қосыңыз: «Ben babam___ benziyorum» (сөзді жалғауымен жазыңыз):",
           "source_text": "Ben babam___ benziyorum",
-          "accepted": ["babama", "Ben babama benziyorum"],
+          "accepted": [
+            "babama",
+            "Ben babama benziyorum"
+          ],
           "explain_ru": "Babam заканчивается на m после задней гласной a → babama (похож на папу).",
+          "explain_kk": "Babam сөзі жуан a дауыстысынан кейін m-ға аяқталады → babama (әкеме ұқсаймын).",
           "audio": null
         },
         {
@@ -321,13 +426,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы движения и начала с переводом:",
+          "prompt_kk": "Қозғалыс және бастау етістіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "binmek", "right": "садиться (в транспорт)" },
-            { "left": "girmek", "right": "входить" },
-            { "left": "varmak", "right": "прибывать" },
-            { "left": "başlamak", "right": "начинать" }
+            {
+              "left": "binmek",
+              "right": "садиться (в транспорт)"
+            },
+            {
+              "left": "girmek",
+              "right": "входить"
+            },
+            {
+              "left": "varmak",
+              "right": "прибывать"
+            },
+            {
+              "left": "başlamak",
+              "right": "начинать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "binmek",
+              "right": "міну (көлікке)"
+            },
+            {
+              "left": "girmek",
+              "right": "кіру"
+            },
+            {
+              "left": "varmak",
+              "right": "жету, келу"
+            },
+            {
+              "left": "başlamak",
+              "right": "бастау"
+            }
           ],
           "explain_ru": "Все четыре глагола требуют дательного падежа (-a/-e).",
+          "explain_kk": "Бұл төрт етістіктің бәрі барыс септігін (-a/-e) талап етеді.",
           "audio": null
         },
         {
@@ -335,13 +472,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы юнита с переводом:",
+          "prompt_kk": "Бөлім етістіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "benzemek", "right": "быть похожим" },
-            { "left": "inanmak", "right": "верить" },
-            { "left": "gülmek", "right": "смеяться" },
-            { "left": "katılmak", "right": "присоединяться" }
+            {
+              "left": "benzemek",
+              "right": "быть похожим"
+            },
+            {
+              "left": "inanmak",
+              "right": "верить"
+            },
+            {
+              "left": "gülmek",
+              "right": "смеяться"
+            },
+            {
+              "left": "katılmak",
+              "right": "присоединяться"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "benzemek",
+              "right": "ұқсау"
+            },
+            {
+              "left": "inanmak",
+              "right": "сену"
+            },
+            {
+              "left": "gülmek",
+              "right": "күлу"
+            },
+            {
+              "left": "katılmak",
+              "right": "қосылу, қатысу"
+            }
           ],
           "explain_ru": "Benzemek, inanmak, gülmek, katılmak — все они управляют дательным падежом.",
+          "explain_kk": "Benzemek, inanmak, gülmek, katılmak — барлығы барыс септігін меңгереді.",
           "audio": null
         },
         {
@@ -349,10 +518,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я сажусь в автобус»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Мен автобусқа мінемін»",
           "source_text": "Я сажусь в автобус.",
-          "bank": ["biniyorum", "ben", "otobüse"],
-          "accepted": ["Ben otobüse biniyorum"],
+          "source_text_kk": "Мен автобусқа мінемін.",
+          "bank": [
+            "biniyorum",
+            "ben",
+            "otobüse"
+          ],
+          "accepted": [
+            "Ben otobüse biniyorum"
+          ],
           "explain_ru": "Порядок слов: подлежащее (Ben) + дополнение в дательном падеже (otobüse) + глагол (biniyorum).",
+          "explain_kk": "Сөз тәртібі қазақшамен бірдей: бастауыш (Ben) + барыс септігіндегі толықтауыш (otobüse) + баяндауыш (biniyorum).",
           "audio": null
         },
         {
@@ -360,9 +538,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: поставьте слово «otobüs» в правильный падеж (дательный):",
+          "prompt_kk": "Қатені түзетіңіз: «otobüs» сөзін дұрыс барыс септігіне қойыңыз:",
           "buggy_text": "Ben otobüsa biniyorum.",
-          "accepted": ["Ben otobüse biniyorum."],
+          "accepted": [
+            "Ben otobüse biniyorum."
+          ],
           "explain_ru": "Последняя гласная в otobüs — передняя ü, поэтому по гармонии гласных нужен аффикс -e: otobüse.",
+          "explain_kk": "otobüs сөзіндегі соңғы дауысты — жіңішке ü, сондықтан үндестік заңы бойынша -e жалғанады: otobüse.",
           "audio": null
         }
       ]
@@ -374,21 +556,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Первый день: прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Бірінші күн: мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Ali yeni bir okula varıyor. Odaya giriyor. Arkadaşlarına teşekkür ediyor. Derse başlıyor.",
           "questions": [
             {
               "question_ru": "Что Али делает после того, как входит в комнату?",
+              "question_kk": "Әли бөлмеге кіргеннен кейін не істейді?",
               "options": [
                 "благодарит друзей и начинает урок",
                 "садится в автобус и едет домой",
                 "выходит из школы и звонит маме",
                 "идёт в ресторан и пьёт чай"
               ],
+              "options_kk": [
+                "достарына алғыс айтады және сабақты бастайды",
+                "автобусқа мініп, үйге кетеді",
+                "мектептен шығып, анасына қоңырау шалады",
+                "мейрамханаға барып, шай ішеді"
+              ],
               "correct_index": 0,
-              "accepted": ["благодарит друзей и начинает урок", "благодарит друзей", "начинает урок"]
+              "accepted": [
+                "благодарит друзей и начинает урок",
+                "благодарит друзей",
+                "начинает урок"
+              ],
+              "accepted_kk": [
+                "достарына алғыс айтады және сабақты бастайды",
+                "достарына алғыс айтады",
+                "сабақты бастайды"
+              ]
             }
           ],
           "explain_ru": "Arkadaşlarına teşekkür ediyor (благодарит друзей) и derse başlıyor (начинает урок).",
+          "explain_kk": "Arkadaşlarına teşekkür ediyor (достарына алғыс айтады) және derse başlıyor (сабақты бастайды).",
           "audio": null
         },
         {
@@ -396,10 +596,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «alışmak»?",
+          "prompt_kk": "«alışmak» етістігі нені білдіреді?",
           "question_text": "alışmak",
-          "options": ["привыкать", "прибывать", "верить", "смеяться"],
+          "options": [
+            "привыкать",
+            "прибывать",
+            "верить",
+            "смеяться"
+          ],
+          "options_kk": [
+            "үйрену, дағдылану",
+            "жету, келу",
+            "сену",
+            "күлу"
+          ],
           "correct_index": 0,
           "explain_ru": "Alışmak — привыкать (к чему-либо в дательном падеже: şehre alışmak).",
+          "explain_kk": "Alışmak — үйрену, дағдылану (неге: барыс септігімен, мысалы şehre alışmak).",
           "audio": "tr/2-11/w09.mp3"
         },
         {
@@ -407,10 +620,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «teşekkür etmek»?",
+          "prompt_kk": "«teşekkür etmek» етістігі нені білдіреді?",
           "question_text": "teşekkür etmek",
-          "options": ["благодарить", "присоединяться", "начинать", "быть похожим"],
+          "options": [
+            "благодарить",
+            "присоединяться",
+            "начинать",
+            "быть похожим"
+          ],
+          "options_kk": [
+            "алғыс айту, рақмет айту",
+            "қосылу, қатысу",
+            "бастау",
+            "ұқсау"
+          ],
           "correct_index": 0,
           "explain_ru": "Teşekkür etmek — благодарить (кого-либо в дательном падеже: sana teşekkür ediyorum).",
+          "explain_kk": "Teşekkür etmek — алғыс айту (кімге: барыс септігімен, мысалы sana teşekkür ediyorum).",
           "audio": "tr/2-11/w10.mp3"
         },
         {
@@ -418,11 +644,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «присоединяться»:",
+          "prompt_kk": "«Қосылу, қатысу» етістігін есте сақтаңыз:",
           "target_text": "katılmak",
           "translation_ru": "присоединяться",
+          "translation_kk": "қосылу, қатысу",
           "example_text": "Ben de derse katılıyorum.",
           "example_ru": "Я тоже присоединяюсь к уроку.",
+          "example_kk": "Мен де сабаққа қосыламын.",
           "explain_ru": "Katılmak требует дательного падежа -a/-e.",
+          "explain_kk": "Katılmak барыс септігін (-a/-e) талап етеді.",
           "audio": "tr/2-11/w08.mp3"
         },
         {
@@ -430,10 +660,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму дательного падежа для слова «hastane» (больница):",
+          "prompt_kk": "«hastane» (аурухана) сөзінің дұрыс барыс септігін таңдаңыз:",
           "question_text": "hastane + -a/-e",
-          "options": ["hastaneye", "hastanea", "hastanaya", "hastanede"],
+          "options": [
+            "hastaneye",
+            "hastanea",
+            "hastanaya",
+            "hastanede"
+          ],
           "correct_index": 0,
           "explain_ru": "После конечной гласной e вставляется буферная y и добавляется -e → hastaneye.",
+          "explain_kk": "Соңғы e дауыстысынан кейін y дәнекер дыбысы және -e жалғанады → hastaneye.",
           "audio": null
         },
         {
@@ -441,21 +678,42 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте мини-историю о поездке:",
+          "prompt_kk": "Сапар туралы шағын әңгімені оқыңыз:",
           "passage": "Sabah erken kalkıyorum. İstasyona varıyorum ve trene biniyorum. Yeni şehre alışıyorum ama hâlâ (всё ещё) köyümü seviyorum.",
+          "passage_kk": "Sabah erken kalkıyorum. İstasyona varıyorum ve trene biniyorum. Yeni şehre alışıyorum ama hâlâ (әлі де) köyümü seviyorum.",
           "questions": [
             {
               "question_ru": "На какой транспорт садится рассказчик на вокзале?",
+              "question_kk": "Әңгімелеуші вокзалда қандай көлікке мінеді?",
               "options": [
                 "на поезд (trene)",
                 "на автобус (otobüse)",
                 "в машину (arabaya)",
                 "идёт пешком"
               ],
+              "options_kk": [
+                "пойызға (trene)",
+                "автобусқа (otobüse)",
+                "көлікке (arabaya)",
+                "жаяу барады"
+              ],
               "correct_index": 0,
-              "accepted": ["на поезд", "поезд", "trene", "tren"]
+              "accepted": [
+                "на поезд",
+                "поезд",
+                "trene",
+                "tren"
+              ],
+              "accepted_kk": [
+                "пойызға",
+                "пойыз",
+                "trene",
+                "tren"
+              ]
             }
           ],
           "explain_ru": "İstasyona varıyorum ve trene biniyorum — Прибываю на вокзал и сажусь в поезд.",
+          "explain_kk": "İstasyona varıyorum ve trene biniyorum — Вокзалға жетемін де пойызға мінемін.",
           "audio": null
         },
         {
@@ -463,6 +721,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Sana inanıyorum»?",
+          "prompt_kk": "«Sana inanıyorum» нені білдіреді?",
           "question_text": "Sana inanıyorum.",
           "options": [
             "Я тебе верю.",
@@ -470,8 +729,15 @@
             "Я на тебя похож.",
             "Я тебя благодарю."
           ],
+          "options_kk": [
+            "Мен саған сенемін.",
+            "Мен саған күлемін.",
+            "Мен саған ұқсаймын.",
+            "Мен саған рақмет айтамын."
+          ],
           "correct_index": 0,
           "explain_ru": "Sana — дательный падеж от sen (тебе), inanıyorum — верю (от inanmak).",
+          "explain_kk": "Sana — sen есімдігінің барыс септігі (саған), inanıyorum — сенемін (inanmak етістігінен).",
           "audio": null
         },
         {
@@ -479,9 +745,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте шаги утреннего маршрута по порядку:",
-          "items_shuffled": ["Derse başlıyorum.", "Otobüse biniyorum.", "Okula varıyorum."],
-          "correct_order": ["Otobüse biniyorum.", "Okula varıyorum.", "Derse başlıyorum."],
+          "prompt_kk": "Таңғы бағыттың қадамдарын ретімен орналастырыңыз:",
+          "items_shuffled": [
+            "Derse başlıyorum.",
+            "Otobüse biniyorum.",
+            "Okula varıyorum."
+          ],
+          "correct_order": [
+            "Otobüse biniyorum.",
+            "Okula varıyorum.",
+            "Derse başlıyorum."
+          ],
           "explain_ru": "Сначала садимся в автобус (binmek), потом прибываем в школу (varmak), затем начинаем урок (başlamak).",
+          "explain_kk": "Алдымен автобусқа мінеміз (binmek), сосын мектепке жетеміз (varmak), одан кейін сабақты бастаймыз (başlamak).",
           "audio": null
         }
       ]

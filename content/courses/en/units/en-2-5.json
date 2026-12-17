@@ -5,6 +5,7 @@
   "order": 5,
   "slug": "2-5-describe-clothes",
   "title_ru": "Одежда",
+  "title_kk": "Киім",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-5-w01",
       "text": "shirt",
       "ru": "рубашка",
+      "kk": "жейде, көйлек (ерлер)",
       "audio": "en/2-5/w01.mp3"
     },
     {
       "id": "en-2-5-w02",
       "text": "dress",
       "ru": "платье",
+      "kk": "көйлек (әйелдер)",
       "audio": "en/2-5/w02.mp3"
     },
     {
       "id": "en-2-5-w03",
       "text": "jacket",
       "ru": "куртка",
+      "kk": "күртеше",
       "audio": "en/2-5/w03.mp3"
     },
     {
       "id": "en-2-5-w04",
       "text": "shoes",
       "ru": "туфли, обувь",
+      "kk": "туфли, аяқкиім",
       "audio": "en/2-5/w04.mp3"
     },
     {
       "id": "en-2-5-w05",
       "text": "socks",
       "ru": "носки",
+      "kk": "шұлық",
       "audio": "en/2-5/w05.mp3"
     },
     {
       "id": "en-2-5-w06",
       "text": "hat",
       "ru": "шапка, шляпа",
+      "kk": "бас киім, қалпақ",
       "audio": "en/2-5/w06.mp3"
     },
     {
       "id": "en-2-5-w07",
       "text": "jeans",
       "ru": "джинсы",
+      "kk": "джинсы",
       "audio": "en/2-5/w07.mp3"
     },
     {
       "id": "en-2-5-w08",
       "text": "coat",
       "ru": "пальто",
+      "kk": "пальто",
       "audio": "en/2-5/w08.mp3"
     },
     {
       "id": "en-2-5-w09",
       "text": "sweater",
       "ru": "свитер",
+      "kk": "свитер",
       "audio": "en/2-5/w09.mp3"
     },
     {
       "id": "en-2-5-w10",
       "text": "skirt",
       "ru": "юбка",
+      "kk": "белдемше (юбка)",
       "audio": "en/2-5/w10.mp3"
     },
     {
       "id": "en-2-5-w11",
       "text": "wear",
       "ru": "носить",
+      "kk": "кию",
       "audio": "en/2-5/w11.mp3"
     },
     {
       "id": "en-2-5-w12",
       "text": "size",
       "ru": "размер",
+      "kk": "өлшем",
       "audio": "en/2-5/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Что на мне? (1/2): опишите свою одежду (blue — «синий», black — «чёрный»):",
+          "prompt_kk": "Үстімде не бар? (1/2): киіміңізді сипаттаңыз (blue — «көк», black — «қара»):",
           "target_text": "I wear jeans, a blue shirt and black shoes.",
           "translation_ru": "Я ношу джинсы, синюю рубашку и чёрные туфли.",
+          "translation_kk": "Мен джинсы, көк жейде және қара туфли киемін.",
           "explain_ru": "Wear — носить (одежду); jeans и shoes употребляются без артикля a.",
+          "explain_kk": "Wear — кию (киімді); jeans және shoes a артиклінсіз қолданылады.",
           "audio": "en/2-5/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Что на мне? (2/2): расскажите про тёплую одежду (cold — «холодно», so — «поэтому»):",
+          "prompt_kk": "Үстімде не бар? (2/2): жылы киім туралы айтыңыз (cold — «суық», so — «сондықтан»):",
           "target_text": "Today it is cold, so I wear a coat and a hat.",
           "translation_ru": "Сегодня холодно, поэтому я ношу пальто и шапку.",
+          "translation_kk": "Бүгін суық, сондықтан мен пальто мен бас киім киемін.",
           "explain_ru": "Coat — пальто, hat — шапка / шляпа.",
+          "explain_kk": "Coat — пальто, hat — бас киім / қалпақ.",
           "audio": "en/2-5/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что на ней платье и юбка нравятся вашей сестре:",
+          "prompt_kk": "Әпкеңізге бұл көйлек пен ана белдемше ұнайтынын айтыңыз:",
           "target_text": "My sister likes this dress and that skirt.",
           "translation_ru": "Моей сестре нравится это платье и та юбка.",
+          "translation_kk": "Менің әпкеме мына көйлек пен ана белдемше ұнайды.",
           "explain_ru": "Dress — платье, skirt — юбка.",
+          "explain_kk": "Dress — көйлек, skirt — белдемше (юбка).",
           "audio": "en/2-5/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вам нужна новая куртка (new — «новый»):",
+          "prompt_kk": "Сізге жаңа күртеше керек екенін айтыңыз (new — «жаңа»):",
           "target_text": "I need a new jacket and warm socks.",
           "translation_ru": "Мне нужна новая куртка и тёплые носки.",
+          "translation_kk": "Маған жаңа күртеше мен жылы шұлық керек.",
           "explain_ru": "Jacket — куртка, socks — носки (warm — «тёплый»).",
+          "explain_kk": "Jacket — күртеше, socks — шұлық (warm — «жылы»).",
           "audio": "en/2-5/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, какой свитер носит ваш друг:",
+          "prompt_kk": "Досыңыздың қандай свитер киетінін айтыңыз:",
           "target_text": "My friend wears a big sweater.",
           "translation_ru": "Мой друг носит большой свитер.",
+          "translation_kk": "Менің досым үлкен свитер киеді.",
           "explain_ru": "Sweater — свитер; с he / my friend глагол получает -s: wears.",
+          "explain_kk": "Sweater — свитер; he / my friend-пен етістікке -s жалғанады: wears.",
           "audio": "en/2-5/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите о размере в магазине:",
+          "prompt_kk": "Дүкенде өлшем туралы сұраңыз:",
           "target_text": "Excuse me, what is your size?",
           "translation_ru": "Простите, какой у вас размер?",
+          "translation_kk": "Кешіріңіз, сіздің өлшеміңіз қандай?",
           "explain_ru": "Size — размер.",
+          "explain_kk": "Size — өлшем.",
           "audio": "en/2-5/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про рубашку и джинсы:",
+          "prompt_kk": "Жейде мен джинсы туралы айтыңыз:",
           "target_text": "He wears a nice shirt and jeans.",
           "translation_ru": "Он носит красивую рубашку и джинсы.",
+          "translation_kk": "Ол әдемі жейде мен джинсы киеді.",
           "explain_ru": "Shirt — рубашка, jeans — джинсы.",
+          "explain_kk": "Shirt — жейде, jeans — джинсы.",
           "audio": "en/2-5/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы носите носки и туфли:",
+          "prompt_kk": "Шұлық пен туфли киетініңізді айтыңыз:",
           "target_text": "I wear socks and shoes every day.",
           "translation_ru": "Я ношу носки и туфли каждый день.",
+          "translation_kk": "Мен күн сайын шұлық пен туфли киемін.",
           "explain_ru": "Socks — носки, shoes — туфли / обувь.",
+          "explain_kk": "Socks — шұлық, shoes — туфли / аяқкиім.",
           "audio": "en/2-5/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Два наряда (1/2): прослушайте скрипт (red — «красный», white — «белый», gray — «серый») и ответьте, что на ней:",
+          "prompt_kk": "Екі киім үлгісі (1/2): жазбаны тыңдап (red — «қызыл», white — «ақ», gray — «сұр»), оның үстінде не барын айтыңыз:",
           "transcript": "She wears a red dress and a white jacket. He wears jeans and a gray sweater.",
           "options": [
             "красное платье и белая куртка",
@@ -180,8 +218,15 @@
             "синяя рубашка и юбка",
             "чёрное пальто и шапка"
           ],
+          "options_kk": [
+            "қызыл көйлек пен ақ күртеше",
+            "джинсы мен сұр свитер",
+            "көк жейде мен белдемше",
+            "қара пальто мен бас киім"
+          ],
           "correct_index": 0,
           "explain_ru": "She wears a red dress and a white jacket — На ней красное платье и белая куртка.",
+          "explain_kk": "She wears a red dress and a white jacket — Ол қызыл көйлек пен ақ күртеше киген.",
           "audio": "en/2-5/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Два наряда (2/2): что на нём?",
+          "prompt_kk": "Екі киім үлгісі (2/2): оның (ер адамның) үстінде не бар?",
           "transcript": "She wears a red dress and a white jacket. He wears jeans and a gray sweater.",
           "options": [
             "джинсы и серый свитер",
@@ -196,8 +242,15 @@
             "рубашка и пальто",
             "шапка и носки"
           ],
+          "options_kk": [
+            "джинсы мен сұр свитер",
+            "қызыл көйлек пен ақ күртеше",
+            "жейде мен пальто",
+            "бас киім мен шұлық"
+          ],
           "correct_index": 0,
           "explain_ru": "He wears jeans and a gray sweater — На нём джинсы и серый свитер.",
+          "explain_kk": "He wears jeans and a gray sweater — Ол джинсы мен сұр свитер киген.",
           "audio": "en/2-5/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что ищет покупатель в магазине?",
+          "prompt_kk": "Сатып алушы дүкенде не іздеп жүр?",
           "transcript": "Hello! I need a small coat and a hat, please.",
           "options": [
             "маленькое пальто и шапку",
@@ -212,8 +266,15 @@
             "платье и туфли",
             "свитер и носки"
           ],
+          "options_kk": [
+            "кішкентай пальто мен бас киім",
+            "үлкен күртеше мен джинсы",
+            "көйлек пен туфли",
+            "свитер мен шұлық"
+          ],
           "correct_index": 0,
           "explain_ru": "A small coat and a hat — маленькое пальто и шапка.",
+          "explain_kk": "A small coat and a hat — кішкентай пальто мен бас киім.",
           "audio": "en/2-5/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что носит Анна на работу в офис?",
+          "prompt_kk": "Анна кеңсеге жұмысқа не киеді?",
           "transcript": "Anna works in an office. She wears a shirt and a skirt.",
           "options": [
             "рубашку и юбку",
@@ -228,8 +290,15 @@
             "пальто и шапку",
             "куртку и кроссовки"
           ],
+          "options_kk": [
+            "жейде мен белдемше",
+            "джинсы мен свитер",
+            "пальто мен бас киім",
+            "күртеше мен кроссовка"
+          ],
           "correct_index": 0,
           "explain_ru": "A shirt and a skirt — рубашка и юбка.",
+          "explain_kk": "A shirt and a skirt — жейде мен белдемше.",
           "audio": "en/2-5/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что не может найти Макс?",
+          "prompt_kk": "Макс не таба алмай жүр?",
           "transcript": "I have a problem. Where are my socks and my shoes?",
           "options": [
             "носки и туфли",
@@ -244,8 +314,15 @@
             "рубашку и джинсы",
             "пальто и свитер"
           ],
+          "options_kk": [
+            "шұлық пен туфлиін",
+            "күртеше мен бас киімін",
+            "жейде мен джинсысын",
+            "пальто мен свитерін"
+          ],
           "correct_index": 0,
           "explain_ru": "Socks and shoes — носки и туфли.",
+          "explain_kk": "Socks and shoes — шұлық пен туфли.",
           "audio": "en/2-5/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой размер нужен Эмме (small — «маленький»)?",
+          "prompt_kk": "Эммаға қандай өлшем керек (small — «кішкентай»)?",
           "transcript": "I like this sweater. Do you have it in size small?",
           "options": [
             "маленький (small)",
@@ -260,8 +338,15 @@
             "средний (medium)",
             "она не знает размер"
           ],
+          "options_kk": [
+            "кішкентай (small)",
+            "үлкен (big)",
+            "орташа (medium)",
+            "ол өлшемін білмейді"
+          ],
           "correct_index": 0,
           "explain_ru": "In size small — маленького размера.",
+          "explain_kk": "In size small — кішкентай өлшемде.",
           "audio": "en/2-5/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любит носить дедушка?",
+          "prompt_kk": "Атасы не кигенді жақсы көреді?",
           "transcript": "My grandfather wears a hat and a big coat in the park.",
           "options": [
             "шляпу и большое пальто",
@@ -276,8 +362,15 @@
             "свитер и рубашку",
             "только рубашку"
           ],
+          "options_kk": [
+            "қалпақ пен үлкен пальто",
+            "джинсы мен күртеше",
+            "свитер мен жейде",
+            "тек жейде"
+          ],
           "correct_index": 0,
           "explain_ru": "A hat and a big coat — шляпа и большое пальто.",
+          "explain_kk": "A hat and a big coat — қалпақ пен үлкен пальто.",
           "audio": "en/2-5/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I wear a jacket.",
-          "accepted": ["I wear a jacket."],
+          "accepted": [
+            "I wear a jacket."
+          ],
           "explain_ru": "I wear a jacket — Я ношу куртку.",
+          "explain_kk": "I wear a jacket — Мен күртеше киемін.",
           "audio": "en/2-5/ls-08.mp3"
         }
       ]
@@ -299,13 +396,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Единственное и множественное число: соедините существительное с его формой множественного числа:",
+          "prompt_kk": "Жекеше және көпше түр: зат есімді оның көпше түрімен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "shirt", "right": "shirts" },
-            { "left": "dress", "right": "dresses" },
-            { "left": "hat", "right": "hats" },
-            { "left": "skirt", "right": "skirts" }
+            {
+              "left": "shirt",
+              "right": "shirts"
+            },
+            {
+              "left": "dress",
+              "right": "dresses"
+            },
+            {
+              "left": "hat",
+              "right": "hats"
+            },
+            {
+              "left": "skirt",
+              "right": "skirts"
+            }
           ],
           "explain_ru": "После -ss добавляется -es (dress → dresses), к остальным — -s. А jeans, shoes, socks обычно всегда во множественном числе.",
+          "explain_kk": "-ss-тен кейін -es жалғанады (dress → dresses), қалғандарына — -s. Ал jeans, shoes, socks әдетте әрқашан көпше түрде болады.",
           "audio": null
         },
         {
@@ -313,9 +424,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении «Эти туфли новые» (these — «эти», new — «новый»):",
+          "prompt_kk": "«Мына туфлилер жаңа» сөйлеміндегі қатені түзетіңіз (these — «мына/бұлар», new — «жаңа»):",
           "buggy_text": "These shoe is new.",
-          "accepted": ["These shoes are new."],
+          "accepted": [
+            "These shoes are new."
+          ],
           "explain_ru": "После these существительное и глагол ставятся во множественном числе: These shoes are new.",
+          "explain_kk": "these-ден кейін зат есім мен етістік көпше түрде тұрады: These shoes are new.",
           "audio": null
         },
         {
@@ -323,10 +438,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Какой у вас размер?»:",
+          "prompt_kk": "Текшелер: «Сіздің өлшеміңіз қандай?» сұрағын құрастырыңыз:",
           "source_text": "Какой у вас размер?",
-          "bank": ["size", "what", "your", "is"],
-          "accepted": ["What is your size"],
+          "source_text_kk": "Сіздің өлшеміңіз қандай?",
+          "bank": [
+            "size",
+            "what",
+            "your",
+            "is"
+          ],
+          "accepted": [
+            "What is your size"
+          ],
           "explain_ru": "What is your size? — Какой у вас размер?",
+          "explain_kk": "What is your size? — Сіздің өлшеміңіз қандай?",
           "audio": null
         },
         {
@@ -334,13 +459,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы одежды с переводом:",
+          "prompt_kk": "Киім атауларын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "jacket", "right": "куртка" },
-            { "left": "coat", "right": "пальто" },
-            { "left": "sweater", "right": "свитер" },
-            { "left": "jeans", "right": "джинсы" }
+            {
+              "left": "jacket",
+              "right": "куртка"
+            },
+            {
+              "left": "coat",
+              "right": "пальто"
+            },
+            {
+              "left": "sweater",
+              "right": "свитер"
+            },
+            {
+              "left": "jeans",
+              "right": "джинсы"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "jacket",
+              "right": "күртеше"
+            },
+            {
+              "left": "coat",
+              "right": "пальто"
+            },
+            {
+              "left": "sweater",
+              "right": "свитер"
+            },
+            {
+              "left": "jeans",
+              "right": "джинсы"
+            }
           ],
           "explain_ru": "Jacket — куртка, coat — пальто, sweater — свитер, jeans — джинсы.",
+          "explain_kk": "Jacket — күртеше, coat — пальто, sweater — свитер, jeans — джинсы.",
           "audio": null
         },
         {
@@ -348,13 +505,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "shoes", "right": "туфли, обувь" },
-            { "left": "socks", "right": "носки" },
-            { "left": "wear", "right": "носить" },
-            { "left": "size", "right": "размер" }
+            {
+              "left": "shoes",
+              "right": "туфли, обувь"
+            },
+            {
+              "left": "socks",
+              "right": "носки"
+            },
+            {
+              "left": "wear",
+              "right": "носить"
+            },
+            {
+              "left": "size",
+              "right": "размер"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "shoes",
+              "right": "туфли, аяқкиім"
+            },
+            {
+              "left": "socks",
+              "right": "шұлық"
+            },
+            {
+              "left": "wear",
+              "right": "кию"
+            },
+            {
+              "left": "size",
+              "right": "өлшем"
+            }
           ],
           "explain_ru": "Shoes — туфли / обувь, socks — носки, wear — носить, size — размер.",
+          "explain_kk": "Shoes — туфли / аяқкиім, socks — шұлық, wear — кию, size — өлшем.",
           "audio": null
         },
         {
@@ -362,10 +551,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Она носит платье»:",
+          "prompt_kk": "«Ол көйлек киеді» сөйлемін құрастырыңыз:",
           "source_text": "Она носит платье.",
-          "bank": ["dress", "wears", "a", "she"],
-          "accepted": ["She wears a dress"],
+          "source_text_kk": "Ол көйлек киеді.",
+          "bank": [
+            "dress",
+            "wears",
+            "a",
+            "she"
+          ],
+          "accepted": [
+            "She wears a dress"
+          ],
           "explain_ru": "С she к глаголу wear добавляется -s: She wears a dress.",
+          "explain_kk": "she есімдігімен wear етістігіне -s жалғанады: She wears a dress.",
           "audio": null
         },
         {
@@ -373,9 +572,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении «Он носит свитер»:",
+          "prompt_kk": "«Ол свитер киеді» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "He wear a sweater.",
-          "accepted": ["He wears a sweater."],
+          "accepted": [
+            "He wears a sweater."
+          ],
           "explain_ru": "После he нужен суффикс -s: He wears a sweater.",
+          "explain_kk": "he-ден кейін -s жалғауы керек: He wears a sweater.",
           "audio": null
         },
         {
@@ -383,9 +586,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «юбка» на английский:",
+          "prompt_kk": "«белдемше (юбка)» сөзін ағылшыншаға аударыңыз:",
           "source_text": "юбка",
-          "accepted": ["skirt"],
+          "source_text_kk": "белдемше (юбка)",
+          "accepted": [
+            "skirt"
+          ],
           "explain_ru": "Skirt — юбка.",
+          "explain_kk": "Skirt — белдемше (юбка).",
           "audio": null
         }
       ]
@@ -397,22 +605,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В магазине: прочитайте диалог (Medium — «средний», blue — «синий») и ответьте на вопросы:",
+          "prompt_kk": "Дүкенде: диалогты оқып (Medium — «орташа», blue — «көк»), сұрақтарға жауап беріңіз:",
           "passage": "— Hello. I need a jacket. — What size? — Medium. — Here is a blue jacket. — Thank you.",
           "questions": [
             {
               "question_ru": "Что покупает человек?",
-              "options": ["куртку", "пальто", "рубашку", "свитер"],
+              "question_kk": "Адам не сатып алып жатыр?",
+              "options": [
+                "куртку",
+                "пальто",
+                "рубашку",
+                "свитер"
+              ],
+              "options_kk": [
+                "күртеше",
+                "пальто",
+                "жейде",
+                "свитер"
+              ],
               "correct_index": 0,
-              "accepted": ["куртку", "jacket"]
+              "accepted": [
+                "куртку",
+                "jacket"
+              ],
+              "accepted_kk": [
+                "күртеше",
+                "jacket"
+              ]
             },
             {
               "question_ru": "Какой размер ему нужен?",
-              "options": ["средний", "маленький", "большой", "он не сказал"],
+              "question_kk": "Оған қандай өлшем керек?",
+              "options": [
+                "средний",
+                "маленький",
+                "большой",
+                "он не сказал"
+              ],
+              "options_kk": [
+                "орташа",
+                "кішкентай",
+                "үлкен",
+                "ол айтқан жоқ"
+              ],
               "correct_index": 0,
-              "accepted": ["средний", "Medium", "medium"]
+              "accepted": [
+                "средний",
+                "Medium",
+                "medium"
+              ],
+              "accepted_kk": [
+                "орташа",
+                "Medium",
+                "medium"
+              ]
             }
           ],
           "explain_ru": "I need a jacket — Мне нужна куртка; Medium — средний размер.",
+          "explain_kk": "I need a jacket — Маған күртеше керек; Medium — орташа өлшем.",
           "audio": null
         },
         {
@@ -420,10 +670,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «coat»:",
+          "prompt_kk": "«coat» сөзінің аудармасын таңдаңыз:",
           "question_text": "coat",
-          "options": ["пальто", "куртка", "свитер", "рубашка"],
+          "options": [
+            "пальто",
+            "куртка",
+            "свитер",
+            "рубашка"
+          ],
+          "options_kk": [
+            "пальто",
+            "күртеше",
+            "свитер",
+            "жейде"
+          ],
           "correct_index": 0,
           "explain_ru": "Coat — пальто.",
+          "explain_kk": "Coat — пальто.",
           "audio": null
         },
         {
@@ -431,10 +694,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «sweater»:",
+          "prompt_kk": "«sweater» сөзінің аудармасын таңдаңыз:",
           "question_text": "sweater",
-          "options": ["свитер", "юбка", "платье", "шапка"],
+          "options": [
+            "свитер",
+            "юбка",
+            "платье",
+            "шапка"
+          ],
+          "options_kk": [
+            "свитер",
+            "белдемше",
+            "көйлек",
+            "бас киім"
+          ],
           "correct_index": 0,
           "explain_ru": "Sweater — свитер.",
+          "explain_kk": "Sweater — свитер.",
           "audio": null
         },
         {
@@ -442,10 +718,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «skirt»:",
+          "prompt_kk": "«skirt» сөзінің аудармасын таңдаңыз:",
           "question_text": "skirt",
-          "options": ["юбка", "рубашка", "платье", "носки"],
+          "options": [
+            "юбка",
+            "рубашка",
+            "платье",
+            "носки"
+          ],
+          "options_kk": [
+            "белдемше (юбка)",
+            "жейде",
+            "көйлек",
+            "шұлық"
+          ],
           "correct_index": 0,
           "explain_ru": "Skirt — юбка (не путайте со словом shirt — рубашка).",
+          "explain_kk": "Skirt — белдемше (shirt — жейде сөзімен шатастырмаңыз).",
           "audio": null
         },
         {
@@ -453,10 +742,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «shirt»:",
+          "prompt_kk": "«shirt» сөзінің аудармасын таңдаңыз:",
           "question_text": "shirt",
-          "options": ["рубашка", "юбка", "куртка", "обувь"],
+          "options": [
+            "рубашка",
+            "юбка",
+            "куртка",
+            "обувь"
+          ],
+          "options_kk": [
+            "жейде",
+            "белдемше",
+            "күртеше",
+            "аяқкиім"
+          ],
           "correct_index": 0,
           "explain_ru": "Shirt — рубашка.",
+          "explain_kk": "Shirt — жейде.",
           "audio": null
         },
         {
@@ -464,10 +766,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «hat»:",
+          "prompt_kk": "«hat» сөзінің аудармасын таңдаңыз:",
           "question_text": "hat",
-          "options": ["шапка, шляпа", "пальто", "носки", "размер"],
+          "options": [
+            "шапка, шляпа",
+            "пальто",
+            "носки",
+            "размер"
+          ],
+          "options_kk": [
+            "бас киім, қалпақ",
+            "пальто",
+            "шұлық",
+            "өлшем"
+          ],
           "correct_index": 0,
           "explain_ru": "Hat — шапка, шляпа.",
+          "explain_kk": "Hat — бас киім, қалпақ.",
           "audio": null
         },
         {
@@ -475,9 +790,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не предмет одежды):",
-          "items": ["dress", "jeans", "socks", "size"],
+          "prompt_kk": "Артық сөзді табыңыз (киім түрі емес):",
+          "items": [
+            "dress",
+            "jeans",
+            "socks",
+            "size"
+          ],
           "odd_index": 3,
           "explain_ru": "Size — «размер», а dress, jeans и socks — предметы одежды.",
+          "explain_kk": "Size — «өлшем», ал dress, jeans және socks — киім түрлері.",
           "audio": null
         },
         {
@@ -485,16 +807,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий текст и ответьте на вопрос:",
+          "prompt_kk": "Қысқа мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Kate goes to a shop with her friend. Kate needs new shoes and socks. Her friend wants a nice dress.",
           "questions": [
             {
               "question_ru": "Что хочет купить подруга Кейт?",
-              "options": ["платье", "туфли", "носки", "джинсы"],
+              "question_kk": "Кейттің досы не сатып алғысы келеді?",
+              "options": [
+                "платье",
+                "туфли",
+                "носки",
+                "джинсы"
+              ],
+              "options_kk": [
+                "көйлек",
+                "туфли",
+                "шұлық",
+                "джинсы"
+              ],
               "correct_index": 0,
-              "accepted": ["платье", "dress", "a nice dress"]
+              "accepted": [
+                "платье",
+                "dress",
+                "a nice dress"
+              ],
+              "accepted_kk": [
+                "көйлек",
+                "dress",
+                "a nice dress"
+              ]
             }
           ],
           "explain_ru": "Her friend wants a nice dress — Её подруга хочет красивое платье.",
+          "explain_kk": "Her friend wants a nice dress — Оның досы әдемі көйлек алғысы келеді.",
           "audio": null
         }
       ]

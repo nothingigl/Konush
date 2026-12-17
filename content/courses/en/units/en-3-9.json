@@ -5,6 +5,7 @@
   "order": 9,
   "slug": "3-9-discuss-the-weekend",
   "title_ru": "Выходные",
+  "title_kk": "Демалыс күндері",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-9-w01",
       "text": "weekend",
       "ru": "выходные",
+      "kk": "демалыс күндері",
       "audio": "en/3-9/w01.mp3"
     },
     {
       "id": "en-3-9-w02",
       "text": "Saturday",
       "ru": "суббота",
+      "kk": "сенбі",
       "audio": "en/3-9/w02.mp3"
     },
     {
       "id": "en-3-9-w03",
       "text": "Sunday",
       "ru": "воскресенье",
+      "kk": "жексенбі",
       "audio": "en/3-9/w03.mp3"
     },
     {
       "id": "en-3-9-w04",
       "text": "sleep in",
       "ru": "поспать подольше",
+      "kk": "ұзағырақ ұйықтау",
       "audio": "en/3-9/w04.mp3"
     },
     {
       "id": "en-3-9-w05",
       "text": "stay home",
       "ru": "остаться дома",
+      "kk": "үйде қалу",
       "audio": "en/3-9/w05.mp3"
     },
     {
       "id": "en-3-9-w06",
       "text": "go out",
       "ru": "выйти куда-то",
+      "kk": "қыдыру, бір жаққа шығу",
       "audio": "en/3-9/w06.mp3"
     },
     {
       "id": "en-3-9-w07",
       "text": "lazy",
       "ru": "ленивый",
+      "kk": "жалқау",
       "audio": "en/3-9/w07.mp3"
     },
     {
       "id": "en-3-9-w08",
       "text": "barbecue",
       "ru": "барбекю",
+      "kk": "барбекю",
       "audio": "en/3-9/w08.mp3"
     },
     {
       "id": "en-3-9-w09",
       "text": "usually",
       "ru": "обычно",
+      "kk": "әдетте",
       "audio": "en/3-9/w09.mp3"
     },
     {
       "id": "en-3-9-w10",
       "text": "sometimes",
       "ru": "иногда",
+      "kk": "кейде",
       "audio": "en/3-9/w10.mp3"
     },
     {
       "id": "en-3-9-w11",
       "text": "nothing special",
       "ru": "ничего особенного",
+      "kk": "ерекше ештеңе жоқ",
       "audio": "en/3-9/w11.mp3"
     },
     {
       "id": "en-3-9-w12",
       "text": "free day",
       "ru": "свободный день",
+      "kk": "бос күн",
       "audio": "en/3-9/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мои выходные (1/2): расскажите про субботу и привычку спать подольше:",
+          "prompt_kk": "Менің демалыс күндерім (1/2): сенбі және ұзағырақ ұйықтау әдетіңіз туралы айтыңыз:",
           "target_text": "On weekends I usually sleep in. On Saturday I go out with friends.",
           "translation_ru": "По выходным я обычно сплю подольше. В субботу я выхожу куда-то с друзьями.",
+          "translation_kk": "Демалыс күндері мен әдетте ұзағырақ ұйықтаймын. Сенбіде достарыммен қыдыруға шығамын.",
           "explain_ru": "Usually стоит перед смысловым глаголом: I usually sleep in. С днями недели используется предлог on: on Saturday.",
+          "explain_kk": "Usually негізгі етістіктің алдында тұрады: I usually sleep in. Апта күндерімен on предлогы қолданылады: on Saturday.",
           "audio": "en/3-9/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мои выходные (2/2): расскажите про воскресенье и барбекю:",
+          "prompt_kk": "Менің демалыс күндерім (2/2): жексенбі және барбекю туралы айтыңыз:",
           "target_text": "On Sunday I stay home and relax. Sometimes we have a barbecue.",
           "translation_ru": "В воскресенье я остаюсь дома и отдыхаю. Иногда мы устраиваем барбекю.",
+          "translation_kk": "Жексенбіде мен үйде қалып демаламын. Кейде біз барбекю жасаймыз.",
           "explain_ru": "Stay home — оставаться дома; sometimes — иногда; have a barbecue — устраивать барбекю.",
+          "explain_kk": "Stay home — үйде қалу; sometimes — кейде; have a barbecue — барбекю ұйымдастыру.",
           "audio": "en/3-9/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в свободный день вы любите ленивое утро:",
+          "prompt_kk": "Бос күніңізде асықпайтын жайбарақат таңды жақсы көретініңізді айтыңыз:",
           "target_text": "On my free day I like a lazy morning.",
           "translation_ru": "В мой свободный день я люблю ленивое утро.",
+          "translation_kk": "Бос күнімде мен жалқау таңды жақсы көремін.",
           "explain_ru": "Free day — свободный день; lazy — ленивый.",
+          "explain_kk": "Free day — бос күн; lazy — жалқау.",
           "audio": "en/3-9/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в эти выходные нет ничего особенного:",
+          "prompt_kk": "Бұл демалыста ерекше ештеңе жоқ екенін айтыңыз:",
           "target_text": "This weekend? Nothing special. I just stay home.",
           "translation_ru": "В эти выходные? Ничего особенного. Я просто останусь дома.",
+          "translation_kk": "Бұл демалыс күндері ме? Ерекше ештеңе жоқ. Мен жай ғана үйде қаламын.",
           "explain_ru": "Nothing special — ничего особенного; stay home — оставаться дома.",
+          "explain_kk": "Nothing special — ерекше ештеңе жоқ; stay home — үйде қалу.",
           "audio": "en/3-9/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите друга, что он обычно делает по выходным:",
+          "prompt_kk": "Досыңыздан демалыс күндері әдетте не істейтінін сұраңыз:",
           "target_text": "What do you usually do on the weekend?",
           "translation_ru": "Что ты обычно делаешь на выходных?",
+          "translation_kk": "Сен демалыс күндері әдетте не істейсің?",
           "explain_ru": "On the weekend — на выходных; usually — обычно.",
+          "explain_kk": "On the weekend — демалыс күндері; usually — әдетте.",
           "audio": "en/3-9/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что иногда в субботу вы ходите в кино:",
+          "prompt_kk": "Кейде сенбіде кинотеатрға баратыныңызды айтыңыз:",
           "target_text": "Sometimes on Saturday I go out to the cinema.",
           "translation_ru": "Иногда в субботу я выхожу в кинотеатр.",
+          "translation_kk": "Кейде сенбіде мен кинотеатрға шығамын.",
           "explain_ru": "Sometimes — иногда, Saturday — суббота, go out — выходить куда-то.",
+          "explain_kk": "Sometimes — кейде, Saturday — сенбі, go out — бір жаққа шығу.",
           "audio": "en/3-9/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пригласите соседа на барбекю во дворе в воскресенье:",
+          "prompt_kk": "Көршіңізді жексенбіде ауладағы барбекюге шақырыңыз:",
           "target_text": "We have a barbecue in the yard on Sunday. Would you like to come?",
           "translation_ru": "У нас барбекю во дворе в воскресенье. Хочешь прийти?",
+          "translation_kk": "Жексенбіде аулада барбекю жасаймыз. Келгің келе ме?",
           "explain_ru": "Barbecue — барбекю, on Sunday — в воскресенье.",
+          "explain_kk": "Barbecue — барбекю, on Sunday — жексенбіде.",
           "audio": "en/3-9/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня у вас свободный день и вы хотите поспать подольше:",
+          "prompt_kk": "Бүгін бос күніңіз екенін және ұзағырақ ұйықтағыңыз келетінін айтыңыз:",
           "target_text": "Today is my free day, so I want to sleep in.",
           "translation_ru": "Сегодня мой свободный день, поэтому я хочу поспать подольше.",
+          "translation_kk": "Бүгін менің бос күнім, сондықтан ұзағырақ ұйықтағым келеді.",
           "explain_ru": "Free day — свободный день, sleep in — поспать подольше.",
+          "explain_kk": "Free day — бос күн, sleep in — ұзағырақ ұйықтау.",
           "audio": "en/3-9/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ленивый день: прослушайте рассказ и ответьте, что делает говорящий:",
+          "prompt_kk": "Жалқау күн: әңгімені тыңдап, сөйлеушінің не істейтінін таңдаңыз:",
           "transcript": "This weekend I have a lazy day. Nothing special. I sleep in and watch movies.",
           "options": [
             "спит подольше и смотрит фильмы",
@@ -180,8 +218,15 @@
             "едет в аэропорт",
             "готовит барбекю для гостей"
           ],
+          "options_kk": [
+            "ұзағырақ ұйықтап, фильмдер көреді",
+            "жұмысқа барып, есеп жазады",
+            "әуежайға барады",
+            "қонақтарға барбекю дайындайды"
+          ],
           "correct_index": 0,
           "explain_ru": "I sleep in and watch movies — Я сплю подольше и смотрю фильмы.",
+          "explain_kk": "I sleep in and watch movies — Мен ұзағырақ ұйықтап, фильмдер көремін.",
           "audio": "en/3-9/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна обычно делает в субботу вечером?",
+          "prompt_kk": "Анна сенбі күні кешке әдетте не істейді?",
           "transcript": "On Saturday evening Anna usually likes to go out with her friends.",
           "options": [
             "выходит куда-то с друзьями",
@@ -196,8 +242,15 @@
             "ложится спать рано",
             "убирает квартиру"
           ],
+          "options_kk": [
+            "достарымен қыдыруға шығады",
+            "үйде қалып оқиды",
+            "ерте ұйықтауға жатады",
+            "пәтерін жинайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Usually likes to go out with her friends — обычно любит выходить куда-то с друзьями.",
+          "explain_kk": "Usually likes to go out with her friends — әдетте достарымен қыдыруға шыққанды ұнатады.",
           "audio": "en/3-9/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие планы у Тома на воскресенье?",
+          "prompt_kk": "Томның жексенбіге қандай жоспарлары бар?",
           "transcript": "Tom says: On Sunday I stay home. Nothing special, I just read and drink tea.",
           "options": [
             "остаться дома, почитать и попить чаю",
@@ -212,8 +266,15 @@
             "поехать в горы на поезде",
             "встретиться с начальником"
           ],
+          "options_kk": [
+            "үйде қалып, кітап оқып, шай ішу",
+            "футбол матчына бару",
+            "пойызбен тауға бару",
+            "бастықпен кездесу"
+          ],
           "correct_index": 0,
           "explain_ru": "Stay home — остаться дома; nothing special — ничего особенного.",
+          "explain_kk": "Stay home — үйде қалу; nothing special — ерекше ештеңе жоқ.",
           "audio": "en/3-9/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда семья устраивает барбекю?",
+          "prompt_kk": "Отбасы барбекюді қашан жасайды?",
           "transcript": "When the weather is warm and sunny, we sometimes have a barbecue in the yard.",
           "options": [
             "иногда, когда погода тёплая и солнечная",
@@ -228,8 +290,15 @@
             "только зимой в снег",
             "никогда"
           ],
+          "options_kk": [
+            "кейде, ауа райы жылы әрі шуақты болғанда",
+            "әр дүйсенбі таңертең",
+            "тек қыста қар жауғанда",
+            "ешқашан"
+          ],
           "correct_index": 0,
           "explain_ru": "Sometimes have a barbecue — иногда устраиваем барбекю.",
+          "explain_kk": "Sometimes have a barbecue — кейде барбекю жасаймыз.",
           "audio": "en/3-9/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Кейт рада пятнице?",
+          "prompt_kk": "Кейт жұма күніне неге қуанышты?",
           "transcript": "Kate is happy because Saturday is her free day. She can sleep in until ten.",
           "options": [
             "в субботу у неё свободный день и можно поспать подольше",
@@ -244,8 +314,15 @@
             "в субботу она работает полный день",
             "в субботу она переезжает"
           ],
+          "options_kk": [
+            "сенбіде оның бос күні және ұзағырақ ұйықтауға болады",
+            "сенбіде оның емтиханы бар",
+            "сенбіде ол толық күн жұмыс істейді",
+            "сенбіде ол көшеді"
+          ],
           "correct_index": 0,
           "explain_ru": "Free day — свободный день; sleep in — поспать подольше.",
+          "explain_kk": "Free day — бос күн; sleep in — ұзағырақ ұйықтау.",
           "audio": "en/3-9/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой выходной любит Макс?",
+          "prompt_kk": "Макс қандай демалыс күнін жақсы көреді?",
           "transcript": "Max works hard all week, so on Sunday he wants a lazy day at home.",
           "options": [
             "ленивый день дома",
@@ -260,8 +338,15 @@
             "шумную вечеринку до полуночи",
             "тренировку на стадионе"
           ],
+          "options_kk": [
+            "үйдегі жалқау күн",
+            "автобуспен ұзақ сапар",
+            "түн ортасына дейінгі шулы кеш",
+            "стадиондағы жаттығу"
+          ],
           "correct_index": 0,
           "explain_ru": "A lazy day at home — ленивый день дома.",
+          "explain_kk": "A lazy day at home — үйдегі жайбарақат жалқау күн.",
           "audio": "en/3-9/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что обычно делает Али на выходных?",
+          "prompt_kk": "Әли демалыс күндері әдетте не істейді?",
           "transcript": "On the weekend Ali usually visits his parents and cooks dinner with them.",
           "options": [
             "навещает родителей и готовит с ними ужин",
@@ -276,8 +362,15 @@
             "работает в офисе",
             "летит на самолёте"
           ],
+          "options_kk": [
+            "ата-анасына барып, бірге кешкі ас дайындайды",
+            "сауда орталығына барады",
+            "кеңседе жұмыс істейді",
+            "ұшақпен ұшады"
+          ],
           "correct_index": 0,
           "explain_ru": "On the weekend Ali usually visits his parents — На выходных Али обычно навещает родителей.",
+          "explain_kk": "On the weekend Ali usually visits his parents — Демалыс күндері Әли әдетте ата-анасына барады.",
           "audio": "en/3-9/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "On Sunday I stay home.",
-          "accepted": ["On Sunday I stay home."],
+          "accepted": [
+            "On Sunday I stay home."
+          ],
           "explain_ru": "On Sunday — в воскресенье; stay home — оставаться дома.",
+          "explain_kk": "On Sunday — жексенбіде; stay home — үйде қалу.",
           "audio": "en/3-9/ls-08.mp3"
         }
       ]
@@ -299,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Частота: выберите подходящее по смыслу слово (usually / never) и впишите его в пропуск:",
+          "prompt_kk": "Жиілік: мағынасына сай сөзді (usually / never) таңдап, бос орынға жазыңыз:",
           "source_text": "I ___ sleep in on Sunday.",
-          "accepted": ["usually"],
+          "accepted": [
+            "usually"
+          ],
           "explain_ru": "Usually — обычно. В воскресенье люди обычно спят подольше: I usually sleep in on Sunday.",
+          "explain_kk": "Usually — әдетте. Жексенбіде адамдар әдетте ұзағырақ ұйықтайды: I usually sleep in on Sunday.",
           "audio": null
         },
         {
@@ -309,10 +410,23 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Что ты делаешь на выходных?»:",
+          "prompt_kk": "Текшелер: «Демалыс күндері не істейсің?» сұрағын құрастырыңыз:",
           "source_text": "Что ты делаешь на выходных?",
-          "bank": ["do", "what", "you", "do", "weekend", "on", "the"],
-          "accepted": ["What do you do on the weekend"],
+          "source_text_kk": "Демалыс күндері не істейсің?",
+          "bank": [
+            "do",
+            "what",
+            "you",
+            "do",
+            "weekend",
+            "on",
+            "the"
+          ],
+          "accepted": [
+            "What do you do on the weekend"
+          ],
           "explain_ru": "Первое do — вспомогательный глагол для вопроса, второе do — смысловой глагол «делать».",
+          "explain_kk": "Бірінші do — сұраққа арналған көмекші етістік, екінші do — «істеу» мағынасындағы негізгі етістік.",
           "audio": null
         },
         {
@@ -320,9 +434,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в порядке слов с наречием частоты:",
+          "prompt_kk": "Жиілік үстеуімен сөз тәртібіндегі қатені түзетіңіз:",
           "buggy_text": "I go usually out",
-          "accepted": ["I usually go out."],
+          "accepted": [
+            "I usually go out."
+          ],
           "explain_ru": "Наречие частоты usually ставится перед смысловым глаголом: I usually go out.",
+          "explain_kk": "usually жиілік үстеуі негізгі етістіктің алдында тұрады: I usually go out.",
           "audio": null
         },
         {
@@ -330,13 +448,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините фразы о выходных с переводом:",
+          "prompt_kk": "Демалыс күндеріне қатысты тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "sleep in", "right": "поспать подольше" },
-            { "left": "stay home", "right": "остаться дома" },
-            { "left": "go out", "right": "выйти куда-то" },
-            { "left": "free day", "right": "свободный день" }
+            {
+              "left": "sleep in",
+              "right": "поспать подольше"
+            },
+            {
+              "left": "stay home",
+              "right": "остаться дома"
+            },
+            {
+              "left": "go out",
+              "right": "выйти куда-то"
+            },
+            {
+              "left": "free day",
+              "right": "свободный день"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "sleep in",
+              "right": "ұзағырақ ұйықтау"
+            },
+            {
+              "left": "stay home",
+              "right": "үйде қалу"
+            },
+            {
+              "left": "go out",
+              "right": "қыдыру, бір жаққа шығу"
+            },
+            {
+              "left": "free day",
+              "right": "бос күн"
+            }
           ],
           "explain_ru": "Sleep in — поспать подольше, stay home — остаться дома, go out — выйти куда-то, free day — свободный день.",
+          "explain_kk": "Sleep in — ұзағырақ ұйықтау, stay home — үйде қалу, go out — бір жаққа шығу, free day — бос күн.",
           "audio": null
         },
         {
@@ -344,13 +494,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные слова юнита с переводом:",
+          "prompt_kk": "Бөлімнің қалған сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "lazy", "right": "ленивый" },
-            { "left": "barbecue", "right": "барбекю" },
-            { "left": "sometimes", "right": "иногда" },
-            { "left": "nothing special", "right": "ничего особенного" }
+            {
+              "left": "lazy",
+              "right": "ленивый"
+            },
+            {
+              "left": "barbecue",
+              "right": "барбекю"
+            },
+            {
+              "left": "sometimes",
+              "right": "иногда"
+            },
+            {
+              "left": "nothing special",
+              "right": "ничего особенного"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "lazy",
+              "right": "жалқау"
+            },
+            {
+              "left": "barbecue",
+              "right": "барбекю"
+            },
+            {
+              "left": "sometimes",
+              "right": "кейде"
+            },
+            {
+              "left": "nothing special",
+              "right": "ерекше ештеңе жоқ"
+            }
           ],
           "explain_ru": "Lazy — ленивый, barbecue — барбекю, sometimes — иногда, nothing special — ничего особенного.",
+          "explain_kk": "Lazy — жалқау, barbecue — барбекю, sometimes — кейде, nothing special — ерекше ештеңе жоқ.",
           "audio": null
         },
         {
@@ -358,13 +540,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Иногда у нас барбекю»:",
+          "prompt_kk": "«Кейде біз барбекю жасаймыз» сөйлемін құрастырыңыз:",
           "source_text": "Иногда у нас барбекю.",
-          "bank": ["have", "we", "a", "barbecue", "sometimes"],
+          "source_text_kk": "Кейде біз барбекю жасаймыз.",
+          "bank": [
+            "have",
+            "we",
+            "a",
+            "barbecue",
+            "sometimes"
+          ],
           "accepted": [
             "Sometimes we have a barbecue",
             "We sometimes have a barbecue"
           ],
           "explain_ru": "Sometimes может стоять в начале предложения или перед смысловым глаголом.",
+          "explain_kk": "Sometimes сөйлем басында немесе негізгі етістіктің алдында тұра алады.",
           "audio": null
         },
         {
@@ -372,9 +563,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с предлогом перед днём недели:",
+          "prompt_kk": "Апта күнінің алдындағы предлог қатесін түзетіңіз:",
           "buggy_text": "I relax in Saturday.",
-          "accepted": ["I relax on Saturday."],
+          "accepted": [
+            "I relax on Saturday."
+          ],
           "explain_ru": "С днями недели используется предлог on: on Saturday, on Sunday.",
+          "explain_kk": "Апта күндерімен on предлогы қолданылады: on Saturday, on Sunday.",
           "audio": null
         },
         {
@@ -382,9 +577,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «выходные»:",
+          "prompt_kk": "«Демалыс күндері» сөзін ағылшынша жазыңыз:",
           "source_text": "выходные",
-          "accepted": ["weekend"],
+          "source_text_kk": "демалыс күндері",
+          "accepted": [
+            "weekend"
+          ],
           "explain_ru": "Weekend — выходные (суббота и воскресенье).",
+          "explain_kk": "Weekend — демалыс күндері (сенбі мен жексенбі).",
           "audio": null
         }
       ]
@@ -396,30 +596,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Свободный день Бена: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Беннің бос күні: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Ben has a free day. He stays home, cooks lunch and relaxes. His friends invite him for a barbecue in the evening.",
           "questions": [
             {
               "question_ru": "Что делает Бен днём?",
+              "question_kk": "Бен күндіз не істейді?",
               "options": [
                 "остаётся дома, готовит обед и отдыхает",
                 "идёт в офис на встречу",
                 "едет в магазин за одеждой",
                 "летит к родителям"
               ],
+              "options_kk": [
+                "үйде қалады, түскі ас дайындайды және демалады",
+                "кеңсеге кездесуге барады",
+                "киім алуға дүкенге барады",
+                "ата-анасына ұшып барады"
+              ],
               "correct_index": 0,
               "accepted": [
                 "готовит и отдыхает",
                 "остаётся дома, готовит обед и отдыхает"
+              ],
+              "accepted_kk": [
+                "үйде қалады, түскі ас дайындайды және демалады",
+                "тамақ дайындайды және демалады"
               ]
             },
             {
               "question_ru": "Куда друзья зовут Бена вечером?",
-              "options": ["на барбекю", "в кинотеатр", "на концерт", "в ресторан"],
+              "question_kk": "Достары Бенді кешке қайда шақырады?",
+              "options": [
+                "на барбекю",
+                "в кинотеатр",
+                "на концерт",
+                "в ресторан"
+              ],
+              "options_kk": [
+                "барбекюге",
+                "кинотеатрға",
+                "концертке",
+                "мейрамханаға"
+              ],
               "correct_index": 0,
-              "accepted": ["на барбекю", "барбекю", "barbecue"]
+              "accepted": [
+                "на барбекю",
+                "барбекю",
+                "barbecue"
+              ],
+              "accepted_kk": [
+                "барбекюге",
+                "барбекю",
+                "barbecue"
+              ]
             }
           ],
           "explain_ru": "Stays home, cooks lunch and relaxes — остаётся дома, готовит обед и отдыхает; invite him for a barbecue — приглашают его на барбекю.",
+          "explain_kk": "Stays home, cooks lunch and relaxes — үйде қалады, түскі ас дайындайды және демалады; invite him for a barbecue — оны барбекюге шақырады.",
           "audio": null
         },
         {
@@ -427,10 +661,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «nothing special»:",
+          "prompt_kk": "«nothing special» тіркесінің аудармасын таңдаңыз:",
           "question_text": "nothing special",
-          "options": ["ничего особенного", "свободный день", "ленивое утро", "каждые выходные"],
+          "options": [
+            "ничего особенного",
+            "свободный день",
+            "ленивое утро",
+            "каждые выходные"
+          ],
+          "options_kk": [
+            "ерекше ештеңе жоқ",
+            "бос күн",
+            "жалқау таң",
+            "әр демалыс сайын"
+          ],
           "correct_index": 0,
           "explain_ru": "Nothing special — ничего особенного.",
+          "explain_kk": "Nothing special — ерекше ештеңе жоқ.",
           "audio": null
         },
         {
@@ -438,10 +685,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «sleep in»:",
+          "prompt_kk": "«sleep in» тіркесінің аудармасын таңдаңыз:",
           "question_text": "sleep in",
-          "options": ["поспать подольше", "лечь спать рано", "остаться дома", "выйти куда-то"],
+          "options": [
+            "поспать подольше",
+            "лечь спать рано",
+            "остаться дома",
+            "выйти куда-то"
+          ],
+          "options_kk": [
+            "ұзағырақ ұйықтау",
+            "ерте ұйықтау",
+            "үйде қалу",
+            "бір жаққа шығу"
+          ],
           "correct_index": 0,
           "explain_ru": "Sleep in — поспать подольше (не вставать по будильнику).",
+          "explain_kk": "Sleep in — ұзағырақ ұйықтау (оятқышсыз тұру).",
           "audio": null
         },
         {
@@ -449,10 +709,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «lazy»:",
+          "prompt_kk": "«lazy» сөзінің аудармасын таңдаңыз:",
           "question_text": "lazy",
-          "options": ["ленивый", "занятой", "уставший", "счастливый"],
+          "options": [
+            "ленивый",
+            "занятой",
+            "уставший",
+            "счастливый"
+          ],
+          "options_kk": [
+            "жалқау",
+            "жұмысбасты",
+            "шаршаған",
+            "бақытты"
+          ],
           "correct_index": 0,
           "explain_ru": "Lazy — ленивый.",
+          "explain_kk": "Lazy — жалқау.",
           "audio": null
         },
         {
@@ -460,10 +733,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «Saturday»:",
+          "prompt_kk": "«Saturday» сөзінің аудармасын таңдаңыз:",
           "question_text": "Saturday",
-          "options": ["суббота", "воскресенье", "пятница", "понедельник"],
+          "options": [
+            "суббота",
+            "воскресенье",
+            "пятница",
+            "понедельник"
+          ],
+          "options_kk": [
+            "сенбі",
+            "жексенбі",
+            "жұма",
+            "дүйсенбі"
+          ],
           "correct_index": 0,
           "explain_ru": "Saturday — суббота; Sunday — воскресенье.",
+          "explain_kk": "Saturday — сенбі; Sunday — жексенбі.",
           "audio": null
         },
         {
@@ -471,10 +757,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «usually»:",
+          "prompt_kk": "«usually» сөзінің аудармасын таңдаңыз:",
           "question_text": "usually",
-          "options": ["обычно", "иногда", "никогда", "всегда"],
+          "options": [
+            "обычно",
+            "иногда",
+            "никогда",
+            "всегда"
+          ],
+          "options_kk": [
+            "әдетте",
+            "кейде",
+            "ешқашан",
+            "әрқашан"
+          ],
           "correct_index": 0,
           "explain_ru": "Usually — обычно; sometimes — иногда.",
+          "explain_kk": "Usually — әдетте; sometimes — кейде.",
           "audio": null
         },
         {
@@ -482,9 +781,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не день недели и не выходные):",
-          "items": ["Saturday", "Sunday", "weekend", "barbecue"],
+          "prompt_kk": "Артық сөзді табыңыз (апта күні немесе демалыс күндері емес):",
+          "items": [
+            "Saturday",
+            "Sunday",
+            "weekend",
+            "barbecue"
+          ],
           "odd_index": 3,
           "explain_ru": "Barbecue («барбекю») — еда / отдых на природе, а Saturday, Sunday и weekend обозначают время.",
+          "explain_kk": "Barbecue («барбекю») — табиғаттағы тамақ / демалыс, ал Saturday, Sunday және weekend уақытты білдіреді.",
           "audio": null
         },
         {
@@ -492,16 +798,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог о планах на выходные и ответьте на вопрос:",
+          "prompt_kk": "Демалыс жоспарлары туралы қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "Sara: What do you do on the weekend, Tom? Tom: On Saturday I usually go out to the park. On Sunday I am lazy — I stay home and sleep in.",
           "questions": [
             {
               "question_ru": "Куда Том обычно ходит в субботу?",
-              "options": ["в парк", "в кинотеатр", "в магазин", "в библиотеку"],
+              "question_kk": "Том сенбіде әдетте қайда барады?",
+              "options": [
+                "в парк",
+                "в кинотеатр",
+                "в магазин",
+                "в библиотеку"
+              ],
+              "options_kk": [
+                "саябаққа",
+                "кинотеатрға",
+                "дүкенге",
+                "кітапханаға"
+              ],
               "correct_index": 0,
-              "accepted": ["в парк", "park", "to the park"]
+              "accepted": [
+                "в парк",
+                "park",
+                "to the park"
+              ],
+              "accepted_kk": [
+                "саябаққа",
+                "саябақ",
+                "park",
+                "to the park"
+              ]
             }
           ],
           "explain_ru": "On Saturday I usually go out to the park — В субботу я обычно хожу в парк.",
+          "explain_kk": "On Saturday I usually go out to the park — Сенбіде мен әдетте саябаққа барамын.",
           "audio": null
         }
       ]

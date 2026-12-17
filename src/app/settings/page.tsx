@@ -2,6 +2,7 @@
 
 import {
   Gauge,
+  Globe,
   HardDrive,
   Monitor,
   Moon,
@@ -21,6 +22,8 @@ import type {
   SpeechRatePreference,
   ThemePreference,
 } from '@/lib/db/dexie';
+import type { UiLang } from '@/lib/i18n';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import {
   clearOfflineMediaCacheOnly,
   getOfflineCacheBreakdown,
@@ -29,8 +32,10 @@ import {
 
 export default function SettingsPage() {
   const {
+    uiLang,
     profile,
     unitProgressMap,
+    setUiLang,
     setDailyGoalXp,
     setTheme,
     setSpeechRate,
@@ -39,6 +44,7 @@ export default function SettingsPage() {
     deleteAccount,
     signOut,
   } = useAppState();
+  const { m, t } = useI18n();
 
   const [storageInfo, setStorageInfo] = useState<OfflineCacheBreakdown | null>(null);
   const [isPersisted, setIsPersisted] = useState<boolean | null>(null);
@@ -80,18 +86,18 @@ export default function SettingsPage() {
   const handleClearMediaCacheOnly = async () => {
     await clearOfflineMediaCacheOnly();
     await refreshStorageInfo();
-    setStatusMessage('Офлайн-кэш страниц и аудио очищен. Ваш прогресс обучения сохранён.');
+    setStatusMessage(m.settings.clearCacheDone);
   };
 
   const handleClearAllOfflineData = async () => {
     await clearOfflineMediaCacheOnly();
     await clearLocalData();
     await refreshStorageInfo();
-    setStatusMessage('Офлайн-кэш и локальные данные очищены.');
+    setStatusMessage(m.settings.clearAllDone);
   };
 
   const optionBtnClass = (active: boolean) =>
-    `btn-3d inline-flex items-center gap-1.5 rounded-xl border border-b-3 px-4 py-2 text-sm font-bold transition ${
+    `btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 px-4 py-2 text-sm font-bold transition ${
       active
         ? 'border-[#0D7C7B] bg-[#0D7C7B]/12 text-[#0A5352] dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]'
         : 'border-[#DDD2C3] bg-[#FAF6F0] text-[#1E242B] hover:border-[#0D7C7B]/50 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#E5E0D8]'
@@ -105,13 +111,10 @@ export default function SettingsPage() {
             <Settings className="h-5 w-5" strokeWidth={2.2} />
           </span>
           <h1 className="font-display text-2xl font-extrabold text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]">
-            Настройки
+            {m.settings.title}
           </h1>
         </div>
-        <p className="text-sm text-[#5C636B] dark:text-[#A8B0B8]">
-          Управляйте дневной целью, темой оформления, скоростью озвучки, размером шрифта и
-          офлайн-памятью.
-        </p>
+        <p className="text-sm text-[#5C636B] dark:text-[#A8B0B8]">{m.settings.subtitle}</p>
       </header>
 
       {statusMessage && (
@@ -123,14 +126,59 @@ export default function SettingsPage() {
         </div>
       )}
 
-      {/* 1. Daily Goal */}
+      {/* 1. Interface & Instruction Language */}
+      <section className="surface-card rounded-3xl p-6">
+        <div className="flex items-center gap-2">
+          <Globe className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
+          <h2 className="font-display text-lg font-extrabold">1. {m.settings.languageSection}</h2>
+        </div>
+        <p className="mt-1 text-xs leading-relaxed text-[#5C636B] dark:text-[#A8B0B8]">
+          {m.settings.languageDesc}
+        </p>
+        <div
+          className="mt-3.5 flex flex-wrap gap-2.5"
+          role="radiogroup"
+          aria-label={m.settings.languageSection}
+        >
+          {(
+            [
+              { code: 'ru' as UiLang, label: m.settings.langRu, badge: 'RU' },
+              { code: 'kk' as UiLang, label: m.settings.langKk, badge: 'KK' },
+            ] as const
+          ).map((item) => {
+            const active = uiLang === item.code;
+            return (
+              <button
+                key={item.code}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                onClick={() => {
+                  void setUiLang(item.code);
+                  setStatusMessage(
+                    item.code === 'kk' ? m.settings.langChangedKk : m.settings.langChangedRu,
+                  );
+                }}
+                className={optionBtnClass(active)}
+              >
+                <span className="rounded-md bg-black/8 px-1.5 py-0.5 text-[11px] font-black tracking-wide dark:bg-white/10">
+                  {item.badge}
+                </span>
+                <span>{item.label}</span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* 2. Daily Goal */}
       <section className="surface-card rounded-3xl p-6">
         <div className="flex items-center gap-2">
           <Zap className="h-4 w-4 text-[#2E9E6B] dark:text-[#44B983]" strokeWidth={2.3} />
-          <h2 className="font-display text-lg font-extrabold">1. Цель дня (XP)</h2>
+          <h2 className="font-display text-lg font-extrabold">2. {m.settings.dailyGoalSection}</h2>
         </div>
         <p className="mt-1 text-xs text-[#5C636B] dark:text-[#A8B0B8]">
-          Мягкая мотивация без штрафов и без сгорания «сердец»:
+          {m.settings.dailyGoalDesc}
         </p>
         <div className="mt-3.5 flex flex-wrap gap-2.5">
           {([10, 20, 30] as DailyGoalXp[]).map((goal) => (
@@ -139,46 +187,46 @@ export default function SettingsPage() {
               type="button"
               onClick={() => {
                 void setDailyGoalXp(goal);
-                setStatusMessage(`Дневная цель изменена на ${goal} XP.`);
+                setStatusMessage(t('settings.dailyGoalUpdated', { goal }));
               }}
               className={optionBtnClass(profile.dailyGoalXp === goal)}
             >
               <Zap className="h-3.5 w-3.5 text-[#2E9E6B] dark:text-[#44B983]" strokeWidth={2.3} />
-              <span>{goal} XP в день</span>
+              <span>{t('settings.dailyGoalOption', { goal })}</span>
             </button>
           ))}
         </div>
       </section>
 
-      {/* 2. Theme & Font scale */}
+      {/* 3. Theme & Font scale */}
       <section className="surface-card rounded-3xl p-6">
         <div className="flex items-center gap-2">
           <Sliders className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
-          <h2 className="font-display text-lg font-extrabold">2. Внешний вид и доступность</h2>
+          <h2 className="font-display text-lg font-extrabold">3. {m.settings.appearanceSection}</h2>
         </div>
 
         <div className="mt-4">
           <div className="text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]">
-            Тема оформления
+            {m.settings.themeLabel}
           </div>
           <div className="mt-2 flex flex-wrap gap-2.5">
             {(
               [
-                { key: 'light' as ThemePreference, label: 'Светлая', icon: Sun },
-                { key: 'dark' as ThemePreference, label: 'Тёмная', icon: Moon },
-                { key: 'system' as ThemePreference, label: 'Системная', icon: Monitor },
+                { key: 'light' as ThemePreference, label: m.settings.themeLight, icon: Sun },
+                { key: 'dark' as ThemePreference, label: m.settings.themeDark, icon: Moon },
+                { key: 'system' as ThemePreference, label: m.settings.themeSystem, icon: Monitor },
               ] as const
-            ).map((t) => {
-              const Icon = t.icon;
+            ).map((themeItem) => {
+              const Icon = themeItem.icon;
               return (
                 <button
-                  key={t.key}
+                  key={themeItem.key}
                   type="button"
-                  onClick={() => void setTheme(t.key)}
-                  className={optionBtnClass((profile.theme ?? 'system') === t.key)}
+                  onClick={() => void setTheme(themeItem.key)}
+                  className={optionBtnClass((profile.theme ?? 'system') === themeItem.key)}
                 >
                   <Icon className="h-4 w-4" strokeWidth={2.2} />
-                  <span>{t.label}</span>
+                  <span>{themeItem.label}</span>
                 </button>
               );
             })}
@@ -187,14 +235,14 @@ export default function SettingsPage() {
 
         <div className="mt-5">
           <div className="text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]">
-            Масштаб шрифта
+            {m.settings.fontScaleLabel}
           </div>
           <div className="mt-2 flex flex-wrap gap-2.5">
             {(
               [
-                { key: 'normal' as FontScalePreference, label: '100% (Обычный)' },
-                { key: 'large' as FontScalePreference, label: '112% (Крупный)' },
-                { key: 'xlarge' as FontScalePreference, label: '125% (Очень крупный)' },
+                { key: 'normal' as FontScalePreference, label: m.settings.fontNormal },
+                { key: 'large' as FontScalePreference, label: m.settings.fontLarge },
+                { key: 'xlarge' as FontScalePreference, label: m.settings.fontXlarge },
               ] as const
             ).map((f) => (
               <button
@@ -211,14 +259,14 @@ export default function SettingsPage() {
 
         <div className="mt-5">
           <div className="text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]">
-            Скорость озвучки
+            {m.settings.speechRateLabel}
           </div>
           <div className="mt-2 flex flex-wrap gap-2.5">
             {(
               [
-                { rate: 0.75 as SpeechRatePreference, label: '0.75x (Медленно)', icon: Gauge },
-                { rate: 1.0 as SpeechRatePreference, label: '1.0x (Нормально)', icon: Volume2 },
-                { rate: 1.15 as SpeechRatePreference, label: '1.15x (Быстро)', icon: Zap },
+                { rate: 0.75 as SpeechRatePreference, label: m.settings.rateSlow, icon: Gauge },
+                { rate: 1.0 as SpeechRatePreference, label: m.settings.rateNormal, icon: Volume2 },
+                { rate: 1.15 as SpeechRatePreference, label: m.settings.rateFast, icon: Zap },
               ] as const
             ).map((s) => {
               const Icon = s.icon;
@@ -238,28 +286,31 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      {/* 3. Offline storage */}
+      {/* 4. Offline storage */}
       <section className="surface-card rounded-3xl p-6">
         <div className="flex items-center gap-2">
           <HardDrive className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
-          <h2 className="font-display text-lg font-extrabold">
-            3. Офлайн-данные и память устройства
-          </h2>
+          <h2 className="font-display text-lg font-extrabold">4. {m.settings.offlineSection}</h2>
         </div>
         <p className="mt-1.5 text-sm text-[#5C636B] dark:text-[#A8B0B8]">
-          Занято в хранилище браузера:{' '}
+          {m.settings.storageUsed}{' '}
           <strong className="text-[#1E242B] dark:text-[#F1ECE4]">
             {storageInfo === null
-              ? 'Вычисляется…'
+              ? m.settings.storageCalculating
               : storageInfo.quotaMb > 0
-                ? `${storageInfo.usedMb.toFixed(2)} МБ из ${storageInfo.quotaMb.toFixed(0)} МБ`
-                : 'Определяется браузером'}
+                ? t('settings.storageUsageValue', {
+                    used: storageInfo.usedMb.toFixed(2),
+                    quota: storageInfo.quotaMb.toFixed(0),
+                  })
+                : m.settings.storageBrowserManaged}
           </strong>
         </p>
         {storageInfo && (
           <p className="mt-1 text-xs text-[#5C636B] dark:text-[#A8B0B8]">
-            В офлайн-кэше: страниц — <strong>{storageInfo.contentEntries}</strong>, аудиоклипов —{' '}
-            <strong>{storageInfo.audioEntries}</strong>.
+            {t('settings.cacheBreakdown', {
+              pages: storageInfo.contentEntries,
+              audio: storageInfo.audioEntries,
+            })}
           </p>
         )}
         {storageInfo?.quotaLow && (
@@ -267,8 +318,7 @@ export default function SettingsPage() {
             role="alert"
             className="mt-3 rounded-xl border border-[#E06D3B]/40 bg-[#E06D3B]/10 px-3.5 py-2.5 text-xs font-semibold text-[#963E1B] dark:border-[#EB8558]/40 dark:bg-[#EB8558]/12 dark:text-[#FAD0BC]"
           >
-            Свободное место в хранилище браузера почти закончилось. Вы можете очистить офлайн-кэш
-            кнопкой ниже — ваш прогресс при этом сохранится.
+            {m.settings.quotaLowWarning}
           </div>
         )}
         <div className="mt-4 flex flex-wrap gap-2.5">
@@ -281,58 +331,52 @@ export default function SettingsPage() {
                   .persist()
                   .then((granted) => {
                     setIsPersisted(granted);
-                    setStatusMessage(
-                      granted
-                        ? 'Постоянное хранение офлайн-данных разрешено браузером.'
-                        : 'Хранилище управляется браузером автоматически.',
-                    );
+                    setStatusMessage(granted ? m.settings.persistGranted : m.settings.persistAuto);
                   })
                   .catch(() => {
-                    setStatusMessage('Браузер не разрешил постоянное хранение.');
+                    setStatusMessage(m.settings.persistDenied);
                   });
               } else {
-                setStatusMessage(
-                  'Этот браузер управляет постоянным хранилищем автоматически (API persist не поддерживается).',
-                );
+                setStatusMessage(m.settings.persistUnsupported);
               }
             }}
-            className="btn-3d rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] disabled:opacity-65 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+            className="btn-3d min-h-11 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] disabled:opacity-65 dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
           >
-            {isPersisted === true
-              ? 'Постоянное хранение активно'
-              : 'Запросить постоянное хранение (persist)'}
+            {isPersisted === true ? m.settings.persistActive : m.settings.persistRequest}
           </button>
 
           <button
             type="button"
             onClick={() => void handleClearMediaCacheOnly()}
-            className="btn-3d rounded-xl border border-b-2 border-[#0D7C7B]/35 bg-[#0D7C7B]/10 px-4 py-2 text-xs font-bold text-[#0A5352] hover:bg-[#0D7C7B]/15 dark:border-[#2BB3B1]/35 dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]"
+            className="btn-3d min-h-11 rounded-xl border border-b-2 border-[#0D7C7B]/35 bg-[#0D7C7B]/10 px-4 py-2 text-xs font-bold text-[#0A5352] hover:bg-[#0D7C7B]/15 dark:border-[#2BB3B1]/35 dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]"
           >
-            Очистить офлайн-кэш (сохранить прогресс)
+            {m.settings.clearCacheOnly}
           </button>
 
           <button
             type="button"
             onClick={() => void handleClearAllOfflineData()}
-            className="btn-3d rounded-xl border border-b-2 border-[#E06D3B]/35 bg-[#E06D3B]/10 px-4 py-2 text-xs font-bold text-[#963E1B] hover:bg-[#E06D3B]/15 dark:border-[#EB8558]/35 dark:bg-[#EB8558]/15 dark:text-[#FAD0BC]"
+            className="btn-3d min-h-11 rounded-xl border border-b-2 border-[#E06D3B]/35 bg-[#E06D3B]/10 px-4 py-2 text-xs font-bold text-[#963E1B] hover:bg-[#E06D3B]/15 dark:border-[#EB8558]/35 dark:bg-[#EB8558]/15 dark:text-[#FAD0BC]"
           >
-            Очистить все локальные данные
+            {m.settings.clearAllLocal}
           </button>
         </div>
       </section>
 
-      {/* 4. Account & Deletion */}
+      {/* 5. Account & Deletion */}
       <section className="surface-card rounded-3xl p-6">
         <div className="flex items-center gap-2">
           <Shield className="h-4 w-4 text-[#0D7C7B] dark:text-[#4DD0CE]" strokeWidth={2.3} />
-          <h2 className="font-display text-lg font-extrabold">4. Аккаунт и конфиденциальность</h2>
+          <h2 className="font-display text-lg font-extrabold">5. {m.settings.accountSection}</h2>
         </div>
         <p className="mt-1.5 text-sm text-[#5C636B] dark:text-[#A8B0B8]">
-          Статус:{' '}
+          {m.settings.statusLabel}{' '}
           <strong className="text-[#1E242B] dark:text-[#F1ECE4]">
             {profile.userId
-              ? `Авторизован (${profile.email ?? profile.displayName})`
-              : 'Гостевой режим (без регистрации)'}
+              ? t('settings.statusSignedIn', {
+                  identity: profile.email ?? profile.displayName,
+                })
+              : m.settings.statusGuest}
           </strong>
         </p>
 
@@ -340,27 +384,27 @@ export default function SettingsPage() {
           {!profile.userId ? (
             <Link
               href="/auth"
-              className="btn-3d rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+              className="btn-3d inline-flex min-h-11 items-center rounded-xl border-b-3 border-[#085453] bg-[#0D7C7B] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
             >
-              Войти или создать облачный профиль
+              {m.settings.signInOrCreate}
             </Link>
           ) : (
             <>
               <button
                 type="button"
                 onClick={() => void signOut()}
-                className="btn-3d rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
+                className="btn-3d min-h-11 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] dark:border-[#36414D] dark:bg-[#242D37] dark:text-[#F1ECE4]"
               >
-                Выйти из аккаунта
+                {m.settings.signOut}
               </button>
 
               {!confirmDelete ? (
                 <button
                   type="button"
                   onClick={() => setConfirmDelete(true)}
-                  className="btn-3d rounded-xl border border-b-2 border-[#D14949]/40 bg-[#D14949]/10 px-4 py-2 text-xs font-bold text-[#9E2F2F] hover:bg-[#D14949]/15 dark:border-[#E46B6B]/40 dark:bg-[#E46B6B]/15 dark:text-[#F4A6A6]"
+                  className="btn-3d min-h-11 rounded-xl border border-b-2 border-[#D14949]/40 bg-[#D14949]/10 px-4 py-2 text-xs font-bold text-[#9E2F2F] hover:bg-[#D14949]/15 dark:border-[#E46B6B]/40 dark:bg-[#E46B6B]/15 dark:text-[#F4A6A6]"
                 >
-                  Удалить аккаунт навсегда
+                  {m.settings.deleteAccount}
                 </button>
               ) : (
                 <div className="flex flex-wrap items-center gap-2">
@@ -369,19 +413,19 @@ export default function SettingsPage() {
                     onClick={() => {
                       void deleteAccount().then(() => {
                         setConfirmDelete(false);
-                        setStatusMessage('Ваш аккаунт и все данные полностью удалены.');
+                        setStatusMessage(m.settings.accountDeleted);
                       });
                     }}
-                    className="btn-3d rounded-xl border-b-3 border-[#A53232] bg-[#D14949] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#BC3D3D]"
+                    className="btn-3d min-h-11 rounded-xl border-b-3 border-[#A53232] bg-[#D14949] px-4 py-2 text-xs font-extrabold text-[#FFFDF9] hover:bg-[#BC3D3D]"
                   >
-                    Да, удалить аккаунт (delete_my_account)
+                    {m.settings.confirmDeleteAccount}
                   </button>
                   <button
                     type="button"
                     onClick={() => setConfirmDelete(false)}
-                    className="text-xs font-bold text-[#5C636B] underline dark:text-[#A8B0B8]"
+                    className="min-h-11 px-2 text-xs font-bold text-[#5C636B] underline dark:text-[#A8B0B8]"
                   >
-                    Отмена
+                    {m.nav.cancel}
                   </button>
                 </div>
               )}

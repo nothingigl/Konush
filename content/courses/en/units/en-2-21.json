@@ -5,6 +5,7 @@
   "order": 21,
   "slug": "2-21-discuss-sports",
   "title_ru": "Спорт",
+  "title_kk": "Спорт",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-21-w01",
       "text": "team",
       "ru": "команда",
+      "kk": "команда",
       "audio": "en/2-21/w01.mp3"
     },
     {
       "id": "en-2-21-w02",
       "text": "match",
       "ru": "матч",
+      "kk": "матч",
       "audio": "en/2-21/w02.mp3"
     },
     {
       "id": "en-2-21-w03",
       "text": "win",
       "ru": "побеждать",
+      "kk": "жеңу",
       "audio": "en/2-21/w03.mp3"
     },
     {
       "id": "en-2-21-w04",
       "text": "lose",
       "ru": "проигрывать",
+      "kk": "жеңілу",
       "audio": "en/2-21/w04.mp3"
     },
     {
       "id": "en-2-21-w05",
       "text": "goal",
       "ru": "гол",
+      "kk": "гол",
       "audio": "en/2-21/w05.mp3"
     },
     {
       "id": "en-2-21-w06",
       "text": "coach",
       "ru": "тренер",
+      "kk": "жаттықтырушы",
       "audio": "en/2-21/w06.mp3"
     },
     {
       "id": "en-2-21-w07",
       "text": "player",
       "ru": "игрок",
+      "kk": "ойыншы",
       "audio": "en/2-21/w07.mp3"
     },
     {
       "id": "en-2-21-w08",
       "text": "run",
       "ru": "бегать",
+      "kk": "жүгіру",
       "audio": "en/2-21/w08.mp3"
     },
     {
       "id": "en-2-21-w09",
       "text": "stadium",
       "ru": "стадион",
+      "kk": "стадион",
       "audio": "en/2-21/w09.mp3"
     },
     {
       "id": "en-2-21-w10",
       "text": "fan",
       "ru": "болельщик",
+      "kk": "жанкүйер",
       "audio": "en/2-21/w10.mp3"
     },
     {
       "id": "en-2-21-w11",
       "text": "score",
       "ru": "счёт, забивать",
+      "kk": "есеп, гол соғу",
       "audio": "en/2-21/w11.mp3"
     },
     {
       "id": "en-2-21-w12",
       "text": "practice",
       "ru": "тренировка",
+      "kk": "жаттығу",
       "audio": "en/2-21/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Я болельщик (1/2): расскажите про пробежки и любимую команду (Saturday — суббота):",
+          "prompt_kk": "Мен жанкүйермін (1/2): жүгіру мен сүйікті командаңыз туралы айтып беріңіз (Saturday — сенбі):",
           "target_text": "I run every morning. My favorite team plays on Saturday.",
           "translation_ru": "Я бегаю каждое утро. Моя любимая команда играет в субботу.",
+          "translation_kk": "Мен күн сайын таңертең жүгіремін. Сүйікті командам сенбіде ойнайды.",
           "explain_ru": "Run — бегать; с днями недели используется предлог on: on Saturday.",
+          "explain_kk": "Run — жүгіру; апта күндерімен on демеулігі қолданылады: on Saturday.",
           "audio": "en/2-21/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Я болельщик (2/2): скажите, что вы болельщик и надеетесь на победу (hope — надеяться):",
+          "prompt_kk": "Мен жанкүйермін (2/2): жанкүйер екеніңізді және жеңіске үміттенетініңізді айтыңыз (hope — үміттену):",
           "target_text": "I am a big fan. I hope they win!",
           "translation_ru": "Я большой болельщик. Надеюсь, они победят!",
+          "translation_kk": "Мен үлкен жанкүйермін. Олар жеңеді деп үміттенемін!",
           "explain_ru": "Fan — болельщик; win — побеждать.",
+          "explain_kk": "Fan — жанкүйер; win — жеңу.",
           "audio": "en/2-21/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня вечером на стадионе футбольный матч:",
+          "prompt_kk": "Бүгін кешке стадионда футбол матчы бар екенін айтыңыз:",
           "target_text": "We have a football match at the stadium tonight.",
           "translation_ru": "Сегодня вечером у нас футбольный матч на стадионе.",
+          "translation_kk": "Бүгін кешке стадионда футбол матчымыз бар.",
           "explain_ru": "Match — матч; at the stadium — на стадионе.",
+          "explain_kk": "Match — матч; at the stadium — стадионда.",
           "audio": "en/2-21/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про вашего тренера:",
+          "prompt_kk": "Жаттықтырушыңыз туралы айтыңыз:",
           "target_text": "Our coach is nice and very busy.",
           "translation_ru": "Наш тренер приятный и очень занятой.",
+          "translation_kk": "Біздің жаттықтырушымыз жайлы әрі қолы өте бос емес.",
           "explain_ru": "Coach — тренер.",
+          "explain_kk": "Coach — жаттықтырушы.",
           "audio": "en/2-21/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Похвалите игрока, который забивает гол:",
+          "prompt_kk": "Гол соққан ойыншыны мақтаңыз:",
           "target_text": "He is a good player. He scores a goal!",
           "translation_ru": "Он хороший игрок. Он забивает гол!",
+          "translation_kk": "Ол жақсы ойыншы. Ол гол соғады!",
           "explain_ru": "Player — игрок; score a goal — забить гол.",
+          "explain_kk": "Player — ойыншы; score a goal — гол соғу.",
           "audio": "en/2-21/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, во сколько у вас тренировка:",
+          "prompt_kk": "Жаттығуыңыз сағат нешеде екенін айтыңыз:",
           "target_text": "I have practice at five o'clock.",
           "translation_ru": "У меня тренировка в пять часов.",
+          "translation_kk": "Менің жаттығуым сағат бесте.",
           "explain_ru": "Practice — тренировка; перед временем ставится предлог at.",
+          "explain_kk": "Practice — жаттығу; уақыттың алдында at демеулігі қойылады.",
           "audio": "en/2-21/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в спорте бывают и победы, и поражения (sometimes — иногда):",
+          "prompt_kk": "Спортта жеңіс те, жеңіліс те болатынын айтыңыз (sometimes — кейде):",
           "target_text": "Sometimes we win and sometimes we lose.",
           "translation_ru": "Иногда мы побеждаем, а иногда проигрываем.",
+          "translation_kk": "Кейде біз жеңеміз, ал кейде жеңілеміз.",
           "explain_ru": "Win — побеждать, lose — проигрывать.",
+          "explain_kk": "Win — жеңу, lose — жеңілу.",
           "audio": "en/2-21/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, какой счёт матча:",
+          "prompt_kk": "Матчтың есебі қандай екенін сұраңыз:",
           "target_text": "What is the score of the match?",
           "translation_ru": "Какой счёт матча?",
+          "translation_kk": "Матчтың есебі қандай?",
           "explain_ru": "Слово score может быть и глаголом «забивать», и существительным «счёт».",
+          "explain_kk": "Score сөзі «гол соғу» етістігі де, «есеп» зат есімі де бола алады.",
           "audio": "en/2-21/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Матч (1/2): прослушайте репортаж и ответьте, кто забил гол:",
+          "prompt_kk": "Матч (1/2): репортажды тыңдап, голды кім соққанына жауап беріңіз:",
           "transcript": "The match is today. Our team has a good player. He scores a goal! We win two to one.",
-          "options": ["хороший игрок", "тренер", "болельщик", "судья"],
+          "options": [
+            "хороший игрок",
+            "тренер",
+            "болельщик",
+            "судья"
+          ],
+          "options_kk": [
+            "жақсы ойыншы",
+            "жаттықтырушы",
+            "жанкүйер",
+            "төреші"
+          ],
           "correct_index": 0,
           "explain_ru": "Our team has a good player. He scores a goal! — У нашей команды хороший игрок. Он забивает гол!",
+          "explain_kk": "Our team has a good player. He scores a goal! — Біздің командада жақсы ойыншы бар. Ол гол соғады!",
           "audio": "en/2-21/ls-01.mp3"
         },
         {
@@ -184,10 +234,17 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Матч (2/2): с каким счётом победила команда?",
+          "prompt_kk": "Матч (2/2): команда қандай есеппен жеңді?",
           "transcript": "The match is today. Our team has a good player. He scores a goal! We win two to one.",
-          "options": ["2:1", "1:1", "3:1", "2:0"],
+          "options": [
+            "2:1",
+            "1:1",
+            "3:1",
+            "2:0"
+          ],
           "correct_index": 0,
           "explain_ru": "We win two to one — Мы побеждаем со счётом два-один (2:1).",
+          "explain_kk": "We win two to one — Біз екі-бір (2:1) есебімен жеңеміз.",
           "audio": "en/2-21/ls-02.mp3"
         },
         {
@@ -195,6 +252,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает говорящий каждое утро?",
+          "prompt_kk": "Сөйлеуші күн сайын таңертең не істейді?",
           "transcript": "Every morning I run in the park near my house.",
           "options": [
             "бегает в парке рядом с домом",
@@ -202,8 +260,15 @@
             "играет в футбол на стадионе",
             "гуляет с собакой на пляже"
           ],
+          "options_kk": [
+            "үйінің жанындағы саябақта жүгіреді",
+            "теңізде жүзеді",
+            "стадионда футбол ойнайды",
+            "жағажайда итімен серуендейді"
+          ],
           "correct_index": 0,
           "explain_ru": "I run in the park near my house — Я бегаю в парке рядом с моим домом.",
+          "explain_kk": "I run in the park near my house — Мен үйімнің жанындағы саябақта жүгіремін.",
           "audio": "en/2-21/ls-03.mp3"
         },
         {
@@ -211,6 +276,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой сегодня стадион?",
+          "prompt_kk": "Бүгін стадион қандай?",
           "transcript": "The stadium is big and crowded today. Many fans are here.",
           "options": [
             "большой и многолюдный",
@@ -218,8 +284,15 @@
             "тихий и старый",
             "новый и дорогой"
           ],
+          "options_kk": [
+            "үлкен әрі адамға толы",
+            "кішкентай әрі бос",
+            "тыныш әрі ескі",
+            "жаңа әрі қымбат"
+          ],
           "correct_index": 0,
           "explain_ru": "The stadium is big and crowded — Стадион большой и многолюдный.",
+          "explain_kk": "The stadium is big and crowded — Стадион үлкен әрі адамға толы.",
           "audio": "en/2-21/ls-04.mp3"
         },
         {
@@ -227,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "В какие дни у команды тренировка?",
+          "prompt_kk": "Команданың жаттығуы қай күндері?",
           "transcript": "Our coach says we have practice on Monday and Wednesday.",
           "options": [
             "в понедельник и среду",
@@ -234,8 +308,15 @@
             "в субботу и воскресенье",
             "каждый день"
           ],
+          "options_kk": [
+            "дүйсенбі және сәрсенбі күндері",
+            "сейсенбі және жұма күндері",
+            "сенбі және жексенбі күндері",
+            "күн сайын"
+          ],
           "correct_index": 0,
           "explain_ru": "On Monday and Wednesday — в понедельник и среду.",
+          "explain_kk": "On Monday and Wednesday — дүйсенбі және сәрсенбі күндері.",
           "audio": "en/2-21/ls-05.mp3"
         },
         {
@@ -243,10 +324,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чего не любит брат говорящего?",
+          "prompt_kk": "Сөйлеушінің ағасы нені ұнатпайды?",
           "transcript": "My brother is a football fan. He does not like to lose.",
-          "options": ["проигрывать", "бегать", "учиться", "готовить"],
+          "options": [
+            "проигрывать",
+            "бегать",
+            "учиться",
+            "готовить"
+          ],
+          "options_kk": [
+            "жеңілуді",
+            "жүгіруді",
+            "оқуды",
+            "тамақ пісіруді"
+          ],
           "correct_index": 0,
           "explain_ru": "He does not like to lose — Он не любит проигрывать.",
+          "explain_kk": "He does not like to lose — Ол жеңілгенді ұнатпайды.",
           "audio": "en/2-21/ls-06.mp3"
         },
         {
@@ -254,10 +348,17 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой итоговый счёт в этом матче?",
+          "prompt_kk": "Бұл матчтағы қорытынды есеп қандай?",
           "transcript": "The score is three to two. Our team wins the match!",
-          "options": ["3:2", "2:1", "1:0", "4:2"],
+          "options": [
+            "3:2",
+            "2:1",
+            "1:0",
+            "4:2"
+          ],
           "correct_index": 0,
           "explain_ru": "The score is three to two — Счёт три-два (3:2).",
+          "explain_kk": "The score is three to two — Есеп үш-екі (3:2).",
           "audio": "en/2-21/ls-07.mp3"
         },
         {
@@ -265,9 +366,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "Our team wins.",
-          "accepted": ["Our team wins."],
+          "accepted": [
+            "Our team wins."
+          ],
           "explain_ru": "Our team wins — Наша команда побеждает.",
+          "explain_kk": "Our team wins — Біздің команда жеңеді.",
           "audio": "en/2-21/ls-08.mp3"
         }
       ]
@@ -279,10 +384,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Моя команда играет в субботу»:",
+          "prompt_kk": "Текшелер: «Менің командам сенбіде ойнайды» сөйлемін құрастырыңыз:",
           "source_text": "Моя команда играет в субботу.",
-          "bank": ["plays", "team", "my", "Saturday", "on"],
-          "accepted": ["My team plays on Saturday"],
+          "source_text_kk": "Менің командам сенбіде ойнайды.",
+          "bank": [
+            "plays",
+            "team",
+            "my",
+            "Saturday",
+            "on"
+          ],
+          "accepted": [
+            "My team plays on Saturday"
+          ],
           "explain_ru": "My team plays (моя команда играет) + on Saturday (в субботу).",
+          "explain_kk": "My team plays (менің командам ойнайды) + on Saturday (сенбіде).",
           "audio": null
         },
         {
@@ -290,9 +406,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антоним: напишите противоположное по смыслу слово к win (побеждать):",
+          "prompt_kk": "Антоним: win (жеңу) сөзінің қарама-қарсы мағыналы сөзін жазыңыз:",
           "source_text": "win ↔ ___ (проигрывать)",
-          "accepted": ["lose"],
+          "source_text_kk": "win ↔ ___ (жеңілу)",
+          "accepted": [
+            "lose"
+          ],
           "explain_ru": "Win (побеждать) ↔ lose (проигрывать).",
+          "explain_kk": "Win (жеңу) ↔ lose (жеңілу).",
           "audio": null
         },
         {
@@ -300,9 +421,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите ошибку в глаголе и напишите верное предложение:",
+          "prompt_kk": "Қатені түзет: етістіктегі қатені тауып, дұрыс сөйлемді жазыңыз:",
           "buggy_text": "He score a goal.",
-          "accepted": ["He scores a goal."],
+          "accepted": [
+            "He scores a goal."
+          ],
           "explain_ru": "После he к глаголу добавляется окончание -s: He scores a goal.",
+          "explain_kk": "He есімдігінен кейін етістікке -s жалғанады: He scores a goal.",
           "audio": null
         },
         {
@@ -310,13 +435,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините спортивные слова с переводом:",
+          "prompt_kk": "Спорт сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "coach", "right": "тренер" },
-            { "left": "player", "right": "игрок" },
-            { "left": "fan", "right": "болельщик" },
-            { "left": "stadium", "right": "стадион" }
+            {
+              "left": "coach",
+              "right": "тренер"
+            },
+            {
+              "left": "player",
+              "right": "игрок"
+            },
+            {
+              "left": "fan",
+              "right": "болельщик"
+            },
+            {
+              "left": "stadium",
+              "right": "стадион"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "coach",
+              "right": "жаттықтырушы"
+            },
+            {
+              "left": "player",
+              "right": "ойыншы"
+            },
+            {
+              "left": "fan",
+              "right": "жанкүйер"
+            },
+            {
+              "left": "stadium",
+              "right": "стадион"
+            }
           ],
           "explain_ru": "Coach — тренер, player — игрок, fan — болельщик, stadium — стадион.",
+          "explain_kk": "Coach — жаттықтырушы, player — ойыншы, fan — жанкүйер, stadium — стадион.",
           "audio": null
         },
         {
@@ -324,13 +481,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова об игре с переводом:",
+          "prompt_kk": "Ойын туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "match", "right": "матч" },
-            { "left": "goal", "right": "гол" },
-            { "left": "score", "right": "счёт, забивать" },
-            { "left": "practice", "right": "тренировка" }
+            {
+              "left": "match",
+              "right": "матч"
+            },
+            {
+              "left": "goal",
+              "right": "гол"
+            },
+            {
+              "left": "score",
+              "right": "счёт, забивать"
+            },
+            {
+              "left": "practice",
+              "right": "тренировка"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "match",
+              "right": "матч"
+            },
+            {
+              "left": "goal",
+              "right": "гол"
+            },
+            {
+              "left": "score",
+              "right": "есеп, гол соғу"
+            },
+            {
+              "left": "practice",
+              "right": "жаттығу"
+            }
           ],
           "explain_ru": "Match — матч, goal — гол, score — счёт/забивать, practice — тренировка.",
+          "explain_kk": "Match — матч, goal — гол, score — есеп/гол соғу, practice — жаттығу.",
           "audio": null
         },
         {
@@ -338,10 +527,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я бегаю каждое утро»:",
+          "prompt_kk": "«Мен күн сайын таңертең жүгіремін» сөйлемін құрастырыңыз:",
           "source_text": "Я бегаю каждое утро.",
-          "bank": ["every", "run", "I", "morning"],
-          "accepted": ["I run every morning"],
+          "source_text_kk": "Мен күн сайын таңертең жүгіремін.",
+          "bank": [
+            "every",
+            "run",
+            "I",
+            "morning"
+          ],
+          "accepted": [
+            "I run every morning"
+          ],
           "explain_ru": "I run every morning — Я бегаю каждое утро.",
+          "explain_kk": "I run every morning — Мен күн сайын таңертең жүгіремін.",
           "audio": null
         },
         {
@@ -349,9 +548,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "My friend run in the park.",
-          "accepted": ["My friend runs in the park."],
+          "accepted": [
+            "My friend runs in the park."
+          ],
           "explain_ru": "My friend = he/she, поэтому к глаголу run добавляется -s: runs.",
+          "explain_kk": "My friend = he/she, сондықтан run етістігіне -s жалғанады: runs.",
           "audio": null
         },
         {
@@ -359,9 +562,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите пропущенное слово «тренировка» по-английски:",
+          "prompt_kk": "Қалып қойған «жаттығу» сөзін ағылшынша толықтырыңыз:",
           "source_text": "We have football ___ on Tuesday. (тренировка)",
-          "accepted": ["practice"],
+          "source_text_kk": "We have football ___ on Tuesday. (жаттығу)",
+          "accepted": [
+            "practice"
+          ],
           "explain_ru": "Practice — тренировка.",
+          "explain_kk": "Practice — жаттығу.",
           "audio": null
         }
       ]
@@ -373,22 +581,58 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "На стадионе: прочитайте текст и ответьте на вопросы (full — полный, calm — спокойный, exciting — захватывающий):",
+          "prompt_kk": "Стадионда: мәтінді оқып, сұрақтарға жауап беріңіз (full — толы, calm — сабырлы, exciting — қызықты):",
           "passage": "The stadium is full. The fans sing. The coach is calm. The match is exciting. The score is one to one.",
           "questions": [
             {
               "question_ru": "Какой счёт в матче?",
-              "options": ["1:1", "2:1", "0:0", "3:1"],
+              "question_kk": "Матчтағы есеп қандай?",
+              "options": [
+                "1:1",
+                "2:1",
+                "0:0",
+                "3:1"
+              ],
               "correct_index": 0,
-              "accepted": ["1:1", "один-один", "one to one"]
+              "accepted": [
+                "1:1",
+                "один-один",
+                "one to one"
+              ],
+              "accepted_kk": [
+                "1:1",
+                "бір-бір",
+                "one to one"
+              ]
             },
             {
               "question_ru": "Что делают болельщики?",
-              "options": ["поют", "бегают", "спят", "едят"],
+              "question_kk": "Жанкүйерлер не істейді?",
+              "options": [
+                "поют",
+                "бегают",
+                "спят",
+                "едят"
+              ],
+              "options_kk": [
+                "ән айтады",
+                "жүгіреді",
+                "ұйықтайды",
+                "тамақ жейді"
+              ],
               "correct_index": 0,
-              "accepted": ["поют", "sing"]
+              "accepted": [
+                "поют",
+                "sing"
+              ],
+              "accepted_kk": [
+                "ән айтады",
+                "sing"
+              ]
             }
           ],
           "explain_ru": "The score is one to one — Счёт 1:1; The fans sing — Болельщики поют.",
+          "explain_kk": "The score is one to one — Есеп 1:1; The fans sing — Жанкүйерлер ән айтады.",
           "audio": null
         },
         {
@@ -396,10 +640,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «coach»:",
+          "prompt_kk": "«coach» сөзінің аудармасын таңдаңыз:",
           "question_text": "coach",
-          "options": ["тренер", "игрок", "болельщик", "команда"],
+          "options": [
+            "тренер",
+            "игрок",
+            "болельщик",
+            "команда"
+          ],
+          "options_kk": [
+            "жаттықтырушы",
+            "ойыншы",
+            "жанкүйер",
+            "команда"
+          ],
           "correct_index": 0,
           "explain_ru": "Coach — тренер.",
+          "explain_kk": "Coach — жаттықтырушы.",
           "audio": null
         },
         {
@@ -407,10 +664,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «player»:",
+          "prompt_kk": "«player» сөзінің аудармасын таңдаңыз:",
           "question_text": "player",
-          "options": ["игрок", "тренер", "матч", "гол"],
+          "options": [
+            "игрок",
+            "тренер",
+            "матч",
+            "гол"
+          ],
+          "options_kk": [
+            "ойыншы",
+            "жаттықтырушы",
+            "матч",
+            "гол"
+          ],
           "correct_index": 0,
           "explain_ru": "Player — игрок.",
+          "explain_kk": "Player — ойыншы.",
           "audio": null
         },
         {
@@ -418,10 +688,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «lose»:",
+          "prompt_kk": "«lose» сөзінің аудармасын таңдаңыз:",
           "question_text": "lose",
-          "options": ["проигрывать", "побеждать", "бегать", "забивать"],
+          "options": [
+            "проигрывать",
+            "побеждать",
+            "бегать",
+            "забивать"
+          ],
+          "options_kk": [
+            "жеңілу",
+            "жеңу",
+            "жүгіру",
+            "гол соғу"
+          ],
           "correct_index": 0,
           "explain_ru": "Lose — проигрывать.",
+          "explain_kk": "Lose — жеңілу.",
           "audio": null
         },
         {
@@ -429,10 +712,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «practice»:",
+          "prompt_kk": "«practice» сөзінің аудармасын таңдаңыз:",
           "question_text": "practice",
-          "options": ["тренировка", "команда", "стадион", "счёт"],
+          "options": [
+            "тренировка",
+            "команда",
+            "стадион",
+            "счёт"
+          ],
+          "options_kk": [
+            "жаттығу",
+            "команда",
+            "стадион",
+            "есеп"
+          ],
           "correct_index": 0,
           "explain_ru": "Practice — тренировка.",
+          "explain_kk": "Practice — жаттығу.",
           "audio": null
         },
         {
@@ -440,10 +736,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «stadium»:",
+          "prompt_kk": "«stadium» сөзінің аудармасын таңдаңыз:",
           "question_text": "stadium",
-          "options": ["стадион", "площадь", "парк", "университет"],
+          "options": [
+            "стадион",
+            "площадь",
+            "парк",
+            "университет"
+          ],
+          "options_kk": [
+            "стадион",
+            "алаң",
+            "саябақ",
+            "университет"
+          ],
           "correct_index": 0,
           "explain_ru": "Stadium — стадион.",
+          "explain_kk": "Stadium — стадион.",
           "audio": null
         },
         {
@@ -451,10 +760,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «goal»:",
+          "prompt_kk": "«goal» сөзінің аудармасын таңдаңыз:",
           "question_text": "goal",
-          "options": ["гол", "мяч", "матч", "болельщик"],
+          "options": [
+            "гол",
+            "мяч",
+            "матч",
+            "болельщик"
+          ],
+          "options_kk": [
+            "гол",
+            "доп",
+            "матч",
+            "жанкүйер"
+          ],
           "correct_index": 0,
           "explain_ru": "Goal — гол.",
+          "explain_kk": "Goal — гол.",
           "audio": null
         },
         {
@@ -462,21 +784,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ о футболе и ответьте на вопрос (three times a week — три раза в неделю):",
+          "prompt_kk": "Футбол туралы қысқа әңгімені оқып, сұраққа жауап беріңіз (three times a week — аптасына үш рет):",
           "passage": "Tom plays in a university football team. They have practice three times a week. His coach says Tom is a good player. On Saturday they have a match at a big stadium.",
           "questions": [
             {
               "question_ru": "Сколько раз в неделю у команды Тома тренировка?",
+              "question_kk": "Томның командасында аптасына неше рет жаттығу болады?",
               "options": [
                 "три раза в неделю",
                 "один раз в неделю",
                 "два раза в неделю",
                 "каждый день"
               ],
+              "options_kk": [
+                "аптасына үш рет",
+                "аптасына бір рет",
+                "аптасына екі рет",
+                "күн сайын"
+              ],
               "correct_index": 0,
-              "accepted": ["три раза в неделю", "три", "3"]
+              "accepted": [
+                "три раза в неделю",
+                "три",
+                "3"
+              ],
+              "accepted_kk": [
+                "аптасына үш рет",
+                "үш",
+                "3"
+              ]
             }
           ],
           "explain_ru": "They have practice three times a week — У них тренировка три раза в неделю.",
+          "explain_kk": "They have practice three times a week — Оларда аптасына үш рет жаттығу бар.",
           "audio": null
         }
       ]

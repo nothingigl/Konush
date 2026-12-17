@@ -13,8 +13,10 @@ import {
 import Image from 'next/image';
 import { useState } from 'react';
 import { playReferenceAudio, stopReferenceAudio, useAudioPlaybackState } from '@/lib/audio/speech';
-import { getCharacterPersona } from '@/lib/content/characters';
+import { getCharacterName, getCharacterPersona } from '@/lib/content/characters';
 import type { CourseId } from '@/lib/content/schema';
+import type { UiLang } from '@/lib/i18n';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { useAppState } from './providers/app-provider';
 
 interface ChoiceMiniTask {
@@ -31,7 +33,7 @@ interface BuildMiniTask {
   kind: 'build';
   id: string;
   prompt: string;
-  sourceRu: string;
+  sourceText: string;
   bank: string[];
   answer: string[];
   phrase: string;
@@ -40,71 +42,136 @@ interface BuildMiniTask {
 
 type MiniTask = ChoiceMiniTask | BuildMiniTask;
 
-const MINI_TASKS: Record<CourseId, MiniTask[]> = {
-  tr: [
-    {
-      kind: 'choice',
-      id: 'onb-tr-1',
-      prompt: 'Послушай и выбери перевод приветствия:',
-      phrase: 'Merhaba',
-      options: ['Привет', 'Спасибо', 'До свидания'],
-      correctIndex: 0,
-      explain: 'Merhaba — универсальное тёплое приветствие в любое время дня.',
-    },
-    {
-      kind: 'choice',
-      id: 'onb-tr-2',
-      prompt: 'Как поблагодарить бариста в Стамбуле?',
-      phrase: 'Teşekkürler',
-      options: ['Пожалуйста', 'Спасибо', 'Извините'],
-      correctIndex: 1,
-      explain: 'Teşekkürler — естественное и дружелюбное «Спасибо».',
-    },
-    {
-      kind: 'build',
-      id: 'onb-tr-3',
-      prompt: 'Собери фразу для заказа в кофейне:',
-      sourceRu: 'Один кофе, пожалуйста',
-      bank: ['lütfen', 'Bir', 'kahve', 'su'],
-      answer: ['Bir', 'kahve', 'lütfen'],
-      phrase: 'Bir kahve, lütfen',
-      explain: 'Bir (один) + kahve (кофе) + lütfen (пожалуйста).',
-    },
-  ],
-  en: [
-    {
-      kind: 'choice',
-      id: 'onb-en-1',
-      prompt: 'Послушай и выбери перевод фразы:',
-      phrase: 'Good morning',
-      options: ['Доброе утро', 'Спокойной ночи', 'До встречи'],
-      correctIndex: 0,
-      explain: 'Good morning используется для приветствия утром.',
-    },
-    {
-      kind: 'choice',
-      id: 'onb-en-2',
-      prompt: 'Что означает эта вежливая фраза?',
-      phrase: 'Thank you',
-      options: ['Пожалуйста', 'Спасибо', 'Извините'],
-      correctIndex: 1,
-      explain: 'Thank you — базовый способ поблагодарить в любой ситуации.',
-    },
-    {
-      kind: 'build',
-      id: 'onb-en-3',
-      prompt: 'Собери фразу для заказа в кафе:',
-      sourceRu: 'Один кофе, пожалуйста',
-      bank: ['please', 'One', 'coffee', 'tea'],
-      answer: ['One', 'coffee', 'please'],
-      phrase: 'One coffee, please',
-      explain: 'One (один) + coffee (кофе) + please (пожалуйста).',
-    },
-  ],
+const MINI_TASKS: Record<UiLang, Record<CourseId, MiniTask[]>> = {
+  ru: {
+    tr: [
+      {
+        kind: 'choice',
+        id: 'onb-tr-1',
+        prompt: 'Послушай и выбери перевод приветствия:',
+        phrase: 'Merhaba',
+        options: ['Привет', 'Спасибо', 'До свидания'],
+        correctIndex: 0,
+        explain: 'Merhaba — универсальное тёплое приветствие в любое время дня.',
+      },
+      {
+        kind: 'choice',
+        id: 'onb-tr-2',
+        prompt: 'Как поблагодарить бариста в Стамбуле?',
+        phrase: 'Teşekkürler',
+        options: ['Пожалуйста', 'Спасибо', 'Извините'],
+        correctIndex: 1,
+        explain: 'Teşekkürler — естественное и дружелюбное «Спасибо».',
+      },
+      {
+        kind: 'build',
+        id: 'onb-tr-3',
+        prompt: 'Собери фразу для заказа в кофейне:',
+        sourceText: 'Один кофе, пожалуйста',
+        bank: ['lütfen', 'Bir', 'kahve', 'su'],
+        answer: ['Bir', 'kahve', 'lütfen'],
+        phrase: 'Bir kahve, lütfen',
+        explain: 'Bir (один) + kahve (кофе) + lütfen (пожалуйста).',
+      },
+    ],
+    en: [
+      {
+        kind: 'choice',
+        id: 'onb-en-1',
+        prompt: 'Послушай и выбери перевод фразы:',
+        phrase: 'Good morning',
+        options: ['Доброе утро', 'Спокойной ночи', 'До встречи'],
+        correctIndex: 0,
+        explain: 'Good morning используется для приветствия утром.',
+      },
+      {
+        kind: 'choice',
+        id: 'onb-en-2',
+        prompt: 'Что означает эта вежливая фраза?',
+        phrase: 'Thank you',
+        options: ['Пожалуйста', 'Спасибо', 'Извините'],
+        correctIndex: 1,
+        explain: 'Thank you — базовый способ поблагодарить в любой ситуации.',
+      },
+      {
+        kind: 'build',
+        id: 'onb-en-3',
+        prompt: 'Собери фразу для заказа в кафе:',
+        sourceText: 'Один кофе, пожалуйста',
+        bank: ['please', 'One', 'coffee', 'tea'],
+        answer: ['One', 'coffee', 'please'],
+        phrase: 'One coffee, please',
+        explain: 'One (один) + coffee (кофе) + please (пожалуйста).',
+      },
+    ],
+  },
+  kk: {
+    tr: [
+      {
+        kind: 'choice',
+        id: 'onb-tr-1',
+        prompt: 'Тыңдап, сәлемдесудің аудармасын таңдаңыз:',
+        phrase: 'Merhaba',
+        options: ['Сәлем', 'Рақмет', 'Сау болыңыз'],
+        correctIndex: 0,
+        explain: 'Merhaba — тәуліктің кез келген уақытында айтылатын жылы сәлемдесу.',
+      },
+      {
+        kind: 'choice',
+        id: 'onb-tr-2',
+        prompt: 'Ыстамбұлдағы баристаға қалай алғыс айтуға болады?',
+        phrase: 'Teşekkürler',
+        options: ['Өтінемін', 'Рақмет', 'Кешіріңіз'],
+        correctIndex: 1,
+        explain: 'Teşekkürler — табиғи әрі жылы «Рақмет».',
+      },
+      {
+        kind: 'build',
+        id: 'onb-tr-3',
+        prompt: 'Кофеханада тапсырыс беру сөйлемін құрастырыңыз:',
+        sourceText: 'Бір кофе, өтінемін',
+        bank: ['lütfen', 'Bir', 'kahve', 'su'],
+        answer: ['Bir', 'kahve', 'lütfen'],
+        phrase: 'Bir kahve, lütfen',
+        explain: 'Bir (бір) + kahve (кофе) + lütfen (өтінемін).',
+      },
+    ],
+    en: [
+      {
+        kind: 'choice',
+        id: 'onb-en-1',
+        prompt: 'Тыңдап, сөйлемнің аудармасын таңдаңыз:',
+        phrase: 'Good morning',
+        options: ['Қайырлы таң', 'Қайырлы түн', 'Көріскенше'],
+        correctIndex: 0,
+        explain: 'Good morning таңертең сәлемдесу үшін қолданылады.',
+      },
+      {
+        kind: 'choice',
+        id: 'onb-en-2',
+        prompt: 'Бұл сыпайы сөз нені білдіреді?',
+        phrase: 'Thank you',
+        options: ['Өтінемін', 'Рақмет', 'Кешіріңіз'],
+        correctIndex: 1,
+        explain: 'Thank you — кез келген жағдайда алғыс айтудың негізгі жолы.',
+      },
+      {
+        kind: 'build',
+        id: 'onb-en-3',
+        prompt: 'Дәмханада тапсырыс беру сөйлемін құрастырыңыз:',
+        sourceText: 'Бір кофе, өтінемін',
+        bank: ['please', 'One', 'coffee', 'tea'],
+        answer: ['One', 'coffee', 'please'],
+        phrase: 'One coffee, please',
+        explain: 'One (бір) + coffee (кофе) + please (өтінемін).',
+      },
+    ],
+  },
 };
 
 export function GuestOnboarding() {
   const { profile, setPreferredCourse, completeOnboarding } = useAppState();
+  const { lang, pick } = useI18n();
   const audioState = useAudioPlaybackState();
   const elif = getCharacterPersona('elif');
 
@@ -116,7 +183,7 @@ export function GuestOnboarding() {
   const [result, setResult] = useState<'correct' | 'incorrect' | null>(null);
   const [saving, setSaving] = useState(false);
 
-  const tasks = MINI_TASKS[course];
+  const tasks = MINI_TASKS[lang][course];
   const currentTask = tasks[taskIdx]!;
 
   const handleSkip = async () => {
@@ -178,6 +245,8 @@ export function GuestOnboarding() {
     });
   };
 
+  const elifName = getCharacterName(elif, lang);
+
   if (step === 'language') {
     return (
       <main className="mx-auto flex max-w-xl flex-col gap-5 px-4 py-6 sm:py-10">
@@ -185,15 +254,15 @@ export function GuestOnboarding() {
           <div className="flex items-center justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-primary-soft)] px-3 py-1 text-xs font-extrabold text-[var(--accent-primary)]">
               <Sparkles className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Быстрый старт · 30 сек</span>
+              <span>{pick('Быстрый старт · 30 сек', 'Жылдам бастау · 30 сек')}</span>
             </span>
             <button
               type="button"
               disabled={saving}
               onClick={() => void handleSkip()}
-              className="min-h-10 rounded-xl px-3 py-1.5 text-xs font-bold text-[var(--text-secondary)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
+              className="min-h-11 rounded-xl px-3 py-1.5 text-xs font-bold text-[var(--text-secondary)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
             >
-              Пропустить
+              {pick('Пропустить', 'Өткізіп жіберу')}
             </button>
           </div>
 
@@ -201,7 +270,7 @@ export function GuestOnboarding() {
             <div className="shrink-0 rounded-2xl border border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
               <Image
                 src={elif.avatar}
-                alt={elif.name_ru}
+                alt={elifName}
                 width={52}
                 height={52}
                 className="rounded-xl"
@@ -209,17 +278,19 @@ export function GuestOnboarding() {
             </div>
             <div>
               <div className="text-xs font-extrabold text-[var(--accent-primary)]">
-                Элиф · наставник Konuş!
+                {pick(`${elifName} · наставник Konuş!`, `${elifName} · Konuş! тәлімгері`)}
               </div>
               <h1 className="mt-0.5 font-display text-xl font-extrabold leading-snug text-[var(--text-primary)] sm:text-2xl">
-                Какой язык попробуем прямо сейчас?
+                {pick('Какой язык попробуем прямо сейчас?', 'Қай тілді дәл қазір байқап көреміз?')}
               </h1>
             </div>
           </div>
 
           <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
-            Пройдём 3 коротких задания вместе — без регистрации, без штрафов и с мгновенной первой
-            наградой.
+            {pick(
+              'Пройдём 3 коротких задания вместе — без регистрации, без штрафов и с мгновенной первой наградой.',
+              'Тіркелусіз, айыппұлсыз және алғашқы сыйлықпен бірге 3 қысқа тапсырма орындайық.',
+            )}
           </p>
 
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -239,10 +310,13 @@ export function GuestOnboarding() {
               </div>
               <div className="mt-3">
                 <div className="font-display text-base font-extrabold text-[var(--text-primary)]">
-                  Турецкий язык
+                  {pick('Турецкий язык', 'Түрік тілі')}
                 </div>
                 <div className="mt-0.5 text-xs text-[var(--text-secondary)]">
-                  67 уроков · разговорная база с нуля
+                  {pick(
+                    '67 уроков · разговорная база с нуля',
+                    '67 сабақ · нөлден бастап сөйлесу негізі',
+                  )}
                 </div>
               </div>
             </button>
@@ -263,10 +337,13 @@ export function GuestOnboarding() {
               </div>
               <div className="mt-3">
                 <div className="font-display text-base font-extrabold text-[var(--text-primary)]">
-                  Английский язык
+                  {pick('Английский язык', 'Ағылшын тілі')}
                 </div>
                 <div className="mt-0.5 text-xs text-[var(--text-secondary)]">
-                  60 уроков · живые фразы на каждый день
+                  {pick(
+                    '60 уроков · живые фразы на каждый день',
+                    '60 сабақ · күнделікті тірі тіркестер',
+                  )}
                 </div>
               </div>
             </button>
@@ -286,22 +363,23 @@ export function GuestOnboarding() {
 
           <div>
             <span className="inline-flex items-center gap-1 rounded-full bg-[var(--accent-olive-soft)] px-3 py-1 text-xs font-extrabold text-[var(--accent-olive-text)]">
-              Первая победа!
+              {pick('Первая победа!', 'Алғашқы жеңіс!')}
             </span>
             <h1 className="mt-2 font-display text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
-              Отличное начало!
+              {pick('Отличное начало!', 'Тамаша бастама!')}
             </h1>
             <p className="mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)]">
-              Элиф: «Ты уже собрал первую живую фразу на{' '}
-              {course === 'tr' ? 'турецком' : 'английском'}. Впереди — спокойные короткие уроки по 4
-              навыкам».
+              {pick(
+                `${elifName}: «Ты уже собрал первую живую фразу на ${course === 'tr' ? 'турецком' : 'английском'}. Впереди — спокойные короткие уроки по 4 навыкам».`,
+                `${elifName}: «Сіз ${course === 'tr' ? 'түрік' : 'ағылшын'} тіліндегі алғашқы тірі тіркесті құрастырып үлгердіңіз. Алда 4 дағды бойынша қысқа әрі жайлы сабақтар күтіп тұр».`,
+              )}
             </p>
           </div>
 
           <div className="grid w-full grid-cols-2 gap-3">
             <div className="rounded-2xl border border-[var(--accent-terracotta)]/30 bg-[var(--accent-terracotta-soft)] p-3.5">
               <div className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-terracotta-text)]">
-                Опыт
+                {pick('Опыт', 'Тәжірибе')}
               </div>
               <div className="mt-1 inline-flex items-center gap-1 font-display text-2xl font-extrabold text-[var(--accent-terracotta-text)]">
                 <span>+10</span>
@@ -310,10 +388,10 @@ export function GuestOnboarding() {
             </div>
             <div className="rounded-2xl border border-[var(--accent-olive)]/30 bg-[var(--accent-olive-soft)] p-3.5">
               <div className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-olive-text)]">
-                Значок
+                {pick('Значок', 'Белгіше')}
               </div>
               <div className="mt-1 font-display text-base font-extrabold text-[var(--accent-olive-text)]">
-                Первый шаг
+                {pick('Первый шаг', 'Алғашқы қадам')}
               </div>
             </div>
           </div>
@@ -324,7 +402,7 @@ export function GuestOnboarding() {
             onClick={() => void handleFinishVictory()}
             className="btn-3d inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] py-3 text-base font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)] disabled:opacity-60"
           >
-            <span>Открыть карту обучения</span>
+            <span>{pick('Открыть карту обучения', 'Оқу картасын ашу')}</span>
             <ArrowRight className="h-5 w-5" strokeWidth={2.4} />
           </button>
         </div>
@@ -343,15 +421,18 @@ export function GuestOnboarding() {
         <header className="space-y-3 border-b border-[var(--border-default)] bg-[var(--bg-primary)]/90 px-5 py-3.5">
           <div className="flex items-center justify-between gap-3">
             <span className="text-xs font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
-              Мини-знакомство · {taskIdx + 1} из {tasks.length}
+              {pick(
+                `Мини-знакомство · ${taskIdx + 1} из ${tasks.length}`,
+                `Қысқа танысу · ${taskIdx + 1} / ${tasks.length}`,
+              )}
             </span>
             <button
               type="button"
               disabled={saving}
               onClick={() => void handleSkip()}
-              className="min-h-10 rounded-xl px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
+              className="min-h-11 rounded-xl px-2.5 py-1 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
             >
-              Пропустить
+              {pick('Пропустить', 'Өткізіп жіберу')}
             </button>
           </div>
           <div className="h-2.5 w-full overflow-hidden rounded-full bg-[var(--bg-elevated)] p-0.5">
@@ -367,14 +448,14 @@ export function GuestOnboarding() {
             <div className="shrink-0 rounded-2xl border border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
               <Image
                 src={elif.avatar}
-                alt={elif.name_ru}
+                alt={elifName}
                 width={44}
                 height={44}
                 className="rounded-xl"
               />
             </div>
             <div className="surface-subtle flex-1 rounded-2xl px-4 py-2.5">
-              <div className="text-[11px] font-bold text-[var(--accent-primary)]">Элиф</div>
+              <div className="text-[11px] font-bold text-[var(--accent-primary)]">{elifName}</div>
               <h2 className="font-display text-base font-extrabold text-[var(--text-primary)]">
                 {currentTask.prompt}
               </h2>
@@ -407,7 +488,9 @@ export function GuestOnboarding() {
                   ) : (
                     <Volume2 className="h-4 w-4" strokeWidth={2.3} />
                   )}
-                  <span>{isAudioPlaying ? 'Звучит…' : 'Послушать'}</span>
+                  <span>
+                    {isAudioPlaying ? pick('Звучит…', 'Ойнатылуда…') : pick('Послушать', 'Тыңдау')}
+                  </span>
                 </button>
               </div>
 
@@ -435,13 +518,13 @@ export function GuestOnboarding() {
           ) : (
             <div className="space-y-4">
               <div className="surface-subtle rounded-2xl px-4 py-3.5 text-center font-display text-base font-extrabold text-[var(--text-primary)]">
-                {currentTask.sourceRu}
+                {currentTask.sourceText}
               </div>
 
               <div className="min-h-20 rounded-2xl border-2 border-dashed border-[var(--border-strong)] bg-[var(--bg-subtle)] p-3">
                 {selectedTiles.length === 0 ? (
                   <div className="flex h-12 items-center justify-center text-xs font-bold text-[var(--text-muted)]">
-                    Нажимай на кубики слов ниже
+                    {pick('Нажимай на кубики слов ниже', 'Төмендегі сөз текшелерін басыңыз')}
                   </div>
                 ) : (
                   <div className="flex flex-wrap gap-2">
@@ -508,8 +591,11 @@ export function GuestOnboarding() {
               <div>
                 <div className="font-display font-extrabold text-[var(--text-primary)]">
                   {result === 'correct'
-                    ? 'Отлично! Так держать.'
-                    : `Запомни: ${currentTask.phrase}`}
+                    ? pick('Отлично! Так держать.', 'Тамаша! Осылай жалғастырыңыз.')
+                    : pick(
+                        `Запомни: ${currentTask.phrase}`,
+                        `Есте сақтаңыз: ${currentTask.phrase}`,
+                      )}
                 </div>
                 <div className="text-xs font-medium text-[var(--text-secondary)]">
                   {currentTask.explain}
@@ -529,7 +615,7 @@ export function GuestOnboarding() {
                   : 'cursor-not-allowed border-[var(--border-default)] bg-[var(--bg-elevated)] text-[var(--text-muted)]'
               }`}
             >
-              Проверить
+              {pick('Проверить', 'Тексеру')}
             </button>
           ) : (
             <button
@@ -537,7 +623,11 @@ export function GuestOnboarding() {
               onClick={handleNextTask}
               className="btn-3d inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-[var(--accent-olive-lip)] bg-[var(--accent-olive)] py-3 text-base font-extrabold text-white hover:opacity-95"
             >
-              <span>{taskIdx + 1 < tasks.length ? 'Дальше' : 'Забрать награду +10 XP'}</span>
+              <span>
+                {taskIdx + 1 < tasks.length
+                  ? pick('Дальше', 'Келесі')
+                  : pick('Забрать награду +10 XP', '+10 XP сыйлығын алу')}
+              </span>
               <ArrowRight className="h-5 w-5" strokeWidth={2.4} />
             </button>
           )}

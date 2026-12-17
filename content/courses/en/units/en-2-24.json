@@ -5,6 +5,7 @@
   "order": 24,
   "slug": "2-24-discuss-music",
   "title_ru": "Музыка",
+  "title_kk": "Музыка",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-24-w01",
       "text": "song",
       "ru": "песня",
+      "kk": "ән",
       "audio": "en/2-24/w01.mp3"
     },
     {
       "id": "en-2-24-w02",
       "text": "singer",
       "ru": "певец",
+      "kk": "әнші",
       "audio": "en/2-24/w02.mp3"
     },
     {
       "id": "en-2-24-w03",
       "text": "band",
       "ru": "группа",
+      "kk": "топ",
       "audio": "en/2-24/w03.mp3"
     },
     {
       "id": "en-2-24-w04",
       "text": "piano",
       "ru": "пианино",
+      "kk": "пианино",
       "audio": "en/2-24/w04.mp3"
     },
     {
       "id": "en-2-24-w05",
       "text": "concert",
       "ru": "концерт",
+      "kk": "концерт",
       "audio": "en/2-24/w05.mp3"
     },
     {
       "id": "en-2-24-w06",
       "text": "listen",
       "ru": "слушать",
+      "kk": "тыңдау",
       "audio": "en/2-24/w06.mp3"
     },
     {
       "id": "en-2-24-w07",
       "text": "loud",
       "ru": "громкий",
+      "kk": "қатты",
       "audio": "en/2-24/w07.mp3"
     },
     {
       "id": "en-2-24-w08",
       "text": "quiet",
       "ru": "тихий",
+      "kk": "тыныш",
       "audio": "en/2-24/w08.mp3"
     },
     {
       "id": "en-2-24-w09",
       "text": "drums",
       "ru": "барабаны",
+      "kk": "барабандар",
       "audio": "en/2-24/w09.mp3"
     },
     {
       "id": "en-2-24-w10",
       "text": "voice",
       "ru": "голос",
+      "kk": "дауыс",
       "audio": "en/2-24/w10.mp3"
     },
     {
       "id": "en-2-24-w11",
       "text": "album",
       "ru": "альбом",
+      "kk": "альбом",
       "audio": "en/2-24/w11.mp3"
     },
     {
       "id": "en-2-24-w12",
       "text": "lyrics",
       "ru": "слова песни",
+      "kk": "ән сөздері",
       "audio": "en/2-24/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Моя музыка (1/2): расскажите, какую музыку и инструменты вы любите:",
+          "prompt_kk": "Менің музыкам (1/2): қандай музыка мен аспаптарды ұнататыныңызды айтып беріңіз:",
           "target_text": "I listen to music every day. I like the piano and the drums.",
           "translation_ru": "Я слушаю музыку каждый день. Мне нравятся пианино и барабаны.",
+          "translation_kk": "Мен күн сайын музыка тыңдаймын. Маған пианино мен барабандар ұнайды.",
           "explain_ru": "Listen to music — слушать музыку (буква t в слове listen не читается).",
+          "explain_kk": "Listen to music — музыка тыңдау (listen сөзінде t әрпі оқылмайды).",
           "audio": "en/2-24/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Моя музыка (2/2): расскажите о любимой группе и её новом альбоме:",
+          "prompt_kk": "Менің музыкам (2/2): сүйікті тобыңыз және оның жаңа альбомы туралы айтып беріңіз:",
           "target_text": "My favorite band is famous. They have a new album.",
           "translation_ru": "Моя любимая группа знаменита. У них новый альбом.",
+          "translation_kk": "Менің сүйікті тобым әйгілі. Оларда жаңа альбом бар.",
           "explain_ru": "Band — музыкальная группа; album — альбом.",
+          "explain_kk": "Band — музыкалық топ; album — альбом.",
           "audio": "en/2-24/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у этой песни красивые слова:",
+          "prompt_kk": "Бұл әннің сөздері әдемі екенін айтыңыз:",
           "target_text": "This song has beautiful lyrics.",
           "translation_ru": "У этой песни красивые слова.",
+          "translation_kk": "Бұл әннің сөздері әдемі.",
           "explain_ru": "Song — песня; lyrics — слова (текст) песни.",
+          "explain_kk": "Song — ән; lyrics — әннің сөздері (мәтіні).",
           "audio": "en/2-24/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у певца сильный голос:",
+          "prompt_kk": "Әншінің дауысы күшті екенін айтыңыз:",
           "target_text": "The singer has a strong voice.",
           "translation_ru": "У певца сильный голос.",
+          "translation_kk": "Әншінің дауысы күшті.",
           "explain_ru": "Singer — певец, певица; voice — голос.",
+          "explain_kk": "Singer — әнші; voice — дауыс.",
           "audio": "en/2-24/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в пятницу вечером вы идёте на концерт:",
+          "prompt_kk": "Жұма күні кешке концертке баратыныңызды айтыңыз:",
           "target_text": "We go to a concert on Friday evening.",
           "translation_ru": "В пятницу вечером мы идём на концерт.",
+          "translation_kk": "Жұма күні кешке біз концертке барамыз.",
           "explain_ru": "Concert — концерт; on Friday evening — в пятницу вечером.",
+          "explain_kk": "Concert — концерт; on Friday evening — жұма күні кешке.",
           "audio": "en/2-24/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Сравните громкость барабанов и пианино:",
+          "prompt_kk": "Барабандар мен пианиноның дауысын салыстырыңыз:",
           "target_text": "The drums are loud, but the piano is quiet.",
           "translation_ru": "Барабаны громкие, а пианино тихое.",
+          "translation_kk": "Барабандар қатты, ал пианино тыныш.",
           "explain_ru": "Loud — громкий, quiet — тихий; drums во множественном числе (are).",
+          "explain_kk": "Loud — қатты, quiet — тыныш; drums көпше түрде (are).",
           "audio": "en/2-24/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы слушаете этот альбом каждое утро:",
+          "prompt_kk": "Бұл альбомды күн сайын таңертең тыңдайтыныңызды айтыңыз:",
           "target_text": "I listen to this album every morning.",
           "translation_ru": "Я слушаю этот альбом каждое утро.",
+          "translation_kk": "Мен бұл альбомды күн сайын таңертең тыңдаймын.",
           "explain_ru": "После listen всегда используется предлог to: listen to this album.",
+          "explain_kk": "Listen етістігінен кейін әрқашан to демеулігі қолданылады: listen to this album.",
           "audio": "en/2-24/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что она читает слова песни и поёт:",
+          "prompt_kk": "Ол ән сөздерін оқып, ән айтатынын айтыңыз:",
           "target_text": "She reads the lyrics and sings the song.",
           "translation_ru": "Она читает слова песни и поёт песню.",
+          "translation_kk": "Ол ән сөздерін оқып, әнді айтады.",
           "explain_ru": "Lyrics — слова песни; с she глаголы получают окончание -s.",
+          "explain_kk": "Lyrics — ән сөздері; she есімдігімен етістіктерге -s жалғанады.",
           "audio": "en/2-24/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Концерт (1/2): прослушайте запись и ответьте, когда концерт:",
+          "prompt_kk": "Концерт (1/2): жазбаны тыңдап, концерттің қашан екеніне жауап беріңіз:",
           "transcript": "The singer has a beautiful voice. The concert is on Friday. The band plays loud songs.",
-          "options": ["в пятницу", "в понедельник", "в среду", "в субботу"],
+          "options": [
+            "в пятницу",
+            "в понедельник",
+            "в среду",
+            "в субботу"
+          ],
+          "options_kk": [
+            "жұмада",
+            "дүйсенбіде",
+            "сәрсенбіде",
+            "сенбіде"
+          ],
           "correct_index": 0,
           "explain_ru": "The concert is on Friday — Концерт в пятницу.",
+          "explain_kk": "The concert is on Friday — Концерт жұмада.",
           "audio": "en/2-24/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Концерт (2/2): какие песни играет группа?",
+          "prompt_kk": "Концерт (2/2): топ қандай әндер ойнайды?",
           "transcript": "The singer has a beautiful voice. The concert is on Friday. The band plays loud songs.",
-          "options": ["громкие", "тихие", "короткие", "грустные"],
+          "options": [
+            "громкие",
+            "тихие",
+            "короткие",
+            "грустные"
+          ],
+          "options_kk": [
+            "қатты",
+            "тыныш",
+            "қысқа",
+            "мұңды"
+          ],
           "correct_index": 0,
           "explain_ru": "The band plays loud songs — Группа играет громкие песни.",
+          "explain_kk": "The band plays loud songs — Топ қатты әндер ойнайды.",
           "audio": "en/2-24/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "На каком инструменте играет сестра говорящего?",
+          "prompt_kk": "Сөйлеушінің қарындасы қандай аспапта ойнайды?",
           "transcript": "My sister plays the piano every afternoon. Her music is quiet and nice.",
-          "options": ["на пианино", "на барабанах", "на гитаре", "ни на каком"],
+          "options": [
+            "на пианино",
+            "на барабанах",
+            "на гитаре",
+            "ни на каком"
+          ],
+          "options_kk": [
+            "пианинода",
+            "барабандарда",
+            "гитарада",
+            "ешқандай аспапта емес"
+          ],
           "correct_index": 0,
           "explain_ru": "Plays the piano — играет на пианино.",
+          "explain_kk": "Plays the piano — пианинода ойнайды.",
           "audio": "en/2-24/ls-03.mp3"
         },
         {
@@ -206,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "На чём Том играет в маленькой группе?",
+          "prompt_kk": "Том шағын топта не нәрседе ойнайды?",
           "transcript": "Tom plays the drums in a small band.",
-          "options": ["на барабанах", "на пианино", "он поёт", "он менеджер"],
+          "options": [
+            "на барабанах",
+            "на пианино",
+            "он поёт",
+            "он менеджер"
+          ],
+          "options_kk": [
+            "барабандарда",
+            "пианинода",
+            "ол ән айтады",
+            "ол менеджер"
+          ],
           "correct_index": 0,
           "explain_ru": "Plays the drums in a small band — играет на барабанах в маленькой группе.",
+          "explain_kk": "Plays the drums in a small band — шағын топта барабандарда ойнайды.",
           "audio": "en/2-24/ls-04.mp3"
         },
         {
@@ -217,10 +306,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие слова песен на новом альбоме?",
+          "prompt_kk": "Жаңа альбомдағы ән сөздері қандай?",
           "transcript": "I really like this new album. The lyrics are romantic.",
-          "options": ["романтичные", "громкие", "смешные", "старые"],
+          "options": [
+            "романтичные",
+            "громкие",
+            "смешные",
+            "старые"
+          ],
+          "options_kk": [
+            "романтикалық",
+            "қатты",
+            "күлкілі",
+            "ескі"
+          ],
           "correct_index": 0,
           "explain_ru": "The lyrics are romantic — Слова песен романтичные.",
+          "explain_kk": "The lyrics are romantic — Ән сөздері романтикалық.",
           "audio": "en/2-24/ls-05.mp3"
         },
         {
@@ -228,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где сегодня вечером выступает знаменитый певец?",
+          "prompt_kk": "Бүгін кешке әйгілі әнші қайда өнер көрсетеді?",
           "transcript": "The famous singer has a big concert at the stadium tonight.",
-          "options": ["на стадионе", "в театре", "в парке", "в ресторане"],
+          "options": [
+            "на стадионе",
+            "в театре",
+            "в парке",
+            "в ресторане"
+          ],
+          "options_kk": [
+            "стадионда",
+            "театрда",
+            "саябақта",
+            "мейрамханада"
+          ],
           "correct_index": 0,
           "explain_ru": "A big concert at the stadium — большой концерт на стадионе.",
+          "explain_kk": "A big concert at the stadium — стадиондағы үлкен концерт.",
           "audio": "en/2-24/ls-06.mp3"
         },
         {
@@ -239,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой голос в этой песне?",
+          "prompt_kk": "Бұл әндегі дауыс қандай?",
           "transcript": "Please listen to this song. The voice is very loud.",
-          "options": ["очень громкий", "очень тихий", "спокойный", "детский"],
+          "options": [
+            "очень громкий",
+            "очень тихий",
+            "спокойный",
+            "детский"
+          ],
+          "options_kk": [
+            "өте қатты",
+            "өте тыныш",
+            "сабырлы",
+            "балалар дауысы"
+          ],
           "correct_index": 0,
           "explain_ru": "The voice is very loud — Голос очень громкий.",
+          "explain_kk": "The voice is very loud — Дауыс өте қатты.",
           "audio": "en/2-24/ls-07.mp3"
         },
         {
@@ -250,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "I listen to music.",
-          "accepted": ["I listen to music."],
+          "accepted": [
+            "I listen to music."
+          ],
           "explain_ru": "I listen to music — Я слушаю музыку.",
+          "explain_kk": "I listen to music — Мен музыка тыңдаймын.",
           "audio": "en/2-24/ls-08.mp3"
         }
       ]
@@ -264,9 +396,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антоним: напишите противоположное по смыслу слово к loud (громкий):",
+          "prompt_kk": "Антоним: loud (қатты) сөзінің қарама-қарсы мағыналы сөзін жазыңыз:",
           "source_text": "loud ↔ ___ (тихий)",
-          "accepted": ["quiet"],
+          "source_text_kk": "loud ↔ ___ (тыныш)",
+          "accepted": [
+            "quiet"
+          ],
           "explain_ru": "Loud (громкий) ↔ quiet (тихий).",
+          "explain_kk": "Loud (қатты) ↔ quiet (тыныш).",
           "audio": null
         },
         {
@@ -274,10 +411,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я слушаю музыку»:",
+          "prompt_kk": "Текшелер: «Мен музыка тыңдаймын» сөйлемін құрастырыңыз:",
           "source_text": "Я слушаю музыку.",
-          "bank": ["listen", "I", "to", "music"],
-          "accepted": ["I listen to music"],
+          "source_text_kk": "Мен музыка тыңдаймын.",
+          "bank": [
+            "listen",
+            "I",
+            "to",
+            "music"
+          ],
+          "accepted": [
+            "I listen to music"
+          ],
           "explain_ru": "Listen to music — слушать музыку.",
+          "explain_kk": "Listen to music — музыка тыңдау.",
           "audio": null
         },
         {
@@ -285,9 +432,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: в фразе пропущен обязательный предлог — напишите верный вариант:",
+          "prompt_kk": "Қатені түзет: тіркесте міндетті демеулік қалып қойған — дұрыс нұсқасын жазыңыз:",
           "buggy_text": "I listen music.",
-          "accepted": ["I listen to music."],
+          "accepted": [
+            "I listen to music."
+          ],
           "explain_ru": "Глагол listen требует предлога to перед дополнением: I listen to music.",
+          "explain_kk": "Listen етістігі толықтауыштың алдында to демеулігін талап етеді: I listen to music.",
           "audio": null
         },
         {
@@ -295,13 +446,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините музыкальные слова с переводом:",
+          "prompt_kk": "Музыкалық сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "song", "right": "песня" },
-            { "left": "singer", "right": "певец" },
-            { "left": "band", "right": "группа" },
-            { "left": "concert", "right": "концерт" }
+            {
+              "left": "song",
+              "right": "песня"
+            },
+            {
+              "left": "singer",
+              "right": "певец"
+            },
+            {
+              "left": "band",
+              "right": "группа"
+            },
+            {
+              "left": "concert",
+              "right": "концерт"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "song",
+              "right": "ән"
+            },
+            {
+              "left": "singer",
+              "right": "әнші"
+            },
+            {
+              "left": "band",
+              "right": "топ"
+            },
+            {
+              "left": "concert",
+              "right": "концерт"
+            }
           ],
           "explain_ru": "Song — песня, singer — певец, band — группа, concert — концерт.",
+          "explain_kk": "Song — ән, singer — әнші, band — топ, concert — концерт.",
           "audio": null
         },
         {
@@ -309,13 +492,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините инструменты и слова о музыке с переводом:",
+          "prompt_kk": "Аспаптар мен музыка туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "piano", "right": "пианино" },
-            { "left": "drums", "right": "барабаны" },
-            { "left": "voice", "right": "голос" },
-            { "left": "lyrics", "right": "слова песни" }
+            {
+              "left": "piano",
+              "right": "пианино"
+            },
+            {
+              "left": "drums",
+              "right": "барабаны"
+            },
+            {
+              "left": "voice",
+              "right": "голос"
+            },
+            {
+              "left": "lyrics",
+              "right": "слова песни"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "piano",
+              "right": "пианино"
+            },
+            {
+              "left": "drums",
+              "right": "барабандар"
+            },
+            {
+              "left": "voice",
+              "right": "дауыс"
+            },
+            {
+              "left": "lyrics",
+              "right": "ән сөздері"
+            }
           ],
           "explain_ru": "Piano — пианино, drums — барабаны, voice — голос, lyrics — слова песни.",
+          "explain_kk": "Piano — пианино, drums — барабандар, voice — дауыс, lyrics — ән сөздері.",
           "audio": null
         },
         {
@@ -323,10 +538,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «У неё новый альбом»:",
+          "prompt_kk": "«Онда жаңа альбом бар» сөйлемін құрастырыңыз:",
           "source_text": "У неё новый альбом.",
-          "bank": ["a", "new", "has", "she", "album"],
-          "accepted": ["She has a new album"],
+          "source_text_kk": "Онда жаңа альбом бар.",
+          "bank": [
+            "a",
+            "new",
+            "has",
+            "she",
+            "album"
+          ],
+          "accepted": [
+            "She has a new album"
+          ],
           "explain_ru": "She has a new album — У неё новый альбом.",
+          "explain_kk": "She has a new album — Онда жаңа альбом бар.",
           "audio": null
         },
         {
@@ -334,9 +560,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "He play the piano every day.",
-          "accepted": ["He plays the piano every day."],
+          "accepted": [
+            "He plays the piano every day."
+          ],
           "explain_ru": "После he к глаголу добавляется окончание -s: He plays the piano every day.",
+          "explain_kk": "He есімдігінен кейін етістікке -s жалғанады: He plays the piano every day.",
           "audio": null
         },
         {
@@ -344,9 +574,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите пропущенное слово «голос» по-английски:",
+          "prompt_kk": "Қалып қойған «дауыс» сөзін ағылшынша толықтырыңыз:",
           "source_text": "She has a beautiful ___. (голос)",
-          "accepted": ["voice"],
+          "source_text_kk": "She has a beautiful ___. (дауыс)",
+          "accepted": [
+            "voice"
+          ],
           "explain_ru": "Voice — голос.",
+          "explain_kk": "Voice — дауыс.",
           "audio": null
         }
       ]
@@ -358,22 +593,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Новый альбом: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Жаңа альбом: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Anna has a new album. The songs are quiet, and her voice is beautiful. She has a concert in May. Tickets are cheap.",
           "questions": [
             {
               "question_ru": "Какие песни на новом альбоме Анны?",
-              "options": ["тихие", "громкие", "быстрые", "длинные"],
+              "question_kk": "Аннаның жаңа альбомындағы әндер қандай?",
+              "options": [
+                "тихие",
+                "громкие",
+                "быстрые",
+                "длинные"
+              ],
+              "options_kk": [
+                "тыныш",
+                "қатты",
+                "жылдам",
+                "ұзақ"
+              ],
               "correct_index": 0,
-              "accepted": ["тихие", "quiet"]
+              "accepted": [
+                "тихие",
+                "quiet"
+              ],
+              "accepted_kk": [
+                "тыныш",
+                "quiet"
+              ]
             },
             {
               "question_ru": "Какие билеты на концерт?",
-              "options": ["дешёвые", "дорогие", "бесплатные", "распроданные"],
+              "question_kk": "Концертке билеттер қандай?",
+              "options": [
+                "дешёвые",
+                "дорогие",
+                "бесплатные",
+                "распроданные"
+              ],
+              "options_kk": [
+                "арзан",
+                "қымбат",
+                "тегін",
+                "сатылып кеткен"
+              ],
               "correct_index": 0,
-              "accepted": ["дешёвые", "cheap"]
+              "accepted": [
+                "дешёвые",
+                "cheap"
+              ],
+              "accepted_kk": [
+                "арзан",
+                "cheap"
+              ]
             }
           ],
           "explain_ru": "The songs are quiet — Песни тихие; Tickets are cheap — Билеты дешёвые.",
+          "explain_kk": "The songs are quiet — Әндер тыныш; Tickets are cheap — Билеттер арзан.",
           "audio": null
         },
         {
@@ -381,10 +656,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «singer»:",
+          "prompt_kk": "«singer» сөзінің аудармасын таңдаңыз:",
           "question_text": "singer",
-          "options": ["певец", "группа", "болельщик", "игрок"],
+          "options": [
+            "певец",
+            "группа",
+            "болельщик",
+            "игрок"
+          ],
+          "options_kk": [
+            "әнші",
+            "топ",
+            "жанкүйер",
+            "ойыншы"
+          ],
           "correct_index": 0,
           "explain_ru": "Singer — певец, певица.",
+          "explain_kk": "Singer — әнші.",
           "audio": null
         },
         {
@@ -392,10 +680,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «band»:",
+          "prompt_kk": "«band» сөзінің аудармасын таңдаңыз:",
           "question_text": "band",
-          "options": ["группа", "концерт", "альбом", "песня"],
+          "options": [
+            "группа",
+            "концерт",
+            "альбом",
+            "песня"
+          ],
+          "options_kk": [
+            "топ",
+            "концерт",
+            "альбом",
+            "ән"
+          ],
           "correct_index": 0,
           "explain_ru": "Band — музыкальная группа.",
+          "explain_kk": "Band — музыкалық топ.",
           "audio": null
         },
         {
@@ -403,10 +704,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «drums»:",
+          "prompt_kk": "«drums» сөзінің аудармасын таңдаңыз:",
           "question_text": "drums",
-          "options": ["барабаны", "пианино", "голос", "слова песни"],
+          "options": [
+            "барабаны",
+            "пианино",
+            "голос",
+            "слова песни"
+          ],
+          "options_kk": [
+            "барабандар",
+            "пианино",
+            "дауыс",
+            "ән сөздері"
+          ],
           "correct_index": 0,
           "explain_ru": "Drums — барабаны.",
+          "explain_kk": "Drums — барабандар.",
           "audio": null
         },
         {
@@ -414,10 +728,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «loud»:",
+          "prompt_kk": "«loud» сөзінің аудармасын таңдаңыз:",
           "question_text": "loud",
-          "options": ["громкий", "тихий", "сильный", "дикий"],
+          "options": [
+            "громкий",
+            "тихий",
+            "сильный",
+            "дикий"
+          ],
+          "options_kk": [
+            "қатты",
+            "тыныш",
+            "күшті",
+            "жабайы"
+          ],
           "correct_index": 0,
           "explain_ru": "Loud — громкий.",
+          "explain_kk": "Loud — қатты.",
           "audio": null
         },
         {
@@ -425,10 +752,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «album»:",
+          "prompt_kk": "«album» сөзінің аудармасын таңдаңыз:",
           "question_text": "album",
-          "options": ["альбом", "концерт", "песня", "билет"],
+          "options": [
+            "альбом",
+            "концерт",
+            "песня",
+            "билет"
+          ],
+          "options_kk": [
+            "альбом",
+            "концерт",
+            "ән",
+            "билет"
+          ],
           "correct_index": 0,
           "explain_ru": "Album — альбом.",
+          "explain_kk": "Album — альбом.",
           "audio": null
         },
         {
@@ -436,10 +776,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «lyrics»:",
+          "prompt_kk": "«lyrics» сөзінің аудармасын таңдаңыз:",
           "question_text": "lyrics",
-          "options": ["слова песни", "голос", "музыка", "барабаны"],
+          "options": [
+            "слова песни",
+            "голос",
+            "музыка",
+            "барабаны"
+          ],
+          "options_kk": [
+            "ән сөздері",
+            "дауыс",
+            "музыка",
+            "барабандар"
+          ],
           "correct_index": 0,
           "explain_ru": "Lyrics — слова (текст) песни.",
+          "explain_kk": "Lyrics — ән сөздері (мәтіні).",
           "audio": null
         },
         {
@@ -447,21 +800,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий текст о Максе и ответьте на вопрос:",
+          "prompt_kk": "Макс туралы қысқа мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Max is a big fan of music. Every evening he listens to his favorite band. He likes the loud drums and the quiet piano. He reads the lyrics of every song.",
           "questions": [
             {
               "question_ru": "Когда Макс слушает свою любимую группу?",
+              "question_kk": "Макс сүйікті тобын қашан тыңдайды?",
               "options": [
                 "каждый вечер",
                 "каждое утро",
                 "только по пятницам",
                 "после обеда"
               ],
+              "options_kk": [
+                "күн сайын кешке",
+                "күн сайын таңертең",
+                "тек жұма күндері",
+                "түскі астан кейін"
+              ],
               "correct_index": 0,
-              "accepted": ["каждый вечер", "every evening"]
+              "accepted": [
+                "каждый вечер",
+                "every evening"
+              ],
+              "accepted_kk": [
+                "күн сайын кешке",
+                "every evening"
+              ]
             }
           ],
           "explain_ru": "Every evening he listens to his favorite band — Каждый вечер он слушает любимую группу.",
+          "explain_kk": "Every evening he listens to his favorite band — Ол күн сайын кешке сүйікті тобын тыңдайды.",
           "audio": null
         }
       ]

@@ -4,22 +4,22 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import React, { useState, useSyncExternalStore } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { getSupabaseBrowserClient } from '@/lib/supabase/client';
 import { formatSupabaseAuthError } from '@/lib/supabase/errors';
 
 const subscribeNoop = () => () => {};
 
-function getCallbackErrorSnapshot(): string | null {
-  if (typeof window === 'undefined') return null;
+function getCallbackFailedSnapshot(): boolean {
+  if (typeof window === 'undefined') return false;
   const params = new URLSearchParams(window.location.search);
-  return params.get('error') === 'callback_failed'
-    ? 'Не удалось завершить вход по ссылке. Попробуйте войти снова или проверьте настройки Redirect URLs в Supabase.'
-    : null;
+  return params.get('error') === 'callback_failed';
 }
 
 export default function AuthPage() {
   const router = useRouter();
   const { profile, cloudSyncEnabled, triggerSync } = useAppState();
+  const { lang, pick } = useI18n();
   const [mode, setMode] = useState<'signin' | 'signup'>('signin');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -27,7 +27,17 @@ export default function AuthPage() {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const callbackError = useSyncExternalStore(subscribeNoop, getCallbackErrorSnapshot, () => null);
+  const hasCallbackError = useSyncExternalStore(
+    subscribeNoop,
+    getCallbackFailedSnapshot,
+    () => false,
+  );
+  const callbackError = hasCallbackError
+    ? pick(
+        'Не удалось завершить вход по ссылке. Попробуйте войти снова или проверьте настройки Redirect URLs в Supabase.',
+        'Сілтеме арқылы кіруді аяқтау мүмкін болмады. Қайта кіріп көріңіз немесе Supabase Redirect URLs баптауларын тексеріңіз.',
+      )
+    : null;
   const displayedError = errorMsg ?? callbackError;
 
   const handleEmailAuth = async (e: React.FormEvent) => {
@@ -38,7 +48,10 @@ export default function AuthPage() {
     const supabase = await getSupabaseBrowserClient();
     if (!supabase) {
       setErrorMsg(
-        'Облачная синхронизация Supabase ещё не подключена в переменных окружения (Vercel / .env.local). Вы можете заниматься в гостевом режиме.',
+        pick(
+          'Облачная синхронизация Supabase ещё не подключена в переменных окружения (Vercel / .env.local). Вы можете заниматься в гостевом режиме.',
+          'Supabase бұлттық синхрондауы әлі қосылмаған. Қонақ режимінде толық жаттыға бере аласыз.',
+        ),
       );
       return;
     }
@@ -64,7 +77,10 @@ export default function AuthPage() {
           router.push('/');
         } else {
           setMessage(
-            'Проверьте вашу почту для подтверждения аккаунта. После входа ваш локальный прогресс автоматически перенесётся в профиль.',
+            pick(
+              'Проверьте вашу почту для подтверждения аккаунта. После входа ваш локальный прогресс автоматически перенесётся в профиль.',
+              'Аккаунтты растау үшін поштаңызды тексеріңіз. Кіргеннен кейін жергілікті прогресіңіз профильге автоматты түрде көшіріледі.',
+            ),
           );
         }
       } else {
@@ -78,7 +94,7 @@ export default function AuthPage() {
         router.push('/');
       }
     } catch (err) {
-      setErrorMsg(formatSupabaseAuthError((err as Error).message));
+      setErrorMsg(formatSupabaseAuthError((err as Error).message, lang));
     } finally {
       setLoading(false);
     }
@@ -89,7 +105,12 @@ export default function AuthPage() {
     setMessage(null);
     const supabase = await getSupabaseBrowserClient();
     if (!supabase) {
-      setErrorMsg('Supabase не настроен в переменных окружения.');
+      setErrorMsg(
+        pick(
+          'Supabase не настроен в переменных окружения.',
+          'Supabase орта айнымалыларында бапталмаған.',
+        ),
+      );
       return;
     }
     const { error } = await supabase.auth.signInWithOAuth({
@@ -99,7 +120,7 @@ export default function AuthPage() {
       },
     });
     if (error) {
-      setErrorMsg(formatSupabaseAuthError(error.message));
+      setErrorMsg(formatSupabaseAuthError(error.message, lang));
     }
   };
 
@@ -107,29 +128,33 @@ export default function AuthPage() {
     <main className="mx-auto flex max-w-md flex-col gap-6 px-4 py-10">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
         <h1 className="text-2xl font-bold">
-          {mode === 'signin' ? 'Вход в профиль' : 'Создание профиля'}
+          {mode === 'signin'
+            ? pick('Вход в профиль', 'Профильге кіру')
+            : pick('Создание профиля', 'Профиль ашу')}
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-          Весь прогресс, который вы уже прошли в гостевом режиме, автоматически сохранится и
-          объединится с вашим облачным аккаунтом.
+          {pick(
+            'Весь прогресс, который вы уже прошли в гостевом режиме, автоматически сохранится и объединится с вашим облачным аккаунтом.',
+            'Қонақ режимінде жинаған барлық прогресіңіз автоматты түрде сақталып, бұлттық аккаунтыңызбен біріктіріледі.',
+          )}
         </p>
 
         {!cloudSyncEnabled && (
           <div className="mt-4 rounded-xl border border-amber-300 bg-amber-50 p-3 text-xs text-amber-900 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-200">
-            <strong>Локальный/гостевой режим:</strong> Переменные{' '}
-            <code>NEXT_PUBLIC_SUPABASE_URL</code> и публичный ключ Supabase (
-            <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> или{' '}
-            <code>NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY</code>) ещё не заданы. Все уроки и сохранение
-            прогресса в браузере (IndexedDB) работают полностью, а после подключения Supabase и
-            повторного деплоя включится синхронизация между устройствами.
+            <strong>{pick('Локальный/гостевой режим:', 'Жергілікті/қонақ режимі:')}</strong>{' '}
+            {pick(
+              'Переменные NEXT_PUBLIC_SUPABASE_URL и публичный ключ Supabase ещё не заданы. Все уроки и сохранение прогресса в браузере (IndexedDB) работают полностью, а после подключения Supabase включится синхронизация между устройствами.',
+              'NEXT_PUBLIC_SUPABASE_URL және Supabase кілті әлі орнатылмаған. Барлық сабақтар мен прогресті браузерде (IndexedDB) сақтау толық жұмыс істейді, ал Supabase қосылған соң құрылғылар арасында синхрондау іске қосылады.',
+            )}
           </div>
         )}
 
         {profile.userId && (
           <div className="mt-4 rounded-xl border border-emerald-300 bg-emerald-50 p-3 text-sm text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200">
-            Вы уже вошли как <strong>{profile.email ?? profile.displayName}</strong>.{' '}
+            {pick('Вы уже вошли как', 'Сіз қазір мына аккаунтпен кіргенсіз:')}{' '}
+            <strong>{profile.email ?? profile.displayName}</strong>.{' '}
             <Link href="/profile" className="underline">
-              Перейти в профиль →
+              {pick('Перейти в профиль →', 'Профильге өту →')}
             </Link>
           </div>
         )}
@@ -138,24 +163,24 @@ export default function AuthPage() {
           <button
             type="button"
             onClick={() => setMode('signin')}
-            className={`flex-1 rounded-lg py-2 ${
+            className={`min-h-11 flex-1 rounded-lg py-2 ${
               mode === 'signin'
                 ? 'bg-white text-slate-900 shadow-xs dark:bg-slate-900 dark:text-white'
                 : 'text-slate-600 dark:text-slate-400'
             }`}
           >
-            Вход
+            {pick('Вход', 'Кіру')}
           </button>
           <button
             type="button"
             onClick={() => setMode('signup')}
-            className={`flex-1 rounded-lg py-2 ${
+            className={`min-h-11 flex-1 rounded-lg py-2 ${
               mode === 'signup'
                 ? 'bg-white text-slate-900 shadow-xs dark:bg-slate-900 dark:text-white'
                 : 'text-slate-600 dark:text-slate-400'
             }`}
           >
-            Регистрация
+            {pick('Регистрация', 'Тіркелу')}
           </button>
         </div>
 
@@ -163,22 +188,22 @@ export default function AuthPage() {
           {mode === 'signup' && (
             <div>
               <label htmlFor="displayName" className="block text-xs font-semibold uppercase">
-                Имя для показа
+                {pick('Имя для показа', 'Көрсетілетін есім')}
               </label>
               <input
                 id="displayName"
                 type="text"
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
-                placeholder="Например, Айгуль"
-                className="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-950"
+                placeholder={pick('Например, Айгуль', 'Мысалы, Айгүл')}
+                className="mt-1 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-950"
               />
             </div>
           )}
 
           <div>
             <label htmlFor="email" className="block text-xs font-semibold uppercase">
-              Электронная почта (Email)
+              {pick('Электронная почта (Email)', 'Электрондық пошта (Email)')}
             </label>
             <input
               id="email"
@@ -187,13 +212,13 @@ export default function AuthPage() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-950"
+              className="mt-1 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-950"
             />
           </div>
 
           <div>
             <label htmlFor="password" className="block text-xs font-semibold uppercase">
-              Пароль
+              {pick('Пароль', 'Құпиясөз')}
             </label>
             <input
               id="password"
@@ -202,8 +227,8 @@ export default function AuthPage() {
               minLength={6}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              placeholder="Не менее 6 символов"
-              className="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-950"
+              placeholder={pick('Не менее 6 символов', 'Кемінде 6 таңба')}
+              className="mt-1 min-h-11 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-950"
             />
           </div>
 
@@ -228,28 +253,28 @@ export default function AuthPage() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-xl bg-sky-600 py-2.5 font-semibold text-white hover:bg-sky-700 disabled:opacity-50"
+            className="min-h-11 w-full rounded-xl bg-sky-600 py-2.5 font-semibold text-white hover:bg-sky-700 disabled:opacity-50"
           >
             {loading
-              ? 'Подождите...'
+              ? pick('Подождите...', 'Күте тұрыңыз...')
               : mode === 'signin'
-                ? 'Войти и синхронизировать'
-                : 'Зарегистрироваться'}
+                ? pick('Войти и синхронизировать', 'Кіру және синхрондау')
+                : pick('Зарегистрироваться', 'Тіркелу')}
           </button>
         </form>
 
         <div className="my-4 flex items-center gap-3 text-xs text-slate-400">
           <div className="h-px flex-1 bg-slate-200 dark:bg-slate-800" />
-          <span>или</span>
+          <span>{pick('или', 'немесе')}</span>
           <div className="h-px flex-1 bg-slate-200 dark:bg-slate-800" />
         </div>
 
         <button
           type="button"
           onClick={() => void handleGoogleLogin()}
-          className="w-full rounded-xl border border-slate-300 bg-white py-2.5 text-sm font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+          className="min-h-11 w-full rounded-xl border border-slate-300 bg-white py-2.5 text-sm font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          Войти через Google
+          {pick('Войти через Google', 'Google арқылы кіру')}
         </button>
 
         <div className="mt-4 text-center">
@@ -257,7 +282,10 @@ export default function AuthPage() {
             href="/"
             className="text-sm font-medium text-sky-600 hover:underline dark:text-sky-400"
           >
-            Продолжить без регистрации (гостевой режим) →
+            {pick(
+              'Продолжить без регистрации (гостевой режим) →',
+              'Тіркелусіз жалғастыру (қонақ режимі) →',
+            )}
           </Link>
         </div>
       </div>

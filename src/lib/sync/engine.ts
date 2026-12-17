@@ -81,6 +81,7 @@ export async function updateLocalProfilePreferences(
     Pick<
       LocalProfileRecord,
       | 'displayName'
+      | 'uiLang'
       | 'preferredCourse'
       | 'dailyGoalXp'
       | 'avatarKey'
@@ -400,7 +401,7 @@ export async function synchronizeWithCloud(
         displayName:
           (remoteProfileRow.display_name as string | null) ?? user.email?.split('@')[0] ?? 'Ученик',
         avatarKey: (remoteProfileRow.avatar_key as string | null) ?? 'elif',
-        uiLang: 'ru',
+        uiLang: remoteProfileRow.ui_lang === 'kk' ? 'kk' : 'ru',
         preferredCourse: (remoteProfileRow.preferred_course as CourseId | null) ?? 'tr',
         dailyGoalXp: (remoteProfileRow.daily_goal_xp as DailyGoalXp | null) ?? 20,
         updatedAt: (remoteProfileRow.updated_at as string | null) ?? new Date(0).toISOString(),
@@ -423,7 +424,7 @@ export async function synchronizeWithCloud(
     }
 
     await db.localProfile.put(mergedProfile);
-    const { error: profileUpsertError } = await supabase.from('profiles').upsert({
+    const profileUpsertPayload = {
       id: userId,
       display_name: mergedProfile.displayName,
       avatar_key: mergedProfile.avatarKey,
@@ -431,7 +432,23 @@ export async function synchronizeWithCloud(
       preferred_course: mergedProfile.preferredCourse,
       daily_goal_xp: mergedProfile.dailyGoalXp,
       updated_at: mergedProfile.updatedAt,
-    });
+    };
+    let { error: profileUpsertError } = await supabase
+      .from('profiles')
+      .upsert(profileUpsertPayload);
+    if (
+      profileUpsertError &&
+      mergedProfile.uiLang === 'kk' &&
+      /ui_lang|check/i.test(profileUpsertError.message)
+    ) {
+      // Fallback when remote Supabase DB has not yet applied 0002_add_kk_ui_lang.sql:
+      // keep 'kk' locally in Dexie/localStorage while still syncing all other profile fields.
+      const retry = await supabase.from('profiles').upsert({
+        ...profileUpsertPayload,
+        ui_lang: 'ru',
+      });
+      profileUpsertError = retry.error;
+    }
     if (profileUpsertError) {
       throw new Error(`profiles upsert failed: ${profileUpsertError.message}`);
     }

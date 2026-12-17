@@ -5,6 +5,7 @@
   "order": 1,
   "slug": "1-1-food-and-drinks",
   "title_ru": "Еда и напитки",
+  "title_kk": "Тағам және сусындар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-1-w01",
       "text": "su",
       "ru": "вода",
+      "kk": "су",
       "audio": "tr/1-1/w01.mp3"
     },
     {
       "id": "tr-1-1-w02",
       "text": "çay",
       "ru": "чай",
+      "kk": "шай",
       "audio": "tr/1-1/w02.mp3"
     },
     {
       "id": "tr-1-1-w03",
       "text": "kahve",
       "ru": "кофе",
+      "kk": "кофе",
       "audio": "tr/1-1/w03.mp3"
     },
     {
       "id": "tr-1-1-w04",
       "text": "süt",
       "ru": "молоко",
+      "kk": "сүт",
       "audio": "tr/1-1/w04.mp3"
     },
     {
       "id": "tr-1-1-w05",
       "text": "ekmek",
       "ru": "хлеб",
+      "kk": "нан",
       "audio": "tr/1-1/w05.mp3"
     },
     {
       "id": "tr-1-1-w06",
       "text": "peynir",
       "ru": "сыр",
+      "kk": "ірімшік",
       "audio": "tr/1-1/w06.mp3"
     },
     {
       "id": "tr-1-1-w07",
       "text": "yumurta",
       "ru": "яйцо",
+      "kk": "жұмыртқа",
       "audio": "tr/1-1/w07.mp3"
     },
     {
       "id": "tr-1-1-w08",
       "text": "elma",
       "ru": "яблоко",
+      "kk": "алма",
       "audio": "tr/1-1/w08.mp3"
     },
     {
       "id": "tr-1-1-w09",
       "text": "portakal",
       "ru": "апельсин",
+      "kk": "апельсин",
       "audio": "tr/1-1/w09.mp3"
     },
     {
       "id": "tr-1-1-w10",
       "text": "çorba",
       "ru": "суп",
+      "kk": "сорпа",
       "audio": "tr/1-1/w10.mp3"
     },
     {
       "id": "tr-1-1-w11",
       "text": "tuz",
       "ru": "соль",
+      "kk": "тұз",
       "audio": "tr/1-1/w11.mp3"
     },
     {
       "id": "tr-1-1-w12",
       "text": "şeker",
       "ru": "сахар",
+      "kk": "қант",
       "audio": "tr/1-1/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Эмодзи-блиц (1/2): назовите напитки и продукты вслух: 💧 🍵 ☕ 🥛 🍞",
+          "prompt_kk": "Эмодзи-блиц (1/2): сусындар мен тағамдарды дауыстап атаңыз: 💧 🍵 ☕ 🥛 🍞",
           "target_text": "su, çay, kahve, süt, ekmek",
           "translation_ru": "вода, чай, кофе, молоко, хлеб",
+          "translation_kk": "су, шай, кофе, сүт, нан",
           "explain_ru": "Следите за произношением букв ç («ч» в çay) и ü (мягкое «ю» в süt).",
+          "explain_kk": "ç (çay сөзінде «ч») және ü (süt сөзінде қазақша «ү» сияқты) әріптерінің айтылуына назар аударыңыз.",
           "audio": "tr/1-1/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Эмодзи-блиц (2/2): назовите продукты вслух: 🧀 🥚 🍎 🍊 🍲",
+          "prompt_kk": "Эмодзи-блиц (2/2): тағамдарды дауыстап атаңыз: 🧀 🥚 🍎 🍊 🍲",
           "target_text": "peynir, yumurta, elma, portakal, çorba",
           "translation_ru": "сыр, яйцо, яблоко, апельсин, суп",
+          "translation_kk": "ірімшік, жұмыртқа, алма, апельсин, сорпа",
           "explain_ru": "В турецком языке ударение обычно падает на последний слог.",
+          "explain_kk": "Түрік тілінде де, қазақ тіліндегідей, екпін әдетте соңғы буынға түседі.",
           "audio": "tr/1-1/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Скажите по образцу «Ben ___ istiyorum» («Я хочу ___») с кофе:",
+          "prompt_kk": "«Ben ___ istiyorum» («Мен ___ қалаймын») үлгісі бойынша кофемен айтыңыз:",
           "target_text": "Ben kahve istiyorum.",
           "translation_ru": "Я хочу кофе.",
+          "translation_kk": "Мен кофе қалаймын.",
           "explain_ru": "Глагол «хочу» (istiyorum) в турецком обычно стоит в самом конце предложения.",
+          "explain_kk": "Түрік тілінде «қалаймын» (istiyorum) етістігі, қазақ тіліндегідей, сөйлемнің соңында тұрады.",
           "audio": "tr/1-1/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух заказ с чаем и сахаром:",
+          "prompt_kk": "Шай мен қантқа тапсырысты дауыстап айтыңыз:",
           "target_text": "Ben çay ve şeker istiyorum.",
           "translation_ru": "Я хочу чай и сахар.",
+          "translation_kk": "Мен шай және қант қалаймын.",
           "explain_ru": "Союз ve означает «и», буква ş читается как «ш».",
+          "explain_kk": "ve жалғаулығы «және» дегенді білдіреді, ş әрпі «ш» болып оқылады.",
           "audio": "tr/1-1/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух просьбу о супе и соли:",
+          "prompt_kk": "Сорпа мен тұз сұрайтын сөйлемді дауыстап айтыңыз:",
           "target_text": "Ben çorba ve tuz istiyorum.",
           "translation_ru": "Я хочу суп и соль.",
+          "translation_kk": "Мен сорпа және тұз қалаймын.",
           "explain_ru": "Tuz — соль, çorba — суп.",
+          "explain_kk": "Tuz — тұз, çorba — сорпа.",
           "audio": "tr/1-1/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух фразу про хлеб, сыр и яйцо:",
+          "prompt_kk": "Нан, ірімшік және жұмыртқа туралы сөйлемді дауыстап айтыңыз:",
           "target_text": "Ben ekmek, peynir ve yumurta istiyorum.",
           "translation_ru": "Я хочу хлеб, сыр и яйцо.",
+          "translation_kk": "Мен нан, ірімшік және жұмыртқа қалаймын.",
           "explain_ru": "Классический набор для турецкого завтрака: ekmek, peynir, yumurta.",
+          "explain_kk": "Түрік таңғы асының классикалық жиынтығы: ekmek, peynir, yumurta.",
           "audio": "tr/1-1/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух фразу про фрукты:",
+          "prompt_kk": "Жемістер туралы сөйлемді дауыстап айтыңыз:",
           "target_text": "Ben elma ve portakal istiyorum.",
           "translation_ru": "Я хочу яблоко и апельсин.",
+          "translation_kk": "Мен алма және апельсин қалаймын.",
           "explain_ru": "Elma — яблоко, portakal — апельсин.",
+          "explain_kk": "Elma — алма, portakal — апельсин.",
           "audio": "tr/1-1/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух фразу про воду и молоко:",
+          "prompt_kk": "Су мен сүт туралы сөйлемді дауыстап айтыңыз:",
           "target_text": "Ben su ve süt istiyorum.",
           "translation_ru": "Я хочу воду и молоко.",
+          "translation_kk": "Мен су және сүт қалаймын.",
           "explain_ru": "Su — вода (с твёрдым «у»), süt — молоко (с мягким «ю»).",
+          "explain_kk": "Su — су (жуан «у»), süt — сүт (жіңішке «ү»).",
           "audio": "tr/1-1/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Заказ вслепую. Прослушайте аудио и выберите, что заказали:",
+          "prompt_kk": "Көзсіз тапсырыс. Аудионы тыңдап, не тапсырыс берілгенін таңдаңыз:",
           "transcript": "Çay, şeker ve süt lütfen.",
           "options": [
             "чай, сахар, молоко",
@@ -180,8 +218,15 @@
             "суп, хлеб, сыр",
             "яблоко, апельсин, яйцо"
           ],
+          "options_kk": [
+            "шай, қант, сүт",
+            "кофе, тұз, су",
+            "сорпа, нан, ірімшік",
+            "алма, апельсин, жұмыртқа"
+          ],
           "correct_index": 0,
           "explain_ru": "Çay (чай), şeker (сахар) ve (и) süt (молоко) lütfen (пожалуйста).",
+          "explain_kk": "Çay (шай), şeker (қант) ve (және) süt (сүт) lütfen (өтінемін).",
           "audio": "tr/1-1/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки название напитка:",
+          "prompt_kk": "Тыңдап, сусынның атауын түрікше жазыңыз:",
           "transcript": "kahve",
-          "accepted": ["kahve"],
+          "accepted": [
+            "kahve"
+          ],
           "explain_ru": "Kahve — кофе.",
+          "explain_kk": "Kahve — кофе.",
           "audio": "tr/1-1/w03.mp3"
         },
         {
@@ -199,6 +248,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что хочет говорящий?",
+          "prompt_kk": "Сөйлеуші не қалайды?",
           "transcript": "Ben ekmek, peynir ve yumurta istiyorum.",
           "options": [
             "хлеб, сыр и яйцо",
@@ -206,8 +256,15 @@
             "суп, соль и воду",
             "яблоко и апельсин"
           ],
+          "options_kk": [
+            "нан, ірімшік және жұмыртқа",
+            "шай, кофе және сүт",
+            "сорпа, тұз және су",
+            "алма және апельсин"
+          ],
           "correct_index": 0,
           "explain_ru": "Ekmek — хлеб, peynir — сыр, yumurta — яйцо.",
+          "explain_kk": "Ekmek — нан, peynir — ірімшік, yumurta — жұмыртқа.",
           "audio": "tr/1-1/sp-06.mp3"
         },
         {
@@ -215,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки услышанное слово:",
+          "prompt_kk": "Тыңдап, естіген сөзді түрікше жазыңыз:",
           "transcript": "çorba",
-          "accepted": ["çorba"],
+          "accepted": [
+            "çorba"
+          ],
           "explain_ru": "Çorba — суп (пишется через букву ç с хвостиком).",
+          "explain_kk": "Çorba — сорпа (құйрықшасы бар ç әрпімен жазылады).",
           "audio": "tr/1-1/w10.mp3"
         },
         {
@@ -225,6 +286,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие фрукты прозвучали?",
+          "prompt_kk": "Қандай жемістер аталды?",
           "transcript": "Ben elma ve portakal istiyorum.",
           "options": [
             "яблоко и апельсин",
@@ -232,8 +294,15 @@
             "хлеб и молоко",
             "соль и сахар"
           ],
+          "options_kk": [
+            "алма және апельсин",
+            "ірімшік және жұмыртқа",
+            "нан және сүт",
+            "тұз және қант"
+          ],
           "correct_index": 0,
           "explain_ru": "Elma — яблоко, portakal — апельсин.",
+          "explain_kk": "Elma — алма, portakal — апельсин.",
           "audio": "tr/1-1/sp-07.mp3"
         },
         {
@@ -241,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «сахар»:",
+          "prompt_kk": "Тыңдап, «қант» сөзін түрікше жазыңыз:",
           "transcript": "şeker",
-          "accepted": ["şeker"],
+          "accepted": [
+            "şeker"
+          ],
           "explain_ru": "Şeker — сахар (первая буква ş читается как «ш»).",
+          "explain_kk": "Şeker — қант (алғашқы ş әрпі «ш» болып оқылады).",
           "audio": "tr/1-1/w12.mp3"
         },
         {
@@ -251,6 +324,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что попросил гость?",
+          "prompt_kk": "Қонақ не сұрады?",
           "transcript": "Ben çorba ve tuz istiyorum.",
           "options": [
             "суп и соль",
@@ -258,8 +332,15 @@
             "воду и молоко",
             "хлеб и сыр"
           ],
+          "options_kk": [
+            "сорпа және тұз",
+            "кофе және қант",
+            "су және сүт",
+            "нан және ірімшік"
+          ],
           "correct_index": 0,
           "explain_ru": "Çorba — суп, tuz — соль.",
+          "explain_kk": "Çorba — сорпа, tuz — тұз.",
           "audio": "tr/1-1/sp-05.mp3"
         },
         {
@@ -267,9 +348,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки услышанную фразу:",
+          "prompt_kk": "Естіген сөйлемді түрікше жазыңыз:",
           "transcript": "Ben kahve istiyorum.",
-          "accepted": ["Ben kahve istiyorum."],
+          "accepted": [
+            "Ben kahve istiyorum."
+          ],
           "explain_ru": "Ben kahve istiyorum — Я хочу кофе.",
+          "explain_kk": "Ben kahve istiyorum — Мен кофе қалаймын.",
           "audio": "tr/1-1/sp-03.mp3"
         }
       ]
@@ -281,10 +366,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я хочу (один) апельсин»",
+          "prompt_kk": "Текшелер: «Мен (бір) апельсин қалаймын» сөйлемін құрастырыңыз",
           "source_text": "Я хочу апельсин",
-          "bank": ["istiyorum", "portakal", "ben", "bir"],
-          "accepted": ["Ben bir portakal istiyorum"],
+          "source_text_kk": "Мен апельсин қалаймын",
+          "bank": [
+            "istiyorum",
+            "portakal",
+            "ben",
+            "bir"
+          ],
+          "accepted": [
+            "Ben bir portakal istiyorum"
+          ],
           "explain_ru": "Порядок слов в турецком: подлежащее (Ben) + дополнение (bir portakal) + сказуемое в конце (istiyorum).",
+          "explain_kk": "Түрік тіліндегі сөз тәртібі қазақ тілімен бірдей: бастауыш (Ben) + толықтауыш (bir portakal) + соңында баяндауыш (istiyorum).",
           "audio": null
         },
         {
@@ -292,9 +387,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в окончании глагола",
+          "prompt_kk": "Қатені түзет: етістіктің жіктік жалғауындағы қатені тауып түзетіңіз",
           "buggy_text": "Ben su istiyorsun",
-          "accepted": ["Ben su istiyorum."],
+          "accepted": [
+            "Ben su istiyorum."
+          ],
           "explain_ru": "С местоимением Ben («я») глагол оканчивается на -um (istiyorum), а -sun используется для Sen («ты»).",
+          "explain_kk": "Ben («мен») есімдігімен етістік -um жалғауымен аяқталады (istiyorum), ал -sun жалғауы Sen («сен») үшін қолданылады.",
           "audio": null
         },
         {
@@ -302,13 +401,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините турецкие слова с их переводом:",
+          "prompt_kk": "Түрікше сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "su", "right": "вода" },
-            { "left": "çay", "right": "чай" },
-            { "left": "kahve", "right": "кофе" },
-            { "left": "süt", "right": "молоко" }
+            {
+              "left": "su",
+              "right": "вода"
+            },
+            {
+              "left": "çay",
+              "right": "чай"
+            },
+            {
+              "left": "kahve",
+              "right": "кофе"
+            },
+            {
+              "left": "süt",
+              "right": "молоко"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "su",
+              "right": "су"
+            },
+            {
+              "left": "çay",
+              "right": "шай"
+            },
+            {
+              "left": "kahve",
+              "right": "кофе"
+            },
+            {
+              "left": "süt",
+              "right": "сүт"
+            }
           ],
           "explain_ru": "Четыре базовых напитка: su (вода), çay (чай), kahve (кофе), süt (молоко).",
+          "explain_kk": "Төрт негізгі сусын: su (су), çay (шай), kahve (кофе), süt (сүт).",
           "audio": null
         },
         {
@@ -316,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините продукты с переводом:",
+          "prompt_kk": "Тағамдарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "ekmek", "right": "хлеб" },
-            { "left": "peynir", "right": "сыр" },
-            { "left": "yumurta", "right": "яйцо" },
-            { "left": "çorba", "right": "суп" }
+            {
+              "left": "ekmek",
+              "right": "хлеб"
+            },
+            {
+              "left": "peynir",
+              "right": "сыр"
+            },
+            {
+              "left": "yumurta",
+              "right": "яйцо"
+            },
+            {
+              "left": "çorba",
+              "right": "суп"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ekmek",
+              "right": "нан"
+            },
+            {
+              "left": "peynir",
+              "right": "ірімшік"
+            },
+            {
+              "left": "yumurta",
+              "right": "жұмыртқа"
+            },
+            {
+              "left": "çorba",
+              "right": "сорпа"
+            }
           ],
           "explain_ru": "Ekmek — хлеб, peynir — сыр, yumurta — яйцо, çorba — суп.",
+          "explain_kk": "Ekmek — нан, peynir — ірімшік, yumurta — жұмыртқа, çorba — сорпа.",
           "audio": null
         },
         {
@@ -330,9 +493,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на турецкий: «соль и сахар»",
+          "prompt_kk": "Түрікшеге аударыңыз: «тұз және қант»",
           "source_text": "соль и сахар",
-          "accepted": ["tuz ve şeker"],
+          "source_text_kk": "тұз және қант",
+          "accepted": [
+            "tuz ve şeker"
+          ],
           "explain_ru": "Tuz — соль, ve — и, şeker — сахар.",
+          "explain_kk": "Tuz — тұз, ve — және, şeker — қант.",
           "audio": null
         },
         {
@@ -340,10 +508,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Мы хотим хлеб и сыр»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Біз нан және ірімшік қалаймыз»",
           "source_text": "Мы хотим хлеб и сыр.",
-          "bank": ["istiyoruz", "peynir", "biz", "ekmek", "ve"],
-          "accepted": ["Biz ekmek ve peynir istiyoruz", "Biz peynir ve ekmek istiyoruz"],
+          "source_text_kk": "Біз нан және ірімшік қалаймыз.",
+          "bank": [
+            "istiyoruz",
+            "peynir",
+            "biz",
+            "ekmek",
+            "ve"
+          ],
+          "accepted": [
+            "Biz ekmek ve peynir istiyoruz",
+            "Biz peynir ve ekmek istiyoruz"
+          ],
           "explain_ru": "С местоимением Biz («мы») глагол принимает форму istiyoruz.",
+          "explain_kk": "Biz («біз») есімдігімен етістік istiyoruz тұлғасында келеді.",
           "audio": null
         },
         {
@@ -351,9 +531,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на турецкий: «Я хочу яблоко»",
+          "prompt_kk": "Түрікшеге аударыңыз: «Мен алма қалаймын»",
           "source_text": "Я хочу яблоко.",
-          "accepted": ["Ben elma istiyorum.", "Ben bir elma istiyorum."],
+          "source_text_kk": "Мен алма қалаймын.",
+          "accepted": [
+            "Ben elma istiyorum.",
+            "Ben bir elma istiyorum."
+          ],
           "explain_ru": "Elma — яблоко, istiyorum — я хочу.",
+          "explain_kk": "Elma — алма, istiyorum — мен қалаймын.",
           "audio": null
         },
         {
@@ -361,9 +547,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не напиток):",
-          "items": ["su", "çay", "kahve", "yumurta"],
+          "prompt_kk": "Артық сөзді табыңыз (сусын емес):",
+          "items": [
+            "su",
+            "çay",
+            "kahve",
+            "yumurta"
+          ],
           "odd_index": 3,
           "explain_ru": "Yumurta — яйцо (еда), а su, çay и kahve — напитки.",
+          "explain_kk": "Yumurta — жұмыртқа (тағам), ал su, çay және kahve — сусындар.",
           "audio": null
         }
       ]
@@ -375,22 +568,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Кто что хочет. Прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Кім не қалайды. Мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Ben elma istiyorum. Sen portakal istiyorsun. O çorba istiyor. Biz ekmek ve peynir istiyoruz.",
           "questions": [
             {
               "question_ru": "Кто хочет суп (çorba)?",
-              "options": ["он/она (O)", "я (Ben)", "ты (Sen)", "мы (Biz)"],
+              "question_kk": "Сорпаны (çorba) кім қалайды?",
+              "options": [
+                "он/она (O)",
+                "я (Ben)",
+                "ты (Sen)",
+                "мы (Biz)"
+              ],
+              "options_kk": [
+                "ол (O)",
+                "мен (Ben)",
+                "сен (Sen)",
+                "біз (Biz)"
+              ],
               "correct_index": 0,
-              "accepted": ["он/она", "он", "она", "o"]
+              "accepted": [
+                "он/она",
+                "он",
+                "она",
+                "o"
+              ],
+              "accepted_kk": [
+                "ол",
+                "o"
+              ]
             },
             {
               "question_ru": "Что хотим мы (Biz)?",
-              "options": ["хлеб и сыр", "яблоко и апельсин", "чай и сахар", "воду и соль"],
+              "question_kk": "Біз (Biz) не қалаймыз?",
+              "options": [
+                "хлеб и сыр",
+                "яблоко и апельсин",
+                "чай и сахар",
+                "воду и соль"
+              ],
+              "options_kk": [
+                "нан және ірімшік",
+                "алма және апельсин",
+                "шай және қант",
+                "су және тұз"
+              ],
               "correct_index": 0,
-              "accepted": ["хлеб и сыр", "ekmek ve peynir"]
+              "accepted": [
+                "хлеб и сыр",
+                "ekmek ve peynir"
+              ],
+              "accepted_kk": [
+                "нан және ірімшік",
+                "нан мен ірімшік",
+                "ekmek ve peynir"
+              ]
             }
           ],
           "explain_ru": "O çorba istiyor — Он/она хочет суп. Biz ekmek ve peynir istiyoruz — Мы хотим хлеб и сыр.",
+          "explain_kk": "O çorba istiyor — Ол сорпа қалайды. Biz ekmek ve peynir istiyoruz — Біз нан және ірімшік қалаймыз.",
           "audio": null
         },
         {
@@ -398,10 +634,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «yumurta»?",
+          "prompt_kk": "«yumurta» сөзі нені білдіреді?",
           "question_text": "yumurta",
-          "options": ["яйцо", "молоко", "апельсин", "сахар"],
+          "options": [
+            "яйцо",
+            "молоко",
+            "апельсин",
+            "сахар"
+          ],
+          "options_kk": [
+            "жұмыртқа",
+            "сүт",
+            "апельсин",
+            "қант"
+          ],
           "correct_index": 0,
           "explain_ru": "Yumurta — яйцо.",
+          "explain_kk": "Yumurta — жұмыртқа.",
           "audio": "tr/1-1/w07.mp3"
         },
         {
@@ -409,10 +658,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tuz»:",
+          "prompt_kk": "«tuz» сөзінің аудармасын таңдаңыз:",
           "question_text": "tuz",
-          "options": ["соль", "суп", "сыр", "чай"],
+          "options": [
+            "соль",
+            "суп",
+            "сыр",
+            "чай"
+          ],
+          "options_kk": [
+            "тұз",
+            "сорпа",
+            "ірімшік",
+            "шай"
+          ],
           "correct_index": 0,
           "explain_ru": "Tuz — соль.",
+          "explain_kk": "Tuz — тұз.",
           "audio": "tr/1-1/w11.mp3"
         },
         {
@@ -420,16 +682,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте заказ на завтрак и ответьте на вопрос:",
+          "prompt_kk": "Таңғы асқа берілген тапсырысты оқып, сұраққа жауап беріңіз:",
           "passage": "Ben kahve ve süt istiyorum. Sen çay ve şeker istiyorsun. O yumurta, ekmek ve peynir istiyor.",
           "questions": [
             {
               "question_ru": "Что добавляют к кофе в первом предложении?",
-              "options": ["молоко (süt)", "соль (tuz)", "лимон", "воду (su)"],
+              "question_kk": "Бірінші сөйлемде кофеге не қосылады?",
+              "options": [
+                "молоко (süt)",
+                "соль (tuz)",
+                "лимон",
+                "воду (su)"
+              ],
+              "options_kk": [
+                "сүт (süt)",
+                "тұз (tuz)",
+                "лимон",
+                "су (su)"
+              ],
               "correct_index": 0,
-              "accepted": ["молоко", "süt"]
+              "accepted": [
+                "молоко",
+                "süt"
+              ],
+              "accepted_kk": [
+                "сүт",
+                "süt"
+              ]
             }
           ],
           "explain_ru": "Ben kahve ve süt istiyorum — Я хочу кофе и молоко.",
+          "explain_kk": "Ben kahve ve süt istiyorum — Мен кофе және сүт қалаймын.",
           "audio": null
         },
         {
@@ -437,6 +720,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает предложение «Sen portakal istiyorsun»?",
+          "prompt_kk": "«Sen portakal istiyorsun» сөйлемі нені білдіреді?",
           "question_text": "Sen portakal istiyorsun.",
           "options": [
             "Ты хочешь апельсин.",
@@ -444,8 +728,15 @@
             "Он хочет суп.",
             "Мы хотим хлеб."
           ],
+          "options_kk": [
+            "Сен апельсин қалайсың.",
+            "Мен алма қалаймын.",
+            "Ол сорпа қалайды.",
+            "Біз нан қалаймыз."
+          ],
           "correct_index": 0,
           "explain_ru": "Sen — ты, portakal — апельсин, istiyorsun — хочешь.",
+          "explain_kk": "Sen — сен, portakal — апельсин, istiyorsun — қалайсың.",
           "audio": null
         },
         {
@@ -453,11 +744,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Проверьте знание карточки слова:",
+          "prompt_kk": "Сөз карточкасын тексеріңіз:",
           "target_text": "çorba",
           "translation_ru": "суп",
+          "translation_kk": "сорпа",
           "example_text": "O çorba ve tuz istiyor.",
           "example_ru": "Он/она хочет суп и соль.",
+          "example_kk": "Ол сорпа және тұз қалайды.",
           "explain_ru": "Çorba — суп.",
+          "explain_kk": "Çorba — сорпа.",
           "audio": "tr/1-1/w10.mp3"
         },
         {
@@ -465,10 +760,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово переводится как «яблоко»?",
+          "prompt_kk": "Қай сөз «алма» деп аударылады?",
           "question_text": "яблоко",
-          "options": ["elma", "ekmek", "peynir", "kahve"],
+          "question_text_kk": "алма",
+          "options": [
+            "elma",
+            "ekmek",
+            "peynir",
+            "kahve"
+          ],
           "correct_index": 0,
           "explain_ru": "Elma — яблоко.",
+          "explain_kk": "Elma — алма.",
           "audio": null
         },
         {
@@ -476,9 +779,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте слова в порядке, в котором они идут во фразе «Я хочу воду, чай и молоко»:",
-          "items_shuffled": ["süt", "su", "çay"],
-          "correct_order": ["su", "çay", "süt"],
+          "prompt_kk": "Сөздерді «Мен су, шай және сүт қалаймын» сөйлеміндегі ретпен орналастырыңыз:",
+          "items_shuffled": [
+            "süt",
+            "su",
+            "çay"
+          ],
+          "correct_order": [
+            "su",
+            "çay",
+            "süt"
+          ],
           "explain_ru": "Su (вода) → çay (чай) → süt (молоко).",
+          "explain_kk": "Su (су) → çay (шай) → süt (сүт).",
           "audio": null
         }
       ]

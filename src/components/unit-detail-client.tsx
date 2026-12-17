@@ -24,45 +24,53 @@ import {
   stopReferenceAudio,
   useAudioPlaybackState,
 } from '@/lib/audio/speech';
-import { getCharacterPersona } from '@/lib/content/characters';
+import { getCharacterName, getCharacterPersona, getCharacterRole } from '@/lib/content/characters';
+import {
+  getExerciseExplain,
+  getExercisePrompt,
+  getUnitTitle,
+  getWordTranslation,
+} from '@/lib/content/localize';
 import type { Unit } from '@/lib/content/schema';
 import type { SkillKey } from '@/lib/db/dexie';
+import { getCourseName, getSkillLabel } from '@/lib/i18n';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { downloadUnitForOffline, isUnitCachedOffline } from '@/lib/pwa/offline';
 import { useAppState } from './providers/app-provider';
 
 const SKILL_META: Array<{
   key: SkillKey;
   icon: LucideIcon;
-  title_ru: string;
   desc_ru: string;
+  desc_kk: string;
   iconBgClass: string;
 }> = [
   {
     key: 'speaking',
     icon: Mic,
-    title_ru: 'Говорение',
     desc_ru: 'Произношение вслух с проверкой голоса и подсветкой слов',
+    desc_kk: 'Дауысты тексеру және сөздерді белгілеу арқылы дауыстап айту',
     iconBgClass: 'bg-[var(--accent-terracotta-soft)] text-[var(--accent-terracotta-text)]',
   },
   {
     key: 'listening',
     icon: Headphones,
-    title_ru: 'Слушание',
     desc_ru: 'Понимание реплик и диалогов на слух',
+    desc_kk: 'Сөйлемдер мен диалогтерді тыңдап түсіну',
     iconBgClass: 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]',
   },
   {
     key: 'writing',
     icon: PenLine,
-    title_ru: 'Письмо',
     desc_ru: 'Кубики, исправление ошибок, пары и правописание окончаний',
+    desc_kk: 'Сөз құрастыру, қате түзету, жұптарды табу және жалғаулар жазу',
     iconBgClass: 'bg-[var(--bg-elevated)] text-[var(--text-primary)]',
   },
   {
     key: 'reading',
     icon: BookOpen,
-    title_ru: 'Чтение',
     desc_ru: 'Мини-истории и диалоги с вопросами на понимание',
+    desc_kk: 'Түсінуге арналған сұрақтары бар шағын мәтіндер мен диалогтер',
     iconBgClass: 'bg-[var(--accent-olive-soft)] text-[var(--accent-olive-text)]',
   },
 ];
@@ -70,6 +78,7 @@ const SKILL_META: Array<{
 export function UnitDetailClient({ unit }: { unit: Unit }) {
   const { profile, unitProgressMap, reviewStateMap, markWordsDone, cacheUnitOffline } =
     useAppState();
+  const { lang, pick } = useI18n();
   const audioState = useAudioPlaybackState();
   const [shareMsg, setShareMsg] = useState<string | null>(null);
   const [offlineSaved, setOfflineSaved] = useState(false);
@@ -81,6 +90,8 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
   const persona = getCharacterPersona(unit.character, unit.course);
   const speechRate = profile.speechRate ?? 1.0;
   const hasWordsSection = !unit.boss && unit.words.length > 0;
+  const unitTitle = getUnitTitle(unit, lang);
+  const dateLocale = lang === 'kk' ? 'kk-KZ' : 'ru-RU';
 
   const showNotice = (msg: string, ms = 3500) => {
     if (toastTimerRef.current !== null) {
@@ -114,8 +125,11 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
   const handleShare = async () => {
     const shareUrl = typeof window !== 'undefined' ? window.location.href : '';
     const shareData = {
-      title: `${unit.title_ru} — Konuş!`,
-      text: `Практикуем юнит «${unit.title_ru}» (${unit.words.length} слов и 4 навыка) в Konuş!`,
+      title: `${unitTitle} — Konuş!`,
+      text: pick(
+        `Практикуем юнит «${unitTitle}» (${unit.words.length} слов и 4 навыка) в Konuş!`,
+        `Konuş! қосымшасында «${unitTitle}» юнитін (${unit.words.length} сөз және 4 дағды) жаттықтырамыз!`,
+      ),
       url: shareUrl,
     };
 
@@ -126,7 +140,10 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       }
       if (typeof navigator !== 'undefined' && navigator.clipboard) {
         await navigator.clipboard.writeText(shareUrl);
-        showNotice('Ссылка скопирована в буфер обмена!', 3000);
+        showNotice(
+          pick('Ссылка скопирована в буфер обмена!', 'Сілтеме алмасу буферіне көшірілді!'),
+          3000,
+        );
       }
     } catch {
       // Ignore share cancellation
@@ -138,7 +155,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
     setDownloadingOffline(true);
     try {
       await cacheUnitOffline(unit);
-      const result = await downloadUnitForOffline(unit);
+      const result = await downloadUnitForOffline(unit, lang);
       setOfflineSaved(!result.quotaExceeded && result.pagesCached > 0);
       showNotice(result.messageRu, 4000);
     } finally {
@@ -166,6 +183,8 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
     unit.skills.reading.exercises[0] ??
     null;
 
+  const sampleExplain = sampleExercise ? getExerciseExplain(sampleExercise, lang) : null;
+
   return (
     <main className="mx-auto flex max-w-4xl flex-col gap-4 px-3.5 py-4 sm:gap-6 sm:px-4 sm:py-8">
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
@@ -174,7 +193,9 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
           className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[var(--accent-primary)] hover:underline"
         >
           <ArrowLeft className="h-4 w-4" strokeWidth={2.3} />
-          <span>Карта курса ({unit.course === 'tr' ? 'Турецкий' : 'Английский'})</span>
+          <span>
+            {pick('Карта курса', 'Курс картасы')} ({getCourseName(unit.course, lang, true)})
+          </span>
         </Link>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -196,10 +217,10 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             )}
             <span>
               {downloadingOffline
-                ? 'Сохраняем…'
+                ? pick('Сохраняем…', 'Сақталуда…')
                 : offlineSaved
-                  ? 'Доступен офлайн'
-                  : 'Скачать для офлайна'}
+                  ? pick('Доступен офлайн', 'Офлайн қолжетімді')
+                  : pick('Скачать для офлайна', 'Офлайнға жүктеу')}
             </span>
           </button>
 
@@ -209,7 +230,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
           >
             <Share2 className="h-3.5 w-3.5 text-[var(--text-secondary)]" strokeWidth={2.2} />
-            <span>Поделиться</span>
+            <span>{pick('Поделиться', 'Бөлісу')}</span>
           </button>
         </div>
       </div>
@@ -230,7 +251,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
               <Image
                 src={persona.avatar}
-                alt={persona.name_ru}
+                alt={getCharacterName(persona, lang)}
                 width={60}
                 height={60}
                 className="rounded-full"
@@ -238,24 +259,37 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             </div>
             <div>
               <span className="inline-block rounded-full bg-[var(--accent-primary-soft)] px-3 py-0.5 text-xs font-extrabold text-[var(--accent-primary)]">
-                {unit.course === 'tr' ? 'Турецкий' : 'Английский'} · Секция {unit.section} ·{' '}
-                {unit.boss ? 'Босс' : `Юнит ${unit.section}.${unit.order}`}
+                {getCourseName(unit.course, lang, true)} ·{' '}
+                {pick(`Секция ${unit.section}`, `${unit.section}-бөлім`)} ·{' '}
+                {unit.boss
+                  ? pick('Босс', 'Босс')
+                  : `${pick('Юнит', 'Юнит')} ${unit.section}.${unit.order}`}
               </span>
               <h1 className="mt-1.5 font-display text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
-                {unit.title_ru}
+                {unitTitle}
               </h1>
               <p className="text-xs text-[var(--text-secondary)]">
-                Ведёт урок:{' '}
-                <strong className="text-[var(--text-primary)]">{persona.name_ru}</strong> —{' '}
-                {persona.role_ru}
+                {pick('Ведёт урок:', 'Сабақты жүргізеді:')}{' '}
+                <strong className="text-[var(--text-primary)]">
+                  {getCharacterName(persona, lang)}
+                </strong>{' '}
+                — {getCharacterRole(persona, lang)}
               </p>
             </div>
           </div>
 
           {review && (
             <div className="rounded-2xl border border-[var(--accent-terracotta)]/35 bg-[var(--accent-terracotta-soft)] px-4 py-2.5 text-xs text-[var(--accent-terracotta-text)]">
-              <div className="font-extrabold">Повторение 1/3/7/14 дн.: шаг {review.step}/4</div>
-              <div>Следующее: {new Date(review.dueAt).toLocaleDateString('ru-RU')}</div>
+              <div className="font-extrabold">
+                {pick(
+                  `Повторение 1/3/7/14 дн.: шаг ${review.step}/4`,
+                  `1/3/7/14 күн қайталау: ${review.step}/4-қадам`,
+                )}
+              </div>
+              <div>
+                {pick('Следующее:', 'Келесі:')}{' '}
+                {new Date(review.dueAt).toLocaleDateString(dateLocale)}
+              </div>
             </div>
           )}
         </div>
@@ -267,11 +301,16 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 className="font-display text-xl font-extrabold text-[var(--text-primary)]">
-                1. Слова юнита ({unit.words.length}) — 2 минуты
+                {pick(
+                  `1. Слова юнита (${unit.words.length}) — 2 минуты`,
+                  `1. Юнит сөздері (${unit.words.length}) — 2 минут`,
+                )}
               </h2>
               <p className="text-xs text-[var(--text-secondary)]">
-                Прочитайте список вслух два раза. Нажмите на карточку, чтобы прослушать произношение
-                (скорость {speechRate}x).
+                {pick(
+                  `Прочитайте список вслух два раза. Нажмите на карточку, чтобы прослушать произношение (скорость ${speechRate}x).`,
+                  `Тізімді екі рет дауыстап оқыңыз. Айтылуын тыңдау үшін карточканы басыңыз (жылдамдық ${speechRate}x).`,
+                )}
               </p>
             </div>
 
@@ -287,8 +326,11 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
               {progress?.wordsDone && <CheckCircle2 className="h-4 w-4" strokeWidth={2.4} />}
               <span>
                 {progress?.wordsDone
-                  ? 'Слова прочитаны вслух'
-                  : 'Отметить слова прочитанными (2 раза)'}
+                  ? pick('Слова прочитаны вслух', 'Сөздер дауыстап оқылды')
+                  : pick(
+                      'Отметить слова прочитанными (2 раза)',
+                      'Сөздерді оқылды деп белгілеу (2 рет)',
+                    )}
               </span>
             </button>
           </div>
@@ -298,11 +340,15 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
               const wordKey = `word:${word.id}`;
               const isLoading = audioState.status === 'loading' && audioState.key === wordKey;
               const isPlaying = audioState.status === 'playing' && audioState.key === wordKey;
+              const translation = getWordTranslation(word, lang);
               return (
                 <button
                   key={word.id}
                   type="button"
-                  aria-label={`Прослушать ${word.text} — ${word.ru}`}
+                  aria-label={pick(
+                    `Прослушать ${word.text} — ${translation}`,
+                    `${word.text} — ${translation} сөзін тыңдау`,
+                  )}
                   onClick={() =>
                     void playReferenceAudio({
                       text: word.text,
@@ -322,7 +368,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                     <div lang={unit.course} className="font-extrabold text-[var(--text-primary)]">
                       {word.text}
                     </div>
-                    <div className="text-xs text-[var(--text-secondary)]">{word.ru}</div>
+                    <div className="text-xs text-[var(--text-secondary)]">{translation}</div>
                   </div>
                   {isLoading ? (
                     <Loader2
@@ -347,9 +393,10 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       )}
 
       {/* 4 Skills Grid (dynamic section numbering: 1. when no words block, 2. otherwise) */}
-      <section className="space-y-3" aria-label="Навыки юнита">
+      <section className="space-y-3" aria-label={pick('Навыки юнита', 'Юнит дағдылары')}>
         <h2 className="font-display text-xl font-extrabold text-[var(--text-primary)]">
-          {hasWordsSection ? '2.' : '1.'} Четыре навыка (по 2–3 минуты на игру)
+          {hasWordsSection ? '2.' : '1.'}{' '}
+          {pick('Четыре навыка (по 2–3 минуты на игру)', 'Төрт дағды (әрқайсысы 2–3 минут)')}
         </h2>
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -378,14 +425,16 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                           : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)]'
                       }`}
                     >
-                      {best !== null ? `Лучший: ${best}%` : 'Не начато'}
+                      {best !== null
+                        ? pick(`Лучший: ${best}%`, `Үздік: ${best}%`)
+                        : pick('Не начато', 'Басталмаған')}
                     </span>
                   </div>
                   <h3 className="mt-3 font-display text-lg font-extrabold text-[var(--text-primary)]">
-                    {sk.title_ru}
+                    {getSkillLabel(sk.key, lang)}
                   </h3>
                   <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
-                    {sk.desc_ru}
+                    {pick(sk.desc_ru, sk.desc_kk)}
                   </p>
                 </div>
 
@@ -397,14 +446,20 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                     >
                       <span>
                         {best !== null
-                          ? `Повторить (${exercises.length} упр.)`
-                          : `Начать без регистрации (${exercises.length} упр.)`}
+                          ? pick(
+                              `Повторить (${exercises.length} упр.)`,
+                              `Қайталау (${exercises.length} тапс.)`,
+                            )
+                          : pick(
+                              `Начать без регистрации (${exercises.length} упр.)`,
+                              `Тіркелусіз бастау (${exercises.length} тапс.)`,
+                            )}
                       </span>
                       <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
                     </Link>
                   ) : (
                     <div className="rounded-2xl border border-dashed border-[var(--border-strong)] py-2.5 text-center text-xs text-[var(--text-secondary)]">
-                      Упражнения скоро появятся
+                      {pick('Упражнения скоро появятся', 'Жаттығулар жақында қосылады')}
                     </div>
                   )}
                 </div>
@@ -420,23 +475,23 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <span className="text-xs font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
-                Пример задания из этого юнита
+                {pick('Пример задания из этого юнита', 'Осы юниттегі тапсырма үлгісі')}
               </span>
               <h2 className="mt-1 font-display text-lg font-extrabold text-[var(--text-primary)]">
-                {sampleExercise.prompt_ru}
+                {getExercisePrompt(sampleExercise, lang)}
               </h2>
             </div>
             <Link
               href={`/${unit.course}/units/${unit.slug}/play/speaking`}
               className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border-b-3 border-[var(--accent-olive-lip)] bg-[var(--accent-olive)] px-4 py-2 text-xs font-extrabold text-white hover:opacity-95"
             >
-              <span>Начать практику</span>
+              <span>{pick('Начать практику', 'Жаттығуды бастау')}</span>
               <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.4} />
             </Link>
           </div>
-          {sampleExercise.explain_ru && (
+          {sampleExplain && (
             <p className="mt-2 text-xs text-[var(--text-secondary)]">
-              Подсказка: {sampleExercise.explain_ru}
+              {pick('Подсказка:', 'Кеңес:')} {sampleExplain}
             </p>
           )}
         </section>

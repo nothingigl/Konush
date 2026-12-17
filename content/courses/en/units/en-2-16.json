@@ -5,6 +5,7 @@
   "order": 16,
   "slug": "2-16-talk-to-a-doctor",
   "title_ru": "У врача",
+  "title_kk": "Дәрігерде",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-16-w01",
       "text": "doctor",
       "ru": "врач",
+      "kk": "дәрігер",
       "audio": "en/2-16/w01.mp3"
     },
     {
       "id": "en-2-16-w02",
       "text": "nurse",
       "ru": "медсестра",
+      "kk": "медбике",
       "audio": "en/2-16/w02.mp3"
     },
     {
       "id": "en-2-16-w03",
       "text": "sick",
       "ru": "больной",
+      "kk": "сырқат",
       "audio": "en/2-16/w03.mp3"
     },
     {
       "id": "en-2-16-w04",
       "text": "pain",
       "ru": "боль",
+      "kk": "ауырсыну",
       "audio": "en/2-16/w04.mp3"
     },
     {
       "id": "en-2-16-w05",
       "text": "headache",
       "ru": "головная боль",
+      "kk": "бас ауруы",
       "audio": "en/2-16/w05.mp3"
     },
     {
       "id": "en-2-16-w06",
       "text": "fever",
       "ru": "температура",
+      "kk": "қызу",
       "audio": "en/2-16/w06.mp3"
     },
     {
       "id": "en-2-16-w07",
       "text": "cough",
       "ru": "кашель",
+      "kk": "жөтел",
       "audio": "en/2-16/w07.mp3"
     },
     {
       "id": "en-2-16-w08",
       "text": "medicine",
       "ru": "лекарство",
+      "kk": "дәрі",
       "audio": "en/2-16/w08.mp3"
     },
     {
       "id": "en-2-16-w09",
       "text": "pharmacy",
       "ru": "аптека",
+      "kk": "дәріхана",
       "audio": "en/2-16/w09.mp3"
     },
     {
       "id": "en-2-16-w10",
       "text": "appointment",
       "ru": "приём, запись",
+      "kk": "қабылдау, жазылу",
       "audio": "en/2-16/w10.mp3"
     },
     {
       "id": "en-2-16-w11",
       "text": "healthy",
       "ru": "здоровый",
+      "kk": "дені сау",
       "audio": "en/2-16/w11.mp3"
     },
     {
       "id": "en-2-16-w12",
       "text": "hurt",
       "ru": "болеть",
+      "kk": "ауыру",
       "audio": "en/2-16/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Жалобы: опишите свои симптомы врачу («throat» — горло):",
+          "prompt_kk": "Шағымдар: дәрігерге белгілеріңізді сипаттаңыз («throat» — тамақ):",
           "target_text": "I am sick. I have a headache and a fever. My throat hurts. I need an appointment.",
           "translation_ru": "Я болен. У меня головная боль и температура. У меня болит горло. Мне нужна запись на приём.",
+          "translation_kk": "Мен ауырып тұрмын. Менің басым ауырып, қызуым көтерілді. Тамағым ауырып тұр. Маған қабылдауға жазылу керек.",
           "explain_ru": "Have a headache / a fever — иметь головную боль / температуру; hurt — болеть.",
+          "explain_kk": "Have a headache / a fever — басы ауыру / қызуы болу; hurt — ауыру.",
           "audio": "en/2-16/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите врачу, что у вас сильный кашель и боль:",
+          "prompt_kk": "Дәрігерге қатты жөтел мен ауырсынуыңыз бар екенін айтыңыз:",
           "target_text": "Doctor, I have a cough and a lot of pain.",
           "translation_ru": "Доктор, у меня кашель и сильная боль.",
+          "translation_kk": "Дәрігер, менде жөтел және қатты ауырсыну бар.",
           "explain_ru": "Cough — кашель; pain — боль (неисчисляемое).",
+          "explain_kk": "Cough — жөтел; pain — ауырсыну (саналмайтын зат есім).",
           "audio": "en/2-16/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что медсестра в больнице очень приятная:",
+          "prompt_kk": "Ауруханадағы медбике өте мейірімді екенін айтыңыз:",
           "target_text": "The nurse at the hospital is very nice.",
           "translation_ru": "Медсестра в больнице очень приятная.",
+          "translation_kk": "Ауруханадағы медбике өте жайлы.",
           "explain_ru": "Nurse — медсестра; hospital — больница.",
+          "explain_kk": "Nurse — медбике; hospital — аурухана.",
           "audio": "en/2-16/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вам нужно лекарство из аптеки:",
+          "prompt_kk": "Сізге дәріханадан дәрі керек екенін айтыңыз:",
           "target_text": "I need medicine from the pharmacy.",
           "translation_ru": "Мне нужно лекарство из аптеки.",
+          "translation_kk": "Маған дәріханадан дәрі керек.",
           "explain_ru": "Medicine — лекарство; pharmacy — аптека.",
+          "explain_kk": "Medicine — дәрі; pharmacy — дәріхана.",
           "audio": "en/2-16/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы хотите быть здоровым:",
+          "prompt_kk": "Деніңіз сау болғысы келетінін айтыңыз:",
           "target_text": "I eat vegetables because I want to be healthy.",
           "translation_ru": "Я ем овощи, потому что хочу быть здоровым.",
+          "translation_kk": "Мен көкөніс жеймін, өйткені денім сау болғанын қалаймын.",
           "explain_ru": "Healthy — здоровый.",
+          "explain_kk": "Healthy — дені сау.",
           "audio": "en/2-16/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас запись к врачу на завтра:",
+          "prompt_kk": "Ертең дәрігердің қабылдауына жазылғаныңызды айтыңыз:",
           "target_text": "I have an appointment with the doctor tomorrow.",
           "translation_ru": "У меня запись к врачу на завтра.",
+          "translation_kk": "Мен ертең дәрігердің қабылдауына жазылдым.",
           "explain_ru": "An appointment with the doctor — приём / запись к врачу.",
+          "explain_kk": "An appointment with the doctor — дәрігердің қабылдауы / қабылдауға жазылу.",
           "audio": "en/2-16/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас болит голова:",
+          "prompt_kk": "Басыңыз ауырып тұрғанын айтыңыз:",
           "target_text": "My head hurts. I have a headache.",
           "translation_ru": "У меня болит голова. У меня головная боль.",
+          "translation_kk": "Менің басым ауырып тұр. Менде бас ауруы бар.",
           "explain_ru": "My head hurts = I have a headache.",
+          "explain_kk": "My head hurts = I have a headache.",
           "audio": "en/2-16/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы не больны, вы здоровы:",
+          "prompt_kk": "Ауырып тұрмағаныңызды, деніңіз сау екенін айтыңыз:",
           "target_text": "I am not sick today. I am healthy.",
           "translation_ru": "Я сегодня не болен. Я здоров.",
+          "translation_kk": "Мен бүгін ауырып тұрған жоқпын. Денім сау.",
           "explain_ru": "Sick (больной) ↔ healthy (здоровый).",
+          "explain_kk": "Sick (сырқат) ↔ healthy (дені сау).",
           "audio": "en/2-16/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Приём (1/2): прослушайте диалог у врача и ответьте, что у пациента:",
+          "prompt_kk": "Қабылдау (1/2): дәрігердегі диалогті тыңдап, науқаста не бар екеніне жауап беріңіз:",
           "transcript": "Doctor: What is the problem? Patient: I have a cough and a fever. Doctor: Take this medicine two times a day.",
           "options": [
             "кашель и температура",
@@ -180,8 +218,15 @@
             "только кашель",
             "только температура"
           ],
+          "options_kk": [
+            "жөтел мен қызу",
+            "бас ауруы мен тамақ ауруы",
+            "тек жөтел",
+            "тек қызу"
+          ],
           "correct_index": 0,
           "explain_ru": "I have a cough and a fever — У меня кашель и температура.",
+          "explain_kk": "I have a cough and a fever — Менде жөтел және қызу бар.",
           "audio": "en/2-16/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Приём (2/2): сколько раз в день принимать лекарство?",
+          "prompt_kk": "Қабылдау (2/2): дәріні күніне неше рет ішу керек?",
           "transcript": "Doctor: What is the problem? Patient: I have a cough and a fever. Doctor: Take this medicine two times a day.",
-          "options": ["два раза в день", "один раз в день", "три раза в день", "четыре раза в день"],
+          "options": [
+            "два раза в день",
+            "один раз в день",
+            "три раза в день",
+            "четыре раза в день"
+          ],
+          "options_kk": [
+            "күніне екі рет",
+            "күніне бір рет",
+            "күніне үш рет",
+            "күніне төрт рет"
+          ],
           "correct_index": 0,
           "explain_ru": "Two times a day — два раза в день.",
+          "explain_kk": "Two times a day — күніне екі рет.",
           "audio": "en/2-16/ls-02.mp3"
         },
         {
@@ -200,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто помогает Анне в больнице?",
+          "prompt_kk": "Ауруханада Аннаға кім көмектеседі?",
           "transcript": "Anna is sick and has pain. The nurse helps her and calls the doctor.",
-          "options": ["медсестра", "кассир", "арендодатель", "коллега"],
+          "options": [
+            "медсестра",
+            "кассир",
+            "арендодатель",
+            "коллега"
+          ],
+          "options_kk": [
+            "медбике",
+            "кассир",
+            "жалға беруші",
+            "әріптес"
+          ],
           "correct_index": 0,
           "explain_ru": "The nurse helps her — Медсестра помогает ей.",
+          "explain_kk": "The nurse helps her — Медбике оған көмектеседі.",
           "audio": "en/2-16/ls-03.mp3"
         },
         {
@@ -211,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда идёт Макс после приёма у врача?",
+          "prompt_kk": "Макс дәрігердің қабылдауынан кейін қайда барады?",
           "transcript": "Max finishes his appointment at ten. Then he goes to the pharmacy for medicine.",
-          "options": ["в аптеку за лекарством", "в библиотеку", "в магазин продуктов", "в ресторан"],
+          "options": [
+            "в аптеку за лекарством",
+            "в библиотеку",
+            "в магазин продуктов",
+            "в ресторан"
+          ],
+          "options_kk": [
+            "дәріханаға дәрі алуға",
+            "кітапханаға",
+            "азық-түлік дүкеніне",
+            "мейрамханаға"
+          ],
           "correct_index": 0,
           "explain_ru": "Goes to the pharmacy for medicine — идёт в аптеку за лекарством.",
+          "explain_kk": "Goes to the pharmacy for medicine — дәріханаға дәрі алуға барады.",
           "audio": "en/2-16/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Кейт сегодня дома?",
+          "prompt_kk": "Кейт бүгін неге үйде?",
           "transcript": "Kate does not go to the office today. She has a big headache and a fever.",
           "options": [
             "у неё сильная головная боль и температура",
@@ -229,8 +314,15 @@
             "у неё сегодня день рождения",
             "она готовится к экзамену"
           ],
+          "options_kk": [
+            "оның басы қатты ауырып, қызуы бар",
+            "ол жаңа пәтерге көшіп жатыр",
+            "бүгін оның туған күні",
+            "ол емтиханға дайындалып жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "She has a big headache and a fever — У неё сильная головная боль и температура.",
+          "explain_kk": "She has a big headache and a fever — Оның басы қатты ауырып, қызуы көтерілді.",
           "audio": "en/2-16/ls-05.mp3"
         },
         {
@@ -238,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как себя чувствует Пол после недели с лекарством?",
+          "prompt_kk": "Пол бір апта дәрі ішкеннен кейін өзін қалай сезінеді?",
           "transcript": "Paul takes his medicine every day. Now he has no pain and he is healthy again.",
-          "options": ["он снова здоров", "у него температура", "у него болит горло", "ему нужен новый приём"],
+          "options": [
+            "он снова здоров",
+            "у него температура",
+            "у него болит горло",
+            "ему нужен новый приём"
+          ],
+          "options_kk": [
+            "ол қайтадан сауығып кетті",
+            "оның қызуы бар",
+            "оның тамағы ауырып тұр",
+            "оған жаңа қабылдау керек"
+          ],
           "correct_index": 0,
           "explain_ru": "He is healthy again — Он снова здоров.",
+          "explain_kk": "He is healthy again — Ол қайтадан сауығып кетті.",
           "audio": "en/2-16/ls-06.mp3"
         },
         {
@@ -249,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что спрашивает медсестра у пациента?",
+          "prompt_kk": "Медбике науқастан не сұрайды?",
           "transcript": "Nurse: Hello! Do you have an appointment with Doctor Brown today?",
           "options": [
             "есть ли у него запись к доктору Брауну",
@@ -256,8 +362,15 @@
             "где находится аптека",
             "какой у него адрес"
           ],
+          "options_kk": [
+            "дәрігер Браунның қабылдауына жазылған-жазылмағанын",
+            "дәрінің қанша тұратынын",
+            "дәріхананың қайда екенін",
+            "оның мекенжайы қандай екенін"
+          ],
           "correct_index": 0,
           "explain_ru": "Do you have an appointment...? — У вас есть запись на приём...?",
+          "explain_kk": "Do you have an appointment...? — Сіз қабылдауға жазылдыңыз ба...?",
           "audio": "en/2-16/ls-07.mp3"
         },
         {
@@ -265,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "I have a headache.",
-          "accepted": ["I have a headache."],
+          "accepted": [
+            "I have a headache."
+          ],
           "explain_ru": "I have a headache — У меня головная боль.",
+          "explain_kk": "I have a headache — Менің басым ауырып тұр.",
           "audio": "en/2-16/ls-08.mp3"
         }
       ]
@@ -279,10 +396,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «У меня головная боль»:",
+          "prompt_kk": "Текшелер: «Менің басым ауырып тұр» сөйлемін құрастырыңыз:",
           "source_text": "У меня головная боль.",
-          "bank": ["headache", "have", "I", "a"],
-          "accepted": ["I have a headache"],
+          "source_text_kk": "Менің басым ауырып тұр.",
+          "bank": [
+            "headache",
+            "have",
+            "I",
+            "a"
+          ],
+          "accepted": [
+            "I have a headache"
+          ],
           "explain_ru": "I have a headache — У меня головная боль (с артиклем a).",
+          "explain_kk": "I have a headache — Менің басым ауырып тұр (a артиклімен).",
           "audio": null
         },
         {
@@ -290,9 +417,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в глаголе:",
+          "prompt_kk": "Қатені түзет: етістіктегі қатені тауып, түзетіңіз:",
           "buggy_text": "My head hurt.",
-          "accepted": ["My head hurts."],
+          "accepted": [
+            "My head hurts."
+          ],
           "explain_ru": "My head = it (3-е лицо ед. ч.), поэтому нужно окончание -s: hurts.",
+          "explain_kk": "My head = it (3-жақ жекеше түр), сондықтан -s жалғауы қажет: hurts.",
           "audio": null
         },
         {
@@ -300,9 +431,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее: выберите слово, которое обозначает симптом, а не место или профессию:",
-          "items": ["doctor", "nurse", "pharmacy", "headache"],
+          "prompt_kk": "Артығын тап: орынды немесе мамандықты емес, белгіні (симптомды) білдіретін сөзді таңдаңыз:",
+          "items": [
+            "doctor",
+            "nurse",
+            "pharmacy",
+            "headache"
+          ],
           "odd_index": 3,
           "explain_ru": "Headache (головная боль) — симптом, остальные слова связаны с врачами и аптекой.",
+          "explain_kk": "Headache (бас ауруы) — симптом, ал қалған сөздер дәрігерлер мен дәріханаға қатысты.",
           "audio": null
         },
         {
@@ -310,13 +448,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините симптомы с переводом:",
+          "prompt_kk": "Белгілерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "pain", "right": "боль" },
-            { "left": "fever", "right": "температура" },
-            { "left": "cough", "right": "кашель" },
-            { "left": "hurt", "right": "болеть" }
+            {
+              "left": "pain",
+              "right": "боль"
+            },
+            {
+              "left": "fever",
+              "right": "температура"
+            },
+            {
+              "left": "cough",
+              "right": "кашель"
+            },
+            {
+              "left": "hurt",
+              "right": "болеть"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "pain",
+              "right": "ауырсыну"
+            },
+            {
+              "left": "fever",
+              "right": "қызу"
+            },
+            {
+              "left": "cough",
+              "right": "жөтел"
+            },
+            {
+              "left": "hurt",
+              "right": "ауыру"
+            }
           ],
           "explain_ru": "Pain — боль, fever — температура, cough — кашель, hurt — болеть.",
+          "explain_kk": "Pain — ауырсыну, fever — қызу, cough — жөтел, hurt — ауыру.",
           "audio": null
         },
         {
@@ -324,13 +494,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините медицинские слова с переводом:",
+          "prompt_kk": "Медициналық сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "doctor", "right": "врач" },
-            { "left": "nurse", "right": "медсестра" },
-            { "left": "medicine", "right": "лекарство" },
-            { "left": "pharmacy", "right": "аптека" }
+            {
+              "left": "doctor",
+              "right": "врач"
+            },
+            {
+              "left": "nurse",
+              "right": "медсестра"
+            },
+            {
+              "left": "medicine",
+              "right": "лекарство"
+            },
+            {
+              "left": "pharmacy",
+              "right": "аптека"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "doctor",
+              "right": "дәрігер"
+            },
+            {
+              "left": "nurse",
+              "right": "медбике"
+            },
+            {
+              "left": "medicine",
+              "right": "дәрі"
+            },
+            {
+              "left": "pharmacy",
+              "right": "дәріхана"
+            }
           ],
           "explain_ru": "Doctor — врач, nurse — медсестра, medicine — лекарство, pharmacy — аптека.",
+          "explain_kk": "Doctor — дәрігер, nurse — медбике, medicine — дәрі, pharmacy — дәріхана.",
           "audio": null
         },
         {
@@ -338,9 +540,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с артиклем перед гласным звуком:",
+          "prompt_kk": "Дауысты дыбыстың алдындағы артикль қатесін түзетіңіз:",
           "buggy_text": "I need a appointment.",
-          "accepted": ["I need an appointment."],
+          "accepted": [
+            "I need an appointment."
+          ],
           "explain_ru": "Слово appointment начинается с гласного звука, поэтому нужен артикль an.",
+          "explain_kk": "Appointment сөзі дауысты дыбыстан басталады, сондықтан an артиклі қажет.",
           "audio": null
         },
         {
@@ -348,10 +554,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я болен сегодня»:",
+          "prompt_kk": "«Мен бүгін ауырып тұрмын» сөйлемін құрастырыңыз:",
           "source_text": "Я болен сегодня.",
-          "bank": ["sick", "am", "today", "I"],
-          "accepted": ["I am sick today"],
+          "source_text_kk": "Мен бүгін ауырып тұрмын.",
+          "bank": [
+            "sick",
+            "am",
+            "today",
+            "I"
+          ],
+          "accepted": [
+            "I am sick today"
+          ],
           "explain_ru": "I am sick today — Я сегодня болен.",
+          "explain_kk": "I am sick today — Мен бүгін ауырып тұрмын.",
           "audio": null
         },
         {
@@ -359,9 +575,13 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите антоним к слову sick (больной):",
+          "prompt_kk": "sick (сырқат) сөзінің антонимін жазыңыз:",
           "source_text": "sick ↔ ___",
-          "accepted": ["healthy"],
+          "accepted": [
+            "healthy"
+          ],
           "explain_ru": "Sick (больной) ↔ healthy (здоровый).",
+          "explain_kk": "Sick (сырқат) ↔ healthy (дені сау).",
           "audio": null
         }
       ]
@@ -373,22 +593,68 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Том болеет: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Том ауырып қалды: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Tom is sick. He has a fever and a cough. He has an appointment with the doctor at four. After that he goes to the pharmacy.",
           "questions": [
             {
               "question_ru": "Во сколько у Тома приём у врача?",
-              "options": ["в 4", "в 2", "в 5", "в 9"],
+              "question_kk": "Томның дәрігердегі қабылдауы сағат нешеде?",
+              "options": [
+                "в 4",
+                "в 2",
+                "в 5",
+                "в 9"
+              ],
+              "options_kk": [
+                "4-те",
+                "2-де",
+                "5-те",
+                "9-да"
+              ],
               "correct_index": 0,
-              "accepted": ["в 4", "в четыре", "at four", "4"]
+              "accepted": [
+                "в 4",
+                "в четыре",
+                "at four",
+                "4"
+              ],
+              "accepted_kk": [
+                "4-те",
+                "төртте",
+                "at four",
+                "4"
+              ]
             },
             {
               "question_ru": "Куда Том идёт после приёма?",
-              "options": ["в аптеку", "в офис", "в университет", "в магазин"],
+              "question_kk": "Қабылдаудан кейін Том қайда барады?",
+              "options": [
+                "в аптеку",
+                "в офис",
+                "в университет",
+                "в магазин"
+              ],
+              "options_kk": [
+                "дәріханаға",
+                "кеңсеге",
+                "университетке",
+                "дүкенге"
+              ],
               "correct_index": 0,
-              "accepted": ["в аптеку", "the pharmacy", "pharmacy"]
+              "accepted": [
+                "в аптеку",
+                "the pharmacy",
+                "pharmacy"
+              ],
+              "accepted_kk": [
+                "дәріханаға",
+                "the pharmacy",
+                "pharmacy"
+              ]
             }
           ],
           "explain_ru": "Appointment with the doctor at four — приём у врача в 4; goes to the pharmacy — идёт в аптеку.",
+          "explain_kk": "Appointment with the doctor at four — дәрігердің қабылдауы сағат 4-те; goes to the pharmacy — дәріханаға барады.",
           "audio": null
         },
         {
@@ -396,10 +662,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «nurse»:",
+          "prompt_kk": "«nurse» сөзінің аудармасын таңдаңыз:",
           "question_text": "nurse",
-          "options": ["медсестра", "врач", "аптека", "пациент"],
+          "options": [
+            "медсестра",
+            "врач",
+            "аптека",
+            "пациент"
+          ],
+          "options_kk": [
+            "медбике",
+            "дәрігер",
+            "дәріхана",
+            "науқас"
+          ],
           "correct_index": 0,
           "explain_ru": "Nurse — медсестра.",
+          "explain_kk": "Nurse — медбике.",
           "audio": null
         },
         {
@@ -407,10 +686,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fever»:",
+          "prompt_kk": "«fever» сөзінің аудармасын таңдаңыз:",
           "question_text": "fever",
-          "options": ["температура", "кашель", "лекарство", "боль"],
+          "options": [
+            "температура",
+            "кашель",
+            "лекарство",
+            "боль"
+          ],
+          "options_kk": [
+            "қызу",
+            "жөтел",
+            "дәрі",
+            "ауырсыну"
+          ],
           "correct_index": 0,
           "explain_ru": "Fever — повышенная температура, жар.",
+          "explain_kk": "Fever — дене қызуы, ыстық.",
           "audio": null
         },
         {
@@ -418,10 +710,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cough»:",
+          "prompt_kk": "«cough» сөзінің аудармасын таңдаңыз:",
           "question_text": "cough",
-          "options": ["кашель", "головная боль", "приём", "аптека"],
+          "options": [
+            "кашель",
+            "головная боль",
+            "приём",
+            "аптека"
+          ],
+          "options_kk": [
+            "жөтел",
+            "бас ауруы",
+            "қабылдау",
+            "дәріхана"
+          ],
           "correct_index": 0,
           "explain_ru": "Cough — кашель.",
+          "explain_kk": "Cough — жөтел.",
           "audio": null
         },
         {
@@ -429,10 +734,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «medicine»:",
+          "prompt_kk": "«medicine» сөзінің аудармасын таңдаңыз:",
           "question_text": "medicine",
-          "options": ["лекарство", "больница", "запись", "боль"],
+          "options": [
+            "лекарство",
+            "больница",
+            "запись",
+            "боль"
+          ],
+          "options_kk": [
+            "дәрі",
+            "аурухана",
+            "жазылу",
+            "ауырсыну"
+          ],
           "correct_index": 0,
           "explain_ru": "Medicine — лекарство.",
+          "explain_kk": "Medicine — дәрі.",
           "audio": null
         },
         {
@@ -440,10 +758,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «appointment»:",
+          "prompt_kk": "«appointment» сөзінің аудармасын таңдаңыз:",
           "question_text": "appointment",
-          "options": ["приём, запись", "аптека", "кашель", "здоровый"],
+          "options": [
+            "приём, запись",
+            "аптека",
+            "кашель",
+            "здоровый"
+          ],
+          "options_kk": [
+            "қабылдау, жазылу",
+            "дәріхана",
+            "жөтел",
+            "дені сау"
+          ],
           "correct_index": 0,
           "explain_ru": "Appointment — приём, запись к врачу.",
+          "explain_kk": "Appointment — дәрігерге қабылдау, жазылу.",
           "audio": null
         },
         {
@@ -451,10 +782,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «healthy»:",
+          "prompt_kk": "«healthy» сөзінің аудармасын таңдаңыз:",
           "question_text": "healthy",
-          "options": ["здоровый", "больной", "свежий", "нервничающий"],
+          "options": [
+            "здоровый",
+            "больной",
+            "свежий",
+            "нервничающий"
+          ],
+          "options_kk": [
+            "дені сау",
+            "сырқат",
+            "балғын",
+            "қобалжыған"
+          ],
           "correct_index": 0,
           "explain_ru": "Healthy — здоровый.",
+          "explain_kk": "Healthy — дені сау.",
           "audio": null
         },
         {
@@ -462,21 +806,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку от врача и ответьте на вопрос:",
+          "prompt_kk": "Дәрігердің жазбасын оқып, сұраққа жауап беріңіз:",
           "passage": "Drink hot tea and water. Take this medicine in the morning and in the evening. If your head still hurts, call the nurse.",
           "questions": [
             {
               "question_ru": "Когда нужно принимать лекарство?",
+              "question_kk": "Дәріні қашан ішу керек?",
               "options": [
                 "утром и вечером",
                 "только в полдень",
                 "только ночью",
                 "один раз в неделю"
               ],
+              "options_kk": [
+                "таңертең және кешке",
+                "тек түсте",
+                "тек түнде",
+                "аптасына бір рет"
+              ],
               "correct_index": 0,
-              "accepted": ["утром и вечером", "in the morning and in the evening"]
+              "accepted": [
+                "утром и вечером",
+                "in the morning and in the evening"
+              ],
+              "accepted_kk": [
+                "таңертең және кешке",
+                "in the morning and in the evening"
+              ]
             }
           ],
           "explain_ru": "In the morning and in the evening — утром и вечером.",
+          "explain_kk": "In the morning and in the evening — таңертең және кешке.",
           "audio": null
         }
       ]

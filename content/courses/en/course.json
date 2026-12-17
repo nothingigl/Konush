@@ -1,13 +1,17 @@
 {
   "id": "en",
   "title_ru": "Английский язык для русскоязычных",
+  "title_kk": "Қазақ тілділерге арналған ағылшын тілі",
   "description_ru": "Практический курс английского языка: 60 активных юнитов и 3 босс-вызова (Intro + A1) с полной картой тем до уровня B2 (295 юнитов).",
+  "description_kk": "Ағылшын тілінің практикалық курсы: 60 белсенді бөлім және 3 босс-сынақ (Intro + A1), сондай-ақ B2 деңгейіне дейінгі толық тақырыптар картасы (295 бөлім).",
   "sections": [
     {
       "section": 1,
       "title_ru": "Модуль 1 — Intro",
+      "title_kk": "1-модуль — Intro",
       "cefr": "Intro",
       "description_ru": "Основные фразы и простая грамматика.",
+      "description_kk": "Негізгі тіркестер және қарапайым грамматика.",
       "unit_ids": [
         "en-1-1",
         "en-1-2",
@@ -24,54 +28,63 @@
         {
           "unit_number": "1.1",
           "title_ru": "Узнайте основные фразы",
+          "title_kk": "Негізгі тіркестерді үйреніңіз",
           "title_en": "Learn basic phrases",
           "implemented_unit_id": "en-1-1"
         },
         {
           "unit_number": "1.2",
           "title_ru": "Расскажите откуда вы",
+          "title_kk": "Қайдан екеніңізді айтыңыз",
           "title_en": "Say where you are from",
           "implemented_unit_id": "en-1-2"
         },
         {
           "unit_number": "1.3",
           "title_ru": "Представьтесь",
+          "title_kk": "Өзіңізді таныстырыңыз",
           "title_en": "Introduce yourself",
           "implemented_unit_id": "en-1-3"
         },
         {
           "unit_number": "1.4",
           "title_ru": "Расскажите о семье",
+          "title_kk": "Отбасыңыз туралы айтыңыз",
           "title_en": "Talk about your family",
           "implemented_unit_id": "en-1-4"
         },
         {
           "unit_number": "1.5",
           "title_ru": "Опишите места",
+          "title_kk": "Орындарды сипаттаңыз",
           "title_en": "Describe places",
           "implemented_unit_id": "en-1-5"
         },
         {
           "unit_number": "1.6",
           "title_ru": "Представьте друзей",
+          "title_kk": "Достарыңызды таныстырыңыз",
           "title_en": "Introduce friends",
           "implemented_unit_id": "en-1-6"
         },
         {
           "unit_number": "1.7",
           "title_ru": "Обсудите увлечения",
+          "title_kk": "Қызығушылықтарды талқылаңыз",
           "title_en": "Discuss hobbies",
           "implemented_unit_id": "en-1-7"
         },
         {
           "unit_number": "1.8",
           "title_ru": "Закажите еду и напитки",
+          "title_kk": "Тамақ пен сусынға тапсырыс беріңіз",
           "title_en": "Order food and drinks",
           "implemented_unit_id": "en-1-8"
         },
         {
           "unit_number": "1.9",
           "title_ru": "Расскажите о питомцах",
+          "title_kk": "Үй жануарлары туралы айтыңыз",
           "title_en": "Talk about pets",
           "implemented_unit_id": "en-1-9"
         }
@@ -80,8 +93,10 @@
     {
       "section": 2,
       "title_ru": "Модуль 2 — Начальный A1",
+      "title_kk": "2-модуль — Бастапқы A1",
       "cefr": "A1",
       "description_ru": "Простые разговорные слова, фразы и конструкции.",
+      "description_kk": "Қарапайым ауызекі сөздер, тіркестер және құрылымдар.",
       "unit_ids": [
         "en-2-1",
         "en-2-2",
@@ -115,156 +130,182 @@
         {
           "unit_number": "2.1",
           "title_ru": "Поговорите о еде",
+          "title_kk": "Тамақ туралы сөйлесіңіз",
           "title_en": "Talk about food",
           "implemented_unit_id": "en-2-1"
         },
         {
           "unit_number": "2.2",
           "title_ru": "Обсудите личную жизнь",
+          "title_kk": "Жеке өмірді талқылаңыз",
           "title_en": "Discuss personal life",
           "implemented_unit_id": "en-2-2"
         },
         {
           "unit_number": "2.3",
           "title_ru": "Попросите о помощи",
+          "title_kk": "Көмек сұраңыз",
           "title_en": "Ask for help",
           "implemented_unit_id": "en-2-3"
         },
         {
           "unit_number": "2.4",
           "title_ru": "Поговорите об интересах",
+          "title_kk": "Қызығушылықтар туралы сөйлесіңіз",
           "title_en": "Talk about interests",
           "implemented_unit_id": "en-2-4"
         },
         {
           "unit_number": "2.5",
           "title_ru": "Опишите одежду",
+          "title_kk": "Киімді сипаттаңыз",
           "title_en": "Describe clothes",
           "implemented_unit_id": "en-2-5"
         },
         {
           "unit_number": "2.6",
           "title_ru": "Расскажите о расписании",
+          "title_kk": "Кестеңіз туралы айтыңыз",
           "title_en": "Talk about your schedule",
           "implemented_unit_id": "en-2-6"
         },
         {
           "unit_number": "2.7",
           "title_ru": "Обсудите поездку",
+          "title_kk": "Сапарды талқылаңыз",
           "title_en": "Discuss a trip",
           "implemented_unit_id": "en-2-7"
         },
         {
           "unit_number": "2.8",
           "title_ru": "Забронируйте отель",
+          "title_kk": "Қонақүй брондаңыз",
           "title_en": "Book a hotel",
           "implemented_unit_id": "en-2-8"
         },
         {
           "unit_number": "2.9",
           "title_ru": "Опишите большой город",
+          "title_kk": "Үлкен қаланы сипаттаңыз",
           "title_en": "Describe a big city",
           "implemented_unit_id": "en-2-9"
         },
         {
           "unit_number": "2.10",
           "title_ru": "Расскажите об учебе",
+          "title_kk": "Оқу туралы айтыңыз",
           "title_en": "Talk about studying",
           "implemented_unit_id": "en-2-10"
         },
         {
           "unit_number": "2.11",
           "title_ru": "Поговорите на свидании",
+          "title_kk": "Кездесуде сөйлесіңіз",
           "title_en": "Talk on a date",
           "implemented_unit_id": "en-2-11"
         },
         {
           "unit_number": "2.12",
           "title_ru": "Побеседуйте с коллегами",
+          "title_kk": "Әріптестермен әңгімелесіңіз",
           "title_en": "Chat with colleagues",
           "implemented_unit_id": "en-2-12"
         },
         {
           "unit_number": "2.13",
           "title_ru": "Поговорите о продуктах",
+          "title_kk": "Азық-түлік туралы сөйлесіңіз",
           "title_en": "Talk about groceries",
           "implemented_unit_id": "en-2-13"
         },
         {
           "unit_number": "2.14",
           "title_ru": "Обсудите день рождения",
+          "title_kk": "Туған күнді талқылаңыз",
           "title_en": "Discuss a birthday",
           "implemented_unit_id": "en-2-14"
         },
         {
           "unit_number": "2.15",
           "title_ru": "Спланируйте переезд",
+          "title_kk": "Көшуді жоспарлаңыз",
           "title_en": "Plan a move",
           "implemented_unit_id": "en-2-15"
         },
         {
           "unit_number": "2.16",
           "title_ru": "Пообщайтесь с врачом",
+          "title_kk": "Дәрігермен сөйлесіңіз",
           "title_en": "Talk to a doctor",
           "implemented_unit_id": "en-2-16"
         },
         {
           "unit_number": "2.17",
           "title_ru": "Поговорите на пикнике",
+          "title_kk": "Пикникте әңгімелесіңіз",
           "title_en": "Talk at a picnic",
           "implemented_unit_id": "en-2-17"
         },
         {
           "unit_number": "2.18",
           "title_ru": "Расскажите о городе",
+          "title_kk": "Қала туралы айтыңыз",
           "title_en": "Talk about a city",
           "implemented_unit_id": "en-2-18"
         },
         {
           "unit_number": "2.19",
           "title_ru": "Запланируйте отпуск",
+          "title_kk": "Демалысты жоспарлаңыз",
           "title_en": "Plan a vacation",
           "implemented_unit_id": "en-2-19"
         },
         {
           "unit_number": "2.20",
           "title_ru": "Расскажите о покупках",
+          "title_kk": "Сауда жасау туралы айтыңыз",
           "title_en": "Talk about shopping",
           "implemented_unit_id": "en-2-20"
         },
         {
           "unit_number": "2.21",
           "title_ru": "Обсудите спорт",
+          "title_kk": "Спортты талқылаңыз",
           "title_en": "Discuss sports",
           "implemented_unit_id": "en-2-21"
         },
         {
           "unit_number": "2.22",
           "title_ru": "Поговорите о работе",
+          "title_kk": "Жұмыс туралы сөйлесіңіз",
           "title_en": "Talk about work",
           "implemented_unit_id": "en-2-22"
         },
         {
           "unit_number": "2.23",
           "title_ru": "Опишите животных",
+          "title_kk": "Жануарларды сипаттаңыз",
           "title_en": "Describe animals",
           "implemented_unit_id": "en-2-23"
         },
         {
           "unit_number": "2.24",
           "title_ru": "Обсудите музыку",
+          "title_kk": "Музыканы талқылаңыз",
           "title_en": "Discuss music",
           "implemented_unit_id": "en-2-24"
         },
         {
           "unit_number": "2.25",
           "title_ru": "Поговорите о погоде",
+          "title_kk": "Ауа райы туралы сөйлесіңіз",
           "title_en": "Talk about the weather",
           "implemented_unit_id": "en-2-25"
         },
         {
           "unit_number": "2.26",
           "title_ru": "Организуйте поездку",
+          "title_kk": "Сапарды ұйымдастырыңыз",
           "title_en": "Organize a trip",
           "implemented_unit_id": "en-2-26"
         }
@@ -273,8 +314,10 @@
     {
       "section": 3,
       "title_ru": "Модуль 3 — Базовый A1",
+      "title_kk": "3-модуль — Базалық A1",
       "cefr": "A1",
       "description_ru": "Больше основ для общения на базовом уровне.",
+      "description_kk": "Базалық деңгейде қарым-қатынас жасауға арналған қосымша негіздер.",
       "unit_ids": [
         "en-3-1",
         "en-3-2",
@@ -307,150 +350,175 @@
         {
           "unit_number": "3.1",
           "title_ru": "Расскажите о соседях",
+          "title_kk": "Көршілер туралы айтыңыз",
           "title_en": "Talk about neighbors",
           "implemented_unit_id": "en-3-1"
         },
         {
           "unit_number": "3.2",
           "title_ru": "Поговорите о языках",
+          "title_kk": "Тілдер туралы сөйлесіңіз",
           "title_en": "Talk about languages",
           "implemented_unit_id": "en-3-2"
         },
         {
           "unit_number": "3.3",
           "title_ru": "Обсудите документы",
+          "title_kk": "Құжаттарды талқылаңыз",
           "title_en": "Discuss documents",
           "implemented_unit_id": "en-3-3"
         },
         {
           "unit_number": "3.4",
           "title_ru": "Расскажите о семье",
+          "title_kk": "Отбасы туралы айтыңыз",
           "title_en": "Talk about family part 2",
           "implemented_unit_id": "en-3-4"
         },
         {
           "unit_number": "3.5",
           "title_ru": "Опишите отпуск",
+          "title_kk": "Демалысты сипаттаңыз",
           "title_en": "Describe a vacation",
           "implemented_unit_id": "en-3-5"
         },
         {
           "unit_number": "3.6",
           "title_ru": "Подготовьтесь к празднику",
+          "title_kk": "Мерекеге дайындалыңыз",
           "title_en": "Prepare for a holiday",
           "implemented_unit_id": "en-3-6"
         },
         {
           "unit_number": "3.7",
           "title_ru": "Поговорите о кино",
+          "title_kk": "Кино туралы сөйлесіңіз",
           "title_en": "Talk about movies",
           "implemented_unit_id": "en-3-7"
         },
         {
           "unit_number": "3.8",
           "title_ru": "Запланируйте перелет",
+          "title_kk": "Ұшу сапарын жоспарлаңыз",
           "title_en": "Plan a flight",
           "implemented_unit_id": "en-3-8"
         },
         {
           "unit_number": "3.9",
           "title_ru": "Обсудите выходные",
+          "title_kk": "Демалыс күндерін талқылаңыз",
           "title_en": "Discuss the weekend",
           "implemented_unit_id": "en-3-9"
         },
         {
           "unit_number": "3.10",
           "title_ru": "Поговорите о еде",
+          "title_kk": "Тамақ туралы сөйлесіңіз",
           "title_en": "Talk about food part 2",
           "implemented_unit_id": "en-3-10"
         },
         {
           "unit_number": "3.11",
           "title_ru": "Расскажите о детстве",
+          "title_kk": "Балалық шақ туралы айтыңыз",
           "title_en": "Talk about childhood",
           "implemented_unit_id": "en-3-11"
         },
         {
           "unit_number": "3.12",
           "title_ru": "Опишите где живете",
+          "title_kk": "Тұратын жеріңізді сипаттаңыз",
           "title_en": "Describe where you live",
           "implemented_unit_id": "en-3-12"
         },
         {
           "unit_number": "3.13",
           "title_ru": "Расскажите о делах",
+          "title_kk": "Істеріңіз туралы айтыңыз",
           "title_en": "Talk about how things are going",
           "implemented_unit_id": "en-3-13"
         },
         {
           "unit_number": "3.14",
           "title_ru": "Поделитесь новостями",
+          "title_kk": "Жаңалықтармен бөлісіңіз",
           "title_en": "Share news",
           "implemented_unit_id": "en-3-14"
         },
         {
           "unit_number": "3.15",
           "title_ru": "Устройте поход в театр",
+          "title_kk": "Театрға баруды ұйымдастырыңыз",
           "title_en": "Go to the theater",
           "implemented_unit_id": "en-3-15"
         },
         {
           "unit_number": "3.16",
           "title_ru": "Поговорите о прошлом",
+          "title_kk": "Өткен шақ туралы сөйлесіңіз",
           "title_en": "Talk about the past",
           "implemented_unit_id": "en-3-16"
         },
         {
           "unit_number": "3.17",
           "title_ru": "Поделитесь достижениями",
+          "title_kk": "Жетістіктермен бөлісіңіз",
           "title_en": "Share achievements",
           "implemented_unit_id": "en-3-17"
         },
         {
           "unit_number": "3.18",
           "title_ru": "Выразите предпочтения",
+          "title_kk": "Қалауыңызды білдіріңіз",
           "title_en": "Express preferences",
           "implemented_unit_id": "en-3-18"
         },
         {
           "unit_number": "3.19",
           "title_ru": "Расскажите о необычном",
+          "title_kk": "Ерекше нәрселер туралы айтыңыз",
           "title_en": "Talk about unusual things",
           "implemented_unit_id": "en-3-19"
         },
         {
           "unit_number": "3.20",
           "title_ru": "Обсудите личную жизнь",
+          "title_kk": "Жеке өмірді талқылаңыз",
           "title_en": "Discuss personal life part 2",
           "implemented_unit_id": "en-3-20"
         },
         {
           "unit_number": "3.21",
           "title_ru": "Поговорите об уборке",
+          "title_kk": "Үй жинау туралы сөйлесіңіз",
           "title_en": "Talk about cleaning",
           "implemented_unit_id": "en-3-21"
         },
         {
           "unit_number": "3.22",
           "title_ru": "Назовите знаменитостей",
+          "title_kk": "Танымал адамдарды атаңыз",
           "title_en": "Name celebrities",
           "implemented_unit_id": "en-3-22"
         },
         {
           "unit_number": "3.23",
           "title_ru": "Опишите летний лагерь",
+          "title_kk": "Жазғы лагерьді сипаттаңыз",
           "title_en": "Describe a summer camp",
           "implemented_unit_id": "en-3-23"
         },
         {
           "unit_number": "3.24",
           "title_ru": "Поделитесь рецептом",
+          "title_kk": "Рецептпен бөлісіңіз",
           "title_en": "Share a recipe",
           "implemented_unit_id": "en-3-24"
         },
         {
           "unit_number": "3.25",
           "title_ru": "Обсудите изучение языков",
+          "title_kk": "Тіл үйренуді талқылаңыз",
           "title_en": "Discuss language learning",
           "implemented_unit_id": "en-3-25"
         }
@@ -459,367 +527,429 @@
     {
       "section": 4,
       "title_ru": "Модуль 4 — Повседневные темы (A2)",
+      "title_kk": "4-модуль — Күнделікті тақырыптар (A2)",
       "cefr": "A2",
       "description_ru": "Используйте предложения в разговорах на повседневные темы (в разработке).",
+      "description_kk": "Күнделікті тақырыптардағы әңгімелерде сөйлемдерді қолданыңыз (әзірленуде).",
       "unit_ids": [],
       "planned_topics": [
         {
           "unit_number": "4.1",
           "title_ru": "Пообщайтесь на работе",
+          "title_kk": "Жұмыста әңгімелесіңіз",
           "title_en": "Chat at work",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.2",
           "title_ru": "Расскажите о здоровье",
+          "title_kk": "Денсаулық туралы айтыңыз",
           "title_en": "Talk about health",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.3",
           "title_ru": "Обсудите праздники",
+          "title_kk": "Мерекелерді талқылаңыз",
           "title_en": "Discuss holidays",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.4",
           "title_ru": "Поговорите о городе",
+          "title_kk": "Қала туралы сөйлесіңіз",
           "title_en": "Talk about a city",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.5",
           "title_ru": "Расскажите о друзьях",
+          "title_kk": "Достар туралы айтыңыз",
           "title_en": "Talk about friends",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.6",
           "title_ru": "Опишите будни",
+          "title_kk": "Жұмыс күндерін сипаттаңыз",
           "title_en": "Describe weekdays",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.7",
           "title_ru": "Купите продукты",
+          "title_kk": "Азық-түлік сатып алыңыз",
           "title_en": "Buy groceries",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.8",
           "title_ru": "Обсудите спорт",
+          "title_kk": "Спортты талқылаңыз",
           "title_en": "Discuss sports",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.9",
           "title_ru": "Поговорите о кино",
+          "title_kk": "Кино туралы сөйлесіңіз",
           "title_en": "Talk about movies",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.10",
           "title_ru": "Опишите свой день",
+          "title_kk": "Күніңізді сипаттаңыз",
           "title_en": "Describe your day",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.11",
           "title_ru": "Договоритесь о встрече",
+          "title_kk": "Кездесу туралы келісіңіз",
           "title_en": "Arrange a meeting",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.12",
           "title_ru": "Поделитесь успехами",
+          "title_kk": "Табыстарыңызбен бөлісіңіз",
           "title_en": "Share your successes",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.13",
           "title_ru": "Опишите местность",
+          "title_kk": "Аймақты сипаттаңыз",
           "title_en": "Describe an area",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.14",
           "title_ru": "Расскажите об учебе",
+          "title_kk": "Оқу туралы айтыңыз",
           "title_en": "Talk about studying",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.15",
           "title_ru": "Поговорите о деньгах",
+          "title_kk": "Ақша туралы сөйлесіңіз",
           "title_en": "Talk about money",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.16",
           "title_ru": "Обсудите правила",
+          "title_kk": "Ережелерді талқылаңыз",
           "title_en": "Discuss rules",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.17",
           "title_ru": "Поделитесь сплетнями",
+          "title_kk": "Өсек-аяңмен бөлісіңіз",
           "title_en": "Share gossip",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.18",
           "title_ru": "Запланируйте поездку",
+          "title_kk": "Сапарды жоспарлаңыз",
           "title_en": "Plan a trip",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.19",
           "title_ru": "Купите вещи б/у",
+          "title_kk": "Қолданылған заттар сатып алыңыз",
           "title_en": "Buy used things",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.20",
           "title_ru": "Соберитесь в поездку",
+          "title_kk": "Сапарға жиналыңыз",
           "title_en": "Pack for a trip",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.21",
           "title_ru": "Закажите в ресторане",
+          "title_kk": "Мейрамханада тапсырыс беріңіз",
           "title_en": "Order at a restaurant",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.22",
           "title_ru": "Позвоните по телефону",
+          "title_kk": "Телефон шалыңыз",
           "title_en": "Make a phone call",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.23",
           "title_ru": "Обсудите ваш новый дом",
+          "title_kk": "Жаңа үйіңізді талқылаңыз",
           "title_en": "Discuss your new home",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.24",
           "title_ru": "Сходите за покупками",
+          "title_kk": "Дүкенге барыңыз",
           "title_en": "Go shopping",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.25",
           "title_ru": "Пройдите собеседование",
+          "title_kk": "Сұхбаттан өтіңіз",
           "title_en": "Go through a job interview",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.26",
           "title_ru": "Поговорите об Австралии",
+          "title_kk": "Австралия туралы сөйлесіңіз",
           "title_en": "Talk about Australia",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.27",
           "title_ru": "Расскажите сказку",
+          "title_kk": "Ертегі айтып беріңіз",
           "title_en": "Tell a fairy tale",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.28",
           "title_ru": "Пообщайтесь на свидании",
+          "title_kk": "Кездесуде әңгімелесіңіз",
           "title_en": "Chat on a date",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.29",
           "title_ru": "Обсудите привычки",
+          "title_kk": "Әдеттерді талқылаңыз",
           "title_en": "Discuss habits",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.30",
           "title_ru": "Расскажите об Америке",
+          "title_kk": "Америка туралы айтыңыз",
           "title_en": "Talk about America",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.31",
           "title_ru": "Обсудите соревнования",
+          "title_kk": "Жарыстарды талқылаңыз",
           "title_en": "Discuss competitions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.32",
           "title_ru": "Обсудите передачи",
+          "title_kk": "Телебағдарламаларды талқылаңыз",
           "title_en": "Discuss TV shows",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.33",
           "title_ru": "Расскажите о ремонте",
+          "title_kk": "Жөндеу жұмыстары туралы айтыңыз",
           "title_en": "Talk about renovation",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.34",
           "title_ru": "Поделитесь мнением",
+          "title_kk": "Пікіріңізбен бөлісіңіз",
           "title_en": "Share an opinion",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.35",
           "title_ru": "Объясните причину",
+          "title_kk": "Себебін түсіндіріңіз",
           "title_en": "Explain a reason",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.36",
           "title_ru": "Поговорите на пикнике",
+          "title_kk": "Пикникте сөйлесіңіз",
           "title_en": "Talk at a picnic",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.37",
           "title_ru": "Расскажите об Англии",
+          "title_kk": "Англия туралы айтыңыз",
           "title_en": "Talk about England",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.38",
           "title_ru": "Обсудите домашние дела",
+          "title_kk": "Үй шаруасын талқылаңыз",
           "title_en": "Discuss household chores",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.39",
           "title_ru": "Обсудите поход в ТЦ",
+          "title_kk": "Сауда орталығына баруды талқылаңыз",
           "title_en": "Discuss a trip to the mall",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.40",
           "title_ru": "Прокомментируйте фото",
+          "title_kk": "Фотоға пікір қалдырыңыз",
           "title_en": "Comment on a photo",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.41",
           "title_ru": "Ответьте на вопросы",
+          "title_kk": "Сұрақтарға жауап беріңіз",
           "title_en": "Answer questions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.42",
           "title_ru": "Поговорите о моде",
+          "title_kk": "Сән туралы сөйлесіңіз",
           "title_en": "Talk about fashion",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.43",
           "title_ru": "Опишите начальника",
+          "title_kk": "Бастықты сипаттаңыз",
           "title_en": "Describe your boss",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.44",
           "title_ru": "Пообщайтесь онлайн",
+          "title_kk": "Онлайн сөйлесіңіз",
           "title_en": "Chat online",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.45",
           "title_ru": "Поговорите о будущем",
+          "title_kk": "Болашақ туралы сөйлесіңіз",
           "title_en": "Talk about the future",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.46",
           "title_ru": "Обсудите разные страны",
+          "title_kk": "Әртүрлі елдерді талқылаңыз",
           "title_en": "Discuss different countries",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.47",
           "title_ru": "Узнайте, что нового",
+          "title_kk": "Не жаңалық барын біліңіз",
           "title_en": "Find out what's new",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.48",
           "title_ru": "Обратитесь к врачу",
+          "title_kk": "Дәрігерге қаралыңыз",
           "title_en": "See a doctor",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.49",
           "title_ru": "Приготовьте по рецепту",
+          "title_kk": "Рецепт бойынша дайындаңыз",
           "title_en": "Cook from a recipe",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.50",
           "title_ru": "Воспользуйтесь метро",
+          "title_kk": "Метроны пайдаланыңыз",
           "title_en": "Use the subway",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.51",
           "title_ru": "Обсудите новую работу",
+          "title_kk": "Жаңа жұмысты талқылаңыз",
           "title_en": "Discuss a new job",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.52",
           "title_ru": "Сходите на экскурсию",
+          "title_kk": "Экскурсияға барыңыз",
           "title_en": "Go on a tour",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.53",
           "title_ru": "Узнайте о разных штатах",
+          "title_kk": "Әртүрлі штаттар туралы біліңіз",
           "title_en": "Learn about different states",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.54",
           "title_ru": "Обсудите технологии",
+          "title_kk": "Технологияларды талқылаңыз",
           "title_en": "Discuss technology",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.55",
           "title_ru": "Расскажите о покупках",
+          "title_kk": "Сатып алған заттар туралы айтыңыз",
           "title_en": "Talk about purchases",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.56",
           "title_ru": "Опишите природу",
+          "title_kk": "Табиғатты сипаттаңыз",
           "title_en": "Describe nature",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.57",
           "title_ru": "Обсудите командировку",
+          "title_kk": "Іссапарды талқылаңыз",
           "title_en": "Discuss a business trip",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.58",
           "title_ru": "Опишите вечерние дела",
+          "title_kk": "Кешкі істерді сипаттаңыз",
           "title_en": "Describe evening activities",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.59",
           "title_ru": "Обсудите знаменитостей",
+          "title_kk": "Танымал адамдарды талқылаңыз",
           "title_en": "Discuss celebrities",
           "implemented_unit_id": null
         },
         {
           "unit_number": "4.60",
           "title_ru": "Опишите свой район",
+          "title_kk": "Ауданыңызды сипаттаңыз",
           "title_en": "Describe your neighborhood",
           "implemented_unit_id": null
         }
@@ -828,313 +958,366 @@
     {
       "section": 5,
       "title_ru": "Модуль 5 — Разнообразные темы (B1)",
+      "title_kk": "5-модуль — Әртүрлі тақырыптар (B1)",
       "cefr": "B1",
       "description_ru": "Составляйте предложения на разнообразные темы (в разработке).",
+      "description_kk": "Әртүрлі тақырыптар бойынша сөйлемдер құрастырыңыз (әзірленуде).",
       "unit_ids": [],
       "planned_topics": [
         {
           "unit_number": "5.1",
           "title_ru": "Обсудите путешествие в одиночку",
+          "title_kk": "Жалғыз саяхаттауды талқылаңыз",
           "title_en": "Discuss traveling solo",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.2",
           "title_ru": "Закажите доставку еды",
+          "title_kk": "Тамақ жеткізуге тапсырыс беріңіз",
           "title_en": "Order food delivery",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.3",
           "title_ru": "Опишите день в колледже",
+          "title_kk": "Колледждегі күнді сипаттаңыз",
           "title_en": "Describe a day in college",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.4",
           "title_ru": "Обсудите опыт работы",
+          "title_kk": "Жұмыс тәжірибесін талқылаңыз",
           "title_en": "Discuss your work experience",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.5",
           "title_ru": "Поговорите о домашних делах",
+          "title_kk": "Үй шаруасы туралы сөйлесіңіз",
           "title_en": "Talk about the chores",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.6",
           "title_ru": "Поговорите на онлайн-встрече",
+          "title_kk": "Онлайн-кездесуде сөйлесіңіз",
           "title_en": "Talk in an online meeting",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.7",
           "title_ru": "Встретьтесь со старыми друзьями, прошедшее время",
+          "title_kk": "Ескі достармен кездесіңіз, өткен шақ",
           "title_en": "Catch up with old friends, use the past tense",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.8",
           "title_ru": "Поговорите о здоровье",
+          "title_kk": "Денсаулық туралы сөйлесіңіз",
           "title_en": "Talk about your health",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.9",
           "title_ru": "Обсудите соцсети",
+          "title_kk": "Әлеуметтік желілерді талқылаңыз",
           "title_en": "Discuss social media",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.10",
           "title_ru": "Опишите свой распорядок",
+          "title_kk": "Күн тәртібіңізді сипаттаңыз",
           "title_en": "Describe your routine",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.11",
           "title_ru": "Расскажите сказку",
+          "title_kk": "Ертегі айтып беріңіз",
           "title_en": "Tell a fairy tale",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.12",
           "title_ru": "Опишите свадьбу",
+          "title_kk": "Үйлену тойын сипаттаңыз",
           "title_en": "Describe a wedding",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.13",
           "title_ru": "Поделитесь воспоминаниями, опишите прошлые события",
+          "title_kk": "Естеліктермен бөлісіңіз, өткен оқиғаларды сипаттаңыз",
           "title_en": "Share memories, describe past events",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.14",
           "title_ru": "Поговорите об отношениях",
+          "title_kk": "Қарым-қатынас туралы сөйлесіңіз",
           "title_en": "Talk about relationships",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.15",
           "title_ru": "Опишите одежду",
+          "title_kk": "Киімді сипаттаңыз",
           "title_en": "Describe clothes",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.16",
           "title_ru": "Обсудите перелёты",
+          "title_kk": "Әуе сапарларын талқылаңыз",
           "title_en": "Discuss traveling by plane",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.17",
           "title_ru": "Поговорите о новостях",
+          "title_kk": "Жаңалықтар туралы сөйлесіңіз",
           "title_en": "Talk about the news",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.18",
           "title_ru": "Опишите поездку на природу",
+          "title_kk": "Табиғат аясындағы сапарды сипаттаңыз",
           "title_en": "Describe a trip in nature",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.19",
           "title_ru": "Поговорите о прошлом",
+          "title_kk": "Өткен шақ туралы сөйлесіңіз",
           "title_en": "Talk about the past",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.20",
           "title_ru": "Обсудите отношения",
+          "title_kk": "Қарым-қатынасты талқылаңыз",
           "title_en": "Discuss relationships",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.21",
           "title_ru": "Обсудите подготовку к вечеринке",
+          "title_kk": "Кешке дайындықты талқылаңыз",
           "title_en": "Discuss party preparation",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.22",
           "title_ru": "Поговорите о визите к родным, задавайте вопросы",
+          "title_kk": "Туыстарға қонаққа бару туралы сөйлесіңіз, сұрақ қойыңыз",
           "title_en": "Talk about visiting family, ask questions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.23",
           "title_ru": "Поговорите о работе",
+          "title_kk": "Жұмыс туралы сөйлесіңіз",
           "title_en": "Talk about work",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.24",
           "title_ru": "Обсудите мнения",
+          "title_kk": "Пікірлерді талқылаңыз",
           "title_en": "Discuss opinions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.25",
           "title_ru": "Поговорите об искусстве",
+          "title_kk": "Өнер туралы сөйлесіңіз",
           "title_en": "Talk about the arts",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.26",
           "title_ru": "Опишите привычки сна",
+          "title_kk": "Ұйқы әдеттерін сипаттаңыз",
           "title_en": "Describe sleeping habits",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.27",
           "title_ru": "Обсудите спорт",
+          "title_kk": "Спортты талқылаңыз",
           "title_en": "Discuss sports",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.28",
           "title_ru": "Поговорите о Хэллоуине",
+          "title_kk": "Хэллоуин туралы сөйлесіңіз",
           "title_en": "Talk about Halloween",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.29",
           "title_ru": "Опишите брак, образуйте прошедшее время",
+          "title_kk": "Некені сипаттаңыз, өткен шақ құрыңыз",
           "title_en": "Describe marriage, form the past tense",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.30",
           "title_ru": "Обсудите поездку на природу",
+          "title_kk": "Табиғат аясындағы сапарды талқылаңыз",
           "title_en": "Discuss a trip in nature",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.31",
           "title_ru": "Поделитесь секретом",
+          "title_kk": "Құпиямен бөлісіңіз",
           "title_en": "Share a secret",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.32",
           "title_ru": "Обсудите проблемы со здоровьем",
+          "title_kk": "Денсаулық мәселелерін талқылаңыз",
           "title_en": "Discussing medical issues",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.33",
           "title_ru": "Поговорите об учёбе",
+          "title_kk": "Оқу туралы сөйлесіңіз",
           "title_en": "Talk about your studies",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.34",
           "title_ru": "Поговорите о переезде",
+          "title_kk": "Көшу туралы сөйлесіңіз",
           "title_en": "Talk about a move",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.35",
           "title_ru": "Поговорите о ежедневной дороге на работу",
+          "title_kk": "Жұмысқа күнделікті бару жолы туралы сөйлесіңіз",
           "title_en": "Talk about your daily commute",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.36",
           "title_ru": "Выразите удивление",
+          "title_kk": "Таңданыс білдіріңіз",
           "title_en": "Express surprise",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.37",
           "title_ru": "Опишите технологии, образуйте глагольные обороты",
+          "title_kk": "Технологияларды сипаттаңыз, етістікті тіркестер құрыңыз",
           "title_en": "Describe technology, form verb phrases",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.38",
           "title_ru": "Поговорите о политике",
+          "title_kk": "Саясат туралы сөйлесіңіз",
           "title_en": "Talk about politics",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.39",
           "title_ru": "Выразите страх",
+          "title_kk": "Қорқыныш білдіріңіз",
           "title_en": "Express fear",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.40",
           "title_ru": "Поговорите о кино",
+          "title_kk": "Кино туралы сөйлесіңіз",
           "title_en": "Talk about movies",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.41",
           "title_ru": "Поговорите о турнире",
+          "title_kk": "Турнир туралы сөйлесіңіз",
           "title_en": "Talk about a tournament",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.42",
           "title_ru": "Проведите денежные операции",
+          "title_kk": "Ақша операцияларын жасаңыз",
           "title_en": "Make transactions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.43",
           "title_ru": "Наладьте контакты",
+          "title_kk": "Байланыс орнатыңыз",
           "title_en": "Establish contacts",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.44",
           "title_ru": "Опишите географию",
+          "title_kk": "Географияны сипаттаңыз",
           "title_en": "Describe geography",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.45",
           "title_ru": "Поешьте в ресторане",
+          "title_kk": "Мейрамханада тамақтаныңыз",
           "title_en": "Eat in a restaurant",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.46",
           "title_ru": "Прокомментируйте музыку, выразите желания и потребности",
+          "title_kk": "Музыкаға пікір білдіріңіз, тілек пен қажеттілікті айтыңыз",
           "title_en": "Comment on music, express wants and needs",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.47",
           "title_ru": "Поговорите о преступности",
+          "title_kk": "Қылмыс туралы сөйлесіңіз",
           "title_en": "Talk about crime",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.48",
           "title_ru": "Поговорите о досуге",
+          "title_kk": "Бос уақыт туралы сөйлесіңіз",
           "title_en": "Talk about pastimes",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.49",
           "title_ru": "Купите нужные вещи",
+          "title_kk": "Қажетті заттарды сатып алыңыз",
           "title_en": "Buy items you need",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.50",
           "title_ru": "Поговорите об исторических эпохах",
+          "title_kk": "Тарихи дәуірлер туралы сөйлесіңіз",
           "title_en": "Talk about historical eras",
           "implemented_unit_id": null
         },
         {
           "unit_number": "5.51",
           "title_ru": "Расскажите о пережитом",
+          "title_kk": "Бастан өткергеніңіз туралы айтыңыз",
           "title_en": "Recount experiences",
           "implemented_unit_id": null
         }
@@ -1143,319 +1326,373 @@
     {
       "section": 6,
       "title_ru": "Модуль 6 — Более сложные темы (B1+)",
+      "title_kk": "6-модуль — Күрделірек тақырыптар (B1+)",
       "cefr": "B1",
       "description_ru": "Обсуждайте более сложные темы (в разработке).",
+      "description_kk": "Күрделірек тақырыптарды талқылаңыз (әзірленуде).",
       "unit_ids": [],
       "planned_topics": [
         {
           "unit_number": "6.1",
           "title_ru": "Выразите благодарность",
+          "title_kk": "Алғыс білдіріңіз",
           "title_en": "Express gratitude",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.2",
           "title_ru": "Расскажите о доме, подтвердите информацию",
+          "title_kk": "Үйіңіз туралы айтыңыз, ақпаратты растаңыз",
           "title_en": "Talk about your home, confirm information",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.3",
           "title_ru": "Поговорите об интересах",
+          "title_kk": "Қызығушылықтар туралы сөйлесіңіз",
           "title_en": "Talk about interests",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.4",
           "title_ru": "Ведите разговор",
+          "title_kk": "Әңгімені жүргізіңіз",
           "title_en": "Lead a conversation",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.5",
           "title_ru": "Расскажите анекдоты и случаи",
+          "title_kk": "Күлкілі оқиғалар мен жайттарды айтып беріңіз",
           "title_en": "Share anecdotes",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.6",
           "title_ru": "Расскажите о последней поездке",
+          "title_kk": "Соңғы сапарыңыз туралы айтыңыз",
           "title_en": "Recount your latest trip",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.7",
           "title_ru": "Поговорите о новостях",
+          "title_kk": "Жаңалықтар туралы сөйлесіңіз",
           "title_en": "Talk about news",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.8",
           "title_ru": "Поговорите о телевидении",
+          "title_kk": "Теледидар туралы сөйлесіңіз",
           "title_en": "Talk about television",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.9",
           "title_ru": "Поговорите об истории, опишите далёкое прошлое",
+          "title_kk": "Тарих туралы сөйлесіңіз, алыс өткенді сипаттаңыз",
           "title_en": "Talk about history, describe the distant past",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.10",
           "title_ru": "Стройте планы с друзьями",
+          "title_kk": "Достармен жоспар құрыңыз",
           "title_en": "Make plans with friends",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.11",
           "title_ru": "Говорите о дальних родственниках",
+          "title_kk": "Алыс туыстар туралы айтыңыз",
           "title_en": "Refer to extended family",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.12",
           "title_ru": "Выскажите жалобы",
+          "title_kk": "Шағым білдіріңіз",
           "title_en": "Make complaints",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.13",
           "title_ru": "Передайте чужие слова",
+          "title_kk": "Өзге біреудің сөзін жеткізіңіз",
           "title_en": "Report what someone said",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.14",
           "title_ru": "Поговорите о религии",
+          "title_kk": "Дін туралы сөйлесіңіз",
           "title_en": "Talk about religion",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.15",
           "title_ru": "Вносите предложения",
+          "title_kk": "Ұсыныс жасаңыз",
           "title_en": "Make suggestions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.16",
           "title_ru": "Спланируйте переезд, повторите услышанное",
+          "title_kk": "Көшуді жоспарлаңыз, естігеніңізді қайталаңыз",
           "title_en": "Plan a move, repeat what you heard",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.17",
           "title_ru": "Извинитесь",
+          "title_kk": "Кешірім сұраңыз",
           "title_en": "Apologize",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.18",
           "title_ru": "Поговорите о своих целях",
+          "title_kk": "Мақсаттарыңыз туралы сөйлесіңіз",
           "title_en": "Talk about your goals",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.19",
           "title_ru": "Организуйте обслуживание авто",
+          "title_kk": "Көлікке қызмет көрсетуді ұйымдастырыңыз",
           "title_en": "Arrange auto maintenance",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.20",
           "title_ru": "Прокомментируйте еду",
+          "title_kk": "Тамаққа пікір білдіріңіз",
           "title_en": "Comment on food",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.21",
           "title_ru": "Общайтесь с врачами",
+          "title_kk": "Дәрігерлермен сөйлесіңіз",
           "title_en": "Communicate with doctors",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.22",
           "title_ru": "Поговорите о школьной жизни",
+          "title_kk": "Мектеп өмірі туралы сөйлесіңіз",
           "title_en": "Talk about life at school",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.23",
           "title_ru": "Спланируйте вечеринку",
+          "title_kk": "Кешті жоспарлаңыз",
           "title_en": "Plan a party",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.24",
           "title_ru": "Новости, страдательный залог",
+          "title_kk": "Жаңалықтар, ырықсыз етіс",
           "title_en": "Talk about news, use the passive voice",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.25",
           "title_ru": "Поговорите о дорожном движении",
+          "title_kk": "Жол қозғалысы туралы сөйлесіңіз",
           "title_en": "Talk about traffic",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.26",
           "title_ru": "Опишите природу",
+          "title_kk": "Табиғатты сипаттаңыз",
           "title_en": "Describe nature",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.27",
           "title_ru": "Просите и давайте советы",
+          "title_kk": "Кеңес сұраңыз және кеңес беріңіз",
           "title_en": "Ask for and give advice",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.28",
           "title_ru": "Поговорите о профессиональной жизни",
+          "title_kk": "Кәсіби өмір туралы сөйлесіңіз",
           "title_en": "Talk about professional life",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.29",
           "title_ru": "Поговорите о местах",
+          "title_kk": "Орындар туралы сөйлесіңіз",
           "title_en": "Talk about places",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.30",
           "title_ru": "Поговорите о знаменитостях",
+          "title_kk": "Танымал адамдар туралы сөйлесіңіз",
           "title_en": "Talk about famous people",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.31",
           "title_ru": "Еда, выразите надежды и планы",
+          "title_kk": "Тамақ, үміт пен жоспарларды білдіріңіз",
           "title_en": "Talk about food, express hopes and plans",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.32",
           "title_ru": "Поддерживайте разговор",
+          "title_kk": "Әңгімені жалғастырыңыз",
           "title_en": "Maintain a conversation",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.33",
           "title_ru": "Верните товар",
+          "title_kk": "Тауарды қайтарыңыз",
           "title_en": "Return an item",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.34",
           "title_ru": "Делайте объявления",
+          "title_kk": "Хабарландыру жасаңыз",
           "title_en": "Make announcements",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.35",
           "title_ru": "Опишите свой дом",
+          "title_kk": "Үйіңізді сипаттаңыз",
           "title_en": "Describe your home",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.36",
           "title_ru": "Поговорите об ошибках",
+          "title_kk": "Қателіктер туралы сөйлесіңіз",
           "title_en": "Talk about mistakes",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.37",
           "title_ru": "Выразите страх, что произошло бы",
+          "title_kk": "Қорқыныш білдіріңіз, не болуы мүмкін еді",
           "title_en": "Express fear, talk about what would have happened",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.38",
           "title_ru": "Пользуйтесь интернетом",
+          "title_kk": "Интернетті пайдаланыңыз",
           "title_en": "Use the internet",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.39",
           "title_ru": "Поговорите об искусстве",
+          "title_kk": "Өнер туралы сөйлесіңіз",
           "title_en": "Talk about the arts",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.40",
           "title_ru": "Опишите традиции",
+          "title_kk": "Дәстүрлерді сипаттаңыз",
           "title_en": "Describe traditions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.41",
           "title_ru": "Поешьте в ресторане",
+          "title_kk": "Мейрамханада тамақтаныңыз",
           "title_en": "Eat at a restaurant",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.42",
           "title_ru": "Обсудите окружающую среду",
+          "title_kk": "Қоршаған ортаны талқылаңыз",
           "title_en": "Discuss the environment",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.43",
           "title_ru": "Выразите предпочтения",
+          "title_kk": "Қалауыңызды білдіріңіз",
           "title_en": "Express preferences",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.44",
           "title_ru": "Красота, страдательный залог",
+          "title_kk": "Сұлулық, ырықсыз етіс",
           "title_en": "Talk about beauty, use the passive voice",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.45",
           "title_ru": "Покупки на распродаже",
+          "title_kk": "Жеңілдіктерде сауда жасау",
           "title_en": "Shop for sales",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.46",
           "title_ru": "Прокомментируйте спорт",
+          "title_kk": "Спортқа пікір білдіріңіз",
           "title_en": "Comment on sports",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.47",
           "title_ru": "Поговорите о здоровом образе жизни",
+          "title_kk": "Салауатты өмір салты туралы сөйлесіңіз",
           "title_en": "Talk about wellness",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.48",
           "title_ru": "Сотрудничайте на работе",
+          "title_kk": "Жұмыста ынтымақтасыңыз",
           "title_en": "Collaborate at work",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.49",
           "title_ru": "Решайте проблемы",
+          "title_kk": "Мәселелерді шешіңіз",
           "title_en": "Resolve problems",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.50",
           "title_ru": "Поговорите о новостях",
+          "title_kk": "Жаңалықтар туралы сөйлесіңіз",
           "title_en": "Talk about news",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.51",
           "title_ru": "Поговорите об истории",
+          "title_kk": "Тарих туралы сөйлесіңіз",
           "title_en": "Talk about history",
           "implemented_unit_id": null
         },
         {
           "unit_number": "6.52",
           "title_ru": "Выразите пожелания",
+          "title_kk": "Тілек білдіріңіз",
           "title_en": "Express wishes",
           "implemented_unit_id": null
         }
@@ -1464,223 +1701,261 @@
     {
       "section": 7,
       "title_ru": "Модуль 7 — Абстрактные чувства и мнения (B2)",
+      "title_kk": "7-модуль — Абстрактілі сезімдер мен пікірлер (B2)",
       "cefr": "B2",
       "description_ru": "Говорите об абстрактных чувствах и мнениях (в разработке).",
+      "description_kk": "Абстрактілі сезімдер мен пікірлер туралы айтыңыз (әзірленуде).",
       "unit_ids": [],
       "planned_topics": [
         {
           "unit_number": "7.1",
           "title_ru": "Дайте и получите разрешение",
+          "title_kk": "Рұқсат беріңіз және алыңыз",
           "title_en": "Give and get permission",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.2",
           "title_ru": "Дайте совет по здоровью",
+          "title_kk": "Денсаулық бойынша кеңес беріңіз",
           "title_en": "Give health advice",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.3",
           "title_ru": "Обсудите переезд",
+          "title_kk": "Көшуді талқылаңыз",
           "title_en": "Discuss moving",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.4",
           "title_ru": "Давайте советы",
+          "title_kk": "Кеңес беріңіз",
           "title_en": "Give advice",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.5",
           "title_ru": "Возьмитесь за проект",
+          "title_kk": "Жобаны қолға алыңыз",
           "title_en": "Take on a project",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.6",
           "title_ru": "Поговорите о садоводстве",
+          "title_kk": "Бағбандық туралы сөйлесіңіз",
           "title_en": "Talk about gardening",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.7",
           "title_ru": "Планируйте поездку, предложения и возможности",
+          "title_kk": "Сапарды жоспарлаңыз, ұсыныстар мен мүмкіндіктер",
           "title_en": "Plan a trip, express suggestions or possibilities",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.8",
           "title_ru": "Встреча старых друзей",
+          "title_kk": "Ескі достардың кездесуі",
           "title_en": "Catch up at a reunion",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.9",
           "title_ru": "Поговорите о политике",
+          "title_kk": "Саясат туралы сөйлесіңіз",
           "title_en": "Talk about politics",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.10",
           "title_ru": "Прогнозируйте погоду",
+          "title_kk": "Ауа райын болжаңыз",
           "title_en": "Predict the weather",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.11",
           "title_ru": "Обсудите возможные риски",
+          "title_kk": "Ықтимал тәуекелдерді талқылаңыз",
           "title_en": "Discuss potential risks",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.12",
           "title_ru": "Обсудите обязанности",
+          "title_kk": "Міндеттерді талқылаңыз",
           "title_en": "Discuss obligations",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.13",
           "title_ru": "Развенчайте американские клише",
+          "title_kk": "Америкалық таптаурындарды жоққа шығарыңыз",
           "title_en": "Debunk American clichés",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.14",
           "title_ru": "Выразите сожаление, поговорите о будущем",
+          "title_kk": "Өкініш білдіріңіз, болашақ туралы сөйлесіңіз",
           "title_en": "Express regret, talk about the future",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.15",
           "title_ru": "Поговорите об учёбе в колледже",
+          "title_kk": "Колледждегі оқу туралы сөйлесіңіз",
           "title_en": "Talk about college",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.16",
           "title_ru": "Вспомните прошлое",
+          "title_kk": "Өткенді еске алыңыз",
           "title_en": "Reminisce about the past",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.17",
           "title_ru": "Выразите предпочтения",
+          "title_kk": "Қалауыңызды білдіріңіз",
           "title_en": "Express preferences",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.18",
           "title_ru": "Общайтесь на работе",
+          "title_kk": "Жұмыста қарым-қатынас жасаңыз",
           "title_en": "Communicate at work",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.19",
           "title_ru": "Обсудите этикет",
+          "title_kk": "Этикетті талқылаңыз",
           "title_en": "Discuss etiquette",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.20",
           "title_ru": "Опишите симптомы",
+          "title_kk": "Симптомдарды сипаттаңыз",
           "title_en": "Describe symptoms",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.21",
           "title_ru": "Поговорите о ремонте дома",
+          "title_kk": "Үй жөндеу туралы сөйлесіңіз",
           "title_en": "Talk about (home) renovations",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.22",
           "title_ru": "Поговорите об отношениях",
+          "title_kk": "Қарым-қатынас туралы сөйлесіңіз",
           "title_en": "Talk about relationships",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.23",
           "title_ru": "Рассказывайте истории, опишите вещи и черты",
+          "title_kk": "Оқиғалар айтыңыз, заттар мен қасиеттерді сипаттаңыз",
           "title_en": "Tell stories, describe belongings or characteristics",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.24",
           "title_ru": "Поговорите о целях",
+          "title_kk": "Мақсаттар туралы сөйлесіңіз",
           "title_en": "Talk about goals",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.25",
           "title_ru": "Обменяйтесь слухами",
+          "title_kk": "Қауесеттермен бөлісіңіз",
           "title_en": "Exchange gossip / talk about rumors",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.26",
           "title_ru": "Расскажите о прошлых событиях",
+          "title_kk": "Өткен оқиғалар туралы айтыңыз",
           "title_en": "Narrate past events",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.27",
           "title_ru": "Выскажите жалобы",
+          "title_kk": "Шағым білдіріңіз",
           "title_en": "Make complaints",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.28",
           "title_ru": "Обсудите причину и следствие",
+          "title_kk": "Себеп пен салдарды талқылаңыз",
           "title_en": "Discuss cause and effect",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.29",
           "title_ru": "Поговорите о телевидении",
+          "title_kk": "Теледидар туралы сөйлесіңіз",
           "title_en": "Talk about television",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.30",
           "title_ru": "Поговорите о новостях",
+          "title_kk": "Жаңалықтар туралы сөйлесіңіз",
           "title_en": "Talk about news",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.31",
           "title_ru": "Выразите мнение",
+          "title_kk": "Пікір білдіріңіз",
           "title_en": "Express opinions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.32",
           "title_ru": "Утешьте, опишите прошлые сожаления",
+          "title_kk": "Жұбатыңыз, өткен өкініштерді сипаттаңыз",
           "title_en": "Comfort somebody, describe past regrets or situations",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.33",
           "title_ru": "Поддерживайте разговор",
+          "title_kk": "Әңгімені жалғастырыңыз",
           "title_en": "Maintain a conversation",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.34",
           "title_ru": "Ведите переговоры на работе",
+          "title_kk": "Жұмыста келіссөз жүргізіңіз",
           "title_en": "Negotiate at work",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.35",
           "title_ru": "Обвините кого-то",
+          "title_kk": "Біреуді кінәлаңыз",
           "title_en": "Blame someone",
           "implemented_unit_id": null
         },
         {
           "unit_number": "7.36",
           "title_ru": "Обсудите гипотетические ситуации",
+          "title_kk": "Гипотетикалық жағдайларды талқылаңыз",
           "title_en": "Discuss hypotheticals",
           "implemented_unit_id": null
         }
@@ -1689,223 +1964,261 @@
     {
       "section": 8,
       "title_ru": "Модуль 8 — Уверенное общение (B2+)",
+      "title_kk": "8-модуль — Сенімді қарым-қатынас (B2+)",
       "cefr": "B2",
       "description_ru": "Уверенно общайтесь даже на более узкие темы (в разработке).",
+      "description_kk": "Тіпті тар салалық тақырыптарда да сенімді сөйлесіңіз (әзірленуде).",
       "unit_ids": [],
       "planned_topics": [
         {
           "unit_number": "8.1",
           "title_ru": "Приведите причины и оправдания",
+          "title_kk": "Себептер мен ақталулар келтіріңіз",
           "title_en": "Give reasons and justifications",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.2",
           "title_ru": "Смягчённые просьбы",
+          "title_kk": "Жұмсартылған өтініштер",
           "title_en": "Ask for things in a softened way",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.3",
           "title_ru": "Торгуйтесь при покупках",
+          "title_kk": "Саудаласыңыз",
           "title_en": "Negotiate while shopping",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.4",
           "title_ru": "Поймите местный новостной репортаж",
+          "title_kk": "Жергілікті жаңалықтар репортажын түсініңіз",
           "title_en": "Understand a local news report",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.5",
           "title_ru": "История музыки, передача чужих слов",
+          "title_kk": "Музыка тарихы, өзге сөзді жеткізу",
           "title_en": "Talk about music history, repeat what someone said",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.6",
           "title_ru": "Present Perfect Continuous",
+          "title_kk": "Present Perfect Continuous",
           "title_en": "Use the present perfect progressive",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.7",
           "title_ru": "Как всё изменилось",
+          "title_kk": "Бәрі қалай өзгерді",
           "title_en": "Talk about how things have changed",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.8",
           "title_ru": "Выразите несогласие",
+          "title_kk": "Келіспеушілік білдіріңіз",
           "title_en": "Express disagreement",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.9",
           "title_ru": "Приведите контраргумент",
+          "title_kk": "Қарсы дәлел келтіріңіз",
           "title_en": "Present a counter-argument",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.10",
           "title_ru": "Выразите досаду",
+          "title_kk": "Реніш пен көңіл қалуды білдіріңіз",
           "title_en": "Express frustration",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.11",
           "title_ru": "Планы корпоратива",
+          "title_kk": "Корпоратив жоспарлары",
           "title_en": "Discuss plans for a work party",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.12",
           "title_ru": "Выводы и догадки",
+          "title_kk": "Қорытындылар мен болжамдар",
           "title_en": "Make conclusions and deductions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.13",
           "title_ru": "Истории у костра, страдательный залог",
+          "title_kk": "Алау басындағы оқиғалар, ырықсыз етіс",
           "title_en": "Tell stories around a campfire, use the passive voice",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.14",
           "title_ru": "Опишите переезд в большой город",
+          "title_kk": "Үлкен қалаға көшуді сипаттаңыз",
           "title_en": "Describe a move to the big city",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.15",
           "title_ru": "Поездка в парк развлечений",
+          "title_kk": "Ойын-сауық саябағына бару",
           "title_en": "Navigate a trip to a theme park",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.16",
           "title_ru": "Договоритесь о делах с соседями по квартире",
+          "title_kk": "Пәтерлес көршілермен үй шаруасы туралы келісіңіз",
           "title_en": "Negotiate chores with roommates",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.17",
           "title_ru": "Степень уверенности",
+          "title_kk": "Сенімділік дәрежесі",
           "title_en": "Express how certain or uncertain you are",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.18",
           "title_ru": "Подтвердите информацию",
+          "title_kk": "Ақпаратты растаңыз",
           "title_en": "Confirm information",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.19",
           "title_ru": "Пожелайте добра",
+          "title_kk": "Жақсылық тілеңіз",
           "title_en": "Express good wishes for someone",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.20",
           "title_ru": "Планы на поездку",
+          "title_kk": "Сапар жоспарлары",
           "title_en": "Talk about your plans for a trip",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.21",
           "title_ru": "Future Perfect Continuous",
+          "title_kk": "Future Perfect Continuous",
           "title_en": "Use the future perfect progressive",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.22",
           "title_ru": "Планы на вечер пятницы, глагольные обороты",
+          "title_kk": "Жұма кешіне жоспарлар, етістікті тіркестер",
           "title_en": "Make plans for a Friday night, form verb phrases",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.23",
           "title_ru": "Гаражная распродажа",
+          "title_kk": "Гараж сатылымы",
           "title_en": "Navigate transactions at a garage sale",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.24",
           "title_ru": "Ответ на приказ или просьбу",
+          "title_kk": "Бұйрыққа немесе өтінішке жауап",
           "title_en": "Respond to a command or request",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.25",
           "title_ru": "Вежливо откажитесь",
+          "title_kk": "Сыпайы бас тартыңыз",
           "title_en": "Politely decline an offer or proposal",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.26",
           "title_ru": "Домашние дела",
+          "title_kk": "Үй шаруасы",
           "title_en": "Talk about household chores",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.27",
           "title_ru": "Встреча со старым другом",
+          "title_kk": "Ескі доспен кездесу",
           "title_en": "Catch up with an old friend",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.28",
           "title_ru": "Past Perfect Passive",
+          "title_kk": "Past Perfect Passive",
           "title_en": "Use the past perfect passive",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.29",
           "title_ru": "Ограничения и оговорки",
+          "title_kk": "Шектеулер мен ескертпелер",
           "title_en": "Express limitations or caveats",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.30",
           "title_ru": "Спортивные события, планы и мнения",
+          "title_kk": "Спорт оқиғалары, жоспарлар мен пікірлер",
           "title_en": "Talk about sporting events, explain your plans and opinions",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.31",
           "title_ru": "Поймите экскурсию с гидом",
+          "title_kk": "Гидпен экскурсияны түсініңіз",
           "title_en": "Understand a guided tour",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.32",
           "title_ru": "Строите догадки о загадках",
+          "title_kk": "Жұмбақтар туралы болжам жасаңыз",
           "title_en": "Speculate about mysteries",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.33",
           "title_ru": "Магическое шоу",
+          "title_kk": "Сиқыр шоуы",
           "title_en": "Interact at a magic show",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.34",
           "title_ru": "Вспомните детство",
+          "title_kk": "Балалық шақты еске алыңыз",
           "title_en": "Reminisce about childhood",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.35",
           "title_ru": "Объясните сложную ситуацию",
+          "title_kk": "Күрделі жағдайды түсіндіріңіз",
           "title_en": "Explain a complicated situation",
           "implemented_unit_id": null
         },
         {
           "unit_number": "8.36",
           "title_ru": "Облегчение и поздравления",
+          "title_kk": "Жеңілдеу мен құттықтаулар",
           "title_en": "Express relief and congratulations",
           "implemented_unit_id": null
         }

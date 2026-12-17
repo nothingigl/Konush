@@ -5,6 +5,7 @@
   "order": 20,
   "slug": "3-20-discuss-personal-life-part-2",
   "title_ru": "Личная жизнь (часть 2)",
+  "title_kk": "Жеке өмір (2-бөлім)",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-20-w01",
       "text": "feelings",
       "ru": "чувства",
+      "kk": "сезімдер",
       "audio": "en/3-20/w01.mp3"
     },
     {
       "id": "en-3-20-w02",
       "text": "trust",
       "ru": "доверять",
+      "kk": "сену",
       "audio": "en/3-20/w02.mp3"
     },
     {
       "id": "en-3-20-w03",
       "text": "secret",
       "ru": "секрет",
+      "kk": "құпия",
       "audio": "en/3-20/w03.mp3"
     },
     {
       "id": "en-3-20-w04",
       "text": "argue",
       "ru": "спорить",
+      "kk": "дауласу, ренжісу",
       "audio": "en/3-20/w04.mp3"
     },
     {
       "id": "en-3-20-w05",
       "text": "forgive",
       "ru": "прощать",
+      "kk": "кешіру",
       "audio": "en/3-20/w05.mp3"
     },
     {
       "id": "en-3-20-w06",
       "text": "miss",
       "ru": "скучать",
+      "kk": "сағыну",
       "audio": "en/3-20/w06.mp3"
     },
     {
       "id": "en-3-20-w07",
       "text": "love",
       "ru": "любить",
+      "kk": "жақсы көру, сүю",
       "audio": "en/3-20/w07.mp3"
     },
     {
       "id": "en-3-20-w08",
       "text": "lonely",
       "ru": "одинокий",
+      "kk": "жалғыз, жалғызсыраған",
       "audio": "en/3-20/w08.mp3"
     },
     {
       "id": "en-3-20-w09",
       "text": "jealous",
       "ru": "ревнивый",
+      "kk": "қызғаншақ",
       "audio": "en/3-20/w09.mp3"
     },
     {
       "id": "en-3-20-w10",
       "text": "honest",
       "ru": "честный",
+      "kk": "адал, шыншыл",
       "audio": "en/3-20/w10.mp3"
     },
     {
       "id": "en-3-20-w11",
       "text": "support",
       "ru": "поддержка",
+      "kk": "қолдау",
       "audio": "en/3-20/w11.mp3"
     },
     {
       "id": "en-3-20-w12",
       "text": "relationship",
       "ru": "отношения",
+      "kk": "қарым-қатынас",
       "audio": "en/3-20/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "О важном: скажите о доверии, семье и честности друга:",
+          "prompt_kk": "Маңыздысы туралы: сенім, отбасы және досыңыздың адалдығы туралы айтыңыз:",
           "target_text": "I trust my best friend. I miss my family. A good friend is honest.",
           "translation_ru": "Я доверяю своему лучшему другу. Я скучаю по семье. Хороший друг честный.",
+          "translation_kk": "Мен ең жақсы досыма сенемін. Мен отбасымды сағынамын. Жақсы дос шыншыл болады.",
           "explain_ru": "Trust — доверять, miss — скучать (без предлога: miss my family), honest — честный.",
+          "explain_kk": "Trust — сену, miss — сағыну (предлогсыз: miss my family), honest — адал, шыншыл.",
           "audio": "en/3-20/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что любите семью и говорите о своих чувствах:",
+          "prompt_kk": "Отбасыңызды жақсы көретініңізді және өз сезімдеріңіз туралы айтатыныңызды айтыңыз:",
           "target_text": "I love my family and talk about my feelings.",
           "translation_ru": "Я люблю свою семью и говорю о своих чувствах.",
+          "translation_kk": "Мен отбасымды жақсы көремін және өз сезімдерім туралы айтамын.",
           "explain_ru": "Love — любить, feelings — чувства.",
+          "explain_kk": "Love — жақсы көру, feelings — сезімдер.",
           "audio": "en/3-20/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите друга, умеет ли он хранить секрет:",
+          "prompt_kk": "Досыңыздан құпия сақтай ала ма деп сұраңыз:",
           "target_text": "Can you keep a secret? I trust you.",
           "translation_ru": "Ты умеешь хранить секрет? Я тебе доверяю.",
+          "translation_kk": "Сен құпия сақтай аласың ба? Мен саған сенемін.",
           "explain_ru": "To keep a secret — хранить секрет.",
+          "explain_kk": "To keep a secret — құпия сақтау.",
           "audio": "en/3-20/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что друзья иногда спорят, но прощают друг друга:",
+          "prompt_kk": "Достар кейде дауласатынын, бірақ бір-бірін кешіретінін айтыңыз:",
           "target_text": "Friends sometimes argue, but they forgive each other.",
           "translation_ru": "Друзья иногда спорят, но они прощают друг друга.",
+          "translation_kk": "Достар кейде дауласады, бірақ олар бір-бірін кешіреді.",
           "explain_ru": "Argue — спорить, forgive — прощать, each other — друг друга.",
+          "explain_kk": "Argue — дауласу, forgive — кешіру, each other — бір-бірін.",
           "audio": "en/3-20/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что чувствуете себя одиноко, когда скучаете по друзьям:",
+          "prompt_kk": "Ескі достарыңызды сағынғанда өзіңізді жалғыз сезінетініңізді айтыңыз:",
           "target_text": "I feel lonely when I miss my old friends.",
           "translation_ru": "Я чувствую себя одиноким, когда скучаю по старым друзьям.",
+          "translation_kk": "Ескі достарымды сағынғанда өзімді жалғыз сезінемін.",
           "explain_ru": "Feel lonely — чувствовать себя одиноким.",
+          "explain_kk": "Feel lonely — өзін жалғыз сезіну.",
           "audio": "en/3-20/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что доверие и поддержка важны в отношениях:",
+          "prompt_kk": "Қарым-қатынаста сенім мен қолдау маңызды екенін айтыңыз:",
           "target_text": "Trust and support are important in a relationship.",
           "translation_ru": "Доверие и поддержка важны в отношениях.",
+          "translation_kk": "Қарым-қатынаста сенім мен қолдау маңызды.",
           "explain_ru": "Support — поддержка, relationship — отношения.",
+          "explain_kk": "Support — қолдау, relationship — қарым-қатынас.",
           "audio": "en/3-20/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что он не ревнивый и честный:",
+          "prompt_kk": "Ол қызғаншақ емес және адал екенін айтыңыз:",
           "target_text": "He is not jealous. He is honest and kind.",
           "translation_ru": "Он не ревнивый. Он честный и добрый.",
+          "translation_kk": "Ол қызғаншақ емес. Ол адал әрі мейірімді.",
           "explain_ru": "Jealous — ревнивый, honest — честный.",
+          "explain_kk": "Jealous — қызғаншақ, honest — адал, шыншыл.",
           "audio": "en/3-20/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поблагодарите за любовь и поддержку:",
+          "prompt_kk": "Махаббат пен қолдау үшін алғыс айтыңыз:",
           "target_text": "Thank you for your love and support.",
           "translation_ru": "Спасибо тебе за твою любовь и поддержку.",
+          "translation_kk": "Махаббатың мен қолдауың үшін саған рақмет.",
           "explain_ru": "Love — любовь/любить, support — поддержка.",
+          "explain_kk": "Love — махаббат/сүю, support — қолдау.",
           "audio": "en/3-20/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Анна и Том (1/2): прослушайте текст (each other — «друг друга») и ответьте, что они иногда делают:",
+          "prompt_kk": "Анна мен Том (1/2): мәтінді тыңдап (each other — «бір-бірін»), олар кейде не істейтінін таңдаңыз:",
           "transcript": "Anna and Tom argue sometimes. But they forgive each other. They are honest and support each other.",
           "options": [
             "спорят",
@@ -180,8 +218,15 @@
             "ревнуют",
             "забывают секреты"
           ],
+          "options_kk": [
+            "дауласады",
+            "көшеді",
+            "қызғанады",
+            "құпияларды ұмытады"
+          ],
           "correct_index": 0,
           "explain_ru": "Anna and Tom argue sometimes — Анна и Том иногда спорят.",
+          "explain_kk": "Anna and Tom argue sometimes — Анна мен Том кейде дауласады.",
           "audio": "en/3-20/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Анна и Том (2/2): что они делают друг для друга?",
+          "prompt_kk": "Анна мен Том (2/2): олар бір-біріне не істейді?",
           "transcript": "Anna and Tom argue sometimes. But they forgive each other. They are honest and support each other.",
           "options": [
             "поддерживают друг друга",
@@ -196,8 +242,15 @@
             "пишут письма",
             "готовят ужин"
           ],
+          "options_kk": [
+            "бір-бірін қолдайды",
+            "сыйлық сатып алады",
+            "хат жазады",
+            "кешкі ас дайындайды"
+          ],
           "correct_index": 0,
           "explain_ru": "They forgive each other and support each other — Они прощают и поддерживают друг друга.",
+          "explain_kk": "They forgive each other and support each other — Олар бір-бірін кешіреді және қолдайды.",
           "audio": "en/3-20/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как Бен чувствует себя в новом городе?",
+          "prompt_kk": "Бен жаңа қалада өзін қалай сезінеді?",
           "transcript": "Ben moved to a new city last month. He feels lonely and misses his parents every day.",
           "options": [
             "он чувствует себя одиноким и скучает по родителям",
@@ -212,8 +266,15 @@
             "он спорит с соседями каждый день",
             "он забыл своих старых друзей"
           ],
+          "options_kk": [
+            "ол өзін жалғыз сезінеді және ата-анасын сағынады",
+            "ол бақытты және мүлде сағынбайды",
+            "ол күн сайын көршілерімен дауласады",
+            "ол ескі достарын ұмытып кетті"
+          ],
           "correct_index": 0,
           "explain_ru": "Feels lonely — чувствует себя одиноким; misses his parents — скучает по родителям.",
+          "explain_kk": "Feels lonely — өзін жалғыз сезінеді; misses his parents — ата-анасын сағынады.",
           "audio": "en/3-20/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кому Кейт рассказала свой секрет?",
+          "prompt_kk": "Кейт құпиясын кімге айтты?",
           "transcript": "Kate told her sister a big secret. She knows her sister is honest and she trusts her.",
           "options": [
             "своей сестре",
@@ -228,8 +290,15 @@
             "новому коллеге",
             "соседу сверху"
           ],
+          "options_kk": [
+            "әпкесіне",
+            "ағасына",
+            "жаңа әріптесіне",
+            "жоғарыдағы көршісіне"
+          ],
           "correct_index": 0,
           "explain_ru": "Kate told her sister a big secret — Кейт рассказала сестре большой секрет.",
+          "explain_kk": "Kate told her sister a big secret — Кейт әпкесіне үлкен құпияны айтты.",
           "audio": "en/3-20/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что важно в хороших отношениях по словам говорящего?",
+          "prompt_kk": "Сөйлеушінің айтуынша, жақсы қарым-қатынаста не маңызды?",
           "transcript": "In a good relationship, people talk about their feelings and love each other.",
           "options": [
             "говорить о чувствах и любить друг друга",
@@ -244,8 +314,15 @@
             "хранить секреты от семьи",
             "часто спорить о работе"
           ],
+          "options_kk": [
+            "сезімдері туралы айту және бір-бірін сүю",
+            "достармен ешқашан кездеспеу",
+            "отбасынан құпия сақтау",
+            "жұмыс туралы жиі дауласу"
+          ],
           "correct_index": 0,
           "explain_ru": "Talk about their feelings — говорить о своих чувствах; relationship — отношения.",
+          "explain_kk": "Talk about their feelings — сезімдері туралы айту; relationship — қарым-қатынас.",
           "audio": "en/3-20/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Каким был младший брат сначала?",
+          "prompt_kk": "Кіші інісі басында қандай болды?",
           "transcript": "My little brother was jealous when I got a new bike, so I let him ride it too.",
           "options": [
             "ревнивым",
@@ -260,8 +338,15 @@
             "уставшим",
             "удивлённым"
           ],
+          "options_kk": [
+            "қызғаншақ",
+            "жалғыз",
+            "шаршаған",
+            "таңғалған"
+          ],
           "correct_index": 0,
           "explain_ru": "Jealous — ревнивый (также может означать «завидующий»).",
+          "explain_kk": "Jealous — қызғаншақ.",
           "audio": "en/3-20/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сделал друг Марии после ссоры?",
+          "prompt_kk": "Марияның досы ренжіскеннен кейін не істеді?",
           "transcript": "Maria said sorry after they argued, and her friend decided to forgive her.",
           "options": [
             "простил её",
@@ -276,8 +362,15 @@
             "не ответил ей",
             "уехал в отпуск"
           ],
+          "options_kk": [
+            "оны кешірді",
+            "басқа қалаға көшті",
+            "оған жауап бермеді",
+            "демалысқа кетті"
+          ],
           "correct_index": 0,
           "explain_ru": "Decided to forgive her — решил простить её.",
+          "explain_kk": "Decided to forgive her — оны кешіруді шешті.",
           "audio": "en/3-20/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I trust you.",
-          "accepted": ["I trust you."],
+          "accepted": [
+            "I trust you."
+          ],
           "explain_ru": "I trust you — Я тебе доверяю.",
+          "explain_kk": "I trust you — Мен саған сенемін.",
           "audio": "en/3-20/ls-08.mp3"
         }
       ]
@@ -299,10 +396,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите фразу «Я тебе доверяю»:",
+          "prompt_kk": "Текшелер: «Мен саған сенемін» сөйлемін құрастырыңыз:",
           "source_text": "Я тебе доверяю.",
-          "bank": ["trust", "I", "you"],
-          "accepted": ["I trust you"],
+          "source_text_kk": "Мен саған сенемін.",
+          "bank": [
+            "trust",
+            "I",
+            "you"
+          ],
+          "accepted": [
+            "I trust you"
+          ],
           "explain_ru": "Глагол trust употребляется без предлога: I trust you.",
+          "explain_kk": "trust етістігі предлогсыз қолданылады: I trust you.",
           "audio": null
         },
         {
@@ -310,9 +416,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери слово (keep — «хранить»): впишите пропущенное английское слово:",
+          "prompt_kk": "Сөз таңдаңыз (keep — «сақтау»): түсіп қалған ағылшын сөзін жазыңыз:",
           "source_text": "to keep a ___",
-          "accepted": ["secret"],
+          "accepted": [
+            "secret"
+          ],
           "explain_ru": "To keep a secret — хранить секрет.",
+          "explain_kk": "To keep a secret — құпия сақтау.",
           "audio": null
         },
         {
@@ -320,9 +430,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении в 3-м лице единственного числа:",
+          "prompt_kk": "3-жақ жекеше түрдегі сөйлемнің қатесін түзетіңіз:",
           "buggy_text": "She miss her family.",
-          "accepted": ["She misses her family."],
+          "accepted": [
+            "She misses her family."
+          ],
           "explain_ru": "После he/she/it к глаголам на -ss добавляется окончание -es: misses.",
+          "explain_kk": "he/she/it-тен кейін -ss-пен аяқталатын етістіктерге -es жалғанады: misses.",
           "audio": null
         },
         {
@@ -330,13 +444,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "feelings", "right": "чувства" },
-            { "left": "argue", "right": "спорить" },
-            { "left": "forgive", "right": "прощать" },
-            { "left": "love", "right": "любить" }
+            {
+              "left": "feelings",
+              "right": "чувства"
+            },
+            {
+              "left": "argue",
+              "right": "спорить"
+            },
+            {
+              "left": "forgive",
+              "right": "прощать"
+            },
+            {
+              "left": "love",
+              "right": "любить"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "feelings",
+              "right": "сезімдер"
+            },
+            {
+              "left": "argue",
+              "right": "дауласу, ренжісу"
+            },
+            {
+              "left": "forgive",
+              "right": "кешіру"
+            },
+            {
+              "left": "love",
+              "right": "жақсы көру, сүю"
+            }
           ],
           "explain_ru": "Feelings — чувства, argue — спорить, forgive — прощать, love — любить.",
+          "explain_kk": "Feelings — сезімдер, argue — дауласу, forgive — кешіру, love — жақсы көру.",
           "audio": null
         },
         {
@@ -344,13 +490,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините прилагательные и существительное с переводом:",
+          "prompt_kk": "Сын есімдер мен зат есімді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "lonely", "right": "одинокий" },
-            { "left": "jealous", "right": "ревнивый" },
-            { "left": "honest", "right": "честный" },
-            { "left": "relationship", "right": "отношения" }
+            {
+              "left": "lonely",
+              "right": "одинокий"
+            },
+            {
+              "left": "jealous",
+              "right": "ревнивый"
+            },
+            {
+              "left": "honest",
+              "right": "честный"
+            },
+            {
+              "left": "relationship",
+              "right": "отношения"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "lonely",
+              "right": "жалғыз, жалғызсыраған"
+            },
+            {
+              "left": "jealous",
+              "right": "қызғаншақ"
+            },
+            {
+              "left": "honest",
+              "right": "адал, шыншыл"
+            },
+            {
+              "left": "relationship",
+              "right": "қарым-қатынас"
+            }
           ],
           "explain_ru": "Lonely — одинокий, jealous — ревнивый, honest — честный, relationship — отношения.",
+          "explain_kk": "Lonely — жалғыз, jealous — қызғаншақ, honest — адал, шыншыл, relationship — қарым-қатынас.",
           "audio": null
         },
         {
@@ -358,10 +536,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Моя семья даёт мне поддержку»:",
+          "prompt_kk": "«Отбасым маған қолдау береді» сөйлемін құрастырыңыз:",
           "source_text": "Моя семья даёт мне поддержку.",
-          "bank": ["gives", "support", "my", "me", "family"],
-          "accepted": ["My family gives me support"],
+          "source_text_kk": "Отбасым маған қолдау береді.",
+          "bank": [
+            "gives",
+            "support",
+            "my",
+            "me",
+            "family"
+          ],
+          "accepted": [
+            "My family gives me support"
+          ],
           "explain_ru": "My family = it, поэтому глагол gives с окончанием -s.",
+          "explain_kk": "My family = it, сондықтан gives етістігі -s жалғауымен келеді.",
           "audio": null
         },
         {
@@ -369,9 +558,14 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в отрицании:",
+          "prompt_kk": "Болымсыз сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "They does not argue.",
-          "accepted": ["They do not argue.", "They don't argue."],
+          "accepted": [
+            "They do not argue.",
+            "They don't argue."
+          ],
           "explain_ru": "С местоимением they используется вспомогательный глагол do, а не does.",
+          "explain_kk": "they есімдігімен does емес, do көмекші етістігі қолданылады.",
           "audio": null
         },
         {
@@ -379,9 +573,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «отношения» на английский:",
+          "prompt_kk": "«Қарым-қатынас» сөзін ағылшыншаға аударыңыз:",
           "source_text": "отношения",
-          "accepted": ["relationship"],
+          "source_text_kk": "қарым-қатынас",
+          "accepted": [
+            "relationship"
+          ],
           "explain_ru": "Relationship — отношения.",
+          "explain_kk": "Relationship — қарым-қатынас.",
           "audio": null
         }
       ]
@@ -393,32 +592,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Новый город: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Жаңа қала: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Sara feels lonely in the new city. She misses her friends. She tells her mother about her feelings, and her mother gives her support.",
           "questions": [
             {
               "question_ru": "Что чувствует Сара в новом городе?",
+              "question_kk": "Сара жаңа қалада не сезінеді?",
               "options": [
                 "одиночество",
                 "ревность",
                 "усталость",
                 "удивление"
               ],
+              "options_kk": [
+                "жалғыздық",
+                "қызғаныш",
+                "шаршау",
+                "таңғалу"
+              ],
               "correct_index": 0,
-              "accepted": ["одиночество", "lonely"]
+              "accepted": [
+                "одиночество",
+                "lonely"
+              ],
+              "accepted_kk": [
+                "жалғыздық",
+                "lonely"
+              ]
             },
             {
               "question_ru": "Кто поддерживает Сару?",
+              "question_kk": "Сараны кім қолдайды?",
               "options": [
                 "мама",
                 "подруга",
                 "брат",
                 "сосед"
               ],
+              "options_kk": [
+                "анасы",
+                "құрбысы",
+                "ағасы",
+                "көршісі"
+              ],
               "correct_index": 0,
-              "accepted": ["мама", "её мама", "her mother", "mother"]
+              "accepted": [
+                "мама",
+                "её мама",
+                "her mother",
+                "mother"
+              ],
+              "accepted_kk": [
+                "анасы",
+                "оның анасы",
+                "her mother",
+                "mother"
+              ]
             }
           ],
           "explain_ru": "Sara feels lonely — Сара чувствует одиночество; her mother gives her support — её мама поддерживает её.",
+          "explain_kk": "Sara feels lonely — Сара өзін жалғыз сезінеді; her mother gives her support — оның анасы оған қолдау береді.",
           "audio": null
         },
         {
@@ -426,10 +659,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «jealous»:",
+          "prompt_kk": "«jealous» сөзінің аудармасын таңдаңыз:",
           "question_text": "jealous",
-          "options": ["ревнивый", "честный", "одинокий", "гордый"],
+          "options": [
+            "ревнивый",
+            "честный",
+            "одинокий",
+            "гордый"
+          ],
+          "options_kk": [
+            "қызғаншақ",
+            "адал",
+            "жалғыз",
+            "мақтанатын"
+          ],
           "correct_index": 0,
           "explain_ru": "Jealous — ревнивый.",
+          "explain_kk": "Jealous — қызғаншақ.",
           "audio": null
         },
         {
@@ -437,10 +683,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «forgive»:",
+          "prompt_kk": "«forgive» сөзінің аудармасын таңдаңыз:",
           "question_text": "forgive",
-          "options": ["прощать", "спорить", "скучать", "доверять"],
+          "options": [
+            "прощать",
+            "спорить",
+            "скучать",
+            "доверять"
+          ],
+          "options_kk": [
+            "кешіру",
+            "дауласу",
+            "сағыну",
+            "сену"
+          ],
           "correct_index": 0,
           "explain_ru": "Forgive — прощать.",
+          "explain_kk": "Forgive — кешіру.",
           "audio": null
         },
         {
@@ -448,10 +707,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «honest»:",
+          "prompt_kk": "«honest» сөзінің аудармасын таңдаңыз:",
           "question_text": "honest",
-          "options": ["честный", "ревнивый", "загадочный", "ленивый"],
+          "options": [
+            "честный",
+            "ревнивый",
+            "загадочный",
+            "ленивый"
+          ],
+          "options_kk": [
+            "адал, шыншыл",
+            "қызғаншақ",
+            "жұмбақ",
+            "жалқау"
+          ],
           "correct_index": 0,
           "explain_ru": "Honest — честный.",
+          "explain_kk": "Honest — адал, шыншыл.",
           "audio": null
         },
         {
@@ -459,10 +731,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «relationship»:",
+          "prompt_kk": "«relationship» сөзінің аудармасын таңдаңыз:",
           "question_text": "relationship",
-          "options": ["отношения", "поддержка", "секрет", "чувства"],
+          "options": [
+            "отношения",
+            "поддержка",
+            "секрет",
+            "чувства"
+          ],
+          "options_kk": [
+            "қарым-қатынас",
+            "қолдау",
+            "құпия",
+            "сезімдер"
+          ],
           "correct_index": 0,
           "explain_ru": "Relationship — отношения.",
+          "explain_kk": "Relationship — қарым-қатынас.",
           "audio": null
         },
         {
@@ -470,10 +755,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «secret»:",
+          "prompt_kk": "«secret» сөзінің аудармасын таңдаңыз:",
           "question_text": "secret",
-          "options": ["секрет", "традиция", "новость", "достижение"],
+          "options": [
+            "секрет",
+            "традиция",
+            "новость",
+            "достижение"
+          ],
+          "options_kk": [
+            "құпия",
+            "дәстүр",
+            "жаңалық",
+            "жетістік"
+          ],
           "correct_index": 0,
           "explain_ru": "Secret — секрет.",
+          "explain_kk": "Secret — құпия.",
           "audio": null
         },
         {
@@ -481,9 +779,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не глагол):",
-          "items": ["trust", "love", "forgive", "lonely"],
+          "prompt_kk": "Артық сөзді табыңыз (етістік емес):",
+          "items": [
+            "trust",
+            "love",
+            "forgive",
+            "lonely"
+          ],
           "odd_index": 3,
           "explain_ru": "Lonely — прилагательное («одинокий»), а остальные слова — глаголы.",
+          "explain_kk": "Lonely — сын есім («жалғыз»), ал қалған сөздер — етістіктер.",
           "audio": null
         },
         {
@@ -491,21 +796,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий разговор друзей и ответьте на вопрос:",
+          "prompt_kk": "Достардың қысқа әңгімесін оқып, сұраққа жауап беріңіз:",
           "passage": "Tom: I am sorry we argued yesterday. You are my best friend and I love our friendship. Sam: Do not worry, I forgive you. Let us always be honest about our feelings.",
           "questions": [
             {
               "question_ru": "Как Сэм отреагировал на извинение Тома?",
+              "question_kk": "Сэм Томның кешірім сұрағанына қалай жауап берді?",
               "options": [
                 "он простил Тома",
                 "он снова начал спорить",
                 "он рассказал секрет",
                 "он ушёл домой"
               ],
+              "options_kk": [
+                "ол Томды кешірді",
+                "ол қайтадан дауласа бастады",
+                "ол құпияны айтып қойды",
+                "ол үйіне кетіп қалды"
+              ],
               "correct_index": 0,
-              "accepted": ["он простил Тома", "простил", "I forgive you"]
+              "accepted": [
+                "он простил Тома",
+                "простил",
+                "I forgive you"
+              ],
+              "accepted_kk": [
+                "ол Томды кешірді",
+                "кешірді",
+                "I forgive you"
+              ]
             }
           ],
           "explain_ru": "I forgive you — Я тебя прощаю.",
+          "explain_kk": "I forgive you — Мен сені кешіремін.",
           "audio": null
         }
       ]

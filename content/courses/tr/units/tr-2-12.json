@@ -5,6 +5,7 @@
   "order": 12,
   "slug": "2-12-telling-time",
   "title_ru": "Который час?",
+  "title_kk": "Сағат неше?",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-12-w01",
       "text": "çeyrek",
       "ru": "четверть",
+      "kk": "ширек (15 минут)",
       "audio": "tr/2-12/w01.mp3"
     },
     {
       "id": "tr-2-12-w02",
       "text": "buçuk",
       "ru": "половина",
+      "kk": "жарым",
       "audio": "tr/2-12/w02.mp3"
     },
     {
       "id": "tr-2-12-w03",
       "text": "tam",
       "ru": "ровно",
+      "kk": "тура, дәл",
       "audio": "tr/2-12/w03.mp3"
     },
     {
       "id": "tr-2-12-w04",
       "text": "geçe",
       "ru": "после",
+      "kk": "өткенде (кейін)",
       "audio": "tr/2-12/w04.mp3"
     },
     {
       "id": "tr-2-12-w05",
       "text": "kala",
       "ru": "до",
+      "kk": "қалғанда (дейін)",
       "audio": "tr/2-12/w05.mp3"
     },
     {
       "id": "tr-2-12-w06",
       "text": "randevu",
       "ru": "встреча/приём",
+      "kk": "кездесу / қабылдау",
       "audio": "tr/2-12/w06.mp3"
     },
     {
       "id": "tr-2-12-w07",
       "text": "toplantı",
       "ru": "собрание",
+      "kk": "жиналыс",
       "audio": "tr/2-12/w07.mp3"
     },
     {
       "id": "tr-2-12-w08",
       "text": "ders",
       "ru": "урок",
+      "kk": "сабақ",
       "audio": "tr/2-12/w08.mp3"
     },
     {
       "id": "tr-2-12-w09",
       "text": "program",
       "ru": "расписание",
+      "kk": "кесте, бағдарлама",
       "audio": "tr/2-12/w09.mp3"
     },
     {
       "id": "tr-2-12-w10",
       "text": "film",
       "ru": "фильм",
+      "kk": "фильм",
       "audio": "tr/2-12/w10.mp3"
     },
     {
       "id": "tr-2-12-w11",
       "text": "konser",
       "ru": "концерт",
+      "kk": "концерт",
       "audio": "tr/2-12/w11.mp3"
     },
     {
       "id": "tr-2-12-w12",
       "text": "uçak",
       "ru": "самолёт",
+      "kk": "ұшақ",
       "audio": "tr/2-12/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Диктор (1/2): озвучьте 3:00 и 3:30 по-турецки:",
+          "prompt_kk": "Диктор (1/2): 3:00 және 3:30 уақытын түрікше дауыстап айтыңыз:",
           "target_text": "Saat üç. Saat üç buçuk.",
           "translation_ru": "Три часа. Половина четвёртого (три тридцать).",
+          "translation_kk": "Сағат үш. Сағат үш жарым (3:30).",
           "explain_ru": "Buçuk означает «с половиной»: üç buçuk — 3:30.",
+          "explain_kk": "Buçuk «жарым» дегенді білдіреді: üç buçuk — үш жарым (3:30).",
           "audio": "tr/2-12/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Диктор (2/2): озвучьте 3:15 и 2:45 по-турецки:",
+          "prompt_kk": "Диктор (2/2): 3:15 және 2:45 уақытын түрікше дауыстап айтыңыз:",
           "target_text": "Saat üçü çeyrek geçiyor. Saat üçe çeyrek var.",
           "translation_ru": "Четверть четвёртого (3:15). Без четверти три (2:45).",
+          "translation_kk": "Үштен ширек (15 минут) өтті (3:15). Үшке ширек (15 минут) қалды (2:45).",
           "explain_ru": "После часа (geçiyor) нужен винительный падеж (üçü), а до часа (var) — дательный (üçe).",
+          "explain_kk": "Сағаттан өткенде (geçiyor) табыс септігі (üçü), ал сағатқа қалғанда (var) барыс септігі (üçe) қолданылады.",
           "audio": "tr/2-12/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Собрание ровно в десять часов»:",
+          "prompt_kk": "«Жиналыс тура сағат онда» деп айтыңыз:",
           "target_text": "Toplantı tam saat onda.",
           "translation_ru": "Собрание ровно в десять часов.",
+          "translation_kk": "Жиналыс тура сағат онда.",
           "explain_ru": "Tam — ровно; saat onda — в десять часов.",
+          "explain_kk": "Tam — тура, дәл; saat onda — сағат онда.",
           "audio": "tr/2-12/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Урок начинается в четверть девятого (8:15)»:",
+          "prompt_kk": "«Сабақ сегізден он бес минут өткенде (8:15) басталады» деп айтыңыз:",
           "target_text": "Ders saat sekizi çeyrek geçe başlıyor.",
           "translation_ru": "Урок начинается в 8:15.",
+          "translation_kk": "Сабақ сағат 8:15-те басталады.",
           "explain_ru": "Когда указываем время действия («во сколько?»), вместо geçiyor используется geçe: sekizi çeyrek geçe.",
+          "explain_kk": "Іс-әрекеттің уақытын («сағат нешеде?») айтқанда, geçiyor орнына geçe қолданылады: sekizi çeyrek geçe.",
           "audio": "tr/2-12/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Самолёт вылетает (kalkıyor) без четверти пять (4:45)»:",
+          "prompt_kk": "«Ұшақ беске он бес минут қалғанда (4:45) ұшады (kalkıyor)» деп айтыңыз:",
           "target_text": "Uçak saat beşe çeyrek kala kalkıyor.",
           "translation_ru": "Самолёт вылетает без четверти пять (4:45).",
+          "translation_kk": "Ұшақ беске ширек қалғанда (4:45) ұшады.",
           "explain_ru": "В указании времени действия («во сколько?») вместо var используется kala: beşe çeyrek kala.",
+          "explain_kk": "Іс-әрекет уақытын («сағат нешеде?») көрсеткенде var орнына kala қолданылады: beşe çeyrek kala.",
           "audio": "tr/2-12/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Приём в два тридцать, а фильм в восемь»:",
+          "prompt_kk": "«Қабылдау екі жарымда, ал фильм сегізде» деп айтыңыз:",
           "target_text": "Randevu saat iki buçukta, film saat sekizde.",
           "translation_ru": "Встреча в 2:30, фильм в 8:00.",
+          "translation_kk": "Кездесу сағат 2:30-да, фильм сағат 8:00-де.",
           "explain_ru": "Buçuk оканчивается на глухую k, поэтому местный падеж — -ta: buçukta.",
+          "explain_kk": "Buçuk қатаң k дыбысына аяқталғандықтан, жатыс септігі -ta түрінде жалғанады: buçukta.",
           "audio": "tr/2-12/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Сегодня расписание полное: урок и концерт»:",
+          "prompt_kk": "«Бүгін кесте толы: сабақ пен концерт бар» деп айтыңыз:",
           "target_text": "Bugün program dolu: ders ve konser var.",
           "translation_ru": "Сегодня расписание плотное (полное): есть урок и концерт.",
+          "translation_kk": "Бүгін кесте тығыз (толы): сабақ және концерт бар.",
           "explain_ru": "Program — расписание/программа, konser — концерт.",
+          "explain_kk": "Program — кесте/бағдарлама, konser — концерт.",
           "audio": "tr/2-12/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите «Который час?» и ответьте «Ровно семь»:",
+          "prompt_kk": "«Сағат неше?» деп сұрап, «Тура жеті» деп жауап беріңіз:",
           "target_text": "Saat kaç? Saat tam yedi.",
           "translation_ru": "Который час? Ровно семь.",
+          "translation_kk": "Сағат неше? Тура жеті.",
           "explain_ru": "Saat kaç? — стандартный вопрос «Который час?».",
+          "explain_kk": "Saat kaç? — «Сағат неше?» деген негізгі сұрақ.",
           "audio": "tr/2-12/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Планы дня: прослушайте скрипт и выберите верное расписание:",
+          "prompt_kk": "Күн жоспары: аудионы тыңдап, дұрыс кестені таңдаңыз:",
           "transcript": "Toplantı saat dörtte. Konser saat yedi buçukta. Uçak saat sekizi çeyrek geçe kalkıyor.",
           "options": [
             "собрание в 4:00 (16:00), концерт в 7:30 (19:30), самолёт в 8:15",
@@ -180,8 +218,15 @@
             "урок в 4:00, фильм в 7:30, поезд в 8:15",
             "собрание в 4:15, концерт в 7:00, самолёт в 8:30"
           ],
+          "options_kk": [
+            "жиналыс 4:00-де (16:00), концерт 7:30-да (19:30), ұшақ 8:15-те",
+            "жиналыс 3:00-де, концерт 6:30-да, ұшақ 7:45-те",
+            "сабақ 4:00-де, фильм 7:30-да, пойыз 8:15-те",
+            "жиналыс 4:15-те, концерт 7:00-де, ұшақ 8:30-да"
+          ],
           "correct_index": 0,
           "explain_ru": "Dörtte (в 4), yedi buçukta (в 7:30), sekizi çeyrek geçe (в 8:15).",
+          "explain_kk": "Dörtte (4-те), yedi buçukta (7:30-да), sekizi çeyrek geçe (8:15-те).",
           "audio": "tr/2-12/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «четверть»:",
+          "prompt_kk": "«Ширек» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "çeyrek",
-          "accepted": ["çeyrek"],
+          "accepted": [
+            "çeyrek"
+          ],
           "explain_ru": "Çeyrek — четверть (15 минут).",
+          "explain_kk": "Çeyrek — ширек (15 минут).",
           "audio": "tr/2-12/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «встреча/приём»:",
+          "prompt_kk": "«Кездесу / қабылдау» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "randevu",
-          "accepted": ["randevu"],
+          "accepted": [
+            "randevu"
+          ],
           "explain_ru": "Randevu — назначенная встреча или приём (например, у врача).",
+          "explain_kk": "Randevu — белгіленген кездесу немесе қабылдау (мысалы, дәрігерде).",
           "audio": "tr/2-12/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Во сколько начинается фильм?",
+          "prompt_kk": "Фильм сағат нешеде басталады?",
           "transcript": "Film saat altıya çeyrek kala başlıyor.",
           "options": [
             "в 5:45 (без четверти шесть)",
@@ -216,8 +270,15 @@
             "в 6:30 (половина седьмого)",
             "ровно в 6:00"
           ],
+          "options_kk": [
+            "5:45-те (алтыға ширек қалғанда)",
+            "6:15-те (алтыдан ширек өткенде)",
+            "6:30-да (алты жарымда)",
+            "тура 6:00-да"
+          ],
           "correct_index": 0,
           "explain_ru": "Altıya çeyrek kala — без четверти шесть (5:45).",
+          "explain_kk": "Altıya çeyrek kala — алтыға ширек қалғанда (5:45).",
           "audio": "tr/2-12/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «собрание»:",
+          "prompt_kk": "«Жиналыс» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "toplantı",
-          "accepted": ["toplantı"],
+          "accepted": [
+            "toplantı"
+          ],
           "explain_ru": "Toplantı — собрание, совещание.",
+          "explain_kk": "Toplantı — жиналыс, мәжіліс.",
           "audio": "tr/2-12/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «самолёт»:",
+          "prompt_kk": "«Ұшақ» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "uçak",
-          "accepted": ["uçak"],
+          "accepted": [
+            "uçak"
+          ],
           "explain_ru": "Uçak — самолёт.",
+          "explain_kk": "Uçak — ұшақ.",
           "audio": "tr/2-12/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано о расписании (hazır — готово) и концерте?",
+          "prompt_kk": "Кесте (hazır — дайын) және концерт туралы не айтылған?",
           "transcript": "Program hazır. Ders tam saat dokuzda. Konser akşam saat sekizde.",
           "options": [
             "урок ровно в 9:00, концерт вечером в 8:00",
@@ -252,8 +322,15 @@
             "собрание в 9:00, фильм вечером в 8:00",
             "урок в 9:15, концерт в 7:45"
           ],
+          "options_kk": [
+            "сабақ тура 9:00-да, концерт кешке 8:00-де",
+            "сабақ 8:30-да, концерт таңертең 9:00-да",
+            "жиналыс 9:00-да, фильм кешке 8:00-де",
+            "сабақ 9:15-те, концерт 7:45-те"
+          ],
           "correct_index": 0,
           "explain_ru": "Ders tam saat dokuzda (урок ровно в девять), konser akşam saat sekizde (концерт вечером в восемь).",
+          "explain_kk": "Ders tam saat dokuzda (сабақ тура тоғызда), konser akşam saat sekizde (концерт кешке сегізде).",
           "audio": "tr/2-12/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «половина»:",
+          "prompt_kk": "«Жарым» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "buçuk",
-          "accepted": ["buçuk"],
+          "accepted": [
+            "buçuk"
+          ],
           "explain_ru": "Buçuk — половина (при обозначении времени).",
+          "explain_kk": "Buçuk — жарым (уақытты білдіргенде).",
           "audio": "tr/2-12/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Часы словами: напишите по-турецки 5:30",
+          "prompt_kk": "Сағатты сөзбен жазыңыз: 5:30 түрікше қалай болады?",
           "source_text": "5:30",
-          "accepted": ["beş buçuk", "saat beş buçuk"],
+          "accepted": [
+            "beş buçuk",
+            "saat beş buçuk"
+          ],
           "explain_ru": "5:30 — beş buçuk.",
+          "explain_kk": "5:30 — beş buçuk (бес жарым).",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Часы словами: напишите по-турецки 7:15 (через «geçiyor»)",
+          "prompt_kk": "Сағатты сөзбен жазыңыз: 7:15 («geçiyor» арқылы):",
           "source_text": "7:15",
-          "accepted": ["yediyi çeyrek geçiyor", "saat yediyi çeyrek geçiyor"],
+          "accepted": [
+            "yediyi çeyrek geçiyor",
+            "saat yediyi çeyrek geçiyor"
+          ],
           "explain_ru": "Yedi (7) в винительном падеже → yediyi, затем çeyrek geçiyor.",
+          "explain_kk": "Yedi (7) табыс септігінде → yediyi, сосын çeyrek geçiyor.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Часы словами: напишите по-турецки 8:45 (без четверти девять, через «var»)",
+          "prompt_kk": "Сағатты сөзбен жазыңыз: 8:45 (тоғызға ширек қалды, «var» арқылы):",
           "source_text": "8:45",
-          "accepted": ["dokuza çeyrek var", "saat dokuza çeyrek var"],
+          "accepted": [
+            "dokuza çeyrek var",
+            "saat dokuza çeyrek var"
+          ],
           "explain_ru": "Dokuz (9) в дательном падеже → dokuza, затем çeyrek var.",
+          "explain_kk": "Dokuz (9) барыс септігінде → dokuza, сосын çeyrek var.",
           "audio": null
         },
         {
@@ -305,13 +401,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова времени с переводом:",
+          "prompt_kk": "Уақыт сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "çeyrek", "right": "четверть" },
-            { "left": "buçuk", "right": "половина" },
-            { "left": "tam", "right": "ровно" },
-            { "left": "geçe", "right": "после" }
+            {
+              "left": "çeyrek",
+              "right": "четверть"
+            },
+            {
+              "left": "buçuk",
+              "right": "половина"
+            },
+            {
+              "left": "tam",
+              "right": "ровно"
+            },
+            {
+              "left": "geçe",
+              "right": "после"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "çeyrek",
+              "right": "ширек (15 минут)"
+            },
+            {
+              "left": "buçuk",
+              "right": "жарым"
+            },
+            {
+              "left": "tam",
+              "right": "тура, дәл"
+            },
+            {
+              "left": "geçe",
+              "right": "өткенде (кейін)"
+            }
           ],
           "explain_ru": "Çeyrek — четверть, buçuk — половина, tam — ровно, geçe — после (минут после часа).",
+          "explain_kk": "Çeyrek — ширек, buçuk — жарым, tam — тура, geçe — өткенде.",
           "audio": null
         },
         {
@@ -319,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините события и слова с переводом:",
+          "prompt_kk": "Оқиғалар мен сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kala", "right": "до" },
-            { "left": "randevu", "right": "встреча/приём" },
-            { "left": "toplantı", "right": "собрание" },
-            { "left": "program", "right": "расписание" }
+            {
+              "left": "kala",
+              "right": "до"
+            },
+            {
+              "left": "randevu",
+              "right": "встреча/приём"
+            },
+            {
+              "left": "toplantı",
+              "right": "собрание"
+            },
+            {
+              "left": "program",
+              "right": "расписание"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kala",
+              "right": "қалғанда (дейін)"
+            },
+            {
+              "left": "randevu",
+              "right": "кездесу / қабылдау"
+            },
+            {
+              "left": "toplantı",
+              "right": "жиналыс"
+            },
+            {
+              "left": "program",
+              "right": "кесте, бағдарлама"
+            }
           ],
           "explain_ru": "Kala — до (минут до часа), randevu — встреча/приём, toplantı — собрание, program — расписание.",
+          "explain_kk": "Kala — қалғанда, randevu — кездесу/қабылдау, toplantı — жиналыс, program — кесте.",
           "audio": null
         },
         {
@@ -333,13 +493,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "ders", "right": "урок" },
-            { "left": "film", "right": "фильм" },
-            { "left": "konser", "right": "концерт" },
-            { "left": "uçak", "right": "самолёт" }
+            {
+              "left": "ders",
+              "right": "урок"
+            },
+            {
+              "left": "film",
+              "right": "фильм"
+            },
+            {
+              "left": "konser",
+              "right": "концерт"
+            },
+            {
+              "left": "uçak",
+              "right": "самолёт"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ders",
+              "right": "сабақ"
+            },
+            {
+              "left": "film",
+              "right": "фильм"
+            },
+            {
+              "left": "konser",
+              "right": "концерт"
+            },
+            {
+              "left": "uçak",
+              "right": "ұшақ"
+            }
           ],
           "explain_ru": "Ders — урок, film — фильм, konser — концерт, uçak — самолёт.",
+          "explain_kk": "Ders — сабақ, film — фильм, konser — концерт, uçak — ұшақ.",
           "audio": null
         },
         {
@@ -347,10 +539,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Концерт в семь тридцать»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Концерт жеті жарымда»",
           "source_text": "Концерт в 7:30.",
-          "bank": ["saat", "konser", "buçukta", "yedi"],
-          "accepted": ["Konser saat yedi buçukta"],
+          "source_text_kk": "Концерт 7:30-да.",
+          "bank": [
+            "saat",
+            "konser",
+            "buçukta",
+            "yedi"
+          ],
+          "accepted": [
+            "Konser saat yedi buçukta"
+          ],
           "explain_ru": "Konser saat yedi buçukta — Концерт в семь тридцать.",
+          "explain_kk": "Konser saat yedi buçukta — Концерт жеті жарымда.",
           "audio": null
         },
         {
@@ -358,9 +560,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: поставьте правильный местный падеж после глухой «t» в «dört» («Собрание в четыре»):",
+          "prompt_kk": "Қатені түзетіңіз: «dört» сөзіндегі қатаң «t» дыбысынан кейін дұрыс жатыс септігін қойыңыз («Жиналыс төртте»):",
           "buggy_text": "Toplantı saat dörtde.",
-          "accepted": ["Toplantı saat dörtte."],
+          "accepted": [
+            "Toplantı saat dörtte."
+          ],
           "explain_ru": "По правилу fıstıkçı şahap после глухой t используется -te, а не -de: dörtte.",
+          "explain_kk": "fıstıkçı şahap (қатаңдану) ережесі бойынша қатаң t дыбысынан кейін -de емес, -te жалғанады: dörtte.",
           "audio": null
         }
       ]
@@ -372,21 +578,41 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Программа: прочитайте расписание и ответьте на вопрос:",
+          "prompt_kk": "Бағдарлама: кестені оқып, сұраққа жауап беріңіз:",
           "passage": "Ders saat dokuzda. Film saat on iki buçukta. Randevu saat üçe çeyrek var.",
           "questions": [
             {
               "question_ru": "Во сколько встреча (randevu)?",
+              "question_kk": "Кездесу (randevu) сағат нешеде?",
               "options": [
                 "без четверти три (2:45)",
                 "в четверть четвёртого (3:15)",
                 "в двенадцать тридцать (12:30)",
                 "в девять ровно (9:00)"
               ],
+              "options_kk": [
+                "үшке ширек қалғанда (2:45)",
+                "үштен ширек өткенде (3:15)",
+                "он екі жарымда (12:30)",
+                "тура тоғызда (9:00)"
+              ],
               "correct_index": 0,
-              "accepted": ["без четверти три", "2:45", "14:45", "üçe çeyrek var"]
+              "accepted": [
+                "без четверти три",
+                "2:45",
+                "14:45",
+                "üçe çeyrek var"
+              ],
+              "accepted_kk": [
+                "үшке ширек қалғанда",
+                "2:45",
+                "14:45",
+                "üçe çeyrek var"
+              ]
             }
           ],
           "explain_ru": "Saat üçe çeyrek var — без четверти три (2:45).",
+          "explain_kk": "Saat üçe çeyrek var — үшке ширек қалды (2:45).",
           "audio": null
         },
         {
@@ -394,6 +620,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Когда используют «geçe» вместо «geçiyor»?",
+          "prompt_kk": "«geçiyor» орнына «geçe» қашан қолданылады?",
           "question_text": "saat sekizi çeyrek geçe",
           "options": [
             "Когда указывают время действия (во сколько что-то происходит)",
@@ -401,8 +628,15 @@
             "Только с половиной часа",
             "Когда говорят «ровно»"
           ],
+          "options_kk": [
+            "Іс-әрекеттің уақытын көрсеткенде (бір нәрсе сағат нешеде болатынын айтқанда)",
+            "Тек түнгі уақыт үшін",
+            "Тек жарты сағатпен бірге",
+            "«Тура» деп айтқанда"
+          ],
           "correct_index": 0,
           "explain_ru": "Saat sekizi çeyrek geçiyor — «Сейчас 8:15»; saat sekizi çeyrek geçe kalkıyor — «Вылетает в 8:15».",
+          "explain_kk": "Saat sekizi çeyrek geçiyor — «Қазір 8:15»; saat sekizi çeyrek geçe kalkıyor — «8:15-те ұшады».",
           "audio": null
         },
         {
@@ -410,10 +644,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «program»:",
+          "prompt_kk": "«program» сөзінің аудармасын таңдаңыз:",
           "question_text": "program",
-          "options": ["расписание", "собрание", "самолёт", "четверть"],
+          "options": [
+            "расписание",
+            "собрание",
+            "самолёт",
+            "четверть"
+          ],
+          "options_kk": [
+            "кесте, бағдарлама",
+            "жиналыс",
+            "ұшақ",
+            "ширек"
+          ],
           "correct_index": 0,
           "explain_ru": "Program — расписание, программа.",
+          "explain_kk": "Program — кесте, бағдарлама.",
           "audio": "tr/2-12/w09.mp3"
         },
         {
@@ -421,11 +668,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните пару слов для точного времени: «kala» (до) и «geçe» (после):",
+          "prompt_kk": "Дәл уақытты білдіретін сөздер жұбын есте сақтаңыз: «kala» (қалғанда) және «geçe» (өткенде):",
           "target_text": "kala",
           "translation_ru": "до (минут до часа при глаголе действия)",
+          "translation_kk": "қалғанда (іс-әрекет етістігімен сағатқа дейінгі минут)",
           "example_text": "Ders beşe çeyrek kala başlıyor.",
           "example_ru": "Урок начинается без четверти пять.",
+          "example_kk": "Сабақ беске ширек қалғанда басталады.",
           "explain_ru": "Перед kala час стоит в дательном падеже (-a/-e): beşe çeyrek kala.",
+          "explain_kk": "kala сөзінің алдында сағат барыс септігінде (-a/-e) тұрады: beşe çeyrek kala.",
           "audio": "tr/2-12/w05.mp3"
         },
         {
@@ -433,10 +684,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Который час, если сказано «Saat dördü çeyrek geçiyor»?",
+          "prompt_kk": "«Saat dördü çeyrek geçiyor» десе, сағат неше?",
           "question_text": "Saat dördü çeyrek geçiyor.",
-          "options": ["4:15", "3:45", "4:30", "4:00"],
+          "options": [
+            "4:15",
+            "3:45",
+            "4:30",
+            "4:00"
+          ],
           "correct_index": 0,
           "explain_ru": "Dört → dördü (t → d перед гласной), çeyrek geçiyor — четверть после четырёх (4:15).",
+          "explain_kk": "Dört → dördü (дауысты алдында t → d болып ұяңданады), çeyrek geçiyor — төрттен ширек өтті (4:15).",
           "audio": null
         },
         {
@@ -444,21 +702,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку о планах на день:",
+          "prompt_kk": "Күн жоспары туралы жазбаны оқыңыз:",
           "passage": "Bugün program çok dolu. Sabah saat dokuzda toplantı var. Öğle saat birde randevu var. Akşam saat yedide film izliyoruz.",
           "questions": [
             {
               "question_ru": "Что запланировано на час дня (saat birde)?",
+              "question_kk": "Түскі сағат бірге (saat birde) не жоспарланған?",
               "options": [
                 "встреча / приём (randevu)",
                 "собрание (toplantı)",
                 "фильм (film)",
                 "концерт (konser)"
               ],
+              "options_kk": [
+                "кездесу / қабылдау (randevu)",
+                "жиналыс (toplantı)",
+                "фильм (film)",
+                "концерт (konser)"
+              ],
               "correct_index": 0,
-              "accepted": ["встреча", "приём", "randevu"]
+              "accepted": [
+                "встреча",
+                "приём",
+                "randevu"
+              ],
+              "accepted_kk": [
+                "кездесу",
+                "қабылдау",
+                "randevu"
+              ]
             }
           ],
           "explain_ru": "Öğle saat birde randevu var — Днём в час назначена встреча.",
+          "explain_kk": "Öğle saat birde randevu var — Түсте сағат бірде кездесу белгіленген.",
           "audio": null
         },
         {
@@ -466,9 +742,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не относится к обозначению времени):",
-          "items": ["çeyrek", "buçuk", "tam", "uçak"],
+          "prompt_kk": "Артық сөзді табыңыз (уақытты білдірмейді):",
+          "items": [
+            "çeyrek",
+            "buçuk",
+            "tam",
+            "uçak"
+          ],
           "odd_index": 3,
           "explain_ru": "Uçak — самолёт (транспорт), остальные слова обозначают время.",
+          "explain_kk": "Uçak — ұшақ (көлік), қалған сөздер уақытты білдіреді.",
           "audio": null
         },
         {
@@ -476,6 +759,7 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте время от самого раннего к самому позднему (2:45 → 3:00 → 3:15 → 3:30):",
+          "prompt_kk": "Уақытты ең ертесінен ең кешіне қарай ретімен қойыңыз (2:45 → 3:00 → 3:15 → 3:30):",
           "items_shuffled": [
             "Saat üç buçuk",
             "Saat üç",
@@ -489,6 +773,7 @@
             "Saat üç buçuk"
           ],
           "explain_ru": "2:45 (üçe çeyrek var) → 3:00 (üç) → 3:15 (üçü çeyrek geçiyor) → 3:30 (üç buçuk).",
+          "explain_kk": "2:45 (üçe çeyrek var) → 3:00 (üç) → 3:15 (üçü çeyrek geçiyor) → 3:30 (üç buçuk).",
           "audio": null
         }
       ]

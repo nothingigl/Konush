@@ -5,6 +5,7 @@
   "order": 1,
   "slug": "1-1-learn-basic-phrases",
   "title_ru": "Основные фразы",
+  "title_kk": "Негізгі тіркестер",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-1-w01",
       "text": "hello",
       "ru": "привет",
+      "kk": "сәлем",
       "audio": "en/1-1/w01.mp3"
     },
     {
       "id": "en-1-1-w02",
       "text": "goodbye",
       "ru": "до свидания",
+      "kk": "сау болыңыз",
       "audio": "en/1-1/w02.mp3"
     },
     {
       "id": "en-1-1-w03",
       "text": "please",
       "ru": "пожалуйста (просьба)",
+      "kk": "өтінемін (өтініш)",
       "audio": "en/1-1/w03.mp3"
     },
     {
       "id": "en-1-1-w04",
       "text": "thank you",
       "ru": "спасибо",
+      "kk": "рахмет",
       "audio": "en/1-1/w04.mp3"
     },
     {
       "id": "en-1-1-w05",
       "text": "you're welcome",
       "ru": "пожалуйста (в ответ)",
+      "kk": "оқасы жоқ (жауап ретінде)",
       "audio": "en/1-1/w05.mp3"
     },
     {
       "id": "en-1-1-w06",
       "text": "yes",
       "ru": "да",
+      "kk": "иә",
       "audio": "en/1-1/w06.mp3"
     },
     {
       "id": "en-1-1-w07",
       "text": "no",
       "ru": "нет",
+      "kk": "жоқ",
       "audio": "en/1-1/w07.mp3"
     },
     {
       "id": "en-1-1-w08",
       "text": "sorry",
       "ru": "извините",
+      "kk": "кешіріңіз",
       "audio": "en/1-1/w08.mp3"
     },
     {
       "id": "en-1-1-w09",
       "text": "excuse me",
       "ru": "простите (чтобы обратиться)",
+      "kk": "кешіріңіз (назар аударту үшін)",
       "audio": "en/1-1/w09.mp3"
     },
     {
       "id": "en-1-1-w10",
       "text": "good morning",
       "ru": "доброе утро",
+      "kk": "қайырлы таң",
       "audio": "en/1-1/w10.mp3"
     },
     {
       "id": "en-1-1-w11",
       "text": "good night",
       "ru": "спокойной ночи",
+      "kk": "қайырлы түн",
       "audio": "en/1-1/w11.mp3"
     },
     {
       "id": "en-1-1-w12",
       "text": "see you",
       "ru": "увидимся",
+      "kk": "көріскенше",
       "audio": "en/1-1/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Три интонации: скажите «Hello!» тепло, сонно и удивлённо:",
+          "prompt_kk": "Үш интонация: «Hello!» сөзін жылы, ұйқылы және таңғалған күйде айтыңыз:",
           "target_text": "Hello!",
           "translation_ru": "Привет! / Здравствуйте!",
+          "translation_kk": "Сәлем! / Сәлеметсіз бе!",
           "explain_ru": "Hello — универсальное приветствие в любое время дня.",
+          "explain_kk": "Hello — күннің кез келген уақытында қолданылатын әмбебап сәлемдесу.",
           "audio": "en/1-1/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Разыграйте два голоса (благодарность и ответ):",
+          "prompt_kk": "Екі дауыспен ойнап шығыңыз (алғыс және жауап):",
           "target_text": "Thank you! — You're welcome!",
           "translation_ru": "Спасибо! — Пожалуйста (не за что)!",
+          "translation_kk": "Рахмет! — Оқасы жоқ!",
           "explain_ru": "Please говорят при просьбе, а You're welcome — в ответ на Thank you.",
+          "explain_kk": "Please өтініш айтқанда, ал You're welcome — Thank you сөзіне жауап ретінде айтылады.",
           "audio": "en/1-1/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Разыграйте два голоса (извинение и ответ):",
+          "prompt_kk": "Екі дауыспен ойнап шығыңыз (кешірім сұрау және жауап):",
           "target_text": "Sorry. — No problem.",
           "translation_ru": "Извините. — Ничего страшного.",
+          "translation_kk": "Кешіріңіз. — Ештеңе етпейді.",
           "explain_ru": "No problem — естественный разговорный ответ на Sorry.",
+          "explain_kk": "No problem — Sorry сөзіне табиғи ауызекі жауап.",
           "audio": "en/1-1/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух утреннее приветствие:",
+          "prompt_kk": "Таңғы сәлемдесуді дауыстап айтыңыз:",
           "target_text": "Good morning! Hello!",
           "translation_ru": "Доброе утро! Привет!",
+          "translation_kk": "Қайырлы таң! Сәлем!",
           "explain_ru": "Good morning используется с утра до полудня.",
+          "explain_kk": "Good morning таңертеңнен түске дейін қолданылады.",
           "audio": "en/1-1/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Вежливо обратитесь к собеседнику:",
+          "prompt_kk": "Әңгімелесушіге сыпайы тіл қатыңыз:",
           "target_text": "Excuse me, please.",
           "translation_ru": "Простите (разрешите обратиться), пожалуйста.",
+          "translation_kk": "Кешіріңіз (сұрауға бола ма), өтінемін.",
           "explain_ru": "Excuse me используют, чтобы привлечь внимание или попросить дорогу.",
+          "explain_kk": "Excuse me назар аударту немесе жол сұрау үшін қолданылады.",
           "audio": "en/1-1/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух слова прощания:",
+          "prompt_kk": "Қоштасу сөздерін дауыстап айтыңыз:",
           "target_text": "Goodbye! See you!",
           "translation_ru": "До свидания! Увидимся!",
+          "translation_kk": "Сау болыңыз! Көріскенше!",
           "explain_ru": "See you — дружелюбное «Увидимся!» при прощании.",
+          "explain_kk": "See you — қоштасарда айтылатын жылы «Көріскенше!» тіркесі.",
           "audio": "en/1-1/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пожелайте спокойной ночи:",
+          "prompt_kk": "Қайырлы түн тілеңіз:",
           "target_text": "Good night! Goodbye!",
           "translation_ru": "Спокойной ночи! До свидания!",
+          "translation_kk": "Қайырлы түн! Сау болыңыз!",
           "explain_ru": "Good night говорят именно перед сном или прощаясь поздно вечером.",
+          "explain_kk": "Good night дәл ұйықтар алдында немесе түнде қоштасарда айтылады.",
           "audio": "en/1-1/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух согласие и вежливый отказ:",
+          "prompt_kk": "Келісім мен сыпайы бас тартуды дауыстап айтыңыз:",
           "target_text": "Yes, please. No, thank you.",
           "translation_ru": "Да, пожалуйста. Нет, спасибо.",
+          "translation_kk": "Иә, өтінемін. Жоқ, рахмет.",
           "explain_ru": "Стандартные вежливые формулы ответа на предложение.",
+          "explain_kk": "Ұсынысқа берілетін стандартты сыпайы жауап үлгілері.",
           "audio": "en/1-1/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Время суток (1/3). Прослушайте аудио: когда это говорят?",
+          "prompt_kk": "Тәулік уақыты (1/3). Аудионы тыңдаңыз: мұны қашан айтады?",
           "transcript": "Good morning!",
-          "options": ["утром", "перед сном", "при прощании", "при извинении"],
+          "options": [
+            "утром",
+            "перед сном",
+            "при прощании",
+            "при извинении"
+          ],
+          "options_kk": [
+            "таңертең",
+            "ұйықтар алдында",
+            "қоштасарда",
+            "кешірім сұрағанда"
+          ],
           "correct_index": 0,
           "explain_ru": "Good morning! — Доброе утро! Говорят утром.",
+          "explain_kk": "Good morning! — Қайырлы таң! Таңертең айтылады.",
           "audio": "en/1-1/w10.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Время суток (2/3). Прослушайте аудио: когда это говорят?",
+          "prompt_kk": "Тәулік уақыты (2/3). Аудионы тыңдаңыз: мұны қашан айтады?",
           "transcript": "Good night!",
-          "options": ["перед сном", "утром", "при знакомстве", "при благодарности"],
+          "options": [
+            "перед сном",
+            "утром",
+            "при знакомстве",
+            "при благодарности"
+          ],
+          "options_kk": [
+            "ұйықтар алдында",
+            "таңертең",
+            "танысқанда",
+            "алғыс айтқанда"
+          ],
           "correct_index": 0,
           "explain_ru": "Good night! — Спокойной ночи! Говорят перед сном.",
+          "explain_kk": "Good night! — Қайырлы түн! Ұйықтар алдында айтылады.",
           "audio": "en/1-1/w11.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Время суток (3/3). Прослушайте аудио: когда это говорят?",
+          "prompt_kk": "Тәулік уақыты (3/3). Аудионы тыңдаңыз: мұны қашан айтады?",
           "transcript": "See you!",
-          "options": ["при прощании", "утром", "когда просят воду", "когда извиняются"],
+          "options": [
+            "при прощании",
+            "утром",
+            "когда просят воду",
+            "когда извиняются"
+          ],
+          "options_kk": [
+            "қоштасарда",
+            "таңертең",
+            "су сұрағанда",
+            "кешірім сұрағанда"
+          ],
           "correct_index": 0,
           "explain_ru": "See you! — Увидимся! Говорят при прощании.",
+          "explain_kk": "See you! — Көріскенше! Қоштасарда айтылады.",
           "audio": "en/1-1/w12.mp3"
         },
         {
@@ -206,9 +282,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «привет»:",
+          "prompt_kk": "Тыңдап, «сәлем» сөзін ағылшынша жазыңыз:",
           "transcript": "hello",
-          "accepted": ["hello"],
+          "accepted": [
+            "hello"
+          ],
           "explain_ru": "Hello — привет.",
+          "explain_kk": "Hello — сәлем.",
           "audio": "en/1-1/w01.mp3"
         },
         {
@@ -216,9 +296,14 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «до свидания»:",
+          "prompt_kk": "Тыңдап, «сау болыңыз» сөзін ағылшынша жазыңыз:",
           "transcript": "goodbye",
-          "accepted": ["goodbye", "good bye"],
+          "accepted": [
+            "goodbye",
+            "good bye"
+          ],
           "explain_ru": "Goodbye — до свидания.",
+          "explain_kk": "Goodbye — сау болыңыз.",
           "audio": "en/1-1/w02.mp3"
         },
         {
@@ -226,6 +311,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказал собеседник?",
+          "prompt_kk": "Әңгімелесуші не деді?",
           "transcript": "Excuse me! Sorry!",
           "options": [
             "Простите (чтобы обратиться)! Извините!",
@@ -233,8 +319,15 @@
             "Да, пожалуйста!",
             "Спасибо! Не за что!"
           ],
+          "options_kk": [
+            "Кешіріңіз (назар аударту үшін)! Кешіріңіз!",
+            "Қайырлы таң! Қайырлы түн!",
+            "Иә, өтінемін!",
+            "Рахмет! Оқасы жоқ!"
+          ],
           "correct_index": 0,
           "explain_ru": "Excuse me — простите (чтобы обратиться), sorry — извините.",
+          "explain_kk": "Excuse me — кешіріңіз (назар аударту үшін), sorry — кешіріңіз.",
           "audio": "en/1-1/w09.mp3"
         },
         {
@@ -242,9 +335,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски: «Да, пожалуйста»",
+          "prompt_kk": "Тыңдап, ағылшынша жазыңыз: «Иә, өтінемін»",
           "transcript": "Yes, please.",
-          "accepted": ["Yes, please."],
+          "accepted": [
+            "Yes, please."
+          ],
           "explain_ru": "Yes — да, please — пожалуйста.",
+          "explain_kk": "Yes — иә, please — өтінемін.",
           "audio": "en/1-1/sp-08.mp3"
         },
         {
@@ -252,6 +349,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как ответили на благодарность?",
+          "prompt_kk": "Алғысқа қалай жауап берді?",
           "transcript": "Thank you! — You're welcome!",
           "options": [
             "Пожалуйста (в ответ на спасибо)",
@@ -259,8 +357,15 @@
             "Нет, спасибо",
             "Спокойной ночи"
           ],
+          "options_kk": [
+            "Оқасы жоқ (рахметке жауап)",
+            "Сау болыңыз",
+            "Жоқ, рахмет",
+            "Қайырлы түн"
+          ],
           "correct_index": 0,
           "explain_ru": "You're welcome — пожалуйста (в ответ на thank you).",
+          "explain_kk": "You're welcome — оқасы жоқ (thank you сөзіне жауап).",
           "audio": "en/1-1/sp-02.mp3"
         }
       ]
@@ -272,13 +377,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Соедините фразу с ситуацией или ответом",
+          "prompt_kk": "Тіркесті жағдаймен немесе жауабымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "Thank you", "right": "в ответ «You're welcome»" },
-            { "left": "Sorry", "right": "в ответ «No problem»" },
-            { "left": "Good night", "right": "перед сном" },
-            { "left": "Good morning", "right": "утром" }
+            {
+              "left": "Thank you",
+              "right": "в ответ «You're welcome»"
+            },
+            {
+              "left": "Sorry",
+              "right": "в ответ «No problem»"
+            },
+            {
+              "left": "Good night",
+              "right": "перед сном"
+            },
+            {
+              "left": "Good morning",
+              "right": "утром"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "Thank you",
+              "right": "жауабы «You're welcome»"
+            },
+            {
+              "left": "Sorry",
+              "right": "жауабы «No problem»"
+            },
+            {
+              "left": "Good night",
+              "right": "ұйықтар алдында"
+            },
+            {
+              "left": "Good morning",
+              "right": "таңертең"
+            }
           ],
           "explain_ru": "На Thank you отвечают You're welcome, на Sorry — No problem («Ничего страшного» — разговорный ответ).",
+          "explain_kk": "Thank you сөзіне You're welcome, ал Sorry сөзіне No problem («Ештеңе етпейді» — ауызекі жауап) деп жауап береді.",
           "audio": null
         },
         {
@@ -286,13 +423,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините английские слова с переводом:",
+          "prompt_kk": "Ағылшын сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hello", "right": "привет" },
-            { "left": "goodbye", "right": "до свидания" },
-            { "left": "yes", "right": "да" },
-            { "left": "no", "right": "нет" }
+            {
+              "left": "hello",
+              "right": "привет"
+            },
+            {
+              "left": "goodbye",
+              "right": "до свидания"
+            },
+            {
+              "left": "yes",
+              "right": "да"
+            },
+            {
+              "left": "no",
+              "right": "нет"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hello",
+              "right": "сәлем"
+            },
+            {
+              "left": "goodbye",
+              "right": "сау болыңыз"
+            },
+            {
+              "left": "yes",
+              "right": "иә"
+            },
+            {
+              "left": "no",
+              "right": "жоқ"
+            }
           ],
           "explain_ru": "Базовые слова: hello, goodbye, yes, no.",
+          "explain_kk": "Негізгі сөздер: hello, goodbye, yes, no.",
           "audio": null
         },
         {
@@ -300,10 +469,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите вежливый ответ: «Да, пожалуйста. Спасибо!»",
+          "prompt_kk": "Сыпайы жауапты құрастырыңыз: «Иә, өтінемін. Рахмет!»",
           "source_text": "Да, пожалуйста. Спасибо!",
-          "bank": ["thank", "yes", "please", "you"],
-          "accepted": ["Yes please thank you"],
+          "source_text_kk": "Иә, өтінемін. Рахмет!",
+          "bank": [
+            "thank",
+            "yes",
+            "please",
+            "you"
+          ],
+          "accepted": [
+            "Yes please thank you"
+          ],
           "explain_ru": "Yes, please. Thank you!",
+          "explain_kk": "Yes, please. Thank you!",
           "audio": null
         },
         {
@@ -311,9 +490,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски: «простите (чтобы обратиться)»",
+          "prompt_kk": "Ағылшынша жазыңыз: «кешіріңіз (назар аударту үшін)»",
           "source_text": "простите (чтобы обратиться)",
-          "accepted": ["excuse me"],
+          "source_text_kk": "кешіріңіз (назар аударту үшін)",
+          "accepted": [
+            "excuse me"
+          ],
           "explain_ru": "Excuse me говорят, чтобы вежливо обратиться к человеку.",
+          "explain_kk": "Excuse me адамға сыпайы тіл қату үшін айтылады.",
           "audio": null
         },
         {
@@ -321,9 +505,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски: «спокойной ночи»",
+          "prompt_kk": "Ағылшынша жазыңыз: «қайырлы түн»",
           "source_text": "спокойной ночи",
-          "accepted": ["good night"],
+          "source_text_kk": "қайырлы түн",
+          "accepted": [
+            "good night"
+          ],
           "explain_ru": "Good night — спокойной ночи.",
+          "explain_kk": "Good night — қайырлы түн.",
           "audio": null
         },
         {
@@ -331,9 +520,14 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в ответе на «Thank you!»:",
+          "prompt_kk": "«Thank you!» сөзіне берілген жауаптағы қатені түзетіңіз:",
           "buggy_text": "Thank you! — Please!",
-          "accepted": ["Thank you! — You're welcome!", "You're welcome!"],
+          "accepted": [
+            "Thank you! — You're welcome!",
+            "You're welcome!"
+          ],
           "explain_ru": "В английском языке слово please не используется в ответ на «спасибо» — нужно сказать «You're welcome!».",
+          "explain_kk": "Ағылшын тілінде «рахмет» сөзіне жауап ретінде please қолданылмайды — «You're welcome!» деп айту керек.",
           "audio": null
         },
         {
@@ -341,10 +535,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите прощание: «До свидания, увидимся!»",
+          "prompt_kk": "Қоштасуды құрастырыңыз: «Сау болыңыз, көріскенше!»",
           "source_text": "До свидания, увидимся!",
-          "bank": ["you", "goodbye", "see"],
-          "accepted": ["Goodbye see you"],
+          "source_text_kk": "Сау болыңыз, көріскенше!",
+          "bank": [
+            "you",
+            "goodbye",
+            "see"
+          ],
+          "accepted": [
+            "Goodbye see you"
+          ],
           "explain_ru": "Goodbye! See you!",
+          "explain_kk": "Goodbye! See you!",
           "audio": null
         },
         {
@@ -352,9 +555,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее выражение (не прощание):",
-          "items": ["goodbye", "see you", "good night", "good morning"],
+          "prompt_kk": "Артық тіркесті табыңыз (қоштасу емес):",
+          "items": [
+            "goodbye",
+            "see you",
+            "good night",
+            "good morning"
+          ],
           "odd_index": 3,
           "explain_ru": "Good morning говорят при встрече утром, а остальные три фразы — при прощании.",
+          "explain_kk": "Good morning таңертең кездескенде айтылады, ал қалған үш тіркес қоштасуға арналған.",
           "audio": null
         }
       ]
@@ -366,16 +576,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Мини-диалог. Прочитайте разговор и ответьте на вопрос:",
+          "prompt_kk": "Шағын диалог. Әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "— Excuse me.\n— Yes?\n— Water, please.\n— Here you are.\n— Thank you.\n— You're welcome.",
           "questions": [
             {
               "question_ru": "Что попросил человек?",
-              "options": ["воду (Water)", "чай", "кофе", "молоко"],
+              "question_kk": "Адам не сұрады?",
+              "options": [
+                "воду (Water)",
+                "чай",
+                "кофе",
+                "молоко"
+              ],
+              "options_kk": [
+                "су (Water)",
+                "шай",
+                "кофе",
+                "сүт"
+              ],
               "correct_index": 0,
-              "accepted": ["воду", "вода", "water"]
+              "accepted": [
+                "воду",
+                "вода",
+                "water"
+              ],
+              "accepted_kk": [
+                "су",
+                "суды",
+                "water"
+              ]
             }
           ],
           "explain_ru": "Water, please — «Воды, пожалуйста». Here you are — «Вот, пожалуйста».",
+          "explain_kk": "Water, please — «Су, өтінемін». Here you are — «Міне, алыңыз».",
           "audio": null
         },
         {
@@ -383,6 +616,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются «Excuse me» и «Sorry»?",
+          "prompt_kk": "«Excuse me» мен «Sorry» арасындағы айырмашылық қандай?",
           "question_text": "Excuse me / Sorry",
           "options": [
             "Excuse me — чтобы обратиться, Sorry — чтобы извиниться",
@@ -390,8 +624,15 @@
             "Excuse me — это «да», а Sorry — «нет»",
             "Оба слова означают «спасибо»"
           ],
+          "options_kk": [
+            "Excuse me — тіл қату үшін, Sorry — кешірім сұрау үшін",
+            "Олар «қайырлы таң» және «қайырлы кеш» дегенді білдіреді",
+            "Excuse me — «иә», ал Sorry — «жоқ»",
+            "Екі сөз де «рахмет» дегенді білдіреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Excuse me говорят перед обращением («Простите, можно спросить?»), а Sorry — когда извиняются.",
+          "explain_kk": "Excuse me тіл қатар алдында («Кешіріңіз, сұрауға бола ма?»), ал Sorry кешірім сұрағанда айтылады.",
           "audio": null
         },
         {
@@ -399,10 +640,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод фразы «No, thank you»:",
+          "prompt_kk": "«No, thank you» тіркесінің дұрыс аудармасын таңдаңыз:",
           "question_text": "No, thank you.",
-          "options": ["Нет, спасибо.", "Да, пожалуйста.", "Не за что.", "До свидания."],
+          "options": [
+            "Нет, спасибо.",
+            "Да, пожалуйста.",
+            "Не за что.",
+            "До свидания."
+          ],
+          "options_kk": [
+            "Жоқ, рахмет.",
+            "Иә, өтінемін.",
+            "Оқасы жоқ.",
+            "Сау болыңыз."
+          ],
           "correct_index": 0,
           "explain_ru": "No — нет, thank you — спасибо.",
+          "explain_kk": "No — жоқ, thank you — рахмет.",
           "audio": null
         },
         {
@@ -410,16 +664,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте диалог и ответьте на вопрос:",
+          "prompt_kk": "Диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Good morning! Hello!\n— Good morning!\n— Sorry, goodbye! See you!\n— See you!",
           "questions": [
             {
               "question_ru": "В какое время суток происходит встреча?",
-              "options": ["утром", "поздно ночью", "в полдень", "перед сном"],
+              "question_kk": "Кездесу тәуліктің қай уақытында өтіп жатыр?",
+              "options": [
+                "утром",
+                "поздно ночью",
+                "в полдень",
+                "перед сном"
+              ],
+              "options_kk": [
+                "таңертең",
+                "түн ортасында",
+                "түсте",
+                "ұйықтар алдында"
+              ],
               "correct_index": 0,
-              "accepted": ["утром", "утро"]
+              "accepted": [
+                "утром",
+                "утро"
+              ],
+              "accepted_kk": [
+                "таңертең",
+                "таң"
+              ]
             }
           ],
           "explain_ru": "Герои приветствуют друг друга фразой «Good morning!» (Доброе утро!).",
+          "explain_kk": "Кейіпкерлер бір-бірімен «Good morning!» (Қайырлы таң!) деп амандасады.",
           "audio": null
         },
         {
@@ -427,11 +702,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните ключевую фразу:",
+          "prompt_kk": "Негізгі тіркесті есте сақтаңыз:",
           "target_text": "you're welcome",
           "translation_ru": "пожалуйста (в ответ на «спасибо»)",
+          "translation_kk": "оқасы жоқ («рахметке» жауап)",
           "example_text": "— Thank you! — You're welcome!",
           "example_ru": "— Спасибо! — Пожалуйста!",
+          "example_kk": "— Рахмет! — Оқасы жоқ!",
           "explain_ru": "You're welcome — сокращение от You are welcome.",
+          "explain_kk": "You're welcome — You are welcome тіркесінің қысқартылған түрі.",
           "audio": "en/1-1/w05.mp3"
         },
         {
@@ -439,10 +718,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что сказать человеку, который ложится спать?",
+          "prompt_kk": "Ұйықтауға жатқан адамға не айту керек?",
           "question_text": "Спокойной ночи!",
-          "options": ["Good night!", "Good morning!", "Excuse me!", "Please!"],
+          "question_text_kk": "Қайырлы түн!",
+          "options": [
+            "Good night!",
+            "Good morning!",
+            "Excuse me!",
+            "Please!"
+          ],
           "correct_index": 0,
           "explain_ru": "Good night! — Спокойной ночи!",
+          "explain_kk": "Good night! — Қайырлы түн!",
           "audio": null
         },
         {
@@ -450,10 +737,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «See you»?",
+          "prompt_kk": "«See you» нені білдіреді?",
           "question_text": "See you!",
-          "options": ["Увидимся!", "Извините!", "Привет!", "Пожалуйста!"],
+          "options": [
+            "Увидимся!",
+            "Извините!",
+            "Привет!",
+            "Пожалуйста!"
+          ],
+          "options_kk": [
+            "Көріскенше!",
+            "Кешіріңіз!",
+            "Сәлем!",
+            "Өтінемін!"
+          ],
           "correct_index": 0,
           "explain_ru": "See you! — Увидимся!",
+          "explain_kk": "See you! — Көріскенше!",
           "audio": null
         },
         {
@@ -461,9 +761,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте реплики диалога в логическом порядке:",
-          "items_shuffled": ["You're welcome!", "Excuse me, water please.", "Thank you!"],
-          "correct_order": ["Excuse me, water please.", "Thank you!", "You're welcome!"],
+          "prompt_kk": "Диалог репликаларын логикалық ретпен орналастырыңыз:",
+          "items_shuffled": [
+            "You're welcome!",
+            "Excuse me, water please.",
+            "Thank you!"
+          ],
+          "correct_order": [
+            "Excuse me, water please.",
+            "Thank you!",
+            "You're welcome!"
+          ],
           "explain_ru": "Сначала просьба (Excuse me, water please), затем благодарность (Thank you!) и ответ (You're welcome!).",
+          "explain_kk": "Алдымен өтініш (Excuse me, water please), содан кейін алғыс (Thank you!) және жауап (You're welcome!).",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 9,
   "slug": "2-9-ablative-case",
   "title_ru": "Исходный падеж (-dan/-den)",
+  "title_kk": "Шығыс септігі (-dan/-den)",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-9-w01",
       "text": "ülke",
       "ru": "страна",
+      "kk": "ел / мемлекет",
       "audio": "tr/2-9/w01.mp3"
     },
     {
       "id": "tr-2-9-w02",
       "text": "memleket",
       "ru": "родина",
+      "kk": "отан / туған жер",
       "audio": "tr/2-9/w02.mp3"
     },
     {
       "id": "tr-2-9-w03",
       "text": "köy",
       "ru": "деревня",
+      "kk": "ауыл",
       "audio": "tr/2-9/w03.mp3"
     },
     {
       "id": "tr-2-9-w04",
       "text": "yol",
       "ru": "дорога",
+      "kk": "жол",
       "audio": "tr/2-9/w04.mp3"
     },
     {
       "id": "tr-2-9-w05",
       "text": "uzak",
       "ru": "далёкий",
+      "kk": "алыс / ұзақ",
       "audio": "tr/2-9/w05.mp3"
     },
     {
       "id": "tr-2-9-w06",
       "text": "yakın",
       "ru": "близкий",
+      "kk": "жақын",
       "audio": "tr/2-9/w06.mp3"
     },
     {
       "id": "tr-2-9-w07",
       "text": "çıkmak",
       "ru": "выходить",
+      "kk": "шығу",
       "audio": "tr/2-9/w07.mp3"
     },
     {
       "id": "tr-2-9-w08",
       "text": "inmek",
       "ru": "сходить",
+      "kk": "түсу (көліктен)",
       "audio": "tr/2-9/w08.mp3"
     },
     {
       "id": "tr-2-9-w09",
       "text": "dönmek",
       "ru": "возвращаться",
+      "kk": "оралу / қайту",
       "audio": "tr/2-9/w09.mp3"
     },
     {
       "id": "tr-2-9-w10",
       "text": "ayrılmak",
       "ru": "уходить, покидать",
+      "kk": "кету, тастап шығу",
       "audio": "tr/2-9/w10.mp3"
     },
     {
       "id": "tr-2-9-w11",
       "text": "korkmak",
       "ru": "бояться",
+      "kk": "қорқу",
       "audio": "tr/2-9/w11.mp3"
     },
     {
       "id": "tr-2-9-w12",
       "text": "hoşlanmak",
       "ru": "нравиться",
+      "kk": "ұнату",
       "audio": "tr/2-9/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Откуда? (1/2): произнесите фразы с исходным падежом (-dan/-den/-tan/-ten):",
+          "prompt_kk": "Қайдан? (1/2): шығыс септігімен (-dan/-den/-tan/-ten) сөйлемдерді айтыңыз:",
           "target_text": "Okuldan geliyorum. İşten çıkıyorum. Köpekten korkuyorum. Müzikten hoşlanıyorum.",
           "translation_ru": "Я прихожу из школы. Я выхожу с работы. Я боюсь собаки. Мне нравится музыка.",
+          "translation_kk": "Мен мектептен келемін. Мен жұмыстан шығамын. Мен иттен қорқамын. Маған музыка ұнайды.",
           "explain_ru": "Исходный падеж (-dan/-den; после глухих f, s, t, k, ç, ş, h, p — -tan/-ten) используется с глаголами çıkmak, korkmak, hoşlanmak.",
+          "explain_kk": "Шығыс септігі (-dan/-den; қатаң f, s, t, k, ç, ş, h, p дыбыстарынан кейін -tan/-ten — қазақша -дан/-ден/-тан/-тен сияқты!) çıkmak, korkmak, hoşlanmak етістіктерімен қолданылады.",
           "audio": "tr/2-9/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Откуда? (2/2): ещё три фразы со словами köy, ülke и memleket:",
+          "prompt_kk": "Қайдан? (2/2): köy, ülke және memleket сөздерімен тағы үш сөйлем:",
           "target_text": "Köyden dönüyorum. Bu ülkeden ayrılıyorum. Memleketten geliyorum.",
           "translation_ru": "Я возвращаюсь из деревни. Я покидаю эту страну. Я приезжаю с родины.",
+          "translation_kk": "Мен ауылдан ораламын. Мен бұл елден кетемін. Мен туған жерімнен келемін.",
           "explain_ru": "Köyden (от köy), ülkeden (от ülke), memleketten (после глухой t — -ten). Глаголы: dönmek, ayrılmak.",
+          "explain_kk": "Köyden (ауылдан), ülkeden (елден), memleketten (қатаң t-дан кейін -ten). Етістіктер: dönmek, ayrılmak.",
           "audio": "tr/2-9/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух шесть глаголов этого юнита в инфинитиве:",
+          "prompt_kk": "Осы юниттің алты етістігін тұйық етістік түрінде дауыстап айтыңыз:",
           "target_text": "çıkmak, inmek, dönmek, ayrılmak, korkmak, hoşlanmak",
           "translation_ru": "выходить, сходить, возвращаться, уходить/покидать, бояться, нравиться",
+          "translation_kk": "шығу, түсу, оралу, кету/тастап шығу, қорқу, ұнату",
           "explain_ru": "Все эти шесть глаголов требуют исходного падежа (-dan/-den/-tan/-ten).",
+          "explain_kk": "Бұл алты етістіктің барлығы шығыс септігін (-dan/-den/-tan/-ten) талап етеді.",
           "audio": "tr/2-9/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите дорогу, расстояние и антонимы «далёкий / близкий»:",
+          "prompt_kk": "Жолды, қашықтықты және «алыс / жақын» антонимдерін сипаттаңыз:",
           "target_text": "Bu yol uzun. Köy şehirden uzak ama market eve yakın.",
           "translation_ru": "Эта дорога длинная. Деревня далеко от города, но магазин близко к дому.",
+          "translation_kk": "Бұл жол ұзын. Ауыл қаладан алыс, бірақ дүкен үйге жақын.",
           "explain_ru": "Yol — дорога; uzak — далёкий (с -dan/-den: şehirden uzak); yakın — близкий (с -a/-e: eve yakın).",
+          "explain_kk": "Yol — жол; uzak — алыс (шығыс септігімен: şehirden uzak); yakın — жақын (барыс септігімен: eve yakın).",
           "audio": "tr/2-9/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я выхожу из автобуса и иду к отелю»:",
+          "prompt_kk": "Айтыңыз: «Мен автобустан түсіп, қонақүйге жаяу барамын»:",
           "target_text": "Otobüsten iniyorum ve otele yürüyorum.",
           "translation_ru": "Я выхожу (схожу) из автобуса и иду пешком к отелю.",
+          "translation_kk": "Мен автобустан түсемін және қонақүйге жаяу барамын.",
           "explain_ru": "Otobüs оканчивается на глухую s → otobüsten. İniyorum — от глагола inmek.",
+          "explain_kk": "Otobüs қатаң s дыбысына бітеді → otobüsten. İniyorum — inmek етістігінен.",
           "audio": "tr/2-9/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про страну и родину:",
+          "prompt_kk": "Ел мен туған жер туралы айтыңыз:",
           "target_text": "Bu ülke çok büyük. Benim memleketim uzak değil.",
           "translation_ru": "Эта страна очень большая. Моя родина не далеко.",
+          "translation_kk": "Бұл ел өте үлкен. Менің туған жерім алыс емес.",
           "explain_ru": "Ülke — страна, memleket — родина (memleketim — моя родина).",
+          "explain_kk": "Ülke — ел, memleket — туған жер / отан (memleketim — менің туған жерім).",
           "audio": "tr/2-9/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы выходим из дома рано и возвращаемся вечером»:",
+          "prompt_kk": "Айтыңыз: «Біз үйден ерте шығамыз және кешке ораламыз»:",
           "target_text": "Sabah erken evden çıkıyoruz ve akşam dönüyoruz.",
           "translation_ru": "Утром рано мы выходим из дома и вечером возвращаемся.",
+          "translation_kk": "Таңертең ерте үйден шығамыз және кешке ораламыз.",
           "explain_ru": "Çıkıyoruz (от çıkmak), dönüyoruz (от dönmek).",
+          "explain_kk": "Çıkıyoruz (çıkmak етістігінен), dönüyoruz (dönmek етістігінен).",
           "audio": "tr/2-9/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я не боюсь кошки, мне нравится эта маленькая деревня»:",
+          "prompt_kk": "Айтыңыз: «Мен мысықтан қорықпаймын, маған бұл кішкентай ауыл ұнайды»:",
           "target_text": "Kediden korkmuyorum. Bu küçük köyden hoşlanıyorum.",
           "translation_ru": "Я не боюсь кошки. Мне нравится эта маленькая деревня.",
+          "translation_kk": "Мен мысықтан қорықпаймын. Маған бұл кішкентай ауыл ұнайды.",
           "explain_ru": "Korkmuyorum (от korkmak), hoşlanıyorum (от hoşlanmak).",
+          "explain_kk": "Korkmuyorum (korkmak етістігінен), hoşlanıyorum (hoşlanmak етістігінен).",
           "audio": "tr/2-9/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Из—в: прослушайте скрипт и ответьте, откуда и куда едет говорящий:",
+          "prompt_kk": "Қайдан — қайда: аудионы тыңдап, сөйлеуші қайдан қайда келе жатқанын айтыңыз:",
           "transcript": "Köyden şehre geliyorum. Otobüsten iniyorum. Evden uzak değil.",
           "options": [
             "Из деревни в город (köyden şehre)",
@@ -180,8 +218,15 @@
             "Из школы в магазин",
             "Из отеля в аэропорт"
           ],
+          "options_kk": [
+            "Ауылдан қалаға (köyden şehre)",
+            "Қаладан ауылға",
+            "Мектептен дүкенге",
+            "Қонақүйден әуежайға"
+          ],
           "correct_index": 0,
           "explain_ru": "Köyden (из деревни) şehre (в город) geliyorum. В слове şehir перед гласным аффиксом -e выпадает i: şehre.",
+          "explain_kk": "Köyden (ауылдан) şehre (қалаға) geliyorum. şehir сөзінде -e дауысты жалғауы алдында i түсіп қалады: şehre.",
           "audio": "tr/2-9/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «страна»:",
+          "prompt_kk": "Тыңдап, «ел» сөзін түрікше жазыңыз:",
           "transcript": "ülke",
-          "accepted": ["ülke"],
+          "accepted": [
+            "ülke"
+          ],
           "explain_ru": "Ülke — страна.",
+          "explain_kk": "Ülke — ел / мемлекет.",
           "audio": "tr/2-9/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «дорога»:",
+          "prompt_kk": "Тыңдап, «жол» сөзін түрікше жазыңыз:",
           "transcript": "yol",
-          "accepted": ["yol"],
+          "accepted": [
+            "yol"
+          ],
           "explain_ru": "Yol — дорога.",
+          "explain_kk": "Yol — жол.",
           "audio": "tr/2-9/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорит Айше про расстояние до школы?",
+          "prompt_kk": "Айше мектепке дейінгі қашықтық туралы не дейді?",
           "transcript": "Okul evden uzak değil, çok yakın.",
           "options": [
             "Школа не далеко от дома, она очень близко",
@@ -216,8 +270,15 @@
             "Деревня далеко от города",
             "Дорога очень длинная"
           ],
+          "options_kk": [
+            "Мектеп үйден алыс емес, өте жақын",
+            "Мектеп үйден өте алыс",
+            "Ауыл қаладан алыс",
+            "Жол өте ұзын"
+          ],
           "correct_index": 0,
           "explain_ru": "Uzak değil (не далеко), çok yakın (очень близко).",
+          "explain_kk": "Uzak değil (алыс емес), çok yakın (өте жақын).",
           "audio": "tr/2-9/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «родина»:",
+          "prompt_kk": "Тыңдап, «отан / туған жер» сөзін түрікше жазыңыз:",
           "transcript": "memleket",
-          "accepted": ["memleket"],
+          "accepted": [
+            "memleket"
+          ],
           "explain_ru": "Memleket — родина (родные края).",
+          "explain_kk": "Memleket — туған жер / отан.",
           "audio": "tr/2-9/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки глагол «сходить» (выходить из транспорта):",
+          "prompt_kk": "Тыңдап, «түсу» (көліктен) етістігін түрікше жазыңыз:",
           "transcript": "inmek",
-          "accepted": ["inmek"],
+          "accepted": [
+            "inmek"
+          ],
           "explain_ru": "İnmek — сходить, выходить из транспорта (или спускаться).",
+          "explain_kk": "İnmek — көліктен түсу (немесе төмен түсу).",
           "audio": "tr/2-9/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чего боится ребёнок в записи?",
+          "prompt_kk": "Жазбада бала неден қорқады?",
           "transcript": "Çocuk büyük köpekten korkuyor ama kediden korkmuyor.",
           "options": [
             "Большой собаки (büyük köpekten)",
@@ -252,8 +322,15 @@
             "Автобуса (otobüsten)",
             "Темноты"
           ],
+          "options_kk": [
+            "Үлкен иттен (büyük köpekten)",
+            "Мысықтан (kediden)",
+            "Автобустан (otobüsten)",
+            "Қараңғылықтан"
+          ],
           "correct_index": 0,
           "explain_ru": "Büyük köpekten korkuyor — боится большой собаки (от korkmak).",
+          "explain_kk": "Büyük köpekten korkuyor — үлкен иттен қорқады (korkmak етістігінен).",
           "audio": "tr/2-9/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «деревня»:",
+          "prompt_kk": "Тыңдап, «ауыл» сөзін түрікше жазыңыз:",
           "transcript": "köy",
-          "accepted": ["köy"],
+          "accepted": [
+            "köy"
+          ],
           "explain_ru": "Köy — деревня.",
+          "explain_kk": "Köy — ауыл.",
           "audio": "tr/2-9/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте исходный падеж (-dan/-den/-tan/-ten): «Ev___ çıkıyorum.» (Я выхожу из дома)",
+          "prompt_kk": "Шығыс септігін (-dan/-den/-tan/-ten) қойыңыз: «Ev___ çıkıyorum.» (Мен үйден шығамын)",
           "source_text": "Ev___ çıkıyorum.",
-          "accepted": ["evden", "Evden çıkıyorum"],
+          "accepted": [
+            "evden",
+            "Evden çıkıyorum"
+          ],
           "explain_ru": "Ev заканчивается на звонкую v и содержит переднюю e → evden.",
+          "explain_kk": "Ev ұяң v дыбысына бітеді және жіңішке e дауыстысы бар → evden.",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте исходный падеж (-dan/-den/-tan/-ten): «Okul___ dönüyorum.» (Я возвращаюсь из школы)",
+          "prompt_kk": "Шығыс септігін (-dan/-den/-tan/-ten) қойыңыз: «Okul___ dönüyorum.» (Мен мектептен ораламын)",
           "source_text": "Okul___ dönüyorum.",
-          "accepted": ["okuldan", "Okuldan dönüyorum"],
+          "accepted": [
+            "okuldan",
+            "Okuldan dönüyorum"
+          ],
           "explain_ru": "Okul заканчивается на звонкую l и содержит заднюю u → okuldan.",
+          "explain_kk": "Okul үнді l дыбысына бітеді және жуан u дауыстысы бар → okuldan.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте исходный падеж (-dan/-den/-tan/-ten): «İş___ geliyorum.» (Я иду с работы)",
+          "prompt_kk": "Шығыс септігін (-dan/-den/-tan/-ten) қойыңыз: «İş___ geliyorum.» (Мен жұмыстан келемін)",
           "source_text": "İş___ geliyorum.",
-          "accepted": ["işten", "İşten geliyorum"],
+          "accepted": [
+            "işten",
+            "İşten geliyorum"
+          ],
           "explain_ru": "После глухой согласной ş (из группы fıstıkçı şahap) пишется -ten: işten.",
+          "explain_kk": "Қатаң ş дауыссызынан (fıstıkçı şahap тобынан) кейін -ten жазылады: işten.",
           "audio": null
         },
         {
@@ -305,9 +401,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте исходный падеж (-dan/-den/-tan/-ten): «Köpek___ korkuyorum.» (Я боюсь собаки)",
+          "prompt_kk": "Шығыс септігін (-dan/-den/-tan/-ten) қойыңыз: «Köpek___ korkuyorum.» (Мен иттен қорқамын)",
           "source_text": "Köpek___ korkuyorum.",
-          "accepted": ["köpekten", "Köpekten korkuyorum"],
+          "accepted": [
+            "köpekten",
+            "Köpekten korkuyorum"
+          ],
           "explain_ru": "После глухой k (fıstıkçı şahap) и передней e пишется -ten: köpekten.",
+          "explain_kk": "Қатаң k (fıstıkçı şahap) және жіңішке e дыбысынан кейін -ten жазылады: köpekten.",
           "audio": null
         },
         {
@@ -315,13 +416,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы исходного падежа с переводом (1/2):",
+          "prompt_kk": "Шығыс септігін меңгеретін етістіктерді аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
-            { "left": "çıkmak", "right": "выходить" },
-            { "left": "inmek", "right": "сходить" },
-            { "left": "dönmek", "right": "возвращаться" },
-            { "left": "ayrılmak", "right": "уходить, покидать" }
+            {
+              "left": "çıkmak",
+              "right": "выходить"
+            },
+            {
+              "left": "inmek",
+              "right": "сходить"
+            },
+            {
+              "left": "dönmek",
+              "right": "возвращаться"
+            },
+            {
+              "left": "ayrılmak",
+              "right": "уходить, покидать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "çıkmak",
+              "right": "шығу"
+            },
+            {
+              "left": "inmek",
+              "right": "түсу"
+            },
+            {
+              "left": "dönmek",
+              "right": "оралу"
+            },
+            {
+              "left": "ayrılmak",
+              "right": "кету, тастап шығу"
+            }
           ],
           "explain_ru": "Çıkmak, inmek, dönmek, ayrılmak.",
+          "explain_kk": "Çıkmak, inmek, dönmek, ayrılmak.",
           "audio": null
         },
         {
@@ -329,13 +462,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом (2/2):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
-            { "left": "korkmak", "right": "бояться" },
-            { "left": "hoşlanmak", "right": "нравиться" },
-            { "left": "uzak", "right": "далёкий" },
-            { "left": "yakın", "right": "близкий" }
+            {
+              "left": "korkmak",
+              "right": "бояться"
+            },
+            {
+              "left": "hoşlanmak",
+              "right": "нравиться"
+            },
+            {
+              "left": "uzak",
+              "right": "далёкий"
+            },
+            {
+              "left": "yakın",
+              "right": "близкий"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "korkmak",
+              "right": "қорқу"
+            },
+            {
+              "left": "hoşlanmak",
+              "right": "ұнату"
+            },
+            {
+              "left": "uzak",
+              "right": "алыс"
+            },
+            {
+              "left": "yakın",
+              "right": "жақын"
+            }
           ],
           "explain_ru": "Korkmak, hoşlanmak, uzak, yakın.",
+          "explain_kk": "Korkmak, hoşlanmak, uzak, yakın.",
           "audio": null
         },
         {
@@ -343,9 +508,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: после глухой согласной s исходный падеж начинается с t («Я выхожу из автобуса»):",
+          "prompt_kk": "Қатені түзет: қатаң s дауыссызынан кейін шығыс септігі t-дан басталады («Мен автобустан түсемін»):",
           "buggy_text": "Otobüsden iniyorum.",
-          "accepted": ["Otobüsten iniyorum."],
+          "accepted": [
+            "Otobüsten iniyorum."
+          ],
           "explain_ru": "Буква s относится к глухим согласным (fıstıkçı şahap), поэтому d оглушается в t: otobüsten.",
+          "explain_kk": "s әрпі қатаң дауыссыздарға (fıstıkçı şahap) жатады, сондықтан d дыбысы t-ға қатаңданады: otobüsten.",
           "audio": null
         },
         {
@@ -353,10 +522,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Али возвращается из деревни»:",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Али ауылдан оралады»:",
           "source_text": "Али возвращается из деревни.",
-          "bank": ["dönüyor", "köyden", "Ali"],
-          "accepted": ["Ali köyden dönüyor"],
+          "source_text_kk": "Али ауылдан оралады.",
+          "bank": [
+            "dönüyor",
+            "köyden",
+            "Ali"
+          ],
+          "accepted": [
+            "Ali köyden dönüyor"
+          ],
           "explain_ru": "Ali köyden dönüyor — Али возвращается из деревни.",
+          "explain_kk": "Ali köyden dönüyor — Али ауылдан оралады.",
           "audio": null
         }
       ]
@@ -368,21 +546,40 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Али из деревни. Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Ауылдан келген Али. Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Ali köyden geliyor. Memleketi çok uzak. Şehirden hoşlanmıyor ama burada (здесь) çalışıyor (работает).",
+          "passage_kk": "Ali köyden geliyor. Memleketi çok uzak. Şehirden hoşlanmıyor ama burada (мұнда) çalışıyor (жұмыс істейді).",
           "questions": [
             {
               "question_ru": "Нравится ли Али город?",
+              "question_kk": "Алиге қала ұнай ма?",
               "options": [
                 "Нет, город ему не нравится (şehirden hoşlanmıyor)",
                 "Да, ему очень нравится город",
                 "Его родина очень близко",
                 "Он не работает в городе"
               ],
+              "options_kk": [
+                "Жоқ, оған қала ұнамайды (şehirden hoşlanmıyor)",
+                "Иә, оған қала өте ұнайды",
+                "Оның туған жері өте жақын",
+                "Ол қалада жұмыс істемейді"
+              ],
               "correct_index": 0,
-              "accepted": ["нет", "не нравится", "hayır"]
+              "accepted": [
+                "нет",
+                "не нравится",
+                "hayır"
+              ],
+              "accepted_kk": [
+                "жоқ",
+                "ұнамайды",
+                "hayır"
+              ]
             }
           ],
           "explain_ru": "Şehirden hoşlanmıyor — Город ему не нравится (от hoşlanmak).",
+          "explain_kk": "Şehirden hoşlanmıyor — Оған қала ұнамайды (hoşlanmak етістігінен).",
           "audio": null
         },
         {
@@ -390,10 +587,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму исходного падежа от слова «park»:",
+          "prompt_kk": "«park» сөзінің шығыс септігіндегі дұрыс тұлғасын таңдаңыз:",
           "question_text": "park + исходный падеж («из парка»)",
-          "options": ["parktan", "parkdan", "parkten", "parkden"],
+          "question_text_kk": "park + шығыс септігі («саябақтан»)",
+          "options": [
+            "parktan",
+            "parkdan",
+            "parkten",
+            "parkden"
+          ],
           "correct_index": 0,
           "explain_ru": "В слове park гласная задняя (a), а последняя согласная k — глухая (fıstıkçı şahap) → -tan: parktan.",
+          "explain_kk": "park сөзінде жуан a дауыстысы, ал соңғы k — қатаң дауыссыз (fıstıkçı şahap) → -tan: parktan.",
           "audio": null
         },
         {
@@ -401,10 +606,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним слова «uzak» (далёкий):",
+          "prompt_kk": "«uzak» (алыс) сөзінің антонимін таңдаңыз:",
           "question_text": "uzak ↔ ?",
-          "options": ["yakın", "yol", "ülke", "köy"],
+          "options": [
+            "yakın",
+            "yol",
+            "ülke",
+            "köy"
+          ],
           "correct_index": 0,
           "explain_ru": "Uzak (далёкий) ↔ yakın (близкий).",
+          "explain_kk": "Uzak (алыс) ↔ yakın (жақын).",
           "audio": null
         },
         {
@@ -412,21 +624,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку и ответьте на вопрос:",
+          "prompt_kk": "Жазбаны оқып, сұраққа жауап беріңіз:",
           "passage": "Yarın bu ülkeden ayrılıyorum ve memleketime dönüyorum. Yol uzun ama havaalanı otele yakın.",
           "questions": [
             {
               "question_ru": "Куда возвращается автор завтра?",
+              "question_kk": "Автор ертең қайда оралады?",
               "options": [
                 "на свою родину (memleketime)",
                 "в отель",
                 "в деревню",
                 "в библиотеку"
               ],
+              "options_kk": [
+                "туған жеріне (memleketime)",
+                "қонақүйге",
+                "ауылға",
+                "кітапханаға"
+              ],
               "correct_index": 0,
-              "accepted": ["на родину", "на свою родину", "memleketime"]
+              "accepted": [
+                "на родину",
+                "на свою родину",
+                "memleketime"
+              ],
+              "accepted_kk": [
+                "туған жеріне",
+                "отанына",
+                "memleketime"
+              ]
             }
           ],
           "explain_ru": "Memleketime dönüyorum — Я возвращаюсь на свою родину (от memleket и dönmek).",
+          "explain_kk": "Memleketime dönüyorum — Туған жеріме ораламын (memleket және dönmek сөздерінен).",
           "audio": null
         },
         {
@@ -434,11 +664,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «уходить, покидать»:",
+          "prompt_kk": "«Кету, тастап шығу» етістігін есте сақтаңыз:",
           "target_text": "ayrılmak",
           "translation_ru": "уходить, покидать",
+          "translation_kk": "кету, тастап шығу",
           "example_text": "Bugün otelden ayrılıyoruz.",
           "example_ru": "Сегодня мы выезжаем из отеля.",
+          "example_kk": "Бүгін біз қонақүйден шығамыз.",
           "explain_ru": "Ayrılmak требует исходного падежа: otelden ayrılmak — покидать отель.",
+          "explain_kk": "Ayrılmak шығыс септігін талап етеді: otelden ayrılmak — қонақүйден шығу/кету (қазақша «айырылу» түбірімен туыстас).",
           "audio": "tr/2-9/w10.mp3"
         },
         {
@@ -446,10 +680,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какую форму исходного падежа примет слово «yol» (дорога)?",
+          "prompt_kk": "«yol» (жол) сөзі шығыс септігінде қандай тұлға алады?",
           "question_text": "yol + -dan/-den",
-          "options": ["yoldan", "yolden", "yoltan", "yolten"],
+          "options": [
+            "yoldan",
+            "yolden",
+            "yoltan",
+            "yolten"
+          ],
           "correct_index": 0,
           "explain_ru": "Yol имеет заднюю гласную o и оканчивается на звонкую l → yoldan.",
+          "explain_kk": "Yol сөзінде жуан o дауыстысы бар және үнді l-ге бітеді → yoldan.",
           "audio": null
         },
         {
@@ -457,6 +698,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает фраза «Bu müzikten çok hoşlanıyorum»?",
+          "prompt_kk": "«Bu müzikten çok hoşlanıyorum» сөйлемі нені білдіреді?",
           "question_text": "Bu müzikten çok hoşlanıyorum.",
           "options": [
             "Мне очень нравится эта музыка.",
@@ -464,8 +706,15 @@
             "Я выхожу из комнаты.",
             "Я возвращаюсь домой."
           ],
+          "options_kk": [
+            "Маған бұл музыка өте ұнайды.",
+            "Мен бұл музыкадан қорқамын.",
+            "Мен бөлмеден шығамын.",
+            "Мен үйге ораламын."
+          ],
           "correct_index": 0,
           "explain_ru": "Hoşlanmak — нравиться (кому-то что-то; в турецком — «я получаю удовольствие от чего-то», поэтому ставится исходный падеж -ten).",
+          "explain_kk": "Hoşlanmak — ұнату (түрікше «бір нәрседен ләззат алу», сондықтан шығыс септігі -ten қолданылады).",
           "audio": null
         },
         {
@@ -473,15 +722,24 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "После каких согласных исходный падеж принимает форму -tan / -ten?",
+          "prompt_kk": "Шығыс септігі қай дауыссыздардан кейін -tan / -ten тұлғасын қабылдайды?",
           "question_text": "Правило fıstıkçı şahap",
+          "question_text_kk": "fıstıkçı şahap ережесі",
           "options": [
             "После глухих согласных f, s, t, k, ç, ş, h, p",
             "После всех гласных",
             "После любых звонких согласных",
             "Только после l и n"
           ],
+          "options_kk": [
+            "f, s, t, k, ç, ş, h, p қатаң дауыссыздарынан кейін",
+            "Барлық дауыстылардан кейін",
+            "Кез келген ұяң дауыссыздардан кейін",
+            "Тек l және n әріптерінен кейін"
+          ],
           "correct_index": 0,
           "explain_ru": "Мнемоника fıstıkçı şahap содержит все 8 глухих согласных турецкого языка: f, s, t, k, ç, ş, h, p.",
+          "explain_kk": "fıstıkçı şahap мнемоникасы түрік тіліндегі барлық 8 қатаң дауыссызды қамтиды: f, s, t, k, ç, ş, h, p.",
           "audio": null
         }
       ]

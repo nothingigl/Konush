@@ -5,6 +5,7 @@
   "order": 21,
   "slug": "2-21-countries-and-origins",
   "title_ru": "Откуда человек родом",
+  "title_kk": "Адам қай елден?",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-21-w01",
       "text": "Rusya",
       "ru": "Россия",
+      "kk": "Ресей",
       "audio": "tr/2-21/w01.mp3"
     },
     {
       "id": "tr-2-21-w02",
       "text": "Türkiye",
       "ru": "Турция",
+      "kk": "Түркия",
       "audio": "tr/2-21/w02.mp3"
     },
     {
       "id": "tr-2-21-w03",
       "text": "Almanya",
       "ru": "Германия",
+      "kk": "Германия",
       "audio": "tr/2-21/w03.mp3"
     },
     {
       "id": "tr-2-21-w04",
       "text": "Fransa",
       "ru": "Франция",
+      "kk": "Франция",
       "audio": "tr/2-21/w04.mp3"
     },
     {
       "id": "tr-2-21-w05",
       "text": "İngiltere",
       "ru": "Англия",
+      "kk": "Англия",
       "audio": "tr/2-21/w05.mp3"
     },
     {
       "id": "tr-2-21-w06",
       "text": "Amerika",
       "ru": "Америка",
+      "kk": "Америка",
       "audio": "tr/2-21/w06.mp3"
     },
     {
       "id": "tr-2-21-w07",
       "text": "Çin",
       "ru": "Китай",
+      "kk": "Қытай",
       "audio": "tr/2-21/w07.mp3"
     },
     {
       "id": "tr-2-21-w08",
       "text": "Japonya",
       "ru": "Япония",
+      "kk": "Жапония",
       "audio": "tr/2-21/w08.mp3"
     },
     {
       "id": "tr-2-21-w09",
       "text": "İtalya",
       "ru": "Италия",
+      "kk": "Италия",
       "audio": "tr/2-21/w09.mp3"
     },
     {
       "id": "tr-2-21-w10",
       "text": "İspanya",
       "ru": "Испания",
+      "kk": "Испания",
       "audio": "tr/2-21/w10.mp3"
     },
     {
       "id": "tr-2-21-w11",
       "text": "Ukrayna",
       "ru": "Украина",
+      "kk": "Украина",
       "audio": "tr/2-21/w11.mp3"
     },
     {
       "id": "tr-2-21-w12",
       "text": "Kazakistan",
       "ru": "Казахстан",
+      "kk": "Қазақстан",
       "audio": "tr/2-21/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Паспортный контроль (1/2): разыграйте вопрос о происхождении и ответ про Россию:",
+          "prompt_kk": "Төлқұжат бақылауы (1/2): қай елден екеніңіз туралы сұрақ пен Ресей туралы жауапты ойнап айтыңыз:",
           "target_text": "Nerelisin? Rusyalıyım. Ben Rusya'danım.",
           "translation_ru": "Откуда ты родом? Я из России. Я из России.",
+          "translation_kk": "Қайдансың? Ресейлікпін. Мен Ресейденмін.",
           "explain_ru": "После названия страны (имя собственное) перед падежным окончанием ставится апостроф: Rusya'danım.",
+          "explain_kk": "Ел атауынан (жалқы есімнен) кейін септік жалғауының алдында апостроф қойылады: Rusya'danım.",
           "audio": "tr/2-21/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Паспортный контроль (2/2): повторите формы происхождения с аффиксом -lı/-li:",
+          "prompt_kk": "Төлқұжат бақылауы (2/2): -lı/-li жұрнағымен шыққан жерді білдіретін тұлғаларды қайталаңыз:",
           "target_text": "Almanyalıyım, Amerikalıyım, Çinliyim, Japonyalıyım.",
           "translation_ru": "Я из Германии, я из Америки, я из Китая, я из Японии.",
+          "translation_kk": "Мен германиялықпын, америкалықпын, қытайлықпын, жапониялықпын.",
           "explain_ru": "Аффикс -lı/-li/-lu/-lü обозначает принадлежность к месту; после Almanya, Amerika, Çin, Japonya в речи также часто говорят Almanya'danım, Çin'denim.",
+          "explain_kk": "-lı/-li/-lu/-lü жұрнағы жерге қатыстылықты білдіреді (қазақша -лық/-лік сияқты); сөйлеуде Almanya'danım, Çin'denim деп те жиі айтылады.",
           "audio": "tr/2-21/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы из Турции, а ваш друг — из Казахстана:",
+          "prompt_kk": "Өзіңіздің Түркиядан, ал досыңыздың Қазақстаннан екенін айтыңыз:",
           "target_text": "Ben Türkiye'denim, arkadaşım Kazakistan'dan.",
           "translation_ru": "Я из Турции, мой друг из Казахстана.",
+          "translation_kk": "Мен Түркияданмын, досым Қазақстаннан.",
           "explain_ru": "Türkiye — мягкие гласные (-den), Kazakistan — твёрдые (-dan).",
+          "explain_kk": "Türkiye — жіңішке дауысты (-den), Kazakistan — жуан дауысты (-dan).",
           "audio": "tr/2-21/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите европейские страны вслух:",
+          "prompt_kk": "Еуропа елдерін дауыстап атаңыз:",
           "target_text": "İngiltere, Fransa, İtalya, İspanya.",
           "translation_ru": "Англия, Франция, Италия, Испания.",
+          "translation_kk": "Англия, Франция, Италия, Испания.",
           "explain_ru": "Обратите внимание на заглавную букву İ с точкой в словах İngiltere, İtalya, İspanya.",
+          "explain_kk": "İngiltere, İtalya, İspanya сөздеріндегі нүктелі бас İ әрпіне назар аударыңыз.",
           "audio": "tr/2-21/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Она из Украины, а он из Англии»:",
+          "prompt_kk": "«Ол Украинадан, ал ол Англиядан» деп айтыңыз:",
           "target_text": "O Ukrayna'dan, o İngiltere'den.",
           "translation_ru": "Она из Украины, а он из Англии.",
+          "translation_kk": "Ол Украинадан, ол Англиядан.",
           "explain_ru": "Ukrayna'dan — из Украины, İngiltere'den — из Англии.",
+          "explain_kk": "Ukrayna'dan — Украинадан, İngiltere'den — Англиядан.",
           "audio": "tr/2-21/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваши друзья из Италии и Японии:",
+          "prompt_kk": "Достарыңыздың Италия мен Жапониядан екенін айтыңыз:",
           "target_text": "Arkadaşlarım İtalya'dan ve Japonya'dan.",
           "translation_ru": "Мои друзья из Италии и из Японии.",
+          "translation_kk": "Менің достарым Италиядан және Жапониядан.",
           "explain_ru": "İtalya'dan — из Италии, Japonya'dan — из Японии.",
+          "explain_kk": "İtalya'dan — Италиядан, Japonya'dan — Жапониядан.",
           "audio": "tr/2-21/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите нового знакомого, откуда он, и скажите про Казахстан:",
+          "prompt_kk": "Жаңа танысыңыздан қайдан екенін сұрап, Қазақстаннан екеніңізді айтыңыз:",
           "target_text": "Siz nerelisiniz? Biz Kazakistan'danız.",
           "translation_ru": "Откуда вы родом? Мы из Казахстана.",
+          "translation_kk": "Сіз қайдансыз? Біз Қазақстаннанбыз.",
           "explain_ru": "Kazakistan + 'dan + ız (мы) = Kazakistan'danız.",
+          "explain_kk": "Kazakistan + 'dan + ız (біз) = Kazakistan'danız.",
           "audio": "tr/2-21/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мой брат живёт в Испании, а сестра в Китае»:",
+          "prompt_kk": "«Менің ағам Испанияда, ал әпкем Қытайда тұрады» деп айтыңыз:",
           "target_text": "Abim İspanya'da, ablam Çin'de yaşıyor.",
           "translation_ru": "Мой старший брат живёт в Испании, а старшая сестра — в Китае.",
+          "translation_kk": "Ағам Испанияда, әпкем Қытайда тұрады.",
           "explain_ru": "Местный падеж со странами тоже пишется через апостроф: İspanya'da, Çin'de.",
+          "explain_kk": "Ел атауларымен жатыс септігі де апостроф арқылы жазылады: İspanya'da, Çin'de.",
           "audio": "tr/2-21/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Откуда они? Прослушайте аудио и ответьте: кто из Германии?",
+          "prompt_kk": "Олар қайдан? Аудионы тыңдап, кімнің Германиядан екенін табыңыз:",
           "transcript": "Ben Türkiye'denim. O Almanya'dan. Onlar Fransa'dan.",
           "options": [
             "он / она (O Almanya'dan)",
@@ -180,8 +218,15 @@
             "они (Onlar Fransa'dan)",
             "мы"
           ],
+          "options_kk": [
+            "ол (O Almanya'dan)",
+            "мен (Ben Türkiye'denim)",
+            "олар (Onlar Fransa'dan)",
+            "біз"
+          ],
           "correct_index": 0,
           "explain_ru": "O Almanya'dan — Он/она из Германии. Я из Турции, они из Франции.",
+          "explain_kk": "O Almanya'dan — Ол Германиядан. Мен Түркияданмын, олар Франциядан.",
           "audio": "tr/2-21/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Прослушайте и выберите, откуда друзья Али:",
+          "prompt_kk": "Тыңдап, Әлидің достары қайдан келетінін таңдаңыз:",
           "transcript": "Ali'nin arkadaşları İngiltere'den ve İtalya'dan geliyor.",
           "options": [
             "из Англии и Италии",
@@ -196,8 +242,15 @@
             "из Китая и Японии",
             "из России и Казахстана"
           ],
+          "options_kk": [
+            "Англиядан және Италиядан",
+            "Испаниядан және Франциядан",
+            "Қытайдан және Жапониядан",
+            "Ресейден және Қазақстаннан"
+          ],
           "correct_index": 0,
           "explain_ru": "İngiltere'den — из Англии, İtalya'dan — из Италии.",
+          "explain_kk": "İngiltere'den — Англиядан, İtalya'dan — Италиядан.",
           "audio": "tr/2-21/ls-02.mp3"
         },
         {
@@ -205,9 +258,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите название страны по-турецки:",
+          "prompt_kk": "Тыңдап, ел атауын түрікше жазыңыз:",
           "transcript": "Japonya",
-          "accepted": ["Japonya"],
+          "accepted": [
+            "Japonya"
+          ],
           "explain_ru": "Japonya — Япония.",
+          "explain_kk": "Japonya — Жапония.",
           "audio": "tr/2-21/ls-03.mp3"
         },
         {
@@ -215,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите название страны по-турецки:",
+          "prompt_kk": "Тыңдап, ел атауын түрікше жазыңыз:",
           "transcript": "Ukrayna",
-          "accepted": ["Ukrayna"],
+          "accepted": [
+            "Ukrayna"
+          ],
           "explain_ru": "Ukrayna — Украина.",
+          "explain_kk": "Ukrayna — Украина.",
           "audio": "tr/2-21/ls-04.mp3"
         },
         {
@@ -225,6 +286,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда едет Айше и откуда её друг?",
+          "prompt_kk": "Айше қайда барады және оның досы қайдан келеді?",
           "transcript": "Ayşe İspanya'ya gidiyor. Arkadaşı Amerika'dan geliyor.",
           "options": [
             "Айше едет в Испанию, её друг приезжает из Америки",
@@ -232,8 +294,15 @@
             "Айше едет в Италию, её друг из Англии",
             "Айше едет в Китай, её друг из Франции"
           ],
+          "options_kk": [
+            "Айше Испанияға барады, оның досы Америкадан келеді",
+            "Айше Америкаға барады, оның досы Испаниядан",
+            "Айше Италияға барады, оның досы Англиядан",
+            "Айше Қытайға барады, оның досы Франциядан"
+          ],
           "correct_index": 0,
           "explain_ru": "İspanya'ya gidiyor — едет в Испанию; Amerika'dan geliyor — приезжает из Америки.",
+          "explain_kk": "İspanya'ya gidiyor — Испанияға барады; Amerika'dan geliyor — Америкадан келеді.",
           "audio": "tr/2-21/ls-05.mp3"
         },
         {
@@ -241,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите название страны по-турецки:",
+          "prompt_kk": "Тыңдап, ел атауын түрікше жазыңыз:",
           "transcript": "Kazakistan",
-          "accepted": ["Kazakistan"],
+          "accepted": [
+            "Kazakistan"
+          ],
           "explain_ru": "Kazakistan — Казахстан.",
+          "explain_kk": "Kazakistan — Қазақстан.",
           "audio": "tr/2-21/ls-06.mp3"
         },
         {
@@ -251,6 +324,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где сейчас живёт семья Мехмета?",
+          "prompt_kk": "Мехмет қайдан және қазір қайда жұмыс істейді?",
           "transcript": "Mehmet Türkiye'den ama şimdi Almanya'da çalışıyor.",
           "options": [
             "Мехмет из Турции, но сейчас работает в Германии",
@@ -258,8 +332,15 @@
             "Мехмет из Франции и работает в Англии",
             "Мехмет из России и работает в Китае"
           ],
+          "options_kk": [
+            "Мехмет Түркиядан, бірақ қазір Германияда жұмыс істейді",
+            "Мехмет Германиядан, бірақ Түркияда жұмыс істейді",
+            "Мехмет Франциядан және Англияда жұмыс істейді",
+            "Мехмет Ресейден және Қытайда жұмыс істейді"
+          ],
           "correct_index": 0,
           "explain_ru": "Türkiye'den (из Турции) ama şimdi Almanya'da çalışıyor (но сейчас работает в Германии).",
+          "explain_kk": "Türkiye'den (Түркиядан) ama şimdi Almanya'da çalışıyor (бірақ қазір Германияда жұмыс істейді).",
           "audio": "tr/2-21/ls-07.mp3"
         },
         {
@@ -267,9 +348,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите название страны по-турецки:",
+          "prompt_kk": "Тыңдап, ел атауын түрікше жазыңыз:",
           "transcript": "İngiltere",
-          "accepted": ["İngiltere"],
+          "accepted": [
+            "İngiltere"
+          ],
           "explain_ru": "İngiltere — Англия (пишется с заглавной İ с точкой).",
+          "explain_kk": "İngiltere — Англия (нүктелі бас İ әрпімен жазылады).",
           "audio": "tr/2-21/ls-08.mp3"
         }
       ]
@@ -281,9 +366,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите исходный падеж и личное окончание (1/3): «Ben Rusya___» («Я из России»):",
+          "prompt_kk": "Шығыс септігі мен жіктік жалғауын қосыңыз (1/3): «Ben Rusya___» («Мен Ресейденмін»):",
           "source_text": "Ben Rusya___",
-          "accepted": ["Rusya'danım", "Ben Rusya'danım"],
+          "accepted": [
+            "Rusya'danım",
+            "Ben Rusya'danım"
+          ],
           "explain_ru": "Rusya (твёрдая a) + 'dan + ım (1-е лицо ед. ч.) = Rusya'danım.",
+          "explain_kk": "Rusya (жуан a) + 'dan + ım (1-жақ жекеше) = Rusya'danım.",
           "audio": null
         },
         {
@@ -291,9 +381,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите исходный падеж (2/3): «O Çin___» («Он/она из Китая»):",
+          "prompt_kk": "Шығыс септігін қосыңыз (2/3): «O Çin___» («Ол Қытайдан»):",
           "source_text": "O Çin___",
-          "accepted": ["Çin'den", "O Çin'den"],
+          "accepted": [
+            "Çin'den",
+            "O Çin'den"
+          ],
           "explain_ru": "Çin (мягкая i, звонкая n) + 'den = Çin'den.",
+          "explain_kk": "Çin (жіңішке i, үнді n) + 'den = Çin'den.",
           "audio": null
         },
         {
@@ -301,9 +396,16 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите исходный падеж (3/3): «Biz Amerika___» («Мы из Америки»):",
+          "prompt_kk": "Шығыс септігін қосыңыз (3/3): «Biz Amerika___» («Біз Америкаданбыз»):",
           "source_text": "Biz Amerika___",
-          "accepted": ["Amerika'dan", "Amerika'danız", "Biz Amerika'dan", "Biz Amerika'danız"],
+          "accepted": [
+            "Amerika'dan",
+            "Amerika'danız",
+            "Biz Amerika'dan",
+            "Biz Amerika'danız"
+          ],
           "explain_ru": "Amerika + 'dan = Amerika'dan; с полным личным аффиксом множественного числа — Amerika'danız.",
+          "explain_kk": "Amerika + 'dan = Amerika'dan; көпше 1-жақ жіктік жалғауымен — Amerika'danız.",
           "audio": null
         },
         {
@@ -311,13 +413,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините страны с их переводом (часть 1):",
+          "prompt_kk": "Елдерді аудармасымен сәйкестендіріңіз (1-бөлім):",
           "pairs": [
-            { "left": "Rusya", "right": "Россия" },
-            { "left": "Türkiye", "right": "Турция" },
-            { "left": "Almanya", "right": "Германия" },
-            { "left": "Fransa", "right": "Франция" }
+            {
+              "left": "Rusya",
+              "right": "Россия"
+            },
+            {
+              "left": "Türkiye",
+              "right": "Турция"
+            },
+            {
+              "left": "Almanya",
+              "right": "Германия"
+            },
+            {
+              "left": "Fransa",
+              "right": "Франция"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "Rusya",
+              "right": "Ресей"
+            },
+            {
+              "left": "Türkiye",
+              "right": "Түркия"
+            },
+            {
+              "left": "Almanya",
+              "right": "Германия"
+            },
+            {
+              "left": "Fransa",
+              "right": "Франция"
+            }
           ],
           "explain_ru": "Rusya — Россия, Türkiye — Турция, Almanya — Германия, Fransa — Франция.",
+          "explain_kk": "Rusya — Ресей, Türkiye — Түркия, Almanya — Германия, Fransa — Франция.",
           "audio": null
         },
         {
@@ -325,13 +459,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините страны с их переводом (часть 2):",
+          "prompt_kk": "Елдерді аудармасымен сәйкестендіріңіз (2-бөлім):",
           "pairs": [
-            { "left": "İngiltere", "right": "Англия" },
-            { "left": "İtalya", "right": "Италия" },
-            { "left": "İspanya", "right": "Испания" },
-            { "left": "Ukrayna", "right": "Украина" }
+            {
+              "left": "İngiltere",
+              "right": "Англия"
+            },
+            {
+              "left": "İtalya",
+              "right": "Италия"
+            },
+            {
+              "left": "İspanya",
+              "right": "Испания"
+            },
+            {
+              "left": "Ukrayna",
+              "right": "Украина"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "İngiltere",
+              "right": "Англия"
+            },
+            {
+              "left": "İtalya",
+              "right": "Италия"
+            },
+            {
+              "left": "İspanya",
+              "right": "Испания"
+            },
+            {
+              "left": "Ukrayna",
+              "right": "Украина"
+            }
           ],
           "explain_ru": "İngiltere — Англия, İtalya — Италия, İspanya — Испания, Ukrayna — Украина.",
+          "explain_kk": "İngiltere — Англия, İtalya — Италия, İspanya — Испания, Ukrayna — Украина.",
           "audio": null
         },
         {
@@ -339,13 +505,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините страны с их переводом (часть 3):",
+          "prompt_kk": "Елдерді аудармасымен сәйкестендіріңіз (3-бөлім):",
           "pairs": [
-            { "left": "Amerika", "right": "Америка" },
-            { "left": "Çin", "right": "Китай" },
-            { "left": "Japonya", "right": "Япония" },
-            { "left": "Kazakistan", "right": "Казахстан" }
+            {
+              "left": "Amerika",
+              "right": "Америка"
+            },
+            {
+              "left": "Çin",
+              "right": "Китай"
+            },
+            {
+              "left": "Japonya",
+              "right": "Япония"
+            },
+            {
+              "left": "Kazakistan",
+              "right": "Казахстан"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "Amerika",
+              "right": "Америка"
+            },
+            {
+              "left": "Çin",
+              "right": "Қытай"
+            },
+            {
+              "left": "Japonya",
+              "right": "Жапония"
+            },
+            {
+              "left": "Kazakistan",
+              "right": "Қазақстан"
+            }
           ],
           "explain_ru": "Amerika — Америка, Çin — Китай, Japonya — Япония, Kazakistan — Казахстан.",
+          "explain_kk": "Amerika — Америка, Çin — Қытай, Japonya — Жапония, Kazakistan — Қазақстан.",
           "audio": null
         },
         {
@@ -353,10 +551,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Мой друг приезжает из Франции»:",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Менің досым Франциядан келеді»:",
           "source_text": "Мой друг приезжает из Франции.",
-          "bank": ["geliyor", "Fransa'dan", "arkadaşım"],
-          "accepted": ["Arkadaşım Fransa'dan geliyor"],
+          "source_text_kk": "Менің досым Франциядан келеді.",
+          "bank": [
+            "geliyor",
+            "Fransa'dan",
+            "arkadaşım"
+          ],
+          "accepted": [
+            "Arkadaşım Fransa'dan geliyor"
+          ],
           "explain_ru": "Подлежащее в начале, сказуемое geliyor в конце: Arkadaşım Fransa'dan geliyor.",
+          "explain_kk": "Бастауыш басында, баяндауыш geliyor соңында тұрады: Arkadaşım Fransa'dan geliyor.",
           "audio": null
         },
         {
@@ -364,9 +571,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку гармонии гласных в предложении «Я из Турции»:",
+          "prompt_kk": "«Мен Түркияданмын» сөйлеміндегі үндестік заңының қатесін түзетіңіз:",
           "buggy_text": "Ben Türkiye'danım.",
-          "accepted": ["Ben Türkiye'denim."],
+          "accepted": [
+            "Ben Türkiye'denim."
+          ],
           "explain_ru": "В слове Türkiye последняя гласная e (мягкая), поэтому нужны мягкие аффиксы -den и -im: Türkiye'denim.",
+          "explain_kk": "Türkiye сөзіндегі соңғы дауысты — жіңішке e, сондықтан жіңішке -den және -im жалғанады: Türkiye'denim.",
           "audio": null
         }
       ]
@@ -378,21 +589,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В классе: прочитайте текст и ответьте на вопрос (aynı — один и тот же, ders çalışıyor — учится):",
+          "prompt_kk": "Сыныпта: мәтінді оқып, сұраққа жауап беріңіз (aynı — бірдей/сол, ders çalışıyor — оқиды):",
           "passage": "Ayşe Türkiye'den, Hans Almanya'dan, Maria İspanya'dan. Hepsi aynı okulda ders çalışıyor.",
           "questions": [
             {
               "question_ru": "Откуда Мария?",
+              "question_kk": "Мария қайдан?",
               "options": [
                 "из Испании (İspanya'dan)",
                 "из Германии (Almanya'dan)",
                 "из Турции (Türkiye'den)",
                 "из Италии (İtalya'dan)"
               ],
+              "options_kk": [
+                "Испаниядан (İspanya'dan)",
+                "Германиядан (Almanya'dan)",
+                "Түркиядан (Türkiye'den)",
+                "Италиядан (İtalya'dan)"
+              ],
               "correct_index": 0,
-              "accepted": ["из Испании", "Испания", "İspanya'dan"]
+              "accepted": [
+                "из Испании",
+                "Испания",
+                "İspanya'dan"
+              ],
+              "accepted_kk": [
+                "Испаниядан",
+                "Испания",
+                "İspanya'dan"
+              ]
             }
           ],
           "explain_ru": "Maria İspanya'dan — Мария из Испании.",
+          "explain_kk": "Maria İspanya'dan — Мария Испаниядан.",
           "audio": null
         },
         {
@@ -400,10 +629,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму «из Китая»:",
+          "prompt_kk": "«Қытайдан» тұлғасының дұрыс нұсқасын таңдаңыз:",
           "question_text": "O ___ geliyor.",
-          "options": ["Çin'den", "Çin'dan", "Çin'ten", "Çin'tan"],
+          "options": [
+            "Çin'den",
+            "Çin'dan",
+            "Çin'ten",
+            "Çin'tan"
+          ],
           "correct_index": 0,
           "explain_ru": "В слове Çin последняя гласная i (мягкая), а n — звонкий согласный, поэтому Çin'den.",
+          "explain_kk": "Çin сөзіндегі соңғы дауысты — жіңішке i, ал n — үнді дауыссыз, сондықтан Çin'den.",
           "audio": null
         },
         {
@@ -411,10 +647,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какую страну обозначает слово «İngiltere»?",
+          "prompt_kk": "«İngiltere» сөзі қай елді білдіреді?",
           "question_text": "İngiltere",
-          "options": ["Англия", "Италия", "Испания", "Германия"],
+          "options": [
+            "Англия",
+            "Италия",
+            "Испания",
+            "Германия"
+          ],
+          "options_kk": [
+            "Англия",
+            "Италия",
+            "Испания",
+            "Германия"
+          ],
           "correct_index": 0,
           "explain_ru": "İngiltere — Англия.",
+          "explain_kk": "İngiltere — Англия.",
           "audio": "tr/2-21/w05.mp3"
         },
         {
@@ -422,21 +671,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог в аэропорту и ответьте на вопрос:",
+          "prompt_kk": "Әуежайдағы қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Merhaba! Sen nerelisin?\n— Ben Kazakistan'danım. Arkadaşım Ukrayna'dan. Ya sen?\n— Ben Japonya'danım ama şimdi İtalya'da yaşıyorum.",
           "questions": [
             {
               "question_ru": "Где сейчас живёт второй собеседник?",
+              "question_kk": "Екінші сұхбаттасушы қазір қайда тұрады?",
               "options": [
                 "в Италии (İtalya'da)",
                 "в Японии (Japonya'da)",
                 "в Казахстане (Kazakistan'da)",
                 "в Украине (Ukrayna'da)"
               ],
+              "options_kk": [
+                "Италияда (İtalya'da)",
+                "Жапонияда (Japonya'da)",
+                "Қазақстанда (Kazakistan'da)",
+                "Украинада (Ukrayna'da)"
+              ],
               "correct_index": 0,
-              "accepted": ["в Италии", "İtalya'da"]
+              "accepted": [
+                "в Италии",
+                "İtalya'da"
+              ],
+              "accepted_kk": [
+                "Италияда",
+                "İtalya'da"
+              ]
             }
           ],
           "explain_ru": "Ben Japonya'danım ama şimdi İtalya'da yaşıyorum — Я из Японии, но сейчас живу в Италии.",
+          "explain_kk": "Ben Japonya'danım ama şimdi İtalya'da yaşıyorum — Мен Жапонияданмын, бірақ қазір Италияда тұрамын.",
           "audio": null
         },
         {
@@ -444,11 +709,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните название страны «Казахстан» и форму с исходным падежом:",
+          "prompt_kk": "«Қазақстан» атауын және шығыс септігіндегі тұлғасын есте сақтаңыз:",
           "target_text": "Kazakistan",
           "translation_ru": "Казахстан",
+          "translation_kk": "Қазақстан",
           "example_text": "Ben Kazakistan'danım.",
           "example_ru": "Я из Казахстана.",
+          "example_kk": "Мен Қазақстаннанмын.",
           "explain_ru": "Последняя гласная a (твёрдая), поэтому используется окончание -dan: Kazakistan'danım.",
+          "explain_kk": "Соңғы дауысты — жуан a, сондықтан -dan жалғанады: Kazakistan'danım.",
           "audio": "tr/2-21/w12.mp3"
         },
         {
@@ -456,6 +725,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает вопрос «Sen nerelisin?»?",
+          "prompt_kk": "«Sen nerelisin?» сұрағы нені білдіреді?",
           "question_text": "Sen nerelisin?",
           "options": [
             "Откуда ты родом?",
@@ -463,8 +733,15 @@
             "Куда ты идёшь?",
             "Сколько тебе лет?"
           ],
+          "options_kk": [
+            "Сен қайдансың?",
+            "Сен қазір қайдасың?",
+            "Сен қайда барасың?",
+            "Сен неше жастасың?"
+          ],
           "correct_index": 0,
           "explain_ru": "Nerelisin — откуда ты родом (от nere + -li + -sin).",
+          "explain_kk": "Nerelisin — қайдансың, қай жерліксің (nere + -li + -sin).",
           "audio": null
         },
         {
@@ -472,9 +749,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не название страны):",
-          "items": ["Fransa", "Almanya", "Rusya", "memleket"],
+          "prompt_kk": "Артық сөзді табыңыз (ел атауы емес):",
+          "items": [
+            "Fransa",
+            "Almanya",
+            "Rusya",
+            "memleket"
+          ],
           "odd_index": 3,
           "explain_ru": "Memleket — родина (общее существительное), а Fransa, Almanya и Rusya — названия стран.",
+          "explain_kk": "Memleket — отан/мемлекет (жалпы зат есім), ал Fransa, Almanya және Rusya — ел атаулары.",
           "audio": null
         },
         {
@@ -482,6 +766,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод предложения «Onlar Amerika'dan ve Ukrayna'dan geliyor»:",
+          "prompt_kk": "«Onlar Amerika'dan ve Ukrayna'dan geliyor» сөйлемінің дұрыс аудармасын таңдаңыз:",
           "question_text": "Onlar Amerika'dan ve Ukrayna'dan geliyor.",
           "options": [
             "Они приезжают из Америки и Украины.",
@@ -489,8 +774,15 @@
             "Мы живём в Америке и Украине.",
             "Они из Англии и Испании."
           ],
+          "options_kk": [
+            "Олар Америкадан және Украинадан келеді.",
+            "Олар Америка мен Украинаға барады.",
+            "Біз Америка мен Украинада тұрамыз.",
+            "Олар Англия мен Испаниядан."
+          ],
           "correct_index": 0,
           "explain_ru": "Amerika'dan — из Америки, Ukrayna'dan — из Украины, geliyor — приезжают.",
+          "explain_kk": "Amerika'dan — Америкадан, Ukrayna'dan — Украинадан, geliyor — келеді.",
           "audio": null
         }
       ]

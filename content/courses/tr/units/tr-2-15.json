@@ -5,6 +5,7 @@
   "order": 15,
   "slug": "2-15-complex-sentences",
   "title_ru": "Сложные предложения",
+  "title_kk": "Құрмалас сөйлемдер",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-15-w01",
       "text": "ve",
       "ru": "и",
+      "kk": "және",
       "audio": "tr/2-15/w01.mp3"
     },
     {
       "id": "tr-2-15-w02",
       "text": "ama",
       "ru": "но",
+      "kk": "бірақ",
       "audio": "tr/2-15/w02.mp3"
     },
     {
       "id": "tr-2-15-w03",
       "text": "fakat",
       "ru": "однако",
+      "kk": "алайда",
       "audio": "tr/2-15/w03.mp3"
     },
     {
       "id": "tr-2-15-w04",
       "text": "çünkü",
       "ru": "потому что",
+      "kk": "себебі, өйткені",
       "audio": "tr/2-15/w04.mp3"
     },
     {
       "id": "tr-2-15-w05",
       "text": "ya da",
       "ru": "или",
+      "kk": "немесе",
       "audio": "tr/2-15/w05.mp3"
     },
     {
       "id": "tr-2-15-w06",
       "text": "ayrıca",
       "ru": "кроме того",
+      "kk": "бұдан басқа, сонымен қатар",
       "audio": "tr/2-15/w06.mp3"
     },
     {
       "id": "tr-2-15-w07",
       "text": "sonra",
       "ru": "потом",
+      "kk": "сосын, кейін",
       "audio": "tr/2-15/w07.mp3"
     },
     {
       "id": "tr-2-15-w08",
       "text": "önce",
       "ru": "сначала",
+      "kk": "алдымен, бұрын",
       "audio": "tr/2-15/w08.mp3"
     },
     {
       "id": "tr-2-15-w09",
       "text": "yani",
       "ru": "то есть",
+      "kk": "яғни",
       "audio": "tr/2-15/w09.mp3"
     },
     {
       "id": "tr-2-15-w10",
       "text": "bu yüzden",
       "ru": "поэтому",
+      "kk": "сондықтан",
       "audio": "tr/2-15/w10.mp3"
     },
     {
       "id": "tr-2-15-w11",
       "text": "belki",
       "ru": "может быть",
+      "kk": "мүмкін, бәлкім",
       "audio": "tr/2-15/w11.mp3"
     },
     {
       "id": "tr-2-15-w12",
       "text": "için",
       "ru": "для/ради",
+      "kk": "үшін",
       "audio": "tr/2-15/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Склейка фраз (1/2): соедините две части союзами ama и çünkü:",
+          "prompt_kk": "Сөйлемдерді байланыстыру (1/2): екі бөлікті ama және çünkü жалғаулықтарымен қосып айтыңыз:",
           "target_text": "Çay istiyorum ama şeker istemiyorum. Eve gidiyorum çünkü yorgunum.",
           "translation_ru": "Я хочу чай, но не хочу сахар. Я иду домой, потому что устал(а).",
+          "translation_kk": "Мен шай қалаймын, бірақ қант қаламаймын. Үйге барамын, себебі шаршадым.",
           "explain_ru": "Ama (но) вводит противопоставление, çünkü (потому что) объясняет причину.",
+          "explain_kk": "Ama (бірақ) қарсылықты білдіреді, çünkü (себебі) себебін түсіндіреді.",
           "audio": "tr/2-15/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Склейка фраз (2/2): скажите последовательность действий с önce и sonra:",
+          "prompt_kk": "Сөйлемдерді байланыстыру (2/2): önce және sonra сөздерімен әрекеттер ретін айтыңыз:",
           "target_text": "Önce kahvaltı yapıyorum, sonra işe gidiyorum.",
           "translation_ru": "Сначала я завтракаю, потом иду на работу.",
+          "translation_kk": "Алдымен таңғы ас ішемін, сосын жұмысқа барамын.",
           "explain_ru": "Пара önce ... sonra ... (сначала ... потом ...) задаёт чёткий порядок действий.",
+          "explain_kk": "önce ... sonra ... (алдымен ... сосын ...) жұбы әрекеттердің нақты ретін береді.",
           "audio": "tr/2-15/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Эта куртка красивая, однако дорогая; может быть, завтра куплю» (alıyorum — беру/покупаю):",
+          "prompt_kk": "«Бұл күртеше әдемі, алайда қымбат; мүмкін, ертең сатып аламын» (alıyorum — аламын) деп айтыңыз:",
           "target_text": "Bu ceket güzel fakat pahalı. Belki yarın alıyorum.",
           "translation_ru": "Эта куртка красивая, однако дорогая. Может быть, завтра куплю.",
+          "translation_kk": "Бұл күртеше әдемі, алайда қымбат. Мүмкін, ертең аламын.",
           "explain_ru": "Fakat (однако) — более книжный синоним ama; belki — может быть.",
+          "explain_kk": "Fakat (алайда) — ama сөзінің сәл кітаби синонимі; belki — мүмкін, бәлкім.",
           "audio": "tr/2-15/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я еду на автобусе или на поезде; кроме того, иду пешком»:",
+          "prompt_kk": "«Мен автобусқа немесе пойызға мінемін, сонымен қатар аздап жаяу жүремін» деп айтыңыз:",
           "target_text": "Otobüse ya da trene biniyorum, ayrıca biraz yürüyorum.",
           "translation_ru": "Я сажусь в автобус или поезд, кроме того, немного иду пешком.",
+          "translation_kk": "Мен автобусқа немесе пойызға мінемін, сонымен қатар аздап жаяу жүремін.",
           "explain_ru": "Ya da — или (пишется раздельно), ayrıca — кроме того.",
+          "explain_kk": "Ya da — немесе (бөлек жазылады), ayrıca — бұдан басқа, сонымен қатар.",
           "audio": "tr/2-15/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Этот подарок для тебя, то есть твой»:",
+          "prompt_kk": "«Бұл сыйлық сен үшін, яғни сенікі» деп айтыңыз:",
           "target_text": "Bu hediye senin için, yani senin.",
           "translation_ru": "Этот подарок для тебя, то есть твой.",
+          "translation_kk": "Бұл сыйлық сен үшін, яғни сенікі.",
           "explain_ru": "Послелог için с личными местоимениями требует родительного падежа: benim için, senin için, onun için. Yani — то есть.",
+          "explain_kk": "için шылауы жіктеу есімдіктерімен ілік септігін талап етеді: benim için, senin için, onun için. Yani — яғни.",
           "audio": "tr/2-15/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Погода (hava) холодная, поэтому я надеваю пальто и свитер»:",
+          "prompt_kk": "«Ауа райы (hava) суық, сондықтан мен пальто мен жемпір киемін» деп айтыңыз:",
           "target_text": "Hava soğuk, bu yüzden mont ve kazak giyiyorum.",
           "translation_ru": "Погода холодная, поэтому я надеваю пальто и свитер.",
+          "translation_kk": "Ауа райы суық, сондықтан пальто мен жемпір киемін.",
           "explain_ru": "Bu yüzden — поэтому, по этой причине.",
+          "explain_kk": "Bu yüzden — сондықтан, осы себепті.",
           "audio": "tr/2-15/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я покупаю цветы для мамы, потому что сегодня её день» (günü — её день):",
+          "prompt_kk": "«Мен анам үшін гүл аламын, себебі бүгін ол бақытты» деп айтыңыз:",
           "target_text": "Annem için çiçek alıyorum çünkü bugün mutlu.",
           "translation_ru": "Я беру цветы для мамы, потому что сегодня она счастлива.",
+          "translation_kk": "Мен анам үшін гүл аламын, себебі бүгін ол бақытты.",
           "explain_ru": "С существительными послелог için стоит после начальной формы: annem için (для моей мамы).",
+          "explain_kk": "Зат есімдермен için шылауы атау тұлғадан кейін тұрады (қазақша «анам үшін» сияқты): annem için.",
           "audio": "tr/2-15/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Урок в девять, то есть рано; может быть, поеду на автобусе»:",
+          "prompt_kk": "«Сабақ тоғызда, яғни ерте; мүмкін, автобусқа мінемін» деп айтыңыз:",
           "target_text": "Ders saat dokuzda, yani erken. Belki otobüse biniyorum.",
           "translation_ru": "Урок в девять, то есть рано. Может быть, сяду в автобус.",
+          "translation_kk": "Сабақ сағат тоғызда, яғни ерте. Мүмкін, автобусқа мінемін.",
           "explain_ru": "Yani (то есть) поясняет мысль, belki (может быть) выражает предположение.",
+          "explain_kk": "Yani (яғни) ойды нақтылайды, belki (мүмкін) болжамды білдіреді.",
           "audio": "tr/2-15/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Причина и следствие: прослушайте скрипт и ответьте, почему говорящий рано ложится спать?",
+          "prompt_kk": "Себеп пен салдар: аудионы тыңдап, сөйлеушінің неге ерте жататынын табыңыз:",
           "transcript": "Önce kahvaltı yapıyorum, sonra işe gidiyorum. Yorgunum, bu yüzden erken yatıyorum.",
           "options": [
             "потому что устал (yorgunum)",
@@ -180,8 +218,15 @@
             "потому что завтракает вечером",
             "потому что погода холодная"
           ],
+          "options_kk": [
+            "себебі шаршаған (yorgunum)",
+            "себебі концертке барады",
+            "себебі кешке таңғы ас ішеді",
+            "себебі ауа райы суық"
+          ],
           "correct_index": 0,
           "explain_ru": "Yorgunum, bu yüzden erken yatıyorum — Я устал, поэтому рано ложусь.",
+          "explain_kk": "Yorgunum, bu yüzden erken yatıyorum — Шаршадым, сондықтан ерте жатамын.",
           "audio": "tr/2-15/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите союз «потому что»:",
+          "prompt_kk": "«Себебі» жалғаулығын тыңдап, түрікше жазыңыз:",
           "transcript": "çünkü",
-          "accepted": ["çünkü"],
+          "accepted": [
+            "çünkü"
+          ],
           "explain_ru": "Çünkü — потому что.",
+          "explain_kk": "Çünkü — себебі, өйткені.",
           "audio": "tr/2-15/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «однако»:",
+          "prompt_kk": "«Алайда» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "fakat",
-          "accepted": ["fakat"],
+          "accepted": [
+            "fakat"
+          ],
           "explain_ru": "Fakat — однако.",
+          "explain_kk": "Fakat — алайда.",
           "audio": "tr/2-15/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано об Али и его планах?",
+          "prompt_kk": "Әли мен оның жоспарлары туралы не айтылған?",
           "transcript": "Ali belki parka ya da müzeye gidiyor. Ayrıca arkadaşı için kitap alıyor.",
           "options": [
             "может пойти в парк или музей, а ещё покупает книгу для друга",
@@ -216,8 +270,15 @@
             "не хочет идти в парк, потому что устал",
             "сначала идёт в банк, потом в больницу"
           ],
+          "options_kk": [
+            "саябаққа не мұражайға баруы мүмкін, сонымен қатар досы үшін кітап алады",
+            "жұмысқа барады және анасы үшін нан алады",
+            "шаршағандықтан саябаққа барғысы келмейді",
+            "алдымен банкке, сосын ауруханаға барады"
+          ],
           "correct_index": 0,
           "explain_ru": "Belki (может быть), ya da (или), ayrıca (кроме того), arkadaşı için (для друга).",
+          "explain_kk": "Belki (мүмкін), ya da (немесе), ayrıca (бұдан басқа), arkadaşı için (досы үшін).",
           "audio": "tr/2-15/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите союз «кроме того»:",
+          "prompt_kk": "«Бұдан басқа» жалғаулығын тыңдап, түрікше жазыңыз:",
           "transcript": "ayrıca",
-          "accepted": ["ayrıca"],
+          "accepted": [
+            "ayrıca"
+          ],
           "explain_ru": "Ayrıca — кроме того, к тому же.",
+          "explain_kk": "Ayrıca — бұдан басқа, сонымен қатар.",
           "audio": "tr/2-15/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите связку «поэтому»:",
+          "prompt_kk": "«Сондықтан» байланыстырушысын тыңдап, түрікше жазыңыз:",
           "transcript": "bu yüzden",
-          "accepted": ["bu yüzden"],
+          "accepted": [
+            "bu yüzden"
+          ],
           "explain_ru": "Bu yüzden — поэтому (дословно: «по этой причине»).",
+          "explain_kk": "Bu yüzden — сондықтан (сөзбе-сөз: «осы себепті»).",
           "audio": "tr/2-15/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Айше не берёт эту сумку?",
+          "prompt_kk": "Айше бұл сөмкені неге алмайды?",
           "transcript": "Bu çanta çok güzel fakat çok pahalı, yani ucuz değil.",
           "options": [
             "она красивая, но очень дорогая (не дешёвая)",
@@ -252,8 +322,15 @@
             "она маленькая и тяжёлая",
             "она закрыта в магазине"
           ],
+          "options_kk": [
+            "ол әдемі, бірақ өте қымбат (арзан емес)",
+            "ол кір және ескі",
+            "ол кішкентай және ауыр",
+            "ол дүкенде жабық тұр"
+          ],
           "correct_index": 0,
           "explain_ru": "Güzel fakat çok pahalı, yani ucuz değil — красивая, однако очень дорогая, то есть не дешёвая.",
+          "explain_kk": "Güzel fakat çok pahalı, yani ucuz değil — әдемі, алайда өте қымбат, яғни арзан емес.",
           "audio": "tr/2-15/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «может быть»:",
+          "prompt_kk": "«Мүмкін» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "belki",
-          "accepted": ["belki"],
+          "accepted": [
+            "belki"
+          ],
           "explain_ru": "Belki — может быть, возможно.",
+          "explain_kk": "Belki — мүмкін, бәлкім.",
           "audio": "tr/2-15/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Соедини: вставьте «поэтому» в фразу «Hava soğuk, ___ mont giyiyorum»:",
+          "prompt_kk": "Қос: «Hava soğuk, ___ mont giyiyorum» сөйлеміне «сондықтан» сөзін қойыңыз:",
           "source_text": "Hava soğuk, ___ mont giyiyorum.",
-          "accepted": ["bu yüzden", "Hava soğuk, bu yüzden mont giyiyorum"],
+          "accepted": [
+            "bu yüzden",
+            "Hava soğuk, bu yüzden mont giyiyorum"
+          ],
           "explain_ru": "Погода холодная, поэтому (bu yüzden) надеваю пальто.",
+          "explain_kk": "Ауа райы суық, сондықтан (bu yüzden) пальто киемін.",
           "audio": null
         },
         {
@@ -285,9 +371,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Соедини: вставьте «но» в фразу «Su istiyorum ___ çay istemiyorum»:",
+          "prompt_kk": "Қос: «Su istiyorum ___ çay istemiyorum» сөйлеміне «бірақ» сөзін қойыңыз:",
           "source_text": "Su istiyorum ___ çay istemiyorum.",
-          "accepted": ["ama", "fakat", "Su istiyorum ama çay istemiyorum"],
+          "accepted": [
+            "ama",
+            "fakat",
+            "Su istiyorum ama çay istemiyorum"
+          ],
           "explain_ru": "Противопоставление передаётся союзом ama (или fakat).",
+          "explain_kk": "Қарсылықты мағына ama (немесе fakat) жалғаулығымен беріледі.",
           "audio": null
         },
         {
@@ -295,9 +387,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Соедини: вставьте «или» в вопрос «Çay ___ kahve?»:",
+          "prompt_kk": "Қос: «Çay ___ kahve?» сұрағына «немесе» сөзін қойыңыз:",
           "source_text": "Çay ___ kahve?",
-          "accepted": ["ya da", "Çay ya da kahve"],
+          "accepted": [
+            "ya da",
+            "Çay ya da kahve"
+          ],
           "explain_ru": "Выбор между вариантами выражается союзом ya da (или).",
+          "explain_kk": "Нұсқалар арасындағы таңдау ya da (немесе) жалғаулығымен беріледі.",
           "audio": null
         },
         {
@@ -305,13 +402,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините базовые союзы с переводом:",
+          "prompt_kk": "Негізгі жалғаулықтарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "ve", "right": "и" },
-            { "left": "ama", "right": "но" },
-            { "left": "fakat", "right": "однако" },
-            { "left": "çünkü", "right": "потому что" }
+            {
+              "left": "ve",
+              "right": "и"
+            },
+            {
+              "left": "ama",
+              "right": "но"
+            },
+            {
+              "left": "fakat",
+              "right": "однако"
+            },
+            {
+              "left": "çünkü",
+              "right": "потому что"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ve",
+              "right": "және"
+            },
+            {
+              "left": "ama",
+              "right": "бірақ"
+            },
+            {
+              "left": "fakat",
+              "right": "алайда"
+            },
+            {
+              "left": "çünkü",
+              "right": "себебі, өйткені"
+            }
           ],
           "explain_ru": "Ve — и, ama — но, fakat — однако, çünkü — потому что.",
+          "explain_kk": "Ve — және, ama — бірақ, fakat — алайда, çünkü — себебі.",
           "audio": null
         },
         {
@@ -319,13 +448,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините союзы последовательности и добавления с переводом:",
+          "prompt_kk": "Реттілік пен қосу жалғаулықтарын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "ya da", "right": "или" },
-            { "left": "ayrıca", "right": "кроме того" },
-            { "left": "önce", "right": "сначала" },
-            { "left": "sonra", "right": "потом" }
+            {
+              "left": "ya da",
+              "right": "или"
+            },
+            {
+              "left": "ayrıca",
+              "right": "кроме того"
+            },
+            {
+              "left": "önce",
+              "right": "сначала"
+            },
+            {
+              "left": "sonra",
+              "right": "потом"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ya da",
+              "right": "немесе"
+            },
+            {
+              "left": "ayrıca",
+              "right": "бұдан басқа, сонымен қатар"
+            },
+            {
+              "left": "önce",
+              "right": "алдымен, бұрын"
+            },
+            {
+              "left": "sonra",
+              "right": "сосын, кейін"
+            }
           ],
           "explain_ru": "Ya da — или, ayrıca — кроме того, önce — сначала, sonra — потом.",
+          "explain_kk": "Ya da — немесе, ayrıca — бұдан басқа, önce — алдымен, sonra — сосын.",
           "audio": null
         },
         {
@@ -333,13 +494,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините связки и послелог с переводом:",
+          "prompt_kk": "Байланыстырушы сөздер мен шылауды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "yani", "right": "то есть" },
-            { "left": "bu yüzden", "right": "поэтому" },
-            { "left": "belki", "right": "может быть" },
-            { "left": "için", "right": "для/ради" }
+            {
+              "left": "yani",
+              "right": "то есть"
+            },
+            {
+              "left": "bu yüzden",
+              "right": "поэтому"
+            },
+            {
+              "left": "belki",
+              "right": "может быть"
+            },
+            {
+              "left": "için",
+              "right": "для/ради"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yani",
+              "right": "яғни"
+            },
+            {
+              "left": "bu yüzden",
+              "right": "сондықтан"
+            },
+            {
+              "left": "belki",
+              "right": "мүмкін, бәлкім"
+            },
+            {
+              "left": "için",
+              "right": "үшін"
+            }
           ],
           "explain_ru": "Yani — то есть, bu yüzden — поэтому, belki — может быть, için — для/ради.",
+          "explain_kk": "Yani — яғни, bu yüzden — сондықтан, belki — мүмкін, için — үшін.",
           "audio": null
         },
         {
@@ -347,10 +540,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я иду домой, потому что устал»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Мен үйге барамын, себебі шаршадым»",
           "source_text": "Я иду домой, потому что устал.",
-          "bank": ["çünkü", "gidiyorum", "eve", "yorgunum"],
-          "accepted": ["Eve gidiyorum çünkü yorgunum"],
+          "source_text_kk": "Мен үйге барамын, себебі шаршадым.",
+          "bank": [
+            "çünkü",
+            "gidiyorum",
+            "eve",
+            "yorgunum"
+          ],
+          "accepted": [
+            "Eve gidiyorum çünkü yorgunum"
+          ],
           "explain_ru": "Eve gidiyorum çünkü yorgunum — Я иду домой, потому что устал.",
+          "explain_kk": "Eve gidiyorum çünkü yorgunum — Мен үйге барамын, себебі шаршадым.",
           "audio": null
         },
         {
@@ -358,9 +561,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: с послелогом «için» личное местоимение «ben» ставится в родительный падеж («Это для меня»):",
+          "prompt_kk": "Қатені түзетіңіз: «için» шылауымен «ben» жіктеу есімдігі ілік септігінде тұрады («Бұл мен үшін»):",
           "buggy_text": "Bu ben için.",
-          "accepted": ["Bu benim için."],
+          "accepted": [
+            "Bu benim için."
+          ],
           "explain_ru": "С местоимениями ben, sen, o, biz, siz послелог için требует формы benim/senin/onun/bizim/sizin için.",
+          "explain_kk": "ben, sen, o, biz, siz есімдіктерімен için шылауы benim/senin/onun/bizim/sizin için түрінде қолданылады.",
           "audio": null
         }
       ]
@@ -372,16 +579,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Утро: прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Таңертең: мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Ali çay içiyor ama Ayşe kahve içiyor. Önce kahvaltı yapıyorlar, sonra işe gidiyorlar.",
           "questions": [
             {
               "question_ru": "Что пьёт Али?",
-              "options": ["чай (çay)", "кофе (kahve)", "молоко (süt)", "воду (su)"],
+              "question_kk": "Әли не ішеді?",
+              "options": [
+                "чай (çay)",
+                "кофе (kahve)",
+                "молоко (süt)",
+                "воду (su)"
+              ],
+              "options_kk": [
+                "шай (çay)",
+                "кофе (kahve)",
+                "сүт (süt)",
+                "су (su)"
+              ],
               "correct_index": 0,
-              "accepted": ["чай", "çay"]
+              "accepted": [
+                "чай",
+                "çay"
+              ],
+              "accepted_kk": [
+                "шай",
+                "çay"
+              ]
             }
           ],
           "explain_ru": "Ali çay içiyor ama Ayşe kahve içiyor — Али пьёт чай, а Айше пьёт кофе.",
+          "explain_kk": "Ali çay içiyor ama Ayşe kahve içiyor — Әли шай ішеді, ал Айше кофе ішеді.",
           "audio": null
         },
         {
@@ -389,6 +617,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются «çünkü» и «bu yüzden»?",
+          "prompt_kk": "«çünkü» мен «bu yüzden» сөздерінің айырмашылығы неде?",
           "question_text": "çünkü vs bu yüzden",
           "options": [
             "çünkü вводит причину («потому что»), а bu yüzden — следствие («поэтому»)",
@@ -396,8 +625,15 @@
             "Они полностью взаимозаменяемы в любом месте",
             "çünkü значит «сначала», а bu yüzden — «потом»"
           ],
+          "options_kk": [
+            "çünkü себепті («себебі»), ал bu yüzden салдарды («сондықтан») білдіреді",
+            "çünkü «немесе», ал bu yüzden «және» дегенді білдіреді",
+            "Олар кез келген жерде бірін-бірі толық алмастырады",
+            "çünkü «алдымен», ал bu yüzden «сосын» дегенді білдіреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Eve gidiyorum çünkü yorgunum (причина) vs Yorgunum, bu yüzden eve gidiyorum (следствие).",
+          "explain_kk": "Eve gidiyorum çünkü yorgunum (себеп) және Yorgunum, bu yüzden eve gidiyorum (салдар).",
           "audio": null
         },
         {
@@ -405,11 +641,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните послелог «для/ради»:",
+          "prompt_kk": "«Үшін» шылауын есте сақтаңыз:",
           "target_text": "için",
           "translation_ru": "для / ради",
+          "translation_kk": "үшін",
           "example_text": "Bu kitap senin için.",
           "example_ru": "Эта книга для тебя.",
+          "example_kk": "Бұл кітап сен үшін.",
           "explain_ru": "Послелог için всегда стоит после слова, к которому относится.",
+          "explain_kk": "için шылауы дәл қазақша «үшін» сияқты өзі қатысты сөзден кейін тұрады.",
           "audio": "tr/2-15/w12.mp3"
         },
         {
@@ -417,10 +657,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «ayrıca»:",
+          "prompt_kk": "«ayrıca» сөзінің аудармасын таңдаңыз:",
           "question_text": "ayrıca",
-          "options": ["кроме того", "может быть", "сначала", "то есть"],
+          "options": [
+            "кроме того",
+            "может быть",
+            "сначала",
+            "то есть"
+          ],
+          "options_kk": [
+            "бұдан басқа, сонымен қатар",
+            "мүмкін",
+            "алдымен",
+            "яғни"
+          ],
           "correct_index": 0,
           "explain_ru": "Ayrıca — кроме того, вдобавок.",
+          "explain_kk": "Ayrıca — бұдан басқа, сонымен қатар.",
           "audio": "tr/2-15/w06.mp3"
         },
         {
@@ -428,10 +681,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой союз подходит по смыслу: «Bugün toplantı yok, ___ evde çalışıyorum» («Сегодня собрания нет, поэтому я работаю дома»)?",
+          "prompt_kk": "Мағынасына қарай қай жалғаулық сәйкес келеді: «Bugün toplantı yok, ___ evde çalışıyorum» («Бүгін жиналыс жоқ, сондықтан үйде жұмыс істеймін»)?",
           "question_text": "Bugün toplantı yok, ___ evde çalışıyorum.",
-          "options": ["bu yüzden", "çünkü", "ya da", "için"],
+          "options": [
+            "bu yüzden",
+            "çünkü",
+            "ya da",
+            "için"
+          ],
           "correct_index": 0,
           "explain_ru": "Вторая часть — следствие первой, поэтому нужен союз bu yüzden (поэтому).",
+          "explain_kk": "Екінші бөлік бірінші бөліктің салдары болғандықтан, bu yüzden (сондықтан) қажет.",
           "audio": null
         },
         {
@@ -439,21 +699,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткое сообщение:",
+          "prompt_kk": "Қысқа хабарламаны оқыңыз:",
           "passage": "Bugün hava çok soğuk, bu yüzden parka gitmiyorum. Önce sıcak çorba içiyorum, sonra belki evde film izliyorum. Ayrıca yarınki ders için kitap okuyorum.",
           "questions": [
             {
               "question_ru": "Почему рассказчик не идёт в парк?",
+              "question_kk": "Әңгімелеуші неге саябаққа бармайды?",
               "options": [
                 "потому что погода очень холодная",
                 "потому что у него собрание",
                 "потому что он устал",
                 "потому что парк закрыт"
               ],
+              "options_kk": [
+                "себебі ауа райы өте суық",
+                "себебі оның жиналысы бар",
+                "себебі ол шаршаған",
+                "себебі саябақ жабық"
+              ],
               "correct_index": 0,
-              "accepted": ["холодно", "погода холодная", "hava çok soğuk"]
+              "accepted": [
+                "холодно",
+                "погода холодная",
+                "hava çok soğuk"
+              ],
+              "accepted_kk": [
+                "суық",
+                "ауа райы суық",
+                "hava çok soğuk"
+              ]
             }
           ],
           "explain_ru": "Bugün hava çok soğuk, bu yüzden parka gitmiyorum — Сегодня очень холодно, поэтому я не иду в парк.",
+          "explain_kk": "Bugün hava çok soğuk, bu yüzden parka gitmiyorum — Бүгін ауа райы өте суық, сондықтан саябаққа бармаймын.",
           "audio": null
         },
         {
@@ -461,9 +739,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не союз и не связка):",
-          "items": ["ve", "ama", "fakat", "film"],
+          "prompt_kk": "Артық сөзді табыңыз (жалғаулық емес):",
+          "items": [
+            "ve",
+            "ama",
+            "fakat",
+            "film"
+          ],
           "odd_index": 3,
           "explain_ru": "Film — существительное («фильм»), остальные слова — союзы.",
+          "explain_kk": "Film — зат есім («фильм»), қалған сөздер — жалғаулықтар.",
           "audio": null
         },
         {
@@ -471,6 +756,7 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте фразы утра в хронологическом порядке (сначала → потом → вечером):",
+          "prompt_kk": "Таңғы сөйлемдерді уақыт ретімен орналастырыңыз (алдымен → сосын → кешке):",
           "items_shuffled": [
             "Sonra işe gidiyorum.",
             "Önce kahvaltı yapıyorum.",
@@ -482,6 +768,7 @@
             "Akşam eve dönüyorum ve film izliyorum."
           ],
           "explain_ru": "Önce (сначала) → sonra (потом) → akşam (вечером).",
+          "explain_kk": "Önce (алдымен) → sonra (сосын) → akşam (кешке).",
           "audio": null
         }
       ]

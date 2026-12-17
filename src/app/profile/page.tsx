@@ -26,10 +26,12 @@ import Link from 'next/link';
 import React, { useState } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
 import { ShareProgressModal } from '@/components/share-progress-modal';
-import { CHARACTERS_MAP, getCharacterPersona } from '@/lib/content/characters';
+import { CHARACTERS_MAP, getCharacterName, getCharacterPersona } from '@/lib/content/characters';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { toLocalDayString } from '@/lib/sync/merge';
 
 const WEEKDAY_SHORT_RU = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+const WEEKDAY_SHORT_KK = ['Дс', 'Сс', 'Ср', 'Бс', 'Жм', 'Сб', 'Жс'];
 
 export default function ProfilePage() {
   const {
@@ -45,6 +47,7 @@ export default function ProfilePage() {
     triggerSync,
     signOut,
   } = useAppState();
+  const { lang, pick } = useI18n();
 
   const [nameOverride, setNameOverride] = useState<string | null>(null);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
@@ -52,6 +55,8 @@ export default function ProfilePage() {
 
   const nameInput = nameOverride ?? profile.displayName;
   const persona = getCharacterPersona(profile.avatarKey || 'elif');
+  const dateLocale = lang === 'kk' ? 'kk-KZ' : 'ru-RU';
+  const weekdays = lang === 'kk' ? WEEKDAY_SHORT_KK : WEEKDAY_SHORT_RU;
 
   const completedUnitsCount = Object.values(unitProgressMap).filter(
     (u) => u.completedAt !== null,
@@ -66,7 +71,7 @@ export default function ProfilePage() {
   const todayDate = new Date(ty!, tm! - 1, td!);
   // JS getDay(): 0=Sun..6=Sat -> Monday=0..Sunday=6
   const todayMondayIdx = (todayDate.getDay() + 6) % 7;
-  // End of current week (Sunday) so the 4-week grid aligns cleanly under Пн..Вс
+  // End of current week (Sunday) so the 4-week grid aligns cleanly under Пн..Вс / Дс..Жс
   const endOffsetFromToday = 6 - todayMondayIdx;
   const calendarDays = Array.from({ length: 28 }, (_, idx) => {
     const offsetFromToday = endOffsetFromToday - (27 - idx);
@@ -76,7 +81,7 @@ export default function ProfilePage() {
     return {
       dayStr,
       dayNum: dt.getDate(),
-      monthShort: dt.toLocaleDateString('ru-RU', { month: 'short' }),
+      monthShort: dt.toLocaleDateString(dateLocale, { month: 'short' }),
       xp: act?.xp ?? 0,
       lessons: act?.lessons ?? 0,
       isToday: dayStr === todayStr,
@@ -94,43 +99,43 @@ export default function ProfilePage() {
     {
       id: 'first-lesson',
       icon: Sprout,
-      title: 'Первый шаг',
-      desc: 'Пройти хотя бы 1 мини-игру',
+      title: pick('Первый шаг', 'Алғашқы қадам'),
+      desc: pick('Пройти хотя бы 1 мини-игру', 'Кемінде 1 шағын ойынды өту'),
       earned: totalLessons >= 1 || totalXp > 0,
     },
     {
       id: 'streak-3',
       icon: Flame,
-      title: 'Серия 3 дня',
-      desc: 'Заниматься 3 дня подряд',
+      title: pick('Серия 3 дня', '3 күндік серия'),
+      desc: pick('Заниматься 3 дня подряд', 'Қатарынан 3 күн жаттығу'),
       earned: streakDays >= 3,
     },
     {
       id: 'streak-7',
       icon: Zap,
-      title: 'Серия 7 дней',
-      desc: 'Целая неделя без пропусков',
+      title: pick('Серия 7 дней', '7 күндік серия'),
+      desc: pick('Целая неделя без пропусков', 'Бір апта бойы үзбей жаттығу'),
       earned: streakDays >= 7,
     },
     {
       id: 'streak-14',
       icon: Star,
-      title: 'Серия 14 дней',
-      desc: 'Две недели стабильной практики',
+      title: pick('Серия 14 дней', '14 күндік серия'),
+      desc: pick('Две недели стабильной практики', 'Екі апта тұрақты тәжірибе'),
       earned: streakDays >= 14,
     },
     {
       id: 'unit-master',
       icon: Trophy,
-      title: 'Первый юнит',
-      desc: 'Закрыть все 4 навыка юнита',
+      title: pick('Первый юнит', 'Алғашқы юнит'),
+      desc: pick('Закрыть все 4 навыка юнита', 'Юниттің барлық 4 дағдысын аяқтау'),
       earned: completedUnitsCount >= 1,
     },
     {
       id: 'xp-100',
       icon: Gem,
       title: '100 XP',
-      desc: 'Набрать 100 очков опыта',
+      desc: pick('Набрать 100 очков опыта', '100 тәжірибе ұпайын жинау'),
       earned: totalXp >= 100,
     },
   ];
@@ -139,14 +144,19 @@ export default function ProfilePage() {
     e.preventDefault();
     await setDisplayName(nameInput);
     setNameOverride(null);
-    setStatusMessage('Профиль обновлён!');
+    setStatusMessage(pick('Профиль обновлён!', 'Профиль жаңартылды!'));
   };
 
   const [syncNotice, setSyncNotice] = useState<string | null>(null);
 
   const handleSyncClick = () => {
     if (!profile.userId) {
-      setSyncNotice('Войдите в аккаунт, чтобы синхронизировать прогресс с облаком.');
+      setSyncNotice(
+        pick(
+          'Войдите в аккаунт, чтобы синхронизировать прогресс с облаком.',
+          'Прогресті бұлтпен синхрондау үшін аккаунтқа кіріңіз.',
+        ),
+      );
       return;
     }
     setSyncNotice(null);
@@ -162,7 +172,7 @@ export default function ProfilePage() {
             <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
               <Image
                 src={persona.avatar}
-                alt={persona.name_ru}
+                alt={getCharacterName(persona, lang)}
                 width={64}
                 height={64}
                 className="rounded-full"
@@ -173,12 +183,12 @@ export default function ProfilePage() {
                 {profile.userId ? (
                   <>
                     <Cloud className="h-3.5 w-3.5" strokeWidth={2.2} />
-                    <span>Облачный профиль</span>
+                    <span>{pick('Облачный профиль', 'Бұлттық профиль')}</span>
                   </>
                 ) : (
                   <>
                     <User className="h-3.5 w-3.5" strokeWidth={2.2} />
-                    <span>Гостевой профиль</span>
+                    <span>{pick('Гостевой профиль', 'Қонақ профилі')}</span>
                   </>
                 )}
               </span>
@@ -198,7 +208,7 @@ export default function ProfilePage() {
               className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] px-3.5 py-2 text-xs font-extrabold text-[var(--accent-primary-text)] hover:opacity-90"
             >
               <Share2 className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Поделиться прогрессом</span>
+              <span>{pick('Поделиться прогрессом', 'Прогреспен бөлісу')}</span>
             </button>
             <button
               type="button"
@@ -208,8 +218,8 @@ export default function ProfilePage() {
               <RefreshCw className="h-3.5 w-3.5 text-[var(--accent-primary)]" strokeWidth={2.2} />
               <span>
                 {profile.userId
-                  ? `Синхронизировать (${syncStatus.pendingCount})`
-                  : 'Синхронизировать'}
+                  ? `${pick('Синхронизировать', 'Синхрондау')} (${syncStatus.pendingCount})`
+                  : pick('Синхронизировать', 'Синхрондау')}
               </span>
             </button>
             <Link
@@ -217,7 +227,7 @@ export default function ProfilePage() {
               className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
             >
               <Settings className="h-3.5 w-3.5 text-[var(--text-secondary)]" strokeWidth={2.2} />
-              <span>Настройки</span>
+              <span>{pick('Настройки', 'Баптаулар')}</span>
             </Link>
             {profile.userId ? (
               <button
@@ -225,14 +235,14 @@ export default function ProfilePage() {
                 onClick={() => void signOut()}
                 className="btn-3d min-h-11 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
               >
-                Выйти
+                {pick('Выйти', 'Шығу')}
               </button>
             ) : (
               <Link
                 href="/auth"
                 className="btn-3d inline-flex min-h-11 items-center rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
               >
-                Войти / Облако
+                {pick('Войти / Облако', 'Кіру / Бұлт')}
               </Link>
             )}
           </div>
@@ -245,7 +255,7 @@ export default function ProfilePage() {
           >
             <span>{syncNotice}</span>
             <Link href="/auth" className="underline underline-offset-2 hover:opacity-80">
-              Войти →
+              {pick('Войти →', 'Кіру →')}
             </Link>
           </div>
         )}
@@ -255,18 +265,20 @@ export default function ProfilePage() {
           <div className="rounded-2xl border border-[#E06D3B]/25 bg-[#E06D3B]/8 p-4 dark:border-[#EB8558]/25 dark:bg-[#EB8558]/10">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#C45526] dark:text-[#F09A72]">
               <Flame className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Серия дней</span>
+              <span>{pick('Серия дней', 'Күндер сериясы')}</span>
             </div>
             <div className="mt-2 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
               {streakDays}{' '}
-              <span className="text-base font-bold text-[#5C636B] dark:text-[#A8B0B8]">дн.</span>
+              <span className="text-base font-bold text-[#5C636B] dark:text-[#A8B0B8]">
+                {pick('дн.', 'күн')}
+              </span>
             </div>
           </div>
 
           <div className="rounded-2xl border border-[#2E9E6B]/25 bg-[#2E9E6B]/8 p-4 dark:border-[#44B983]/25 dark:bg-[#44B983]/10">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#217C52] dark:text-[#6CD1A2]">
               <Zap className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Сегодня XP</span>
+              <span>{pick('Сегодня XP', 'Бүгінгі XP')}</span>
             </div>
             <div className="mt-2 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
               {todayXp}{' '}
@@ -279,7 +291,7 @@ export default function ProfilePage() {
           <div className="rounded-2xl border border-[#0D7C7B]/25 bg-[#0D7C7B]/8 p-4 dark:border-[#2BB3B1]/25 dark:bg-[#2BB3B1]/10">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#0D7C7B] dark:text-[#4DD0CE]">
               <Trophy className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Всего XP</span>
+              <span>{pick('Всего XP', 'Барлық XP')}</span>
             </div>
             <div className="mt-2 font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
               {totalXp}
@@ -292,14 +304,14 @@ export default function ProfilePage() {
                 className="h-3.5 w-3.5 text-[#2E9E6B] dark:text-[#44B983]"
                 strokeWidth={2.3}
               />
-              <span>Пройдено юнитов</span>
+              <span>{pick('Пройдено юнитов', 'Өтілген юниттер')}</span>
             </div>
             <div className="mt-2 flex items-baseline justify-between gap-2">
               <span className="font-display text-2xl font-extrabold tabular-nums text-[#1E242B] dark:text-[#F1ECE4]">
                 {completedUnitsCount}
               </span>
               <span className="text-[11px] font-bold text-[#5C636B] dark:text-[#A8B0B8]">
-                повтор: {dueReviews.length}
+                {pick('повтор:', 'қайталау:')} {dueReviews.length}
               </span>
             </div>
           </div>
@@ -315,11 +327,13 @@ export default function ProfilePage() {
             </span>
             <div>
               <h2 className="font-display text-lg font-extrabold text-[var(--text-primary)]">
-                Ваш трекер ждёт первого урока
+                {pick('Ваш трекер ждёт первого урока', 'Трекеріңіз алғашқы сабақты күтіп тұр')}
               </h2>
               <p className="mt-0.5 text-sm leading-relaxed text-[var(--text-secondary)]">
-                Пройдите короткую мини-игру за 3 минуты — откроется первый значок и начнётся серия
-                дней.
+                {pick(
+                  'Пройдите короткую мини-игру за 3 минуты — откроется первый значок и начнётся серия дней.',
+                  '3 минуттық қысқа ойыннан өтіңіз — алғашқы белгіше ашылып, күндер сериясы басталады.',
+                )}
               </p>
             </div>
           </div>
@@ -327,7 +341,7 @@ export default function ProfilePage() {
             href="/lesson"
             className="btn-3d inline-flex min-h-11 shrink-0 items-center gap-2 rounded-2xl border-b-4 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-5 py-2.5 text-sm font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
-            <span>Начать первый урок</span>
+            <span>{pick('Начать первый урок', 'Алғашқы сабақты бастау')}</span>
             <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
           </Link>
         </section>
@@ -342,21 +356,25 @@ export default function ProfilePage() {
             </span>
             <div>
               <h2 className="font-display text-lg font-extrabold text-[var(--text-primary)]">
-                Трекер практики (4 недели)
+                {pick('Трекер практики (4 недели)', 'Жаттығу трекері (4 апта)')}
               </h2>
               <p className="text-xs text-[var(--text-secondary)]">
-                Сегодняшний день выделен тёплой рамкой.
+                {pick(
+                  'Сегодняшний день выделен тёплой рамкой.',
+                  'Бүгінгі күн жылы жиекпен белгіленген.',
+                )}
               </p>
             </div>
           </div>
           <span className="rounded-xl bg-[var(--bg-subtle)] px-3 py-1.5 text-xs font-bold text-[var(--text-secondary)]">
-            Уроков пройдено: <strong className="text-[var(--text-primary)]">{totalLessons}</strong>
+            {pick('Уроков пройдено:', 'Өтілген сабақтар:')}{' '}
+            <strong className="text-[var(--text-primary)]">{totalLessons}</strong>
           </span>
         </div>
 
         {/* Weekday header */}
         <div className="mt-5 grid grid-cols-7 gap-1.5 text-center text-[11px] font-extrabold uppercase tracking-wider text-[var(--text-muted)] sm:gap-2">
-          {WEEKDAY_SHORT_RU.map((d) => (
+          {weekdays.map((d) => (
             <div key={d}>{d}</div>
           ))}
         </div>
@@ -368,7 +386,10 @@ export default function ProfilePage() {
             return (
               <div
                 key={item.dayStr}
-                title={`${item.dayNum} ${item.monthShort} (${item.dayStr}): ${item.xp} XP, уроков: ${item.lessons}`}
+                title={pick(
+                  `${item.dayNum} ${item.monthShort} (${item.dayStr}): ${item.xp} XP, уроков: ${item.lessons}`,
+                  `${item.dayNum} ${item.monthShort} (${item.dayStr}): ${item.xp} XP, сабақ: ${item.lessons}`,
+                )}
                 className={`relative flex min-w-0 flex-col items-center justify-center rounded-xl border px-0.5 py-2 text-xs font-bold transition sm:rounded-2xl sm:py-2.5 ${
                   item.isFuture
                     ? 'border-dashed border-[var(--border-default)] bg-transparent text-[var(--text-muted)] opacity-55'
@@ -401,11 +422,14 @@ export default function ProfilePage() {
               <Award className="h-4 w-4" strokeWidth={2.2} />
             </span>
             <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-              Значки достижений
+              {pick('Значки достижений', 'Жетістік белгішелері')}
             </h2>
           </div>
           <span className="text-xs font-bold text-[#5C636B] dark:text-[#A8B0B8]">
-            Открыто {badges.filter((b) => b.earned).length} из {badges.length}
+            {pick(
+              `Открыто ${badges.filter((b) => b.earned).length} из ${badges.length}`,
+              `Ашылғаны: ${badges.filter((b) => b.earned).length} / ${badges.length}`,
+            )}
           </span>
         </div>
 
@@ -463,31 +487,26 @@ export default function ProfilePage() {
       {/* Avatar & Name Quick Editor */}
       <section className="surface-card rounded-3xl p-6">
         <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-          Персонаж и имя профиля
+          {pick('Персонаж и имя профиля', 'Кейіпкер және профиль аты')}
         </h2>
 
         <div className="mt-3 flex flex-wrap gap-2.5">
           {Object.values(CHARACTERS_MAP).map((c) => {
             const active = profile.avatarKey === c.id;
+            const cName = getCharacterName(c, lang);
             return (
               <button
                 key={c.id}
                 type="button"
                 onClick={() => void setAvatarKey(c.id)}
-                className={`btn-3d flex items-center gap-2 rounded-2xl border border-b-3 px-3.5 py-2 text-xs font-bold transition ${
+                className={`btn-3d flex min-h-11 items-center gap-2 rounded-2xl border border-b-3 px-3.5 py-2 text-xs font-bold transition ${
                   active
                     ? 'border-[#0D7C7B] bg-[#0D7C7B]/10 text-[#0D7C7B] dark:border-[#2BB3B1] dark:bg-[#2BB3B1]/15 dark:text-[#4DD0CE]'
                     : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#1E242B] hover:border-[#D5C7B4] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#E5E0D8]'
                 }`}
               >
-                <Image
-                  src={c.avatar}
-                  alt={c.name_ru}
-                  width={28}
-                  height={28}
-                  className="rounded-full"
-                />
-                <span>{c.name_ru}</span>
+                <Image src={c.avatar} alt={cName} width={28} height={28} className="rounded-full" />
+                <span>{cName}</span>
               </button>
             );
           })}
@@ -502,7 +521,7 @@ export default function ProfilePage() {
               htmlFor="profileName"
               className="block text-xs font-bold uppercase tracking-wide text-[#5C636B] dark:text-[#A8B0B8]"
             >
-              Отображаемое имя
+              {pick('Отображаемое имя', 'Көрсетілетін есім')}
             </label>
             <input
               id="profileName"
@@ -516,7 +535,7 @@ export default function ProfilePage() {
             type="submit"
             className="btn-3d min-h-11 rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-5 py-2.5 text-sm font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
-            Сохранить
+            {pick('Сохранить', 'Сақтау')}
           </button>
         </form>
 

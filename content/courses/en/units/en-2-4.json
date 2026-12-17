@@ -5,6 +5,7 @@
   "order": 4,
   "slug": "2-4-talk-about-interests",
   "title_ru": "Интересы",
+  "title_kk": "Қызығушылықтар",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-4-w01",
       "text": "interested in",
       "ru": "интересоваться",
+      "kk": "қызығушылық таныту",
       "audio": "en/2-4/w01.mp3"
     },
     {
       "id": "en-2-4-w02",
       "text": "art",
       "ru": "искусство",
+      "kk": "өнер",
       "audio": "en/2-4/w02.mp3"
     },
     {
       "id": "en-2-4-w03",
       "text": "history",
       "ru": "история",
+      "kk": "тарих",
       "audio": "en/2-4/w03.mp3"
     },
     {
       "id": "en-2-4-w04",
       "text": "science",
       "ru": "наука",
+      "kk": "ғылым",
       "audio": "en/2-4/w04.mp3"
     },
     {
       "id": "en-2-4-w05",
       "text": "books",
       "ru": "книги",
+      "kk": "кітаптар",
       "audio": "en/2-4/w05.mp3"
     },
     {
       "id": "en-2-4-w06",
       "text": "sport",
       "ru": "спорт",
+      "kk": "спорт",
       "audio": "en/2-4/w06.mp3"
     },
     {
       "id": "en-2-4-w07",
       "text": "games",
       "ru": "игры",
+      "kk": "ойындар",
       "audio": "en/2-4/w07.mp3"
     },
     {
       "id": "en-2-4-w08",
       "text": "movies",
       "ru": "фильмы",
+      "kk": "фильмдер",
       "audio": "en/2-4/w08.mp3"
     },
     {
       "id": "en-2-4-w09",
       "text": "photography",
       "ru": "фотография",
+      "kk": "фотография",
       "audio": "en/2-4/w09.mp3"
     },
     {
       "id": "en-2-4-w10",
       "text": "nature",
       "ru": "природа",
+      "kk": "табиғат",
       "audio": "en/2-4/w10.mp3"
     },
     {
       "id": "en-2-4-w11",
       "text": "favorite",
       "ru": "любимый",
+      "kk": "сүйікті",
       "audio": "en/2-4/w11.mp3"
     },
     {
       "id": "en-2-4-w12",
       "text": "really",
       "ru": "действительно",
+      "kk": "шынымен, расында",
       "audio": "en/2-4/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мои интересы: расскажите, чем вы интересуетесь:",
+          "prompt_kk": "Менің қызығушылықтарым: не нәрсеге қызығатыныңызды айтыңыз:",
           "target_text": "I am interested in science and history. My favorite hobby is photography. I really like nature.",
           "translation_ru": "Я интересуюсь наукой и историей. Моё любимое хобби — фотография. Мне действительно нравится природа.",
+          "translation_kk": "Мен ғылым мен тарихқа қызығамын. Менің сүйікті хоббиім — фотография. Маған табиғат шынымен ұнайды.",
           "explain_ru": "Be interested in — интересоваться чем-либо; really like — действительно любить.",
+          "explain_kk": "Be interested in — бір нәрсеге қызығу; really like — шынымен ұнату.",
           "audio": "en/2-4/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы интересуетесь искусством и фильмами:",
+          "prompt_kk": "Өнер мен фильмдерге қызығатыныңызды айтыңыз:",
           "target_text": "I am interested in art and movies.",
           "translation_ru": "Я интересуюсь искусством и фильмами.",
+          "translation_kk": "Мен өнер мен фильмдерге қызығамын.",
           "explain_ru": "Art — искусство, movies — фильмы.",
+          "explain_kk": "Art — өнер, movies — фильмдер.",
           "audio": "en/2-4/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите читать книги в свободное время:",
+          "prompt_kk": "Бос уақытыңызда кітап оқуды жақсы көретініңізді айтыңыз:",
           "target_text": "In my free time I really like books.",
           "translation_ru": "В свободное время я действительно люблю книги.",
+          "translation_kk": "Бос уақытымда мен кітаптарды шынымен жақсы көремін.",
           "explain_ru": "Books — книги, really — действительно.",
+          "explain_kk": "Books — кітаптар, really — шынымен.",
           "audio": "en/2-4/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про спорт и игры:",
+          "prompt_kk": "Спорт пен ойындар туралы айтыңыз:",
           "target_text": "My brother likes sport and games.",
           "translation_ru": "Мой брат любит спорт и игры.",
+          "translation_kk": "Менің ағам спорт пен ойындарды жақсы көреді.",
           "explain_ru": "Sport — спорт, games — игры.",
+          "explain_kk": "Sport — спорт, games — ойындар.",
           "audio": "en/2-4/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про ваш любимый фильм:",
+          "prompt_kk": "Сүйікті фильміңіз туралы айтыңыз:",
           "target_text": "This is my favorite hobby. I like movies.",
           "translation_ru": "Это моё любимое хобби. Я люблю фильмы.",
+          "translation_kk": "Бұл менің сүйікті хоббиім. Мен фильмдерді жақсы көремін.",
           "explain_ru": "Favorite — любимый.",
+          "explain_kk": "Favorite — сүйікті.",
           "audio": "en/2-4/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про природу и фотографию:",
+          "prompt_kk": "Табиғат пен фотография туралы айтыңыз:",
           "target_text": "She is interested in nature and photography.",
           "translation_ru": "Она интересуется природой и фотографией.",
+          "translation_kk": "Ол табиғат пен фотографияға қызығады.",
           "explain_ru": "С she используется is: She is interested in...",
+          "explain_kk": "she есімдігімен is қолданылады: She is interested in...",
           "audio": "en/2-4/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш друг любит науку:",
+          "prompt_kk": "Досыңыздың ғылымды жақсы көретінін айтыңыз:",
           "target_text": "My friend Tom really likes science.",
           "translation_ru": "Мой друг Том действительно любит науку.",
+          "translation_kk": "Менің досым Том ғылымды шынымен жақсы көреді.",
           "explain_ru": "Science — наука.",
+          "explain_kk": "Science — ғылым.",
           "audio": "en/2-4/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите историю и спорт:",
+          "prompt_kk": "Тарих пен спортты жақсы көретініңізді айтыңыз:",
           "target_text": "We like history and sport.",
           "translation_ru": "Мы любим историю и спорт.",
+          "translation_kk": "Біз тарих пен спортты жақсы көреміз.",
           "explain_ru": "History — история, sport — спорт.",
+          "explain_kk": "History — тарих, sport — спорт.",
           "audio": "en/2-4/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Макс (1/2): прослушайте скрипт (subject — «предмет») и ответьте, чем интересуется Макс:",
+          "prompt_kk": "Макс (1/2): жазбаны тыңдап (subject — «пән»), Макс неге қызығатынын айтыңыз:",
           "transcript": "Max is interested in art. His favorite subject is history. He really likes books.",
-          "options": ["искусством", "спортом", "играми", "фотографией"],
+          "options": [
+            "искусством",
+            "спортом",
+            "играми",
+            "фотографией"
+          ],
+          "options_kk": [
+            "өнерге",
+            "спортқа",
+            "ойындарға",
+            "фотографияға"
+          ],
           "correct_index": 0,
           "explain_ru": "Max is interested in art — Макс интересуется искусством.",
+          "explain_kk": "Max is interested in art — Макс өнерге қызығады.",
           "audio": "en/2-4/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Макс (2/2): что Макс действительно любит?",
+          "prompt_kk": "Макс (2/2): Макс нені шынымен жақсы көреді?",
           "transcript": "Max is interested in art. His favorite subject is history. He really likes books.",
-          "options": ["книги", "фильмы", "природу", "науку"],
+          "options": [
+            "книги",
+            "фильмы",
+            "природу",
+            "науку"
+          ],
+          "options_kk": [
+            "кітаптарды",
+            "фильмдерді",
+            "табиғатты",
+            "ғылымды"
+          ],
           "correct_index": 0,
           "explain_ru": "He really likes books — Он действительно любит книги.",
+          "explain_kk": "He really likes books — Ол кітаптарды шынымен жақсы көреді.",
           "audio": "en/2-4/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое любимое хобби у Анны?",
+          "prompt_kk": "Аннаның сүйікті хоббиі қандай?",
           "transcript": "Anna likes nature. Her favorite hobby is photography.",
-          "options": ["фотография", "рисование", "футбол", "музыка"],
+          "options": [
+            "фотография",
+            "рисование",
+            "футбол",
+            "музыка"
+          ],
+          "options_kk": [
+            "фотография",
+            "сурет салу",
+            "футбол",
+            "музыка"
+          ],
           "correct_index": 0,
           "explain_ru": "Her favorite hobby is photography — Её любимое хобби — фотография.",
+          "explain_kk": "Her favorite hobby is photography — Оның сүйікті хоббиі — фотография.",
           "audio": "en/2-4/ls-03.mp3"
         },
         {
@@ -206,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любят Али и его сосед по комнате?",
+          "prompt_kk": "Әли мен оның бөлмелес көршісі нені жақсы көреді?",
           "transcript": "Ali and his roommate really like movies and games.",
           "options": [
             "фильмы и игры",
@@ -213,8 +290,15 @@
             "искусство и книги",
             "спорт и природу"
           ],
+          "options_kk": [
+            "фильмдер мен ойындарды",
+            "ғылым мен тарихты",
+            "өнер мен кітаптарды",
+            "спорт пен табиғатты"
+          ],
           "correct_index": 0,
           "explain_ru": "Movies — фильмы, games — игры.",
+          "explain_kk": "Movies — фильмдер, games — ойындар.",
           "audio": "en/2-4/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чем интересуется Сара?",
+          "prompt_kk": "Сара неге қызығады?",
           "transcript": "Sara is a student. She is interested in science and books.",
           "options": [
             "наукой и книгами",
@@ -229,8 +314,15 @@
             "фильмами и искусством",
             "природой и музыкой"
           ],
+          "options_kk": [
+            "ғылым мен кітаптарға",
+            "спорт пен ойындарға",
+            "фильмдер мен өнерге",
+            "табиғат пен музыкаға"
+          ],
           "correct_index": 0,
           "explain_ru": "Science — наука, books — книги.",
+          "explain_kk": "Science — ғылым, books — кітаптар.",
           "audio": "en/2-4/ls-05.mp3"
         },
         {
@@ -238,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чем занимается Павел в свободное время?",
+          "prompt_kk": "Пол бос уақытында немен айналысады?",
           "transcript": "Paul likes sport. He plays football and swims every day.",
           "options": [
             "спортом (футбол и плавание)",
@@ -245,8 +338,15 @@
             "чтением книг по истории",
             "рисованием"
           ],
+          "options_kk": [
+            "спортпен (футбол және жүзу)",
+            "фотографиямен",
+            "тарих кітаптарын оқумен",
+            "сурет салумен"
+          ],
           "correct_index": 0,
           "explain_ru": "Paul likes sport — Пол любит спорт.",
+          "explain_kk": "Paul likes sport — Пол спортты жақсы көреді.",
           "audio": "en/2-4/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что нравится учителю?",
+          "prompt_kk": "Мұғалімге не ұнайды?",
           "transcript": "Our teacher is interested in history and art.",
           "options": [
             "история и искусство",
@@ -261,8 +362,15 @@
             "природа и спорт",
             "наука и фотография"
           ],
+          "options_kk": [
+            "тарих пен өнер",
+            "фильмдер мен ойындар",
+            "табиғат пен спорт",
+            "ғылым мен фотография"
+          ],
           "correct_index": 0,
           "explain_ru": "History and art — история и искусство.",
+          "explain_kk": "History and art — тарих пен өнер.",
           "audio": "en/2-4/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I really like movies.",
-          "accepted": ["I really like movies."],
+          "accepted": [
+            "I really like movies."
+          ],
           "explain_ru": "I really like movies — Я действительно люблю фильмы.",
+          "explain_kk": "I really like movies — Мен фильмдерді шынымен жақсы көремін.",
           "audio": "en/2-4/ls-08.mp3"
         }
       ]
@@ -284,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Предлог: впишите правильный предлог после interested:",
+          "prompt_kk": "Предлог: interested сөзінен кейін дұрыс предлогты жазыңыз:",
           "source_text": "I am interested ___ music.",
-          "accepted": ["in"],
+          "accepted": [
+            "in"
+          ],
           "explain_ru": "После interested всегда используется предлог in: interested in.",
+          "explain_kk": "interested сөзінен кейін әрқашан in предлогы қолданылады: interested in.",
           "audio": null
         },
         {
@@ -294,10 +410,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «История — моя любимая»:",
+          "prompt_kk": "Текшелер: «Тарих — менің сүйіктім» сөйлемін құрастырыңыз:",
           "source_text": "История — моя любимая.",
-          "bank": ["favorite", "is", "my", "history"],
-          "accepted": ["History is my favorite"],
+          "source_text_kk": "Тарих — менің сүйіктім.",
+          "bank": [
+            "favorite",
+            "is",
+            "my",
+            "history"
+          ],
+          "accepted": [
+            "History is my favorite"
+          ],
           "explain_ru": "History is my favorite — История — моя любимая.",
+          "explain_kk": "History is my favorite — Тарих — менің сүйіктім.",
           "audio": null
         },
         {
@@ -305,9 +431,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении «Я интересуюсь играми»:",
+          "prompt_kk": "«Мен ойындарға қызығамын» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "I interested in games.",
-          "accepted": ["I am interested in games."],
+          "accepted": [
+            "I am interested in games."
+          ],
           "explain_ru": "В английском нельзя пропускать глагол-связку am: I am interested in games.",
+          "explain_kk": "Ағылшын тілінде am көмекші етістігін түсіріп тастауға болмайды: I am interested in games.",
           "audio": null
         },
         {
@@ -315,13 +445,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "art", "right": "искусство" },
-            { "left": "science", "right": "наука" },
-            { "left": "books", "right": "книги" },
-            { "left": "movies", "right": "фильмы" }
+            {
+              "left": "art",
+              "right": "искусство"
+            },
+            {
+              "left": "science",
+              "right": "наука"
+            },
+            {
+              "left": "books",
+              "right": "книги"
+            },
+            {
+              "left": "movies",
+              "right": "фильмы"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "art",
+              "right": "өнер"
+            },
+            {
+              "left": "science",
+              "right": "ғылым"
+            },
+            {
+              "left": "books",
+              "right": "кітаптар"
+            },
+            {
+              "left": "movies",
+              "right": "фильмдер"
+            }
           ],
           "explain_ru": "Art — искусство, science — наука, books — книги, movies — фильмы.",
+          "explain_kk": "Art — өнер, science — ғылым, books — кітаптар, movies — фильмдер.",
           "audio": null
         },
         {
@@ -329,13 +491,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "sport", "right": "спорт" },
-            { "left": "photography", "right": "фотография" },
-            { "left": "nature", "right": "природа" },
-            { "left": "really", "right": "действительно" }
+            {
+              "left": "sport",
+              "right": "спорт"
+            },
+            {
+              "left": "photography",
+              "right": "фотография"
+            },
+            {
+              "left": "nature",
+              "right": "природа"
+            },
+            {
+              "left": "really",
+              "right": "действительно"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "sport",
+              "right": "спорт"
+            },
+            {
+              "left": "photography",
+              "right": "фотография"
+            },
+            {
+              "left": "nature",
+              "right": "табиғат"
+            },
+            {
+              "left": "really",
+              "right": "шынымен"
+            }
           ],
           "explain_ru": "Sport — спорт, photography — фотография, nature — природа, really — действительно.",
+          "explain_kk": "Sport — спорт, photography — фотография, nature — табиғат, really — шынымен.",
           "audio": null
         },
         {
@@ -343,10 +537,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Она интересуется наукой»:",
+          "prompt_kk": "«Ол ғылымға қызығады» сөйлемін құрастырыңыз:",
           "source_text": "Она интересуется наукой.",
-          "bank": ["science", "in", "interested", "is", "she"],
-          "accepted": ["She is interested in science"],
+          "source_text_kk": "Ол ғылымға қызығады.",
+          "bank": [
+            "science",
+            "in",
+            "interested",
+            "is",
+            "she"
+          ],
+          "accepted": [
+            "She is interested in science"
+          ],
           "explain_ru": "She is interested in science — Она интересуется наукой.",
+          "explain_kk": "She is interested in science — Ол ғылымға қызығады.",
           "audio": null
         },
         {
@@ -354,9 +559,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении «Ему действительно нравится спорт»:",
+          "prompt_kk": "«Оған спорт шынымен ұнайды» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "He really like sport.",
-          "accepted": ["He really likes sport."],
+          "accepted": [
+            "He really likes sport."
+          ],
           "explain_ru": "После he к глаголу добавляется -s: He really likes sport.",
+          "explain_kk": "he есімдігінен кейін етістікке -s жалғанады: He really likes sport.",
           "audio": null
         },
         {
@@ -364,9 +573,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «любимый» на английский:",
+          "prompt_kk": "«сүйікті» сөзін ағылшыншаға аударыңыз:",
           "source_text": "любимый",
-          "accepted": ["favorite", "favourite"],
+          "source_text_kk": "сүйікті",
+          "accepted": [
+            "favorite",
+            "favourite"
+          ],
           "explain_ru": "Favorite (амер.) / favourite (брит.) — любимый.",
+          "explain_kk": "Favorite (амер.) / favourite (брит.) — сүйікті.",
           "audio": null
         }
       ]
@@ -378,27 +593,63 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Брат и сестра: прочитайте текст (takes photos — «фотографирует», trees — «деревья», every evening — «каждый вечер») и ответьте на вопросы:",
+          "prompt_kk": "Аға мен қарындас: мәтінді оқып (takes photos — «суретке түсіреді», trees — «ағаштар», every evening — «күн сайын кешке»), сұрақтарға жауап беріңіз:",
           "passage": "Kate likes nature. She takes photos of trees and birds. Her brother likes games. He plays every evening.",
           "questions": [
             {
               "question_ru": "Что снимает Кейт?",
+              "question_kk": "Кейт нені суретке түсіреді?",
               "options": [
                 "деревья и птиц",
                 "кошек и собак",
                 "улицы и дома",
                 "книги и картины"
               ],
+              "options_kk": [
+                "ағаштар мен құстарды",
+                "мысықтар мен иттерді",
+                "көшелер мен үйлерді",
+                "кітаптар мен суреттерді"
+              ],
               "correct_index": 0,
-              "accepted": ["деревья и птиц", "trees and birds"]
+              "accepted": [
+                "деревья и птиц",
+                "trees and birds"
+              ],
+              "accepted_kk": [
+                "ағаштар мен құстарды",
+                "trees and birds"
+              ]
             },
             {
               "question_ru": "Что любит брат Кейт?",
-              "options": ["игры", "фотографию", "историю", "фильмы"],
+              "question_kk": "Кейттің ағасы нені жақсы көреді?",
+              "options": [
+                "игры",
+                "фотографию",
+                "историю",
+                "фильмы"
+              ],
+              "options_kk": [
+                "ойындарды",
+                "фотографияны",
+                "тарихты",
+                "фильмдерді"
+              ],
               "correct_index": 0,
-              "accepted": ["игры", "games"]
+              "accepted": [
+                "игры",
+                "games"
+              ],
+              "accepted_kk": [
+                "ойындар",
+                "ойындарды",
+                "games"
+              ]
             }
           ],
           "explain_ru": "She takes photos of trees and birds — Она фотографирует деревья и птиц; Her brother likes games — Её брат любит игры.",
+          "explain_kk": "She takes photos of trees and birds — Ол ағаштар мен құстарды суретке түсіреді; Her brother likes games — Оның ағасы ойындарды жақсы көреді.",
           "audio": null
         },
         {
@@ -406,10 +657,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «interested in»:",
+          "prompt_kk": "«interested in» тіркесінің аудармасын таңдаңыз:",
           "question_text": "interested in",
-          "options": ["интересоваться", "любить", "понимать", "нуждаться"],
+          "options": [
+            "интересоваться",
+            "любить",
+            "понимать",
+            "нуждаться"
+          ],
+          "options_kk": [
+            "қызығушылық таныту",
+            "жақсы көру",
+            "түсіну",
+            "қажетсіну"
+          ],
           "correct_index": 0,
           "explain_ru": "Interested in — интересоваться (чем-то).",
+          "explain_kk": "Interested in — қызығушылық таныту (бір нәрсеге).",
           "audio": null
         },
         {
@@ -417,10 +681,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «photography»:",
+          "prompt_kk": "«photography» сөзінің аудармасын таңдаңыз:",
           "question_text": "photography",
-          "options": ["фотография", "искусство", "природа", "история"],
+          "options": [
+            "фотография",
+            "искусство",
+            "природа",
+            "история"
+          ],
+          "options_kk": [
+            "фотография",
+            "өнер",
+            "табиғат",
+            "тарих"
+          ],
           "correct_index": 0,
           "explain_ru": "Photography — фотография.",
+          "explain_kk": "Photography — фотография.",
           "audio": null
         },
         {
@@ -428,10 +705,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «science»:",
+          "prompt_kk": "«science» сөзінің аудармасын таңдаңыз:",
           "question_text": "science",
-          "options": ["наука", "история", "спорт", "книги"],
+          "options": [
+            "наука",
+            "история",
+            "спорт",
+            "книги"
+          ],
+          "options_kk": [
+            "ғылым",
+            "тарих",
+            "спорт",
+            "кітаптар"
+          ],
           "correct_index": 0,
           "explain_ru": "Science — наука.",
+          "explain_kk": "Science — ғылым.",
           "audio": null
         },
         {
@@ -439,10 +729,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «movies»:",
+          "prompt_kk": "«movies» сөзінің аудармасын таңдаңыз:",
           "question_text": "movies",
-          "options": ["фильмы", "книги", "игры", "музыка"],
+          "options": [
+            "фильмы",
+            "книги",
+            "игры",
+            "музыка"
+          ],
+          "options_kk": [
+            "фильмдер",
+            "кітаптар",
+            "ойындар",
+            "музыка"
+          ],
           "correct_index": 0,
           "explain_ru": "Movies — фильмы.",
+          "explain_kk": "Movies — фильмдер.",
           "audio": null
         },
         {
@@ -450,10 +753,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «favorite»:",
+          "prompt_kk": "«favorite» сөзінің аудармасын таңдаңыз:",
           "question_text": "favorite",
-          "options": ["любимый", "действительно", "счастливый", "приятный"],
+          "options": [
+            "любимый",
+            "действительно",
+            "счастливый",
+            "приятный"
+          ],
+          "options_kk": [
+            "сүйікті",
+            "шынымен",
+            "бақытты",
+            "жағымды"
+          ],
           "correct_index": 0,
           "explain_ru": "Favorite — любимый.",
+          "explain_kk": "Favorite — сүйікті.",
           "audio": null
         },
         {
@@ -461,10 +777,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «nature»:",
+          "prompt_kk": "«nature» сөзінің аудармасын таңдаңыз:",
           "question_text": "nature",
-          "options": ["природа", "искусство", "наука", "хобби"],
+          "options": [
+            "природа",
+            "искусство",
+            "наука",
+            "хобби"
+          ],
+          "options_kk": [
+            "табиғат",
+            "өнер",
+            "ғылым",
+            "хобби"
+          ],
           "correct_index": 0,
           "explain_ru": "Nature — природа.",
+          "explain_kk": "Nature — табиғат.",
           "audio": null
         },
         {
@@ -472,16 +801,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ о друзьях и ответьте на вопрос:",
+          "prompt_kk": "Достар туралы қысқа әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Tom and Emma are friends. Tom is interested in sport and games. Emma does not like games, but she really likes art, books and movies.",
           "questions": [
             {
               "question_ru": "Что НЕ любит Эмма?",
-              "options": ["игры", "искусство", "книги", "фильмы"],
+              "question_kk": "Эмма нені ҰНАТПАЙДЫ?",
+              "options": [
+                "игры",
+                "искусство",
+                "книги",
+                "фильмы"
+              ],
+              "options_kk": [
+                "ойындарды",
+                "өнерді",
+                "кітаптарды",
+                "фильмдерді"
+              ],
               "correct_index": 0,
-              "accepted": ["игры", "games"]
+              "accepted": [
+                "игры",
+                "games"
+              ],
+              "accepted_kk": [
+                "ойындар",
+                "ойындарды",
+                "games"
+              ]
             }
           ],
           "explain_ru": "Emma does not like games — Эмма не любит игры.",
+          "explain_kk": "Emma does not like games — Эмма ойындарды ұнатпайды.",
           "audio": null
         }
       ]

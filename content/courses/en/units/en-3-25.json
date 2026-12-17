@@ -5,6 +5,7 @@
   "order": 25,
   "slug": "3-25-discuss-language-learning",
   "title_ru": "Изучение языков",
+  "title_kk": "Тілдерді үйрену",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-25-w01",
       "text": "practice",
       "ru": "практиковаться",
+      "kk": "жаттығу, тәжірибе жасау",
       "audio": "en/3-25/w01.mp3"
     },
     {
       "id": "en-3-25-w02",
       "text": "vocabulary",
       "ru": "словарный запас",
+      "kk": "сөздік қор",
       "audio": "en/3-25/w02.mp3"
     },
     {
       "id": "en-3-25-w03",
       "text": "grammar",
       "ru": "грамматика",
+      "kk": "грамматика",
       "audio": "en/3-25/w03.mp3"
     },
     {
       "id": "en-3-25-w04",
       "text": "mistake",
       "ru": "ошибка",
+      "kk": "қате",
       "audio": "en/3-25/w04.mp3"
     },
     {
       "id": "en-3-25-w05",
       "text": "correct",
       "ru": "исправлять",
+      "kk": "түзету",
       "audio": "en/3-25/w05.mp3"
     },
     {
       "id": "en-3-25-w06",
       "text": "pronounce",
       "ru": "произносить",
+      "kk": "айту, дыбыстау",
       "audio": "en/3-25/w06.mp3"
     },
     {
       "id": "en-3-25-w07",
       "text": "dictionary",
       "ru": "словарь",
+      "kk": "сөздік",
       "audio": "en/3-25/w07.mp3"
     },
     {
       "id": "en-3-25-w08",
       "text": "progress",
       "ru": "прогресс",
+      "kk": "ілгерілеу, прогресс",
       "audio": "en/3-25/w08.mp3"
     },
     {
       "id": "en-3-25-w09",
       "text": "native speaker",
       "ru": "носитель языка",
+      "kk": "тіл иесі (ана тілінде сөйлеуші)",
       "audio": "en/3-25/w09.mp3"
     },
     {
       "id": "en-3-25-w10",
       "text": "memorize",
       "ru": "запоминать",
+      "kk": "жаттау, есте сақтау",
       "audio": "en/3-25/w10.mp3"
     },
     {
       "id": "en-3-25-w11",
       "text": "improve",
       "ru": "улучшать",
+      "kk": "жақсарту",
       "audio": "en/3-25/w11.mp3"
     },
     {
       "id": "en-3-25-w12",
       "text": "daily",
       "ru": "ежедневный",
+      "kk": "күнделікті",
       "audio": "en/3-25/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Моя практика: расскажите, как вы учите английский каждый день:",
+          "prompt_kk": "Менің жаттығуым: күн сайын ағылшын тілін қалай үйренетініңізді айтыңыз:",
           "target_text": "I practice English every day. I memorize ten new words. I pronounce words slowly. I make mistakes, but I learn.",
           "translation_ru": "Я практикую английский каждый день. Я запоминаю десять новых слов. Я произношу слова медленно. Я делаю ошибки, но я учусь.",
+          "translation_kk": "Мен күн сайын ағылшын тілінде жаттығамын. Он жаңа сөз жаттаймын. Сөздерді баяу дыбыстаймын. Қателер жіберемін, бірақ үйреніп жүрмін.",
           "explain_ru": "Practice — практиковаться, memorize — запоминать, pronounce — произносить, make mistakes — делать ошибки.",
+          "explain_kk": "Practice — жаттығу, тәжірибе жасау, memorize — жаттау, pronounce — дыбыстау, make mistakes — қате жіберу.",
           "audio": "en/3-25/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы учите грамматику и словарный запас со словарём:",
+          "prompt_kk": "Сөздіктің көмегімен грамматика мен сөздік қорды оқитыныңызды айтыңыз:",
           "target_text": "I study grammar and vocabulary with my dictionary.",
           "translation_ru": "Я учу грамматику и словарный запас со своим словарём.",
+          "translation_kk": "Мен сөздігімнің көмегімен грамматика мен сөздік қорды оқимын.",
           "explain_ru": "Grammar — грамматика, vocabulary — словарный запас, dictionary — словарь.",
+          "explain_kk": "Grammar — грамматика, vocabulary — сөздік қор, dictionary — сөздік.",
           "audio": "en/3-25/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что общение с носителем языка улучшает ваш акцент:",
+          "prompt_kk": "Тіл иесімен сөйлесу акцентіңізді жақсартатынын айтыңыз:",
           "target_text": "When I talk to a native speaker, I improve my accent.",
           "translation_ru": "Когда я разговариваю с носителем языка, я улучшаю свой акцент.",
+          "translation_kk": "Тіл иесімен сөйлескенде акцентімді жақсартамын.",
           "explain_ru": "Native speaker — носитель языка, improve — улучшать.",
+          "explain_kk": "Native speaker — тіл иесі, improve — жақсарту.",
           "audio": "en/3-25/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ежедневная практика помогает добиться прогресса:",
+          "prompt_kk": "Күнделікті жаттығу ілгерілеуге көмектесетінін айтыңыз:",
           "target_text": "Daily practice helps me make fast progress.",
           "translation_ru": "Ежедневная практика помогает мне делать быстрый прогресс.",
+          "translation_kk": "Күнделікті жаттығу маған тез ілгерілеуге көмектеседі.",
           "explain_ru": "Daily — ежедневный, make progress — делать прогресс (без артикля a).",
+          "explain_kk": "Daily — күнделікті, make progress — ілгерілеу, прогресс жасау (a артиклінсіз).",
           "audio": "en/3-25/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите исправить ошибку, если вы неправильно произносите слово:",
+          "prompt_kk": "Сөзді қате дыбыстасаңыз, қатеңізді түзетуді сұраңыз:",
           "target_text": "Please correct my mistake if I pronounce this word wrong.",
           "translation_ru": "Пожалуйста, исправь мою ошибку, если я произношу это слово неправильно.",
+          "translation_kk": "Өтінемін, егер бұл сөзді қате дыбыстасам, қатемді түзетші.",
           "explain_ru": "Correct — исправлять, mistake — ошибка, pronounce — произносить.",
+          "explain_kk": "Correct — түзету, mistake — қате, pronounce — дыбыстау.",
           "audio": "en/3-25/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы используете тетрадь, чтобы запоминать новые слова:",
+          "prompt_kk": "Жаңа сөздерді жаттау үшін дәптер қолданатыныңызды айтыңыз:",
           "target_text": "I use a notebook to memorize new vocabulary every evening.",
           "translation_ru": "Я пользуюсь тетрадью, чтобы запоминать новый словарный запас каждый вечер.",
+          "translation_kk": "Мен күн сайын кешке жаңа сөздік қорды жаттау үшін дәптер қолданамын.",
           "explain_ru": "Memorize — запоминать, vocabulary — словарный запас.",
+          "explain_kk": "Memorize — жаттау, vocabulary — сөздік қор.",
           "audio": "en/3-25/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что грамматика становится проще при ежедневной практике:",
+          "prompt_kk": "Күнделікті жаттыққанда грамматика жеңілірек болатынын айтыңыз:",
           "target_text": "English grammar is easier when you practice daily.",
           "translation_ru": "Английская грамматика проще, когда ты практикуешься ежедневно.",
+          "translation_kk": "Күн сайын жаттыққанда ағылшын грамматикасы жеңілірек болады.",
           "explain_ru": "Grammar — грамматика, practice daily — практиковаться ежедневно.",
+          "explain_kk": "Grammar — грамматика, practice daily — күн сайын жаттығу.",
           "audio": "en/3-25/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что учитель помогает вам улучшать язык и исправлять ошибки:",
+          "prompt_kk": "Мұғалім тіліңізді жақсартып, қателерді түзетуге көмектесетінін айтыңыз:",
           "target_text": "My teacher helps me improve and correct my mistakes.",
           "translation_ru": "Мой учитель помогает мне улучшаться и исправлять ошибки.",
+          "translation_kk": "Менің мұғалімім маған жақсаруға және қателерімді түзетуге көмектеседі.",
           "explain_ru": "Improve — улучшать, correct — исправлять, mistakes — ошибки.",
+          "explain_kk": "Improve — жақсарту, correct — түзету, mistakes — қателер.",
           "audio": "en/3-25/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Совет: прослушайте совет и ответьте, что сказано про ошибки:",
+          "prompt_kk": "Кеңес: кеңесті тыңдап, қателер туралы не айтылғанын таңдаңыз:",
           "transcript": "Practice daily. Do not be afraid of mistakes. Talk to a native speaker. You will make progress.",
           "options": [
             "не бояться ошибок",
@@ -180,8 +218,15 @@
             "записывать ошибки в словарь",
             "забывать про грамматику"
           ],
+          "options_kk": [
+            "қателерден қорықпау",
+            "ешқашан қате жібермеу",
+            "қателерді сөздікке жазып қою",
+            "грамматиканы ұмыту"
+          ],
           "correct_index": 0,
           "explain_ru": "Do not be afraid of mistakes — Не бойтесь ошибок.",
+          "explain_kk": "Do not be afraid of mistakes — Қателерден қорықпаңыз.",
           "audio": "en/3-25/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как Анна улучшает свой словарный запас?",
+          "prompt_kk": "Анна сөздік қорын қалай жақсартады?",
           "transcript": "Anna wants to improve her vocabulary, so she reads a short story and uses a dictionary every evening.",
           "options": [
             "читает короткий рассказ и пользуется словарём каждый вечер",
@@ -196,8 +242,15 @@
             "ходит в театр каждую неделю",
             "пишет письма другу"
           ],
+          "options_kk": [
+            "күн сайын кешке қысқа әңгіме оқып, сөздік қолданады",
+            "субтитрсіз комедиялар көреді",
+            "апта сайын театрға барады",
+            "досына хат жазады"
+          ],
           "correct_index": 0,
           "explain_ru": "Reads a short story and uses a dictionary — читает короткий рассказ и пользуется словарём.",
+          "explain_kk": "Reads a short story and uses a dictionary — қысқа әңгіме оқып, сөздік қолданады.",
           "audio": "en/3-25/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "С кем Бен общается каждый вторник?",
+          "prompt_kk": "Бен әр сейсенбі сайын кіммен сөйлеседі?",
           "transcript": "Ben talks with a native speaker online every Tuesday. He says it is great practice.",
           "options": [
             "с носителем языка",
@@ -212,8 +266,15 @@
             "с известным актёром",
             "со своим дядей"
           ],
+          "options_kk": [
+            "тіл иесімен",
+            "лагерь тәлімгерімен",
+            "атақты актёрмен",
+            "ағасымен"
+          ],
           "correct_index": 0,
           "explain_ru": "With a native speaker — с носителем языка.",
+          "explain_kk": "With a native speaker — тіл иесімен.",
           "audio": "en/3-25/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько новых слов Мария старается запоминать каждый день?",
+          "prompt_kk": "Мария күн сайын неше жаңа сөз жаттауға тырысады?",
           "transcript": "Maria tries to memorize five new words daily and listens to how to pronounce them.",
           "options": [
             "пять новых слов",
@@ -228,8 +290,15 @@
             "двадцать новых слов",
             "два новых слова"
           ],
+          "options_kk": [
+            "бес жаңа сөз",
+            "он жаңа сөз",
+            "жиырма жаңа сөз",
+            "екі жаңа сөз"
+          ],
           "correct_index": 0,
           "explain_ru": "Memorize five new words daily — запоминать пять новых слов ежедневно.",
+          "explain_kk": "Memorize five new words daily — күн сайын бес жаңа сөз жаттау.",
           "audio": "en/3-25/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие ошибки учитель исправляет на уроке?",
+          "prompt_kk": "Мұғалім сабақта қандай қателерді түзетеді?",
           "transcript": "Our teacher always smiles when she corrects a grammar mistake in class.",
           "options": [
             "грамматические ошибки",
@@ -244,8 +314,15 @@
             "ошибки в датах",
             "ошибки в именах"
           ],
+          "options_kk": [
+            "грамматикалық қателерді",
+            "рецепттегі қателерді",
+            "күндердегі қателерді",
+            "есімдердегі қателерді"
+          ],
           "correct_index": 0,
           "explain_ru": "Corrects a grammar mistake — исправляет грамматическую ошибку.",
+          "explain_kk": "Corrects a grammar mistake — грамматикалық қатені түзетеді.",
           "audio": "en/3-25/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Через сколько месяцев Сэм заметил большой прогресс?",
+          "prompt_kk": "Сэм неше айдан кейін үлкен ілгерілеуді байқады?",
           "transcript": "After three months of daily practice, Sam sees big progress in his English.",
           "options": [
             "через три месяца",
@@ -260,8 +338,15 @@
             "через два года",
             "через одну неделю"
           ],
+          "options_kk": [
+            "үш айдан кейін",
+            "бір айдан кейін",
+            "екі жылдан кейін",
+            "бір аптадан кейін"
+          ],
           "correct_index": 0,
           "explain_ru": "After three months of daily practice — После трёх месяцев ежедневной практики.",
+          "explain_kk": "After three months of daily practice — Үш айлық күнделікті жаттығудан кейін.",
           "audio": "en/3-25/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что трудно сделать с этим длинным словом?",
+          "prompt_kk": "Бұл ұзын сөзбен не істеу қиын?",
           "transcript": "This long word is hard to pronounce, so I repeat it slowly three times.",
           "options": [
             "произнести его",
@@ -276,8 +362,15 @@
             "перевести его",
             "написать его"
           ],
+          "options_kk": [
+            "оны дыбыстау",
+            "оны сөздіктен табу",
+            "оны аудару",
+            "оны жазу"
+          ],
           "correct_index": 0,
           "explain_ru": "Hard to pronounce — трудно произнести.",
+          "explain_kk": "Hard to pronounce — дыбыстау қиын.",
           "audio": "en/3-25/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I practice daily.",
-          "accepted": ["I practice daily."],
+          "accepted": [
+            "I practice daily."
+          ],
           "explain_ru": "I practice daily — Я практикуюсь ежедневно.",
+          "explain_kk": "I practice daily — Мен күн сайын жаттығамын.",
           "audio": "en/3-25/ls-08.mp3"
         }
       ]
@@ -299,10 +396,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я практикуюсь ежедневно»:",
+          "prompt_kk": "Текшелер: «Мен күн сайын жаттығамын» сөйлемін құрастырыңыз:",
           "source_text": "Я практикуюсь ежедневно.",
-          "bank": ["practice", "I", "daily"],
-          "accepted": ["I practice daily"],
+          "source_text_kk": "Мен күн сайын жаттығамын.",
+          "bank": [
+            "practice",
+            "I",
+            "daily"
+          ],
+          "accepted": [
+            "I practice daily"
+          ],
           "explain_ru": "Daily (ежедневно) обычно ставится в конце предложения.",
+          "explain_kk": "Daily (күнделікті) әдетте сөйлемнің соңында тұрады.",
           "audio": null
         },
         {
@@ -310,13 +416,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери перевод слов по теме изучения языков:",
+          "prompt_kk": "Тіл үйрену тақырыбындағы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "dictionary", "right": "словарь" },
-            { "left": "vocabulary", "right": "словарный запас" },
-            { "left": "grammar", "right": "грамматика" },
-            { "left": "native speaker", "right": "носитель языка" }
+            {
+              "left": "dictionary",
+              "right": "словарь"
+            },
+            {
+              "left": "vocabulary",
+              "right": "словарный запас"
+            },
+            {
+              "left": "grammar",
+              "right": "грамматика"
+            },
+            {
+              "left": "native speaker",
+              "right": "носитель языка"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "dictionary",
+              "right": "сөздік"
+            },
+            {
+              "left": "vocabulary",
+              "right": "сөздік қор"
+            },
+            {
+              "left": "grammar",
+              "right": "грамматика"
+            },
+            {
+              "left": "native speaker",
+              "right": "тіл иесі (ана тілінде сөйлеуші)"
+            }
           ],
           "explain_ru": "Dictionary — словарь, vocabulary — словарный запас, grammar — грамматика, native speaker — носитель языка.",
+          "explain_kk": "Dictionary — сөздік, vocabulary — сөздік қор, grammar — грамматика, native speaker — тіл иесі.",
           "audio": null
         },
         {
@@ -324,9 +462,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг с неисчисляемым существительным progress:",
+          "prompt_kk": "Саналмайтын progress зат есімімен болған қатені түзетіңіз:",
           "buggy_text": "I make a progress.",
-          "accepted": ["I make progress."],
+          "accepted": [
+            "I make progress."
+          ],
           "explain_ru": "Progress — неисчисляемое существительное, поэтому артикль a перед ним не ставится.",
+          "explain_kk": "Progress — саналмайтын зат есім, сондықтан оның алдында a артиклі қойылмайды.",
           "audio": null
         },
         {
@@ -334,13 +476,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "mistake", "right": "ошибка" },
-            { "left": "correct", "right": "исправлять" },
-            { "left": "pronounce", "right": "произносить" },
-            { "left": "memorize", "right": "запоминать" }
+            {
+              "left": "mistake",
+              "right": "ошибка"
+            },
+            {
+              "left": "correct",
+              "right": "исправлять"
+            },
+            {
+              "left": "pronounce",
+              "right": "произносить"
+            },
+            {
+              "left": "memorize",
+              "right": "запоминать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "mistake",
+              "right": "қате"
+            },
+            {
+              "left": "correct",
+              "right": "түзету"
+            },
+            {
+              "left": "pronounce",
+              "right": "айту, дыбыстау"
+            },
+            {
+              "left": "memorize",
+              "right": "жаттау, есте сақтау"
+            }
           ],
           "explain_ru": "Mistake — ошибка, correct — исправлять, pronounce — произносить, memorize — запоминать.",
+          "explain_kk": "Mistake — қате, correct — түзету, pronounce — дыбыстау, memorize — жаттау.",
           "audio": null
         },
         {
@@ -348,13 +522,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините ещё четыре слова с переводом:",
+          "prompt_kk": "Тағы төрт сөзді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "practice", "right": "практиковаться" },
-            { "left": "progress", "right": "прогресс" },
-            { "left": "improve", "right": "улучшать" },
-            { "left": "daily", "right": "ежедневный" }
+            {
+              "left": "practice",
+              "right": "практиковаться"
+            },
+            {
+              "left": "progress",
+              "right": "прогресс"
+            },
+            {
+              "left": "improve",
+              "right": "улучшать"
+            },
+            {
+              "left": "daily",
+              "right": "ежедневный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "practice",
+              "right": "жаттығу, тәжірибе жасау"
+            },
+            {
+              "left": "progress",
+              "right": "ілгерілеу, прогресс"
+            },
+            {
+              "left": "improve",
+              "right": "жақсарту"
+            },
+            {
+              "left": "daily",
+              "right": "күнделікті"
+            }
           ],
           "explain_ru": "Practice — практиковаться, progress — прогресс, improve — улучшать, daily — ежедневный.",
+          "explain_kk": "Practice — жаттығу, progress — ілгерілеу, improve — жақсарту, daily — күнделікті.",
           "audio": null
         },
         {
@@ -362,10 +568,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я запоминаю новые слова»:",
+          "prompt_kk": "«Мен жаңа сөздерді жаттаймын» сөйлемін құрастырыңыз:",
           "source_text": "Я запоминаю новые слова.",
-          "bank": ["new", "memorize", "words", "I"],
-          "accepted": ["I memorize new words"],
+          "source_text_kk": "Мен жаңа сөздерді жаттаймын.",
+          "bank": [
+            "new",
+            "memorize",
+            "words",
+            "I"
+          ],
+          "accepted": [
+            "I memorize new words"
+          ],
           "explain_ru": "Порядок слов: подлежащее (I) + глагол (memorize) + дополнение (new words).",
+          "explain_kk": "Сөз тәртібі: бастауыш (I) + етістік (memorize) + толықтауыш (new words).",
           "audio": null
         },
         {
@@ -373,9 +589,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте окончание глагола в 3-м лице единственного числа:",
+          "prompt_kk": "3-жақ жекеше түрдегі етістіктің жалғауын түзетіңіз:",
           "buggy_text": "He improve his English every week.",
-          "accepted": ["He improves his English every week."],
+          "accepted": [
+            "He improves his English every week."
+          ],
           "explain_ru": "С местоимением he к глаголу добавляется окончание -s: improves.",
+          "explain_kk": "he есімдігімен етістікке -s жалғанады: improves.",
           "audio": null
         },
         {
@@ -383,9 +603,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите «носитель языка» на английский:",
+          "prompt_kk": "«Тіл иесі» тіркесін ағылшыншаға аударыңыз:",
           "source_text": "носитель языка",
-          "accepted": ["native speaker", "a native speaker"],
+          "source_text_kk": "тіл иесі",
+          "accepted": [
+            "native speaker",
+            "a native speaker"
+          ],
           "explain_ru": "Native speaker — носитель языка.",
+          "explain_kk": "Native speaker — тіл иесі (ана тілінде сөйлеуші).",
           "audio": null
         }
       ]
@@ -397,32 +623,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Том учит английский: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Том ағылшын тілін үйреніп жүр: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Tom learns English. He studies grammar and vocabulary, uses a dictionary and talks to native speakers. He makes mistakes, but his friend corrects him. Tom improves every week.",
           "questions": [
             {
               "question_ru": "Кто исправляет ошибки Тома?",
+              "question_kk": "Томның қателерін кім түзетеді?",
               "options": [
                 "его друг",
                 "его мама",
                 "его сосед",
                 "его вожатый"
               ],
+              "options_kk": [
+                "оның досы",
+                "оның анасы",
+                "оның көршісі",
+                "оның тәлімгері"
+              ],
               "correct_index": 0,
-              "accepted": ["его друг", "друг", "his friend", "friend"]
+              "accepted": [
+                "его друг",
+                "друг",
+                "his friend",
+                "friend"
+              ],
+              "accepted_kk": [
+                "оның досы",
+                "досы",
+                "his friend",
+                "friend"
+              ]
             },
             {
               "question_ru": "Как часто Том улучшает свой английский?",
+              "question_kk": "Том ағылшын тілін қаншалықты жиі жақсартады?",
               "options": [
                 "каждую неделю",
                 "раз в год",
                 "раз в месяц",
                 "только летом"
               ],
+              "options_kk": [
+                "апта сайын",
+                "жылына бір рет",
+                "айына бір рет",
+                "тек жазда"
+              ],
               "correct_index": 0,
-              "accepted": ["каждую неделю", "every week"]
+              "accepted": [
+                "каждую неделю",
+                "every week"
+              ],
+              "accepted_kk": [
+                "апта сайын",
+                "every week"
+              ]
             }
           ],
           "explain_ru": "His friend corrects him — Его друг исправляет его; Tom improves every week — Том улучшается каждую неделю.",
+          "explain_kk": "His friend corrects him — Оның досы оны түзетеді; Tom improves every week — Том апта сайын жақсарады.",
           "audio": null
         },
         {
@@ -430,10 +690,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «vocabulary»:",
+          "prompt_kk": "«vocabulary» сөзінің аудармасын таңдаңыз:",
           "question_text": "vocabulary",
-          "options": ["словарный запас", "грамматика", "словарь", "прогресс"],
+          "options": [
+            "словарный запас",
+            "грамматика",
+            "словарь",
+            "прогресс"
+          ],
+          "options_kk": [
+            "сөздік қор",
+            "грамматика",
+            "сөздік",
+            "прогресс"
+          ],
           "correct_index": 0,
           "explain_ru": "Vocabulary — словарный запас (а словарь как книга — dictionary).",
+          "explain_kk": "Vocabulary — сөздік қор (ал кітап ретіндегі сөздік — dictionary).",
           "audio": null
         },
         {
@@ -441,10 +714,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «pronounce»:",
+          "prompt_kk": "«pronounce» сөзінің аудармасын таңдаңыз:",
           "question_text": "pronounce",
-          "options": ["произносить", "запоминать", "исправлять", "улучшать"],
+          "options": [
+            "произносить",
+            "запоминать",
+            "исправлять",
+            "улучшать"
+          ],
+          "options_kk": [
+            "айту, дыбыстау",
+            "жаттау",
+            "түзету",
+            "жақсарту"
+          ],
           "correct_index": 0,
           "explain_ru": "Pronounce — произносить.",
+          "explain_kk": "Pronounce — айту, дыбыстау.",
           "audio": null
         },
         {
@@ -452,10 +738,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «memorize»:",
+          "prompt_kk": "«memorize» сөзінің аудармасын таңдаңыз:",
           "question_text": "memorize",
-          "options": ["запоминать", "практиковаться", "произносить", "спорить"],
+          "options": [
+            "запоминать",
+            "практиковаться",
+            "произносить",
+            "спорить"
+          ],
+          "options_kk": [
+            "жаттау, есте сақтау",
+            "жаттығу",
+            "дыбыстау",
+            "дауласу"
+          ],
           "correct_index": 0,
           "explain_ru": "Memorize — запоминать.",
+          "explain_kk": "Memorize — жаттау, есте сақтау.",
           "audio": null
         },
         {
@@ -463,10 +762,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «improve»:",
+          "prompt_kk": "«improve» сөзінің аудармасын таңдаңыз:",
           "question_text": "improve",
-          "options": ["улучшать", "исправлять", "забывать", "переводить"],
+          "options": [
+            "улучшать",
+            "исправлять",
+            "забывать",
+            "переводить"
+          ],
+          "options_kk": [
+            "жақсарту",
+            "түзету",
+            "ұмыту",
+            "аудару"
+          ],
           "correct_index": 0,
           "explain_ru": "Improve — улучшать.",
+          "explain_kk": "Improve — жақсарту.",
           "audio": null
         },
         {
@@ -474,10 +786,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «native speaker»:",
+          "prompt_kk": "«native speaker» тіркесінің аудармасын таңдаңыз:",
           "question_text": "native speaker",
-          "options": ["носитель языка", "иностранный язык", "словарный запас", "ежедневная практика"],
+          "options": [
+            "носитель языка",
+            "иностранный язык",
+            "словарный запас",
+            "ежедневная практика"
+          ],
+          "options_kk": [
+            "тіл иесі (ана тілінде сөйлеуші)",
+            "шет тілі",
+            "сөздік қор",
+            "күнделікті жаттығу"
+          ],
           "correct_index": 0,
           "explain_ru": "Native speaker — носитель языка.",
+          "explain_kk": "Native speaker — тіл иесі (ана тілінде сөйлеуші).",
           "audio": null
         },
         {
@@ -485,9 +810,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не глагол):",
-          "items": ["practice", "memorize", "improve", "dictionary"],
+          "prompt_kk": "Артық сөзді табыңыз (етістік емес):",
+          "items": [
+            "practice",
+            "memorize",
+            "improve",
+            "dictionary"
+          ],
           "odd_index": 3,
           "explain_ru": "Dictionary — существительное («словарь»), а остальные слова — глаголы.",
+          "explain_kk": "Dictionary — зат есім («сөздік»), ал қалған сөздер — етістіктер.",
           "audio": null
         },
         {
@@ -495,21 +827,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте план занятий Кейт и ответьте на вопрос:",
+          "prompt_kk": "Кейттің оқу жоспарын оқып, сұраққа жауап беріңіз:",
           "passage": "Kate has a daily study plan. In the morning she reads grammar rules and memorizes ten words from her dictionary. In the evening she calls a native speaker. Her progress is incredible!",
           "questions": [
             {
               "question_ru": "Что Кейт делает вечером?",
+              "question_kk": "Кейт кешке не істейді?",
               "options": [
                 "звонит носителю языка",
                 "читает правила грамматики",
                 "пишет тест в школе",
                 "смотрит мультфильмы"
               ],
+              "options_kk": [
+                "тіл иесіне қоңырау шалады",
+                "грамматика ережелерін оқиды",
+                "мектепте тест жазады",
+                "мультфильм көреді"
+              ],
               "correct_index": 0,
-              "accepted": ["звонит носителю языка", "calls a native speaker"]
+              "accepted": [
+                "звонит носителю языка",
+                "calls a native speaker"
+              ],
+              "accepted_kk": [
+                "тіл иесіне қоңырау шалады",
+                "calls a native speaker"
+              ]
             }
           ],
           "explain_ru": "In the evening she calls a native speaker — Вечером она звонит носителю языка.",
+          "explain_kk": "In the evening she calls a native speaker — Кешке ол тіл иесіне қоңырау шалады.",
           "audio": null
         }
       ]

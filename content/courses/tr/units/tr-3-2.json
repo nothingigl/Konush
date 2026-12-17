@@ -5,6 +5,7 @@
   "order": 2,
   "slug": "3-2-past-negation",
   "title_ru": "Отрицание: прошедшее время",
+  "title_kk": "Болымсыздық: өткен шақ",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-2-w01",
       "text": "-madım/-medim",
       "ru": "не (прош.)",
+      "kk": "-мадым/-медім (өткен шақ болымсыздық)",
       "audio": "tr/3-2/w01.mp3"
     },
     {
       "id": "tr-3-2-w02",
       "text": "ders çalışmak",
       "ru": "учить уроки",
+      "kk": "сабақ оқу",
       "audio": "tr/3-2/w02.mp3"
     },
     {
       "id": "tr-3-2-w03",
       "text": "telefon etmek",
       "ru": "звонить",
+      "kk": "телефон шалу",
       "audio": "tr/3-2/w03.mp3"
     },
     {
       "id": "tr-3-2-w04",
       "text": "mesaj atmak",
       "ru": "отправлять сообщение",
+      "kk": "хабарлама жіберу",
       "audio": "tr/3-2/w04.mp3"
     },
     {
       "id": "tr-3-2-w05",
       "text": "yemek yapmak",
       "ru": "готовить еду",
+      "kk": "тамақ пісіру",
       "audio": "tr/3-2/w05.mp3"
     },
     {
       "id": "tr-3-2-w06",
       "text": "haber",
       "ru": "новость",
+      "kk": "хабар / жаңалық",
       "audio": "tr/3-2/w06.mp3"
     },
     {
       "id": "tr-3-2-w07",
       "text": "vakit",
       "ru": "время",
+      "kk": "уақыт",
       "audio": "tr/3-2/w07.mp3"
     },
     {
       "id": "tr-3-2-w08",
       "text": "fırsat",
       "ru": "возможность",
+      "kk": "мүмкіндік",
       "audio": "tr/3-2/w08.mp3"
     },
     {
       "id": "tr-3-2-w09",
       "text": "yorulmak",
       "ru": "уставать",
+      "kk": "шаршау",
       "audio": "tr/3-2/w09.mp3"
     },
     {
       "id": "tr-3-2-w10",
       "text": "geçen gün",
       "ru": "на днях",
+      "kk": "өткен күні / жақында",
       "audio": "tr/3-2/w10.mp3"
     },
     {
       "id": "tr-3-2-w11",
       "text": "dün gece",
       "ru": "вчера ночью",
+      "kk": "кеше түнде",
       "audio": "tr/3-2/w11.mp3"
     },
     {
       "id": "tr-3-2-w12",
       "text": "uğramak",
       "ru": "заглянуть",
+      "kk": "соғып кету",
       "audio": "tr/3-2/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Оправдания (1/3): объясните вслух, почему не учили уроки:",
+          "prompt_kk": "Сылтаулар (1/3): сабақты неге оқымағаныңызды дауыстап түсіндіріңіз:",
           "target_text": "Dün ders çalışmadım. Vaktim yoktu.",
           "translation_ru": "Вчера я не учил уроки. У меня не было времени.",
+          "translation_kk": "Кеше сабақ оқымадым. Уақытым болмады.",
           "explain_ru": "От ders çalışmak (учить уроки) в прошедшем отрицании (-madım/-medim): çalışmadım. У слова vakit при добавлении -im выпадает i: vaktim.",
+          "explain_kk": "Ders çalışmak (сабақ оқу) өткен шақ болымсыз түрінде (-madım/-medim): çalışmadım. Vakit сөзіне -im жалғанғанда i дыбысы түсіп қалады: vaktim.",
           "audio": "tr/3-2/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Оправдания (2/3): скажите про звонок, сообщение и готовку:",
+          "prompt_kk": "Сылтаулар (2/3): қоңырау, хабарлама және тамақ пісіру туралы айтыңыз:",
           "target_text": "Ali'ye telefon etmedim ama mesaj attım. Yemek yapmadım.",
           "translation_ru": "Я не позвонил Али, но отправил сообщение. Я не готовил еду.",
+          "translation_kk": "Әлиге телефон шалмадым, бірақ хабарлама жібердім. Тамақ пісірмедім.",
           "explain_ru": "Telefon etmek (звонить) → telefon etmedim; mesaj atmak (отправлять сообщение) → mesaj attım; yemek yapmak (готовить еду) → yemek yapmadım.",
+          "explain_kk": "Telefon etmek (телефон шалу) → telefon etmedim; mesaj atmak (хабарлама жіберу) → mesaj attım; yemek yapmak (тамақ пісіру) → yemek yapmadım.",
           "audio": "tr/3-2/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Оправдания (3/3): добавьте ещё два оправдания (устал и не было возможности заглянуть):",
+          "prompt_kk": "Сылтаулар (3/3): тағы екі сылтау қосыңыз (шаршадым және соғып кетуге мүмкіндігім болмады):",
           "target_text": "Dün gece çok yoruldum, bu yüzden sana uğramadım. Fırsatım yoktu.",
           "translation_ru": "Вчера ночью я очень устал, поэтому не заглянул к тебе. У меня не было возможности.",
+          "translation_kk": "Кеше түнде қатты шаршадым, сондықтан саған соқпадым. Мүмкіндігім болмады.",
           "explain_ru": "Yorulmak (уставать) → yoruldum; uğramak (заглянуть) → uğramadım; fırsat (возможность) → fırsatım.",
+          "explain_kk": "Yorulmak (шаршау) → yoruldum; uğramak (соғып кету) → uğramadım; fırsat (мүмкіндік) → fırsatım.",
           "audio": "tr/3-2/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что на днях вы не слышали эту новость:",
+          "prompt_kk": "Өткен күні бұл хабарды естімегеніңізді айтыңыз:",
           "target_text": "Geçen gün bu haberi duymadım.",
           "translation_ru": "На днях я не слышал эту новость.",
+          "translation_kk": "Өткен күні бұл хабарды естімедім.",
           "explain_ru": "Geçen gün — на днях, haber — новость (в винительном падеже: haberi).",
+          "explain_kk": "Geçen gün — өткен күні / жақында, haber — хабар / жаңалық (табыс септігінде: haberi).",
           "audio": "tr/3-2/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вчера вы не ходили в школу и не встречались с другом:",
+          "prompt_kk": "Кеше мектепке бармағаныңызды және досыңызбен кездеспегеніңізді айтыңыз:",
           "target_text": "Dün okula gitmedim ve arkadaşımla buluşmadım.",
           "translation_ru": "Вчера я не ходил в школу и не встречался с другом.",
+          "translation_kk": "Кеше мектепке бармадым және досыммен кездеспедім.",
           "explain_ru": "Прошедшее отрицание -madım/-medim: gitmek → gitmedim (после передней i), buluşmak → buluşmadım (после задней u).",
+          "explain_kk": "Өткен шақтың болымсыз түрі -madım/-medim: gitmek → gitmedim (жіңішке i-ден кейін), buluşmak → buluşmadım (жуан u-дан кейін).",
           "audio": "tr/3-2/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вчера ночью у вас не было времени готовить:",
+          "prompt_kk": "Кеше түнде тамақ пісіруге уақытыңыз болмағанын айтыңыз:",
           "target_text": "Dün gece hiç vaktim yoktu, yemek yapmadım.",
           "translation_ru": "Вчера ночью у меня совсем не было времени, я не готовил еду.",
+          "translation_kk": "Кеше түнде мүлде уақытым болмады, тамақ пісірмедім.",
           "explain_ru": "Dün gece — вчера ночью, vakit — время (vaktim — моё время).",
+          "explain_kk": "Dün gece — кеше түнде, vakit — уақыт (vaktim — менің уақытым).",
           "audio": "tr/3-2/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите друга: «Почему ты не заглянул ко мне на днях?»",
+          "prompt_kk": "Досыңыздан сұраңыз: «Өткен күні неге маған соқпадың?»",
           "target_text": "Geçen gün neden bana uğramadın?",
           "translation_ru": "Почему ты не заглянул ко мне на днях?",
+          "translation_kk": "Өткен күні неге маған соқпадың?",
           "explain_ru": "Uğramak (заглянуть) требует дательного падежа: bana uğramadın — ты не заглянул ко мне.",
+          "explain_kk": "Uğramak (соғып кету) барыс септігін талап етеді: bana uğramadın — маған соқпадың.",
           "audio": "tr/3-2/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что хорошая новость пришла, но вы не устали:",
+          "prompt_kk": "Жақсы хабар алғаныңызды, бірақ шаршамағаныңызды айтыңыз:",
           "target_text": "Güzel bir haber aldım. Bugün hiç yorulmadım.",
           "translation_ru": "Я получил хорошую новость. Сегодня я совсем не устал.",
+          "translation_kk": "Жақсы бір хабар алдым. Бүгін мүлде шаршамадым.",
           "explain_ru": "Haber — новость; yorulmak (уставать) → yorulmadım (я не устал).",
+          "explain_kk": "Haber — хабар / жаңалық; yorulmak (шаршау) → yorulmadım (шаршамадым).",
           "audio": "tr/3-2/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Что не сделал? Прослушайте запись и ответьте: кому написал говорящий и чего он не делал?",
+          "prompt_kk": "Не істемеді? Жазбаны тыңдап жауап беріңіз: сөйлеуші кімге жазды және не істемеді?",
           "transcript": "Dün gece ders çalışmadım. Ali'yi aramadım ama anneme mesaj attım.",
           "options": [
             "Написал маме; не учил уроки и не звонил Али",
@@ -180,8 +218,15 @@
             "Позвонил Али; не писал маме и не готовил еду",
             "Учил уроки; не писал ни маме, ни Али"
           ],
+          "options_kk": [
+            "Анасына жазды; сабақ оқымады және Әлиге қоңырау шалмады",
+            "Әлиге жазды; анасына қоңырау шалмады және сабақ оқыды",
+            "Әлиге қоңырау шалды; анасына жазбады және тамақ пісірмеді",
+            "Сабақ оқыды; не анасына, не Әлиге жазбады"
+          ],
           "correct_index": 0,
           "explain_ru": "Dün gece ders çalışmadım (вчера ночью не учил уроки), Ali'yi aramadım (не звонил Али), anneme mesaj attım (написал сообщение маме).",
+          "explain_kk": "Dün gece ders çalışmadım (кеше түнде сабақ оқымадым), Ali'yi aramadım (Әлиге қоңырау шалмадым), anneme mesaj attım (анама хабарлама жібердім).",
           "audio": "tr/3-2/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «новость»:",
+          "prompt_kk": "Тыңдаңыз және «хабар / жаңалық» сөзін жазыңыз:",
           "transcript": "haber",
-          "accepted": ["haber"],
+          "accepted": [
+            "haber"
+          ],
           "explain_ru": "Haber — новость.",
+          "explain_kk": "Haber — хабар, жаңалық.",
           "audio": "tr/3-2/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «возможность»:",
+          "prompt_kk": "Тыңдаңыз және «мүмкіндік» сөзін жазыңыз:",
           "transcript": "fırsat",
-          "accepted": ["fırsat"],
+          "accepted": [
+            "fırsat"
+          ],
           "explain_ru": "Fırsat — возможность (пишется с ı без точки).",
+          "explain_kk": "Fırsat — мүмкіндік (нүктесіз ı әрпімен жазылады).",
           "audio": "tr/3-2/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему говорящий не позвонил отцу?",
+          "prompt_kk": "Сөйлеуші әкесіне неге телефон шалмады?",
           "transcript": "Geçen gün çok yoruldum ve fırsat bulamadım. Babama telefon etmedim.",
           "options": [
             "Очень устал и не нашёл возможности",
@@ -216,8 +270,15 @@
             "Отец был в другой стране",
             "Он уже позвонил вчера утром"
           ],
+          "options_kk": [
+            "Қатты шаршады және мүмкіндік таппады",
+            "Көшеде телефонын жоғалтып алды",
+            "Әкесі басқа елде болды",
+            "Ол кеше таңертең телефон шалып қойған"
+          ],
           "correct_index": 0,
           "explain_ru": "Çok yoruldum (очень устал), fırsat bulamadım (не смог найти возможности), telefon etmedim (не позвонил).",
+          "explain_kk": "Çok yoruldum (қатты шаршадым), fırsat bulamadım (мүмкіндік таба алмадым), telefon etmedim (телефон шалмадым).",
           "audio": "tr/3-2/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «вчера ночью»:",
+          "prompt_kk": "Тыңдаңыз және «кеше түнде» тіркесін жазыңыз:",
           "transcript": "dün gece",
-          "accepted": ["dün gece"],
+          "accepted": [
+            "dün gece"
+          ],
           "explain_ru": "Dün gece — вчера ночью.",
+          "explain_kk": "Dün gece — кеше түнде.",
           "audio": "tr/3-2/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «на днях»:",
+          "prompt_kk": "Тыңдаңыз және «өткен күні / жақында» тіркесін жазыңыз:",
           "transcript": "geçen gün",
-          "accepted": ["geçen gün"],
+          "accepted": [
+            "geçen gün"
+          ],
           "explain_ru": "Geçen gün — на днях.",
+          "explain_kk": "Geçen gün — өткен күні, жақында.",
           "audio": "tr/3-2/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что произошло вчера с Айше?",
+          "prompt_kk": "Кеше Айшемен не болды?",
           "transcript": "Ayşe dün akşam yemek yapmadı. Restorana gitti ama vakit geç olduğu için arkadaşlarına uğramadı.",
           "options": [
             "Не готовила еду, пошла в ресторан, но не заглянула к друзьям",
@@ -252,8 +322,15 @@
             "Заглянула к друзьям, но не пошла в ресторан",
             "Весь вечер учила уроки дома"
           ],
+          "options_kk": [
+            "Тамақ пісірмеді, мейрамханаға барды, бірақ достарына соқпады",
+            "Үйде тамақ пісіріп, достарын шақырды",
+            "Достарына соқты, бірақ мейрамханаға бармады",
+            "Кеш бойы үйде сабақ оқыды"
+          ],
           "correct_index": 0,
           "explain_ru": "Yemek yapmadı (не готовила), restorana gitti (пошла в ресторан), uğramadı (не заглянула).",
+          "explain_kk": "Yemek yapmadı (тамақ пісірмеді), restorana gitti (мейрамханаға барды), uğramadı (соқпады).",
           "audio": "tr/3-2/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «время»:",
+          "prompt_kk": "Тыңдаңыз және «уақыт» сөзін жазыңыз:",
           "transcript": "vakit",
-          "accepted": ["vakit"],
+          "accepted": [
+            "vakit"
+          ],
           "explain_ru": "Vakit — время (с притяжательным аффиксом: vaktim — моё время).",
+          "explain_kk": "Vakit — уақыт (тәуелдік жалғауымен: vaktim — менің уақытым).",
           "audio": "tr/3-2/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее отрицание (1/5): образуйте форму от «gitmek» для «ben»:",
+          "prompt_kk": "Өткен шақ болымсыздық (1/5): «gitmek» етістігінің «ben» жағына арналған түрін жасаңыз:",
           "source_text": "gitmek, ben → ?",
-          "accepted": ["gitmedim", "Ben gitmedim"],
+          "accepted": [
+            "gitmedim",
+            "Ben gitmedim"
+          ],
           "explain_ru": "Gitmek → git + -me + -di + -m = gitmedim.",
+          "explain_kk": "Gitmek → git + -me + -di + -m = gitmedim.",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее отрицание (2/5): образуйте форму от «gelmek» для «sen»:",
+          "prompt_kk": "Өткен шақ болымсыздық (2/5): «gelmek» етістігінің «sen» жағына арналған түрін жасаңыз:",
           "source_text": "gelmek, sen → ?",
-          "accepted": ["gelmedin", "Sen gelmedin"],
+          "accepted": [
+            "gelmedin",
+            "Sen gelmedin"
+          ],
           "explain_ru": "Gelmek → gel + -me + -di + -n = gelmedin.",
+          "explain_kk": "Gelmek → gel + -me + -di + -n = gelmedin.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее отрицание (3/5): образуйте форму от «yapmak» для «o»:",
+          "prompt_kk": "Өткен шақ болымсыздық (3/5): «yapmak» етістігінің «o» жағына арналған түрін жасаңыз:",
           "source_text": "yapmak, o → ?",
-          "accepted": ["yapmadı", "O yapmadı"],
+          "accepted": [
+            "yapmadı",
+            "O yapmadı"
+          ],
           "explain_ru": "Yapmak → yap + -ma + -dı = yapmadı.",
+          "explain_kk": "Yapmak → yap + -ma + -dı = yapmadı.",
           "audio": null
         },
         {
@@ -305,9 +401,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее отрицание (4/5): образуйте форму от «uğramak» для «biz»:",
+          "prompt_kk": "Өткен шақ болымсыздық (4/5): «uğramak» етістігінің «biz» жағына арналған түрін жасаңыз:",
           "source_text": "uğramak, biz → ?",
-          "accepted": ["uğramadık", "Biz uğramadık"],
+          "accepted": [
+            "uğramadık",
+            "Biz uğramadık"
+          ],
           "explain_ru": "Uğramak (заглянуть) → uğra + -ma + -dı + -k = uğramadık.",
+          "explain_kk": "Uğramak (соғып кету) → uğra + -ma + -dı + -k = uğramadık.",
           "audio": null
         },
         {
@@ -315,9 +416,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее отрицание (5/5): образуйте форму от «görmek» для «onlar»:",
+          "prompt_kk": "Өткен шақ болымсыздық (5/5): «görmek» етістігінің «onlar» жағына арналған түрін жасаңыз:",
           "source_text": "görmek, onlar → ?",
-          "accepted": ["görmediler", "Onlar görmediler"],
+          "accepted": [
+            "görmediler",
+            "Onlar görmediler"
+          ],
           "explain_ru": "Görmek → gör + -me + -di + -ler = görmediler.",
+          "explain_kk": "Görmek → gör + -me + -di + -ler = görmediler.",
           "audio": null
         },
         {
@@ -325,9 +431,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: со словом «dün» («вчера») нужно прошедшее время:",
+          "prompt_kk": "Қатені түзет: «dün» («кеше») сөзімен өткен шақ қолданылады:",
           "buggy_text": "Ben dün gelmiyorum.",
-          "accepted": ["Ben dün gelmedim."],
+          "accepted": [
+            "Ben dün gelmedim."
+          ],
           "explain_ru": "Со словом dün (вчера) используется прошедшее время -madım/-medim: Ben dün gelmedim.",
+          "explain_kk": "Dün (кеше) сөзімен өткен шақтың болымсыз түрі -madım/-medim қолданылады: Ben dün gelmedim.",
           "audio": null
         },
         {
@@ -335,15 +445,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы и аффикс юнита с переводом:",
+          "prompt_kk": "Бөлім етістіктері мен жұрнақты аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "-madım/-medim", "right": "не (прош.)" },
-            { "left": "ders çalışmak", "right": "учить уроки" },
-            { "left": "telefon etmek", "right": "звонить" },
-            { "left": "mesaj atmak", "right": "отправлять сообщение" },
-            { "left": "yemek yapmak", "right": "готовить еду" },
-            { "left": "uğramak", "right": "заглянуть" }
+            {
+              "left": "-madım/-medim",
+              "right": "не (прош.)"
+            },
+            {
+              "left": "ders çalışmak",
+              "right": "учить уроки"
+            },
+            {
+              "left": "telefon etmek",
+              "right": "звонить"
+            },
+            {
+              "left": "mesaj atmak",
+              "right": "отправлять сообщение"
+            },
+            {
+              "left": "yemek yapmak",
+              "right": "готовить еду"
+            },
+            {
+              "left": "uğramak",
+              "right": "заглянуть"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "-madım/-medim",
+              "right": "-мадым/-медім (өткен шақ болымсыздық)"
+            },
+            {
+              "left": "ders çalışmak",
+              "right": "сабақ оқу"
+            },
+            {
+              "left": "telefon etmek",
+              "right": "телефон шалу"
+            },
+            {
+              "left": "mesaj atmak",
+              "right": "хабарлама жіберу"
+            },
+            {
+              "left": "yemek yapmak",
+              "right": "тамақ пісіру"
+            },
+            {
+              "left": "uğramak",
+              "right": "соғып кету"
+            }
           ],
           "explain_ru": "Обратите внимание на составные глаголы с etmek, atmak и yapmak.",
+          "explain_kk": "Etmek, atmak және yapmak көмекші етістіктерімен жасалатын күрделі етістіктерге назар аударыңыз.",
           "audio": null
         },
         {
@@ -351,15 +507,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините существительные и выражения времени с переводом:",
+          "prompt_kk": "Зат есімдер мен уақыт тіркестерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "haber", "right": "новость" },
-            { "left": "vakit", "right": "время" },
-            { "left": "fırsat", "right": "возможность" },
-            { "left": "yorulmak", "right": "уставать" },
-            { "left": "geçen gün", "right": "на днях" },
-            { "left": "dün gece", "right": "вчера ночью" }
+            {
+              "left": "haber",
+              "right": "новость"
+            },
+            {
+              "left": "vakit",
+              "right": "время"
+            },
+            {
+              "left": "fırsat",
+              "right": "возможность"
+            },
+            {
+              "left": "yorulmak",
+              "right": "уставать"
+            },
+            {
+              "left": "geçen gün",
+              "right": "на днях"
+            },
+            {
+              "left": "dün gece",
+              "right": "вчера ночью"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "haber",
+              "right": "хабар / жаңалық"
+            },
+            {
+              "left": "vakit",
+              "right": "уақыт"
+            },
+            {
+              "left": "fırsat",
+              "right": "мүмкіндік"
+            },
+            {
+              "left": "yorulmak",
+              "right": "шаршау"
+            },
+            {
+              "left": "geçen gün",
+              "right": "өткен күні / жақында"
+            },
+            {
+              "left": "dün gece",
+              "right": "кеше түнде"
+            }
           ],
           "explain_ru": "Haber, vakit, fırsat, yorulmak, geçen gün, dün gece.",
+          "explain_kk": "Haber, vakit, fırsat, yorulmak, geçen gün, dün gece.",
           "audio": null
         }
       ]
@@ -371,32 +573,63 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Занятой день. Прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Қарбалас күн. Мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Dün çok meşguldüm (был занят). Yemek yapmadım, ders çalışmadım. Geçen gün Ali'ye uğradım ama bugün vaktim yok.",
+          "passage_kk": "Dün çok meşguldüm (қолым бос емес еді). Yemek yapmadım, ders çalışmadım. Geçen gün Ali'ye uğradım ama bugün vaktim yok.",
           "questions": [
             {
               "question_ru": "Что говорящий НЕ сделал вчера?",
+              "question_kk": "Сөйлеуші кеше НЕ істемеді?",
               "options": [
                 "Не готовил еду и не учил уроки",
                 "Не заглянул к Али и не звонил маме",
                 "Не спал ночью и не ходил на работу",
                 "Не ел и не пил чай"
               ],
+              "options_kk": [
+                "Тамақ пісірмеді және сабақ оқымады",
+                "Әлиге соқпады және анасына қоңырау шалмады",
+                "Түнде ұйықтамады және жұмысқа бармады",
+                "Тамақ жемеді және шай ішпеді"
+              ],
               "correct_index": 0,
-              "accepted": ["не готовил, не учил", "не готовил еду и не учил уроки"]
+              "accepted": [
+                "не готовил, не учил",
+                "не готовил еду и не учил уроки"
+              ],
+              "accepted_kk": [
+                "тамақ пісірмеді, сабақ оқымады",
+                "тамақ пісірмеді және сабақ оқымады"
+              ]
             },
             {
               "question_ru": "Есть ли у него время сегодня?",
+              "question_kk": "Бүгін оның уақыты бар ма?",
               "options": [
                 "Нет (bugün vaktim yok)",
                 "Да, он свободен весь день",
                 "Только вечером",
                 "В тексте об этом не сказано"
               ],
+              "options_kk": [
+                "Жоқ (bugün vaktim yok)",
+                "Иә, ол күні бойы бос",
+                "Тек кешке",
+                "Мәтінде бұл туралы айтылмаған"
+              ],
               "correct_index": 0,
-              "accepted": ["нет", "времени нет"]
+              "accepted": [
+                "нет",
+                "времени нет"
+              ],
+              "accepted_kk": [
+                "жоқ",
+                "уақыты жоқ"
+              ]
             }
           ],
           "explain_ru": "Yemek yapmadım (не готовил), ders çalışmadım (не учил уроки). Bugün vaktim yok — сегодня у меня нет времени.",
+          "explain_kk": "Yemek yapmadım (тамақ пісірмедім), ders çalışmadım (сабақ оқымадым). Bugün vaktim yok — бүгін менің уақытым жоқ.",
           "audio": null
         },
         {
@@ -404,11 +637,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните формулу отрицания в прошедшем времени:",
+          "prompt_kk": "Өткен шақтағы болымсыздық формуласын есте сақтаңыз:",
           "target_text": "-madım/-medim",
           "translation_ru": "не (прош.)",
+          "translation_kk": "-мадым/-медім (өткен шақ болымсыздық)",
           "example_text": "Dün mesaj atmadım, telefon etmedim.",
           "example_ru": "Вчера я не отправлял сообщений и не звонил.",
+          "example_kk": "Кеше хабарлама жібермедім, телефон шалмадым.",
           "explain_ru": "Схема: основа глагола + -ma/-me + -dı/-di + личное окончание (-m, -n, -, -k, -niz, -ler). После -ma/-me аффикс времени всегда -dı/-di (никогда -du/-dü!).",
+          "explain_kk": "Сызба: етістік түбірі + -ma/-me + -dı/-di + жіктік жалғау (-m, -n, -, -k, -niz, -ler). -ma/-me-ден кейін өткен шақ жұрнағы әрқашан -dı/-di болады (ешқашан -du/-dü болмайды!).",
           "audio": "tr/3-2/w01.mp3"
         },
         {
@@ -416,10 +653,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как правильно образовать прошедшее отрицание от глагола «yorulmak» («я не устал»)?",
+          "prompt_kk": "«yorulmak» етістігінің өткен шақ болымсыз түрі («мен шаршамадым») қалай дұрыс жасалады?",
           "question_text": "Bugün hiç ___ .",
-          "options": ["yorulmadım", "yorulmedim", "yorulmudum", "yorulmadum"],
+          "options": [
+            "yorulmadım",
+            "yorulmedim",
+            "yorulmudum",
+            "yorulmadum"
+          ],
           "correct_index": 0,
           "explain_ru": "Yorulmak имеет последнюю заднюю гласную u → ставится -ma → после a всегда идёт -dı → yorulmadım.",
+          "explain_kk": "Yorulmak сөзінің соңғы дауыстысы жуан u → -ma жалғанады → a-дан кейін әрқашан -dı келеді → yorulmadım.",
           "audio": null
         },
         {
@@ -427,10 +671,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое словосочетание переводится как «отправлять сообщение»?",
+          "prompt_kk": "Қай сөз тіркесі «хабарлама жіберу» деп аударылады?",
           "question_text": "Выберите правильный глагол:",
-          "options": ["mesaj atmak", "telefon etmek", "ders çalışmak", "yemek yapmak"],
+          "question_text_kk": "Дұрыс етістікті таңдаңыз:",
+          "options": [
+            "mesaj atmak",
+            "telefon etmek",
+            "ders çalışmak",
+            "yemek yapmak"
+          ],
           "correct_index": 0,
           "explain_ru": "Mesaj atmak — отправлять сообщение (букв. «бросать сообщение»).",
+          "explain_kk": "Mesaj atmak — хабарлама жіберу (тура мағынасы «хабарлама тастау»).",
           "audio": "tr/3-2/w04.mp3"
         },
         {
@@ -438,10 +690,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму слова «vakit» («моё время»):",
+          "prompt_kk": "«vakit» сөзінің дұрыс түрін («менің уақытым») таңдаңыз:",
           "question_text": "Bugün ___ yok.",
-          "options": ["vaktim", "vakitim", "vaktım", "vakitım"],
+          "options": [
+            "vaktim",
+            "vakitim",
+            "vaktım",
+            "vakitım"
+          ],
           "correct_index": 0,
           "explain_ru": "В слове vakit при присоединении гласного выпадает узкая гласная i: vakit + -im → vaktim.",
+          "explain_kk": "Vakit сөзіне дауысты дыбыспен басталатын жалғау қосылғанда қысаң i дыбысы түсіп қалады: vakit + -im → vaktim.",
           "audio": null
         },
         {
@@ -449,10 +708,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «fırsat»?",
+          "prompt_kk": "«fırsat» сөзі нені білдіреді?",
           "question_text": "fırsat",
-          "options": ["возможность", "новость", "время", "урок"],
+          "options": [
+            "возможность",
+            "новость",
+            "время",
+            "урок"
+          ],
+          "options_kk": [
+            "мүмкіндік",
+            "хабар / жаңалық",
+            "уақыт",
+            "сабақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Fırsat — возможность, шанс.",
+          "explain_kk": "Fırsat — мүмкіндік, сәт.",
           "audio": "tr/3-2/w08.mp3"
         },
         {
@@ -460,10 +732,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Али не учил уроки» (от ders çalışmak)?",
+          "prompt_kk": "«Әли сабақ оқымады» (ders çalışmak етістігінен) деп қалай айтуға болады?",
           "question_text": "Ali dün ___ .",
-          "options": ["ders çalışmadı", "ders çalışmedi", "ders çalışmıyor", "ders çalıştı"],
+          "options": [
+            "ders çalışmadı",
+            "ders çalışmedi",
+            "ders çalışmıyor",
+            "ders çalıştı"
+          ],
           "correct_index": 0,
           "explain_ru": "Ders çalışmak — учить уроки. В прошедшем времени в 3-м лице: ders çalışmadı.",
+          "explain_kk": "Ders çalışmak — сабақ оқу. Өткен шақ 3-жақта: ders çalışmadı.",
           "audio": null
         },
         {
@@ -471,21 +750,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сообщение и ответьте на вопрос:",
+          "prompt_kk": "Хабарламаны оқып, сұраққа жауап беріңіз:",
           "passage": "Merhaba Zeynep! Dün gece sana telefon etmedim çünkü çok geçti. Ama güzel bir haberim var: geçen gün yeni bir iş buldum. Yarın sana uğrayacağım.",
           "questions": [
             {
               "question_ru": "Почему автор не позвонил Зейнеп вчера ночью?",
+              "question_kk": "Автор кеше түнде Зейнепке неге телефон шалмады?",
               "options": [
                 "Потому что было слишком поздно",
                 "Потому что он устал на работе",
                 "Потому что он забыл номер телефона",
                 "Потому что не было хороших новостей"
               ],
+              "options_kk": [
+                "Себебі өте кеш болды",
+                "Себебі ол жұмыста шаршады",
+                "Себебі ол телефон нөмірін ұмытып қалды",
+                "Себебі жақсы жаңалық болмады"
+              ],
               "correct_index": 0,
-              "accepted": ["было слишком поздно", "было поздно"]
+              "accepted": [
+                "было слишком поздно",
+                "было поздно"
+              ],
+              "accepted_kk": [
+                "өте кеш болды",
+                "кеш болды"
+              ]
             }
           ],
           "explain_ru": "Çünkü çok geçti — потому что было очень поздно. Haberim var — у меня есть новость.",
+          "explain_kk": "Çünkü çok geçti — себебі өте кеш еді. Haberim var — менде жаңалық бар.",
           "audio": null
         }
       ]

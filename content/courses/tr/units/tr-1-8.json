@@ -5,6 +5,7 @@
   "order": 8,
   "slug": "1-8-describing-objects-2",
   "title_ru": "Описание предметов (2)",
+  "title_kk": "Заттарды сипаттау (2)",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-8-w01",
       "text": "temiz",
       "ru": "чистый",
+      "kk": "таза",
       "audio": "tr/1-8/w01.mp3"
     },
     {
       "id": "tr-1-8-w02",
       "text": "kirli",
       "ru": "грязный",
+      "kk": "кір / лас",
       "audio": "tr/1-8/w02.mp3"
     },
     {
       "id": "tr-1-8-w03",
       "text": "sıcak",
       "ru": "горячий (о погоде: жаркий)",
+      "kk": "ыстық",
       "audio": "tr/1-8/w03.mp3"
     },
     {
       "id": "tr-1-8-w04",
       "text": "soğuk",
       "ru": "холодный",
+      "kk": "суық",
       "audio": "tr/1-8/w04.mp3"
     },
     {
       "id": "tr-1-8-w05",
       "text": "hızlı",
       "ru": "быстрый",
+      "kk": "жылдам",
       "audio": "tr/1-8/w05.mp3"
     },
     {
       "id": "tr-1-8-w06",
       "text": "yavaş",
       "ru": "медленный",
+      "kk": "баяу",
       "audio": "tr/1-8/w06.mp3"
     },
     {
       "id": "tr-1-8-w07",
       "text": "kolay",
       "ru": "лёгкий (простой)",
+      "kk": "оңай",
       "audio": "tr/1-8/w07.mp3"
     },
     {
       "id": "tr-1-8-w08",
       "text": "zor",
       "ru": "трудный",
+      "kk": "қиын",
       "audio": "tr/1-8/w08.mp3"
     },
     {
       "id": "tr-1-8-w09",
       "text": "boş",
       "ru": "пустой",
+      "kk": "бос",
       "audio": "tr/1-8/w09.mp3"
     },
     {
       "id": "tr-1-8-w10",
       "text": "dolu",
       "ru": "полный",
+      "kk": "толы",
       "audio": "tr/1-8/w10.mp3"
     },
     {
       "id": "tr-1-8-w11",
       "text": "açık",
       "ru": "открытый",
+      "kk": "ашық",
       "audio": "tr/1-8/w11.mp3"
     },
     {
       "id": "tr-1-8-w12",
       "text": "kapalı",
       "ru": "закрытый",
+      "kk": "жабық",
       "audio": "tr/1-8/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Спорщики (1/3): сыграйте двумя голосами пары антонимов:",
+          "prompt_kk": "Дауласушылар (1/3): антоним жұптарын екі дауыспен ойнаңыз:",
           "target_text": "Sıcak! — Soğuk! Temiz! — Kirli!",
           "translation_ru": "Горячий! — Холодный! Чистый! — Грязный!",
+          "translation_kk": "Ыстық! — Суық! Таза! — Кір!",
           "explain_ru": "Sıcak — горячий (о погоде: жаркий), soğuk — холодный, temiz — чистый, kirli — грязный.",
+          "explain_kk": "Sıcak — ыстық, soğuk — суық, temiz — таза, kirli — кір.",
           "audio": "tr/1-8/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Спорщики (2/3): сыграйте двумя голосами пары по сложности и дверям:",
+          "prompt_kk": "Дауласушылар (2/3): қиындық пен есіктер туралы жұптарды екі дауыспен ойнаңыз:",
           "target_text": "Kolay! — Zor! Açık! — Kapalı!",
           "translation_ru": "Простой! — Трудный! Открытый! — Закрытый!",
+          "translation_kk": "Оңай! — Қиын! Ашық! — Жабық!",
           "explain_ru": "Kolay — лёгкий (простой по сложности, в отличие от hafif — лёгкий по весу).",
+          "explain_kk": "Kolay — оңай (салмағы жеңіл hafif сөзінен өзгеше).",
           "audio": "tr/1-8/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Спорщики (3/3): сыграйте двумя голосами пары по наполненности и скорости:",
+          "prompt_kk": "Дауласушылар (3/3): толымдылық пен жылдамдық бойынша жұптарды екі дауыспен ойнаңыз:",
           "target_text": "Boş! — Dolu! Hızlı! — Yavaş!",
           "translation_ru": "Пустой! — Полный! Быстрый! — Медленный!",
+          "translation_kk": "Бос! — Толы! Жылдам! — Баяу!",
           "explain_ru": "Boş — пустой, dolu — полный, hızlı — быстрый, yavaş — медленный.",
+          "explain_kk": "Boş — бос, dolu — толы, hızlı — жылдам, yavaş — баяу.",
           "audio": "tr/1-8/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про горячий чай и холодную воду:",
+          "prompt_kk": "Ыстық шай мен суық су туралы айтыңыз:",
           "target_text": "Çay sıcak, su soğuk.",
           "translation_ru": "Чай горячий, вода холодная.",
+          "translation_kk": "Шай ыстық, су суық.",
           "explain_ru": "Sıcak — горячий, soğuk — холодный.",
+          "explain_kk": "Sıcak — ыстық, soğuk — суық.",
           "audio": "tr/1-8/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про открытую дверь и пустой стакан:",
+          "prompt_kk": "Ашық есік пен бос стақан туралы айтыңыз:",
           "target_text": "Kapı açık, bardak boş.",
           "translation_ru": "Дверь открыта, стакан пустой.",
+          "translation_kk": "Есік ашық, стақан бос.",
           "explain_ru": "Kapı — дверь (из юнита 1.5), bardak — стакан (из юнита 1.7).",
+          "explain_kk": "Kapı — есік (1.5-юниттен), bardak — стақан (1.7-юниттен).",
           "audio": "tr/1-8/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про чистую тарелку и полный стакан:",
+          "prompt_kk": "Таза тәрелке мен толы стақан туралы айтыңыз:",
           "target_text": "Bu tabak temiz, şu bardak dolu.",
           "translation_ru": "Эта тарелка чистая, тот стакан полный.",
+          "translation_kk": "Бұл тәрелке таза, ана стақан толы.",
           "explain_ru": "Temiz — чистый, dolu — полный.",
+          "explain_kk": "Temiz — таза, dolu — толы.",
           "audio": "tr/1-8/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про быструю и медленную машину:",
+          "prompt_kk": "Жылдам және баяу көлік туралы айтыңыз:",
           "target_text": "Yeni araba hızlı ama eski araba yavaş.",
           "translation_ru": "Новая машина быстрая, но старая машина медленная.",
+          "translation_kk": "Жаңа көлік жылдам, бірақ ескі көлік баяу.",
           "explain_ru": "Hızlı — быстрый, yavaş — медленный.",
+          "explain_kk": "Hızlı — жылдам, yavaş — баяу.",
           "audio": "tr/1-8/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про закрытую дверь, грязную тарелку и простую книгу",
+          "prompt_kk": "Жабық есік, кір тәрелке және оңай кітап туралы айтыңыз",
           "target_text": "Kapı kapalı, tabak kirli, kitap zor değil, kolay.",
           "translation_ru": "Дверь закрыта, тарелка грязная, книга не трудная, а простая.",
+          "translation_kk": "Есік жабық, тәрелке кір, кітап қиын емес, оңай.",
           "explain_ru": "Kapalı — закрытый, kirli — грязный, zor — трудный, kolay — простой.",
+          "explain_kk": "Kapalı — жабық, kirli — кір, zor — қиын, kolay — оңай.",
           "audio": "tr/1-8/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Что что? Прослушайте аудио: что открыто и что пусто?",
+          "prompt_kk": "Не қандай? Аудионы тыңдаңыз: не ашық және не бос?",
           "transcript": "Çay sıcak. Su soğuk. Kapı açık. Bardak boş.",
           "options": [
             "открыта дверь (kapı); пуст стакан (bardak)",
@@ -180,8 +218,15 @@
             "открыта книга; пуста тарелка",
             "всё закрыто и полно"
           ],
+          "options_kk": [
+            "есік ашық (kapı); стақан бос (bardak)",
+            "стақан ашық; есік бос",
+            "кітап ашық; тәрелке бос",
+            "бәрі жабық және толы"
+          ],
           "correct_index": 0,
           "explain_ru": "Kapı açık — дверь открыта; Bardak boş — стакан пуст.",
+          "explain_kk": "Kapı açık — есік ашық; Bardak boş — стақан бос.",
           "audio": "tr/1-8/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «чистый»:",
+          "prompt_kk": "Тыңдап, «таза» сөзін түрікше жазыңыз:",
           "transcript": "temiz",
-          "accepted": ["temiz"],
+          "accepted": [
+            "temiz"
+          ],
           "explain_ru": "Temiz — чистый.",
+          "explain_kk": "Temiz — таза.",
           "audio": "tr/1-8/w01.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «горячий»:",
+          "prompt_kk": "Тыңдап, «ыстық» сөзін түрікше жазыңыз:",
           "transcript": "sıcak",
-          "accepted": ["sıcak"],
+          "accepted": [
+            "sıcak"
+          ],
           "explain_ru": "Sıcak — горячий.",
+          "explain_kk": "Sıcak — ыстық.",
           "audio": "tr/1-8/w03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано про машины?",
+          "prompt_kk": "Көліктер туралы не айтылды?",
           "transcript": "Yeni araba hızlı ama eski araba yavaş.",
           "options": [
             "Новая машина быстрая, но старая медленная",
@@ -216,8 +270,15 @@
             "Старая машина чистая, а новая грязная",
             "Машина открыта"
           ],
+          "options_kk": [
+            "Жаңа көлік жылдам, бірақ ескісі баяу",
+            "Екі көлік те өте жылдам",
+            "Ескі көлік таза, ал жаңасы кір",
+            "Көлік ашық"
+          ],
           "correct_index": 0,
           "explain_ru": "Hızlı — быстрая, yavaş — медленная.",
+          "explain_kk": "Hızlı — жылдам, yavaş — баяу.",
           "audio": "tr/1-8/sp-07.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «холодный»:",
+          "prompt_kk": "Тыңдап, «суық» сөзін түрікше жазыңыз:",
           "transcript": "soğuk",
-          "accepted": ["soğuk"],
+          "accepted": [
+            "soğuk"
+          ],
           "explain_ru": "Soğuk — холодный.",
+          "explain_kk": "Soğuk — суық.",
           "audio": "tr/1-8/w04.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «полный»:",
+          "prompt_kk": "Тыңдап, «толы» сөзін түрікше жазыңыз:",
           "transcript": "dolu",
-          "accepted": ["dolu"],
+          "accepted": [
+            "dolu"
+          ],
           "explain_ru": "Dolu — полный.",
+          "explain_kk": "Dolu — толы.",
           "audio": "tr/1-8/w10.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие тарелка и стакан в аудиозаписи?",
+          "prompt_kk": "Аудиожазбадағы тәрелке мен стақан қандай?",
           "transcript": "Bu tabak temiz, şu bardak dolu.",
           "options": [
             "Эта тарелка чистая, тот стакан полный",
@@ -252,8 +322,15 @@
             "Тарелка горячая, стакан холодный",
             "Стакан закрыт"
           ],
+          "options_kk": [
+            "Бұл тәрелке таза, ана стақан толы",
+            "Бұл тәрелке кір, ана стақан бос",
+            "Тәрелке ыстық, стақан суық",
+            "Стақан жабық"
+          ],
           "correct_index": 0,
           "explain_ru": "Temiz — чистая, dolu — полный.",
+          "explain_kk": "Temiz — таза, dolu — толы.",
           "audio": "tr/1-8/sp-06.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «закрытый»:",
+          "prompt_kk": "Тыңдап, «жабық» сөзін түрікше жазыңыз:",
           "transcript": "kapalı",
-          "accepted": ["kapalı"],
+          "accepted": [
+            "kapalı"
+          ],
           "explain_ru": "Kapalı — закрытый.",
+          "explain_kk": "Kapalı — жабық.",
           "audio": "tr/1-8/w12.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши антоним (1/3): «Bu soru kolay, şu soru ___» («Этот вопрос простой, тот вопрос трудный»):",
+          "prompt_kk": "Антонимін жаз (1/3): «Bu soru kolay, şu soru ___» («Бұл сұрақ оңай, ана сұрақ қиын»):",
           "source_text": "Bu soru kolay, şu soru ___.",
-          "accepted": ["zor", "Bu soru kolay, şu soru zor."],
+          "accepted": [
+            "zor",
+            "Bu soru kolay, şu soru zor."
+          ],
           "explain_ru": "Антоним к слову kolay (простой) — zor (трудный).",
+          "explain_kk": "kolay (оңай) сөзінің антонимі — zor (қиын).",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши антоним (2/3): «Oda temiz, mutfak ___» («Комната чистая, кухня грязная»):",
+          "prompt_kk": "Антонимін жаз (2/3): «Oda temiz, mutfak ___» («Бөлме таза, ас үй кір»):",
           "source_text": "Oda temiz, mutfak ___.",
-          "accepted": ["kirli", "Oda temiz, mutfak kirli."],
+          "accepted": [
+            "kirli",
+            "Oda temiz, mutfak kirli."
+          ],
           "explain_ru": "Антоним к слову temiz (чистый) — kirli (грязный).",
+          "explain_kk": "temiz (таза) сөзінің антонимі — kirli (кір).",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши антоним (3/3): «Bardak dolu değil, ___» («Стакан не полный, а пустой»):",
+          "prompt_kk": "Антонимін жаз (3/3): «Bardak dolu değil, ___» («Стақан толы емес, бос»):",
           "source_text": "Bardak dolu değil, ___.",
-          "accepted": ["boş", "Bardak dolu değil, boş."],
+          "accepted": [
+            "boş",
+            "Bardak dolu değil, boş."
+          ],
           "explain_ru": "Антоним к слову dolu (полный) — boş (пустой).",
+          "explain_kk": "dolu (толы) сөзінің антонимі — boş (бос).",
           "audio": null
         },
         {
@@ -305,13 +401,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините пары антонимов:",
+          "prompt_kk": "Антоним жұптарын сәйкестендіріңіз:",
           "pairs": [
-            { "left": "sıcak (горячий)", "right": "soğuk (холодный)" },
-            { "left": "hızlı (быстрый)", "right": "yavaş (медленный)" },
-            { "left": "açık (открытый)", "right": "kapalı (закрытый)" },
-            { "left": "kolay (простой)", "right": "zor (трудный)" }
+            {
+              "left": "sıcak (горячий)",
+              "right": "soğuk (холодный)"
+            },
+            {
+              "left": "hızlı (быстрый)",
+              "right": "yavaş (медленный)"
+            },
+            {
+              "left": "açık (открытый)",
+              "right": "kapalı (закрытый)"
+            },
+            {
+              "left": "kolay (простой)",
+              "right": "zor (трудный)"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "sıcak (ыстық)",
+              "right": "soğuk (суық)"
+            },
+            {
+              "left": "hızlı (жылдам)",
+              "right": "yavaş (баяу)"
+            },
+            {
+              "left": "açık (ашық)",
+              "right": "kapalı (жабық)"
+            },
+            {
+              "left": "kolay (оңай)",
+              "right": "zor (қиын)"
+            }
           ],
           "explain_ru": "Sıcak↔soğuk, hızlı↔yavaş, açık↔kapalı, kolay↔zor.",
+          "explain_kk": "Sıcak↔soğuk, hızlı↔yavaş, açık↔kapalı, kolay↔zor.",
           "audio": null
         },
         {
@@ -319,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините турецкие слова с переводом:",
+          "prompt_kk": "Түрікше сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "temiz", "right": "чистый" },
-            { "left": "kirli", "right": "грязный" },
-            { "left": "boş", "right": "пустой" },
-            { "left": "dolu", "right": "полный" }
+            {
+              "left": "temiz",
+              "right": "чистый"
+            },
+            {
+              "left": "kirli",
+              "right": "грязный"
+            },
+            {
+              "left": "boş",
+              "right": "пустой"
+            },
+            {
+              "left": "dolu",
+              "right": "полный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "temiz",
+              "right": "таза"
+            },
+            {
+              "left": "kirli",
+              "right": "кір"
+            },
+            {
+              "left": "boş",
+              "right": "бос"
+            },
+            {
+              "left": "dolu",
+              "right": "толы"
+            }
           ],
           "explain_ru": "Temiz — чистый, kirli — грязный, boş — пустой, dolu — полный.",
+          "explain_kk": "Temiz — таза, kirli — кір, boş — бос, dolu — толы.",
           "audio": null
         },
         {
@@ -333,10 +493,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Горячий суп и холодная вода»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Ыстық сорпа және суық су»",
           "source_text": "Горячий суп и холодная вода.",
-          "bank": ["su", "sıcak", "çorba", "ve", "soğuk"],
-          "accepted": ["Sıcak çorba ve soğuk su"],
+          "source_text_kk": "Ыстық сорпа және суық су.",
+          "bank": [
+            "su",
+            "sıcak",
+            "çorba",
+            "ve",
+            "soğuk"
+          ],
+          "accepted": [
+            "Sıcak çorba ve soğuk su"
+          ],
           "explain_ru": "Прилагательное в турецком стоит перед существительным: sıcak çorba, soğuk su.",
+          "explain_kk": "Түрік тілінде сын есім зат есімнің алдында тұрады: sıcak çorba, soğuk su.",
           "audio": null
         },
         {
@@ -344,10 +515,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Дверь не открыта, а закрыта»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Есік ашық емес, жабық»",
           "source_text": "Дверь не открыта, а закрыта.",
-          "bank": ["kapalı", "kapı", "açık", "değil"],
-          "accepted": ["Kapı açık değil kapalı"],
+          "source_text_kk": "Есік ашық емес, жабық.",
+          "bank": [
+            "kapalı",
+            "kapı",
+            "açık",
+            "değil"
+          ],
+          "accepted": [
+            "Kapı açık değil kapalı"
+          ],
           "explain_ru": "Kapı açık değil, kapalı.",
+          "explain_kk": "Kapı açık değil, kapalı.",
           "audio": null
         },
         {
@@ -355,9 +536,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не прилагательное):",
-          "items": ["hızlı", "yavaş", "kolay", "tabak"],
+          "prompt_kk": "Артық сөзді табыңыз (сын есім емес):",
+          "items": [
+            "hızlı",
+            "yavaş",
+            "kolay",
+            "tabak"
+          ],
           "odd_index": 3,
           "explain_ru": "Tabak — тарелка (существительное из юнита 1.7), остальные три слова — прилагательные.",
+          "explain_kk": "Tabak — тәрелке (1.7-юниттегі зат есім), қалған үш сөз — сын есімдер.",
           "audio": null
         }
       ]
@@ -369,22 +557,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Мини-тест. Прочитайте диалог и ответьте на два вопроса:",
+          "prompt_kk": "Шағын тест. Диалогты оқып, екі сұраққа жауап беріңіз:",
           "passage": "— Bu test kolay mı?\n— Hayır, zor.\n— Kapı açık mı?\n— Hayır, kapalı.",
           "questions": [
             {
               "question_ru": "Что трудное (zor)?",
-              "options": ["тест (test)", "дверь (kapı)", "стакан (bardak)", "чай (çay)"],
+              "question_kk": "Не қиын (zor)?",
+              "options": [
+                "тест (test)",
+                "дверь (kapı)",
+                "стакан (bardak)",
+                "чай (çay)"
+              ],
+              "options_kk": [
+                "тест (test)",
+                "есік (kapı)",
+                "стақан (bardak)",
+                "шай (çay)"
+              ],
               "correct_index": 0,
-              "accepted": ["тест", "test"]
+              "accepted": [
+                "тест",
+                "test"
+              ],
+              "accepted_kk": [
+                "тест",
+                "test"
+              ]
             },
             {
               "question_ru": "Что закрыто (kapalı)?",
-              "options": ["дверь (kapı)", "тест (test)", "книга (kitap)", "машина (araba)"],
+              "question_kk": "Не жабық (kapalı)?",
+              "options": [
+                "дверь (kapı)",
+                "тест (test)",
+                "книга (kitap)",
+                "машина (araba)"
+              ],
+              "options_kk": [
+                "есік (kapı)",
+                "тест (test)",
+                "кітап (kitap)",
+                "көлік (araba)"
+              ],
               "correct_index": 0,
-              "accepted": ["дверь", "kapı"]
+              "accepted": [
+                "дверь",
+                "kapı"
+              ],
+              "accepted_kk": [
+                "есік",
+                "kapı"
+              ]
             }
           ],
           "explain_ru": "Вопросительная частица mı/mi делает предложение вопросом: Kolay mı? (Простой?), Açık mı? (Открыта?).",
+          "explain_kk": "mı/mi сұраулық шылауы сөйлемді сұраққа айналдырады (қазақша ма/ме сияқты): Kolay mı? (Оңай ма?), Açık mı? (Ашық па?).",
           "audio": null
         },
         {
@@ -392,6 +620,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются слова «hafif» (из 1.3) и «kolay» (из 1.8)?",
+          "prompt_kk": "«hafif» (1.3-юниттен) мен «kolay» (1.8-юниттен) сөздерінің айырмашылығы неде?",
           "question_text": "hafif vs. kolay",
           "options": [
             "hafif — лёгкий по весу, kolay — лёгкий (простой) по сложности",
@@ -399,8 +628,15 @@
             "hafif — закрытый, kolay — открытый",
             "hafif — быстрый, kolay — медленный"
           ],
+          "options_kk": [
+            "hafif — салмағы жеңіл, kolay — оңай (қиын емес)",
+            "екі сөз де «ыстық» дегенді білдіреді",
+            "hafif — жабық, kolay — ашық",
+            "hafif — жылдам, kolay — баяу"
+          ],
           "correct_index": 0,
           "explain_ru": "Hafif (антоним ağır) — о весе предмета; kolay (антоним zor) — о простоте задачи.",
+          "explain_kk": "Hafif (антонимі ağır) — заттың салмағы жеңіл; kolay (антонимі zor) — тапсырманың оңайлығы.",
           "audio": null
         },
         {
@@ -408,6 +644,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод пары «hızlı — yavaş»:",
+          "prompt_kk": "«hızlı — yavaş» жұбының аудармасын таңдаңыз:",
           "question_text": "hızlı — yavaş",
           "options": [
             "быстрый — медленный",
@@ -415,8 +652,15 @@
             "пустой — полный",
             "горячий — холодный"
           ],
+          "options_kk": [
+            "жылдам — баяу",
+            "таза — кір",
+            "бос — толы",
+            "ыстық — суық"
+          ],
           "correct_index": 0,
           "explain_ru": "Hızlı — быстрый, yavaş — медленный.",
+          "explain_kk": "Hızlı — жылдам, yavaş — баяу.",
           "audio": null
         },
         {
@@ -424,21 +668,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание стола в кафе и ответьте на вопрос:",
+          "prompt_kk": "Дәмханадағы үстел сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Bu tabaklar temiz ve dolu. Çorba sıcak ve lezzetli. Ama şu bardak kirli ve boş.",
           "questions": [
             {
               "question_ru": "Что в тексте грязное и пустое (kirli ve boş)?",
+              "question_kk": "Мәтінде не кір және бос (kirli ve boş)?",
               "options": [
                 "тот стакан (şu bardak)",
                 "эти тарелки (bu tabaklar)",
                 "горячий суп (çorba)",
                 "дверь"
               ],
+              "options_kk": [
+                "ана стақан (şu bardak)",
+                "мына тәрелкелер (bu tabaklar)",
+                "ыстық сорпа (çorba)",
+                "есік"
+              ],
               "correct_index": 0,
-              "accepted": ["стакан", "тот стакан", "şu bardak"]
+              "accepted": [
+                "стакан",
+                "тот стакан",
+                "şu bardak"
+              ],
+              "accepted_kk": [
+                "стақан",
+                "ана стақан",
+                "şu bardak"
+              ]
             }
           ],
           "explain_ru": "Ama şu bardak kirli ve boş — Но тот стакан грязный и пустой.",
+          "explain_kk": "Ama şu bardak kirli ve boş — Бірақ ана стақан кір және бос.",
           "audio": null
         },
         {
@@ -446,11 +708,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните пару «пустой — полный»:",
+          "prompt_kk": "«Бос — толы» жұбын есте сақтаңыз:",
           "target_text": "boş — dolu",
           "translation_ru": "пустой — полный",
+          "translation_kk": "бос — толы",
           "example_text": "Bu bardak boş, şu bardak dolu.",
           "example_ru": "Этот стакан пустой, тот стакан полный.",
+          "example_kk": "Бұл стақан бос, ана стақан толы.",
           "explain_ru": "Boş — пустой, dolu — полный.",
+          "explain_kk": "Boş — бос, dolu — толы.",
           "audio": "tr/1-8/w09.mp3"
         },
         {
@@ -458,10 +724,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово является антонимом к «açık»?",
+          "prompt_kk": "«açık» сөзінің антонимі қайсысы?",
           "question_text": "açık ↔ ?",
-          "options": ["kapalı", "kirli", "soğuk", "yavaş"],
+          "options": [
+            "kapalı",
+            "kirli",
+            "soğuk",
+            "yavaş"
+          ],
           "correct_index": 0,
           "explain_ru": "Açık (открытый) ↔ kapalı (закрытый).",
+          "explain_kk": "Açık (ашық) ↔ kapalı (жабық).",
           "audio": null
         },
         {
@@ -469,6 +742,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Kahve sıcak ama süt soğuk»?",
+          "prompt_kk": "«Kahve sıcak ama süt soğuk» нені білдіреді?",
           "question_text": "Kahve sıcak ama süt soğuk.",
           "options": [
             "Кофе горячий, но молоко холодное.",
@@ -476,8 +750,15 @@
             "Кофе дорогой, а молоко дешёвое.",
             "Стакан чистый и полный."
           ],
+          "options_kk": [
+            "Кофе ыстық, бірақ сүт суық.",
+            "Кофе суық, бірақ сүт ыстық.",
+            "Кофе қымбат, ал сүт арзан.",
+            "Стақан таза және толы."
+          ],
           "correct_index": 0,
           "explain_ru": "Sıcak — горячий, soğuk — холодный.",
+          "explain_kk": "Sıcak — ыстық, soğuk — суық.",
           "audio": null
         },
         {
@@ -485,9 +766,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте прилагательные в порядке «чистый, горячий, полный»:",
-          "items_shuffled": ["dolu", "temiz", "sıcak"],
-          "correct_order": ["temiz", "sıcak", "dolu"],
+          "prompt_kk": "Сын есімдерді «таза, ыстық, толы» ретімен орналастырыңыз:",
+          "items_shuffled": [
+            "dolu",
+            "temiz",
+            "sıcak"
+          ],
+          "correct_order": [
+            "temiz",
+            "sıcak",
+            "dolu"
+          ],
           "explain_ru": "Temiz (чистый) → sıcak (горячий) → dolu (полный).",
+          "explain_kk": "Temiz (таза) → sıcak (ыстық) → dolu (толы).",
           "audio": null
         }
       ]

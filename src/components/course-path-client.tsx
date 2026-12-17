@@ -16,8 +16,15 @@ import {
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { useMemo, useState, useSyncExternalStore } from 'react';
-import { getCharacterPersona, type CharacterPersona } from '@/lib/content/characters';
+import {
+  getCharacterName,
+  getCharacterPersona,
+  type CharacterPersona,
+} from '@/lib/content/characters';
+import { getSectionTitle, getUnitTitle } from '@/lib/content/localize';
 import type { Course, CourseId } from '@/lib/content/schema';
+import type { UiLang } from '@/lib/i18n';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { downloadSectionForOffline, getPersistedOfflineSections } from '@/lib/pwa/offline';
 import { getUnitIcon } from './icons/unit-icon';
 import { useAppState } from './providers/app-provider';
@@ -28,6 +35,7 @@ export interface CourseUnitSummary {
   order: number;
   slug: string;
   title_ru: string;
+  title_kk?: string;
   boss: boolean;
   wordCount: number;
   exerciseCount: number;
@@ -105,6 +113,7 @@ function getClientPersistedSections(): Record<string, boolean> {
 interface UnitPathNodeProps {
   courseId: CourseId;
   unit: CourseUnitSummary;
+  lang: UiLang;
   idx: number;
   hasNext: boolean;
   isRecommended: boolean;
@@ -118,6 +127,7 @@ interface UnitPathNodeProps {
 const UnitPathNode = React.memo(function UnitPathNode({
   courseId,
   unit,
+  lang,
   idx,
   hasNext,
   isRecommended,
@@ -129,6 +139,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
 }: UnitPathNodeProps) {
   const offsetX = PATH_OFFSETS[idx % PATH_OFFSETS.length]!;
   const nextOffsetX = hasNext ? PATH_OFFSETS[(idx + 1) % PATH_OFFSETS.length]! : offsetX;
+  const unitTitle = getUnitTitle(unit, lang);
   const iconNode = useMemo(
     () =>
       React.createElement(getUnitIcon(unit.slug, unit.title_ru, unit.boss), {
@@ -214,7 +225,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
       {isRecommended && (
         <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[var(--accent-primary)]/35 bg-[var(--bg-surface)] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[var(--accent-primary)] shadow-xs">
           <Sparkles className="h-3 w-3" strokeWidth={2.4} />
-          <span>Старт</span>
+          <span>{lang === 'kk' ? 'Бастау' : 'Старт'}</span>
         </div>
       )}
 
@@ -228,7 +239,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
           <div className="rounded-full border border-[var(--border-default)] bg-[var(--bg-surface)] p-1.5 shadow-sm">
             <Image
               src={mascot.avatar}
-              alt={mascot.name_ru}
+              alt={getCharacterName(mascot, lang)}
               width={52}
               height={52}
               className="rounded-full"
@@ -242,7 +253,11 @@ const UnitPathNode = React.memo(function UnitPathNode({
         <button
           type="button"
           onClick={() => onLockedBossClick?.(unit)}
-          aria-label={`${unit.title_ru} — откроется после прохождения уроков секции`}
+          aria-label={
+            lang === 'kk'
+              ? `${unitTitle} — бөлім сабақтарынан кейін ашылады`
+              : `${unitTitle} — откроется после прохождения уроков секции`
+          }
           className={nodeCircleClass}
         >
           {nodeInner}
@@ -259,7 +274,7 @@ const UnitPathNode = React.memo(function UnitPathNode({
           isBossLocked ? 'text-[var(--text-muted)]' : 'text-[var(--text-primary)]'
         }`}
       >
-        {unit.title_ru}
+        {unitTitle}
       </span>
     </div>
   );
@@ -273,7 +288,7 @@ interface MicroChapter {
   startIdx: number;
 }
 
-function splitIntoMicroChapters(sectionUnits: CourseUnitSummary[]): MicroChapter[] {
+function splitIntoMicroChapters(sectionUnits: CourseUnitSummary[], lang: UiLang): MicroChapter[] {
   if (sectionUnits.length <= 6) {
     return [
       {
@@ -299,10 +314,12 @@ function splitIntoMicroChapters(sectionUnits: CourseUnitSummary[]): MicroChapter
     const slice = sectionUnits.slice(cursor, cursor + size);
     const first = slice[0]!;
     const last = slice[slice.length - 1]!;
-    const firstNum = first.boss ? 'Босс' : `${first.section}.${first.order}`;
-    const lastNum = last.boss ? 'Босс' : `${last.section}.${last.order}`;
-    const topicSummary =
-      slice.length === 1 ? first.title_ru : `${first.title_ru} → ${last.title_ru}`;
+    const bossLabel = lang === 'kk' ? 'Босс' : 'Босс';
+    const firstNum = first.boss ? bossLabel : `${first.section}.${first.order}`;
+    const lastNum = last.boss ? bossLabel : `${last.section}.${last.order}`;
+    const firstTitle = getUnitTitle(first, lang);
+    const lastTitle = getUnitTitle(last, lang);
+    const topicSummary = slice.length === 1 ? firstTitle : `${firstTitle} → ${lastTitle}`;
 
     chapters.push({
       index: c + 1,
@@ -325,8 +342,11 @@ export function CoursePathClient({
   units: CourseUnitSummary[];
 }) {
   const { unitProgressMap, dueReviews, reviewStateMap } = useAppState();
+  const { lang, pick } = useI18n();
   const [downloadingKey, setDownloadingKey] = useState<string | null>(null);
-  const [downloadProgress, setDownloadProgress] = useState<Record<string, string>>({});
+  const [downloadProgress, setDownloadProgress] = useState<
+    Record<string, { state: 'progress' | 'saved' | 'quota'; text?: string }>
+  >({});
   const [bossLockNotice, setBossLockNotice] = useState<string | null>(null);
   const persistedSections = useSyncExternalStore(
     noopSubscribe,
@@ -344,10 +364,10 @@ export function CoursePathClient({
         const sectionUnits = sec.unit_ids
           .map((id) => unitById.get(id))
           .filter((u): u is CourseUnitSummary => Boolean(u));
-        const chapters = splitIntoMicroChapters(sectionUnits);
+        const chapters = splitIntoMicroChapters(sectionUnits, lang);
         return { sec, theme, mascot, sectionUnits, chapters };
       }),
-    [course.id, course.sections, unitById],
+    [course.id, course.sections, lang, unitById],
   );
 
   const recommendedUnit = useMemo(
@@ -376,7 +396,7 @@ export function CoursePathClient({
     setDownloadingKey(sectionKey);
     setDownloadProgress((prev) => ({
       ...prev,
-      [sectionKey]: `0/${sectionUnits.length}`,
+      [sectionKey]: { state: 'progress', text: `0/${sectionUnits.length}` },
     }));
 
     const result = await downloadSectionForOffline({
@@ -384,10 +404,11 @@ export function CoursePathClient({
       unitSlugs: sectionUnits.map((u) => u.slug),
       unitIds: sectionUnits.map((u) => u.id),
       sectionNum,
+      lang,
       onProgress: (completed, total) => {
         setDownloadProgress((prev) => ({
           ...prev,
-          [sectionKey]: `${completed}/${total}`,
+          [sectionKey]: { state: 'progress', text: `${completed}/${total}` },
         }));
       },
     });
@@ -395,9 +416,11 @@ export function CoursePathClient({
     setDownloadingKey(null);
     setDownloadProgress((prev) => ({
       ...prev,
-      [sectionKey]: result.quotaExceeded ? 'Память заполнена' : 'Сохранено',
+      [sectionKey]: { state: result.quotaExceeded ? 'quota' : 'saved' },
     }));
   };
+
+  const dateLocale = lang === 'kk' ? 'kk-KZ' : 'ru-RU';
 
   return (
     <main className="mx-auto flex max-w-xl flex-col gap-6 overflow-x-hidden px-3.5 py-4 sm:gap-8 sm:px-4 sm:py-6">
@@ -406,13 +429,13 @@ export function CoursePathClient({
         <div className="surface-card flex items-center justify-between gap-3 rounded-2xl px-4 py-3">
           <div className="min-w-0 flex-1">
             <div className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
-              Текущий урок ·{' '}
+              {pick('Текущий урок', 'Ағымдағы сабақ')} ·{' '}
               {recommendedUnit.boss
-                ? 'Босс'
+                ? pick('Босс', 'Босс')
                 : `${recommendedUnit.section}.${recommendedUnit.order}`}
             </div>
             <div className="truncate font-display text-sm font-extrabold text-[var(--text-primary)] sm:text-base">
-              {recommendedUnit.title_ru}
+              {getUnitTitle(recommendedUnit, lang)}
             </div>
           </div>
           <Link
@@ -420,7 +443,7 @@ export function CoursePathClient({
             className="btn-3d inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
             <Play className="h-3.5 w-3.5 fill-current" strokeWidth={2.3} />
-            <span>Продолжить</span>
+            <span>{pick('Продолжить', 'Жалғастыру')}</span>
           </Link>
         </div>
       )}
@@ -446,18 +469,28 @@ export function CoursePathClient({
             </span>
             <div className="min-w-0 flex-1">
               <div className="text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-terracotta-text)]">
-                Повтор за 60 секунд
+                {pick('Повтор за 60 секунд', '60 секундта қайталау')}
               </div>
               {courseDueReviews.length > 0 ? (
                 <div className="truncate text-xs font-bold text-[var(--text-primary)] sm:text-sm">
                   {firstDueUnit
-                    ? `${firstDueUnit.title_ru}${courseDueReviews.length > 1 ? ` и ещё ${courseDueReviews.length - 1}` : ''}`
-                    : `Готово к повтору: ${courseDueReviews.length}`}
+                    ? `${getUnitTitle(firstDueUnit, lang)}${
+                        courseDueReviews.length > 1
+                          ? pick(
+                              ` и ещё ${courseDueReviews.length - 1}`,
+                              ` және тағы ${courseDueReviews.length - 1}`,
+                            )
+                          : ''
+                      }`
+                    : pick(
+                        `Готово к повтору: ${courseDueReviews.length}`,
+                        `Қайталауға дайын: ${courseDueReviews.length}`,
+                      )}
                 </div>
               ) : (
                 <div className="truncate text-xs font-semibold text-[var(--text-secondary)]">
-                  Следующий повтор:{' '}
-                  {new Date(nextScheduledReview!.dueAt).toLocaleDateString('ru-RU')}
+                  {pick('Следующий повтор:', 'Келесі қайталау:')}{' '}
+                  {new Date(nextScheduledReview!.dueAt).toLocaleDateString(dateLocale)}
                 </div>
               )}
             </div>
@@ -475,7 +508,11 @@ export function CoursePathClient({
                 : 'border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]'
             }`}
           >
-            <span>{courseDueReviews.length > 0 ? 'Повторить' : 'График'}</span>
+            <span>
+              {courseDueReviews.length > 0
+                ? pick('Повторить', 'Қайталау')
+                : pick('График', 'Кесте')}
+            </span>
             <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.4} />
           </Link>
         </div>
@@ -492,7 +529,7 @@ export function CoursePathClient({
             onClick={() => setBossLockNotice(null)}
             className="shrink-0 rounded-lg px-2 py-1 text-[11px] font-extrabold underline"
           >
-            Понятно
+            {pick('Понятно', 'Түсінікті')}
           </button>
         </div>
       )}
@@ -508,9 +545,17 @@ export function CoursePathClient({
         ).length;
         const sectionPct =
           sectionUnits.length > 0 ? Math.round((completedCount / sectionUnits.length) * 100) : 0;
-        const statusText =
-          downloadProgress[sectionKey] ?? (persistedSections[sectionKey] ? 'Сохранено' : undefined);
+        const dlEntry = downloadProgress[sectionKey];
+        const isSaved = dlEntry?.state === 'saved' || (!dlEntry && persistedSections[sectionKey]);
         const isDownloadingThis = downloadingKey === sectionKey;
+        const statusText =
+          dlEntry?.state === 'progress'
+            ? dlEntry.text
+            : dlEntry?.state === 'quota'
+              ? pick('Память заполнена', 'Жад толды')
+              : isSaved
+                ? pick('Сохранено', 'Сақталды')
+                : undefined;
         const hasMicroChapters = chapters.length > 1;
 
         return (
@@ -528,11 +573,14 @@ export function CoursePathClient({
                       {sec.cefr}
                     </span>
                     <span className="tabular-nums text-[#FFFDF9]/90">
-                      {completedCount} из {sectionUnits.length} пройдено
+                      {pick(
+                        `${completedCount} из ${sectionUnits.length} пройдено`,
+                        `${completedCount} / ${sectionUnits.length} өтілді`,
+                      )}
                     </span>
                   </div>
                   <h2 className="mt-2 font-display text-xl font-extrabold leading-snug text-[#FFFDF9] sm:text-2xl">
-                    {sec.title_ru}
+                    {getSectionTitle(sec, lang)}
                   </h2>
                 </div>
 
@@ -541,15 +589,15 @@ export function CoursePathClient({
                     type="button"
                     disabled={downloadingKey !== null}
                     onClick={() => void handleDownloadSection(sec.section, sectionUnits)}
-                    title="Скачать секцию для офлайна"
-                    className="btn-3d inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[var(--bg-surface)] px-3 py-2 text-xs font-extrabold text-[var(--text-primary)] shadow-xs hover:bg-[var(--bg-elevated)] disabled:opacity-60"
+                    title={pick('Скачать секцию для офлайна', 'Бөлімді офлайнға жүктеу')}
+                    className="btn-3d inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-xl border border-b-2 border-black/15 bg-[var(--bg-surface)] px-3 py-2 text-xs font-extrabold text-[var(--text-primary)] shadow-xs hover:bg-[var(--bg-elevated)] disabled:opacity-60"
                   >
                     {isDownloadingThis ? (
                       <Loader2
                         className="h-3.5 w-3.5 animate-spin text-[var(--accent-primary)]"
                         strokeWidth={2.4}
                       />
-                    ) : statusText === 'Сохранено' ? (
+                    ) : isSaved ? (
                       <CheckCircle2
                         className="h-3.5 w-3.5 text-[var(--accent-olive)]"
                         strokeWidth={2.4}
@@ -560,7 +608,7 @@ export function CoursePathClient({
                         strokeWidth={2.3}
                       />
                     )}
-                    <span>{statusText ?? 'Офлайн'}</span>
+                    <span>{statusText ?? pick('Офлайн', 'Офлайн')}</span>
                   </button>
                 )}
               </div>
@@ -591,7 +639,9 @@ export function CoursePathClient({
                           <div className="flex items-center justify-between gap-2">
                             <div className="min-w-0 flex-1">
                               <div className="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wide text-[var(--accent-primary)]">
-                                <span>Глава {chapter.index}</span>
+                                <span>
+                                  {pick(`Глава ${chapter.index}`, `${chapter.index}-тарау`)}
+                                </span>
                                 <span className="text-[var(--text-muted)]">·</span>
                                 <span className="tabular-nums text-[var(--text-secondary)]">
                                   {chapter.rangeLabel}
@@ -634,6 +684,7 @@ export function CoursePathClient({
                               key={u.id}
                               courseId={course.id}
                               unit={u}
+                              lang={lang}
                               idx={globalIdx}
                               hasNext={localIdx + 1 < chapter.units.length}
                               isRecommended={u.id === recommendedUnitId && !isBossLocked}
@@ -641,7 +692,10 @@ export function CoursePathClient({
                               isBossLocked={isBossLocked}
                               onLockedBossClick={(lockedBoss) =>
                                 setBossLockNotice(
-                                  `«${lockedBoss.title_ru}» откроется после прохождения всех уроков секции (пройдено ${regularCompletedCount} из ${regularUnits.length}).`,
+                                  pick(
+                                    `«${getUnitTitle(lockedBoss, 'ru')}» откроется после прохождения всех уроков секции (пройдено ${regularCompletedCount} из ${regularUnits.length}).`,
+                                    `«${getUnitTitle(lockedBoss, 'kk')}» бөлімнің барлық сабағынан өткен соң ашылады (өтілгені: ${regularCompletedCount} / ${regularUnits.length}).`,
+                                  ),
                                 )
                               }
                               theme={theme}
@@ -657,7 +711,12 @@ export function CoursePathClient({
             ) : (
               <div className="flex items-center justify-center gap-2 rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-surface)]/60 p-5 text-center text-xs font-bold text-[var(--text-secondary)]">
                 <Compass className="h-4 w-4 text-[var(--accent-primary)]" strokeWidth={2.1} />
-                <span>Скоро откроются новые темы ({sec.planned_topics?.length ?? 0})</span>
+                <span>
+                  {pick(
+                    `Скоро откроются новые темы (${sec.planned_topics?.length ?? 0})`,
+                    `Жаңа тақырыптар жақында ашылады (${sec.planned_topics?.length ?? 0})`,
+                  )}
+                </span>
               </div>
             )}
           </section>

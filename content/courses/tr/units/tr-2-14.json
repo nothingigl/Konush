@@ -5,6 +5,7 @@
   "order": 14,
   "slug": "2-14-describing-people",
   "title_ru": "Описание людей",
+  "title_kk": "Адамдарды сипаттау",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-14-w01",
       "text": "zayıf",
       "ru": "худой",
+      "kk": "арық",
       "audio": "tr/2-14/w01.mp3"
     },
     {
       "id": "tr-2-14-w02",
       "text": "şişman",
       "ru": "полный",
+      "kk": "толық",
       "audio": "tr/2-14/w02.mp3"
     },
     {
       "id": "tr-2-14-w03",
       "text": "yaşlı",
       "ru": "пожилой",
+      "kk": "қарт, егде жастағы",
       "audio": "tr/2-14/w03.mp3"
     },
     {
       "id": "tr-2-14-w04",
       "text": "genç",
       "ru": "молодой",
+      "kk": "жас",
       "audio": "tr/2-14/w04.mp3"
     },
     {
       "id": "tr-2-14-w05",
       "text": "yakışıklı",
       "ru": "красивый (о мужчине)",
+      "kk": "сымбатты (ер адам туралы)",
       "audio": "tr/2-14/w05.mp3"
     },
     {
       "id": "tr-2-14-w06",
       "text": "mutlu",
       "ru": "счастливый",
+      "kk": "бақытты",
       "audio": "tr/2-14/w06.mp3"
     },
     {
       "id": "tr-2-14-w07",
       "text": "üzgün",
       "ru": "грустный",
+      "kk": "көңілсіз, мұңлы",
       "audio": "tr/2-14/w07.mp3"
     },
     {
       "id": "tr-2-14-w08",
       "text": "yorgun",
       "ru": "уставший",
+      "kk": "шаршаған",
       "audio": "tr/2-14/w08.mp3"
     },
     {
       "id": "tr-2-14-w09",
       "text": "kızgın",
       "ru": "злой",
+      "kk": "ашулы",
       "audio": "tr/2-14/w09.mp3"
     },
     {
       "id": "tr-2-14-w10",
       "text": "nazik",
       "ru": "вежливый",
+      "kk": "сыпайы",
       "audio": "tr/2-14/w10.mp3"
     },
     {
       "id": "tr-2-14-w11",
       "text": "komik",
       "ru": "смешной",
+      "kk": "күлкілі",
       "audio": "tr/2-14/w11.mp3"
     },
     {
       "id": "tr-2-14-w12",
       "text": "saç",
       "ru": "волосы",
+      "kk": "шаш",
       "audio": "tr/2-14/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Портрет (1/2): опишите друга тремя признаками:",
+          "prompt_kk": "Портрет (1/2): досыңызды үш белгісімен сипаттаңыз:",
           "target_text": "Arkadaşım genç ve komik. Saçı uzun.",
           "translation_ru": "Мой друг молодой и смешной. Его/её волосы длинные.",
+          "translation_kk": "Менің досым жас және күлкілі. Оның шашы ұзын.",
           "explain_ru": "Saç — волосы (в турецком обычно в единственном числе), saçı — его/её волосы.",
+          "explain_kk": "Saç — шаш (түрікше де қазақша сияқты жекеше түрде қолданылады), saçı — оның шашы.",
           "audio": "tr/2-14/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Портрет (2/2): произнесите описание дедушки (dedem — мой дедушка):",
+          "prompt_kk": "Портрет (2/2): атаңыз туралы сипаттаманы айтыңыз (dedem — менің атам):",
           "target_text": "Dedem yaşlı ama mutlu.",
           "translation_ru": "Мой дедушка пожилой, но счастливый.",
+          "translation_kk": "Менің атам қарт, бірақ бақытты.",
           "explain_ru": "Yaşlı — пожилой (о людях; о вещах используется eski).",
+          "explain_kk": "Yaşlı — қарт, егде жастағы (адамдар туралы; заттар үшін eski қолданылады — дәл қазақша «қарт / ескі» айырмашылығындай).",
           "audio": "tr/2-14/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Али красивый и очень вежливый»:",
+          "prompt_kk": "«Әли сымбатты және өте сыпайы» деп айтыңыз:",
           "target_text": "Ali yakışıklı ve çok nazik.",
           "translation_ru": "Али красивый и очень вежливый.",
+          "translation_kk": "Әли сымбатты және өте сыпайы.",
           "explain_ru": "Yakışıklı используется для описания привлекательности мужчин; nazik — вежливый.",
+          "explain_kk": "Yakışıklı ер адамның келбетін сипаттауға қолданылады; nazik — сыпайы.",
           "audio": "tr/2-14/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про антонимы внешности: «Этот мужчина худой, а тот полный»:",
+          "prompt_kk": "Сыртқы келбет антонимдерін айтыңыз: «Бұл кісі арық, ал ана кісі толық»:",
           "target_text": "Bu adam zayıf ama şu adam şişman.",
           "translation_ru": "Этот мужчина худой, а тот мужчина полный.",
+          "translation_kk": "Бұл кісі арық, ал ана кісі толық.",
           "explain_ru": "Zayıf (худой) ↔ şişman (полный).",
+          "explain_kk": "Zayıf (арық) ↔ şişman (толық).",
           "audio": "tr/2-14/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Сегодня я немного (biraz) уставший, но не грустный»:",
+          "prompt_kk": "«Бүгін мен аздап (biraz) шаршадым, бірақ көңілсіз емеспін» деп айтыңыз:",
           "target_text": "Bugün biraz yorgunum ama üzgün değilim.",
           "translation_ru": "Сегодня я немного устал, но не грустен.",
+          "translation_kk": "Бүгін мен аздап шаршадым, бірақ көңілсіз емеспін.",
           "explain_ru": "Yorgun + um → yorgunum (я уставший); üzgün değilim — я не грустный.",
+          "explain_kk": "Yorgun + um → yorgunum (мен шаршадым); üzgün değilim — мен көңілсіз емеспін.",
           "audio": "tr/2-14/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите: «Почему ты злой? Я не злой, я просто уставший»:",
+          "prompt_kk": "«Неге ашулысың? Мен ашулы емеспін, шаршадым» деп сұрап, жауап беріңіз:",
           "target_text": "Neden kızgınsın? Kızgın değilim, yorgunum.",
           "translation_ru": "Почему ты злой? Я не злой, я устал.",
+          "translation_kk": "Неге ашулысың? Ашулы емеспін, шаршадым.",
           "explain_ru": "Kızgın + sın → kızgınsın (ты злой/сердитый).",
+          "explain_kk": "Kızgın + sın → kızgınsın (сен ашулысың).",
           "audio": "tr/2-14/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите волосы: «Её волосы чёрные и короткие, а его волосы коричневые»:",
+          "prompt_kk": "Шашты сипаттаңыз: «Оның шашы қара және қысқа, ал Әлидің шашы қоңыр»:",
           "target_text": "Onun saçı siyah ve kısa. Ali'nin saçı kahverengi.",
           "translation_ru": "Её волосы чёрные и короткие. Волосы Али коричневые.",
+          "translation_kk": "Оның шашы қара және қысқа. Әлидің шашы қоңыр.",
           "explain_ru": "Saç — волосы (saçı — его/её волосы).",
+          "explain_kk": "Saç — шаш (saçı — оның шашы).",
           "audio": "tr/2-14/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух четыре эмоции: счастливый, грустный, злой, уставший:",
+          "prompt_kk": "Төрт сезімді дауыстап айтыңыз: бақытты, көңілсіз, ашулы, шаршаған:",
           "target_text": "mutlu, üzgün, kızgın, yorgun",
           "translation_ru": "счастливый, грустный, злой, уставший",
+          "translation_kk": "бақытты, көңілсіз, ашулы, шаршаған",
           "explain_ru": "Все четыре прилагательных часто используются в ежедневных диалогах о настроении.",
+          "explain_kk": "Бұл төрт сын есім көңіл күй туралы күнделікті диалогтарда жиі қолданылады.",
           "audio": "tr/2-14/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Семейная сцена: прослушайте скрипт и ответьте, кто устал?",
+          "prompt_kk": "Отбасылық көрініс: аудионы тыңдап, кімнің шаршағанын табыңыз:",
           "transcript": "Dedem yaşlı ama çok mutlu. Babam yorgun. Kardeşim komik.",
           "options": [
             "папа (babam)",
@@ -180,8 +218,15 @@
             "младший брат/сестра (kardeşim)",
             "никто"
           ],
+          "options_kk": [
+            "әкем (babam)",
+            "атам (dedem)",
+            "інім/сіңлім (kardeşim)",
+            "ешкім"
+          ],
           "correct_index": 0,
           "explain_ru": "Babam yorgun — Мой папа устал.",
+          "explain_kk": "Babam yorgun — Менің әкем шаршаған.",
           "audio": "tr/2-14/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «вежливый»:",
+          "prompt_kk": "«Сыпайы» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "nazik",
-          "accepted": ["nazik"],
+          "accepted": [
+            "nazik"
+          ],
           "explain_ru": "Nazik — вежливый, деликатный.",
+          "explain_kk": "Nazik — сыпайы, биязы.",
           "audio": "tr/2-14/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «красивый (о мужчине)»:",
+          "prompt_kk": "«Сымбатты (ер адам туралы)» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "yakışıklı",
-          "accepted": ["yakışıklı"],
+          "accepted": [
+            "yakışıklı"
+          ],
           "explain_ru": "Yakışıklı — красивый (о мужчине).",
+          "explain_kk": "Yakışıklı — сымбатты (ер адам туралы).",
           "audio": "tr/2-14/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как описывают нового официанта?",
+          "prompt_kk": "Жаңа даяшыны қалай сипаттайды?",
           "transcript": "Yeni garson genç, zayıf ve çok nazik.",
           "options": [
             "молодой, худой и очень вежливый",
@@ -216,8 +270,15 @@
             "молодой, злой и уставший",
             "высокий, смешной и грустный"
           ],
+          "options_kk": [
+            "жас, арық және өте сыпайы",
+            "қарт, толық және көңілсіз",
+            "жас, ашулы және шаршаған",
+            "ұзын бойлы, күлкілі және мұңлы"
+          ],
           "correct_index": 0,
           "explain_ru": "Genç (молодой), zayıf (худой), çok nazik (очень вежливый).",
+          "explain_kk": "Genç (жас), zayıf (арық), çok nazik (өте сыпайы).",
           "audio": "tr/2-14/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «полный»:",
+          "prompt_kk": "«Толық» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "şişman",
-          "accepted": ["şişman"],
+          "accepted": [
+            "şişman"
+          ],
           "explain_ru": "Şişman — полный (о телосложении).",
+          "explain_kk": "Şişman — толық (дене бітімі туралы).",
           "audio": "tr/2-14/ls-05.mp3"
         },
         {
@@ -235,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое настроение у Айше и Мехмета?",
+          "prompt_kk": "Айше мен Мехметтің көңіл күйі қандай?",
           "transcript": "Ayşe bugün üzgün ama Mehmet çok kızgın.",
           "options": [
             "Айше грустная, Мехмет очень злой",
@@ -242,8 +308,15 @@
             "Айше злая, Мехмет смешной",
             "Оба очень счастливы"
           ],
+          "options_kk": [
+            "Айше көңілсіз, Мехмет өте ашулы",
+            "Айше бақытты, Мехмет шаршаған",
+            "Айше ашулы, Мехмет күлкілі",
+            "Екеуі де өте бақытты"
+          ],
           "correct_index": 0,
           "explain_ru": "Üzgün (грустный), kızgın (злой/сердитый).",
+          "explain_kk": "Üzgün (көңілсіз), kızgın (ашулы).",
           "audio": "tr/2-14/ls-06.mp3"
         },
         {
@@ -251,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «волосы»:",
+          "prompt_kk": "«Шаш» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "saç",
-          "accepted": ["saç"],
+          "accepted": [
+            "saç"
+          ],
           "explain_ru": "Saç — волосы.",
+          "explain_kk": "Saç — шаш.",
           "audio": "tr/2-14/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «худой»:",
+          "prompt_kk": "«Арық» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "zayıf",
-          "accepted": ["zayıf"],
+          "accepted": [
+            "zayıf"
+          ],
           "explain_ru": "Zayıf — худой (также слабый).",
+          "explain_kk": "Zayıf — арық (сондай-ақ әлсіз).",
           "audio": "tr/2-14/ls-08.mp3"
         }
       ]
@@ -275,13 +356,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Эмоции: соедините эмодзи и русское значение с турецким словом:",
+          "prompt_kk": "Сезімдер: эмодзи мен қазақша мағынасын түрікше сөзбен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "mutlu", "right": "😊 счастливый" },
-            { "left": "üzgün", "right": "🙁 грустный" },
-            { "left": "kızgın", "right": "😠 злой" },
-            { "left": "yorgun", "right": "😴 уставший" }
+            {
+              "left": "mutlu",
+              "right": "😊 счастливый"
+            },
+            {
+              "left": "üzgün",
+              "right": "🙁 грустный"
+            },
+            {
+              "left": "kızgın",
+              "right": "😠 злой"
+            },
+            {
+              "left": "yorgun",
+              "right": "😴 уставший"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "mutlu",
+              "right": "😊 бақытты"
+            },
+            {
+              "left": "üzgün",
+              "right": "🙁 көңілсіз"
+            },
+            {
+              "left": "kızgın",
+              "right": "😠 ашулы"
+            },
+            {
+              "left": "yorgun",
+              "right": "😴 шаршаған"
+            }
           ],
           "explain_ru": "Mutlu (счастливый), üzgün (грустный), kızgın (злой), yorgun (уставший).",
+          "explain_kk": "Mutlu (бақытты), üzgün (көңілсіз), kızgın (ашулы), yorgun (шаршаған).",
           "audio": null
         },
         {
@@ -289,10 +402,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Он очень смешной»",
+          "prompt_kk": "Текшелер: «Ол өте күлкілі» сөйлемін құрастырыңыз",
           "source_text": "Он очень смешной.",
-          "bank": ["komik", "çok", "o"],
-          "accepted": ["O çok komik"],
+          "source_text_kk": "Ол өте күлкілі.",
+          "bank": [
+            "komik",
+            "çok",
+            "o"
+          ],
+          "accepted": [
+            "O çok komik"
+          ],
           "explain_ru": "O çok komik — Он/она очень смешной(-ая).",
+          "explain_kk": "O çok komik — Ол өте күлкілі.",
           "audio": null
         },
         {
@@ -300,13 +422,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова внешности и возраста с переводом:",
+          "prompt_kk": "Сыртқы келбет пен жас сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "zayıf", "right": "худой" },
-            { "left": "şişman", "right": "полный" },
-            { "left": "yaşlı", "right": "пожилой" },
-            { "left": "genç", "right": "молодой" }
+            {
+              "left": "zayıf",
+              "right": "худой"
+            },
+            {
+              "left": "şişman",
+              "right": "полный"
+            },
+            {
+              "left": "yaşlı",
+              "right": "пожилой"
+            },
+            {
+              "left": "genç",
+              "right": "молодой"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "zayıf",
+              "right": "арық"
+            },
+            {
+              "left": "şişman",
+              "right": "толық"
+            },
+            {
+              "left": "yaşlı",
+              "right": "қарт, егде жастағы"
+            },
+            {
+              "left": "genç",
+              "right": "жас"
+            }
           ],
           "explain_ru": "Zayıf ↔ şişman, yaşlı ↔ genç.",
+          "explain_kk": "Zayıf ↔ şişman, yaşlı ↔ genç.",
           "audio": null
         },
         {
@@ -314,13 +468,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините качества человека и слово «волосы» с переводом:",
+          "prompt_kk": "Адамның қасиеттері мен «шаш» сөзін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "yakışıklı", "right": "красивый (о мужчине)" },
-            { "left": "nazik", "right": "вежливый" },
-            { "left": "komik", "right": "смешной" },
-            { "left": "saç", "right": "волосы" }
+            {
+              "left": "yakışıklı",
+              "right": "красивый (о мужчине)"
+            },
+            {
+              "left": "nazik",
+              "right": "вежливый"
+            },
+            {
+              "left": "komik",
+              "right": "смешной"
+            },
+            {
+              "left": "saç",
+              "right": "волосы"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yakışıklı",
+              "right": "сымбатты (ер адам туралы)"
+            },
+            {
+              "left": "nazik",
+              "right": "сыпайы"
+            },
+            {
+              "left": "komik",
+              "right": "күлкілі"
+            },
+            {
+              "left": "saç",
+              "right": "шаш"
+            }
           ],
           "explain_ru": "Yakışıklı, nazik, komik, saç.",
+          "explain_kk": "Yakışıklı, nazik, komik, saç.",
           "audio": null
         },
         {
@@ -328,9 +514,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки антоним слова «yaşlı» («молодой»):",
+          "prompt_kk": "«yaşlı» сөзінің антонимін («жас») түрікше жазыңыз:",
           "source_text": "молодой",
-          "accepted": ["genç"],
+          "source_text_kk": "жас",
+          "accepted": [
+            "genç"
+          ],
           "explain_ru": "Genç — молодой.",
+          "explain_kk": "Genç — жас.",
           "audio": null
         },
         {
@@ -338,9 +529,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «грустный»",
+          "prompt_kk": "Түрікше жазыңыз: «көңілсіз»",
           "source_text": "грустный",
-          "accepted": ["üzgün"],
+          "source_text_kk": "көңілсіз",
+          "accepted": [
+            "üzgün"
+          ],
           "explain_ru": "Üzgün — грустный.",
+          "explain_kk": "Üzgün — көңілсіз, мұңлы.",
           "audio": null
         },
         {
@@ -348,10 +544,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Мой друг вежливый и счастливый»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Менің досым сыпайы және бақытты»",
           "source_text": "Мой друг вежливый и счастливый.",
-          "bank": ["mutlu", "ve", "arkadaşım", "nazik"],
-          "accepted": ["Arkadaşım nazik ve mutlu", "Arkadaşım mutlu ve nazik"],
+          "source_text_kk": "Менің досым сыпайы және бақытты.",
+          "bank": [
+            "mutlu",
+            "ve",
+            "arkadaşım",
+            "nazik"
+          ],
+          "accepted": [
+            "Arkadaşım nazik ve mutlu",
+            "Arkadaşım mutlu ve nazik"
+          ],
           "explain_ru": "Arkadaşım nazik ve mutlu — Мой друг вежливый и счастливый.",
+          "explain_kk": "Arkadaşım nazik ve mutlu — Менің досым сыпайы және бақытты.",
           "audio": null
         },
         {
@@ -359,9 +566,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: для описания пожилого человека используется «yaşlı», а не «eski» («Мой дедушка пожилой»):",
+          "prompt_kk": "Қатені түзетіңіз: қарт адамды сипаттау үшін «eski» емес, «yaşlı» қолданылады («Менің атам қарт»):",
           "buggy_text": "Dedem eski.",
-          "accepted": ["Dedem yaşlı."],
+          "accepted": [
+            "Dedem yaşlı."
+          ],
           "explain_ru": "Eski означает «старый» о предметах и зданиях; о возрасте людей говорят yaşlı.",
+          "explain_kk": "Eski заттар мен ғимараттарға қатысты «ескі» дегенді білдіреді; адамның жасы туралы yaşlı дейді.",
           "audio": null
         }
       ]
@@ -373,21 +584,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Ali: прочитайте описание и ответьте на вопрос:",
+          "prompt_kk": "Әли: сипаттаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Ali yakışıklı ve nazik. Saçı kısa. Bugün biraz yorgun ama mutlu.",
           "questions": [
             {
               "question_ru": "Какие волосы у Али?",
+              "question_kk": "Әлидің шашы қандай?",
               "options": [
                 "короткие (kısa)",
                 "длинные (uzun)",
                 "чёрные (siyah)",
                 "белые (beyaz)"
               ],
+              "options_kk": [
+                "қысқа (kısa)",
+                "ұзын (uzun)",
+                "қара (siyah)",
+                "ақ (beyaz)"
+              ],
               "correct_index": 0,
-              "accepted": ["короткие", "kısa"]
+              "accepted": [
+                "короткие",
+                "kısa"
+              ],
+              "accepted_kk": [
+                "қысқа",
+                "kısa"
+              ]
             }
           ],
           "explain_ru": "Saçı kısa — Его волосы короткие.",
+          "explain_kk": "Saçı kısa — Оның шашы қысқа.",
           "audio": null
         },
         {
@@ -395,10 +622,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово используется для описания красивого мужчины?",
+          "prompt_kk": "Сымбатты ер адамды сипаттау үшін қай сөз қолданылады?",
           "question_text": "красивый (о мужчине)",
-          "options": ["yakışıklı", "şişman", "kızgın", "yaşlı"],
+          "question_text_kk": "сымбатты (ер адам туралы)",
+          "options": [
+            "yakışıklı",
+            "şişman",
+            "kızgın",
+            "yaşlı"
+          ],
           "correct_index": 0,
           "explain_ru": "Yakışıklı — красивый (о мужчине); güzel чаще говорят о женщинах и предметах.",
+          "explain_kk": "Yakışıklı — сымбатты (ер адам туралы); güzel көбіне әйелдер мен заттарға айтылады.",
           "audio": "tr/2-14/w05.mp3"
         },
         {
@@ -406,11 +641,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните прилагательное «вежливый»:",
+          "prompt_kk": "«Сыпайы» сын есімін есте сақтаңыз:",
           "target_text": "nazik",
           "translation_ru": "вежливый",
+          "translation_kk": "сыпайы",
           "example_text": "Bu şoför çok nazik.",
           "example_ru": "Этот водитель очень вежливый.",
+          "example_kk": "Бұл жүргізуші өте сыпайы.",
           "explain_ru": "Nazik описывает доброго, тактичного и вежливого человека.",
+          "explain_kk": "Nazik мейірімді, әдепті және сыпайы адамды сипаттайды.",
           "audio": "tr/2-14/w10.mp3"
         },
         {
@@ -418,10 +657,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой антоним у слова «zayıf»?",
+          "prompt_kk": "«zayıf» сөзінің антонимі қандай?",
           "question_text": "zayıf ↔ ?",
-          "options": ["şişman", "genç", "komik", "mutlu"],
+          "options": [
+            "şişman",
+            "genç",
+            "komik",
+            "mutlu"
+          ],
           "correct_index": 0,
           "explain_ru": "Zayıf (худой) ↔ şişman (полный).",
+          "explain_kk": "Zayıf (арық) ↔ şişman (толық).",
           "audio": null
         },
         {
@@ -429,6 +675,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Ben bugün çok yorgunum»?",
+          "prompt_kk": "«Ben bugün çok yorgunum» нені білдіреді?",
           "question_text": "Ben bugün çok yorgunum.",
           "options": [
             "Я сегодня очень устал(а).",
@@ -436,8 +683,15 @@
             "Я сегодня очень злой/злая.",
             "Я сегодня очень смешной/смешная."
           ],
+          "options_kk": [
+            "Мен бүгін өте шаршадым.",
+            "Мен бүгін өте бақыттымын.",
+            "Мен бүгін өте ашулымын.",
+            "Мен бүгін өте күлкілімін."
+          ],
           "correct_index": 0,
           "explain_ru": "Çok yorgunum — очень уставший (я устал).",
+          "explain_kk": "Çok yorgunum — өте шаршағанмын (шаршадым).",
           "audio": null
         },
         {
@@ -445,21 +699,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий портрет:",
+          "prompt_kk": "Қысқа портретті оқыңыз:",
           "passage": "Ayşe genç bir doktor (врач). Saçı uzun ve siyah. O çok nazik ama bugün biraz üzgün, çünkü (потому что) çok yorgun.",
+          "passage_kk": "Ayşe genç bir doktor (дәрігер). Saçı uzun ve siyah. O çok nazik ama bugün biraz üzgün, çünkü (себебі) çok yorgun.",
           "questions": [
             {
               "question_ru": "Почему Айше сегодня немного грустная?",
+              "question_kk": "Айше бүгін неге аздап көңілсіз?",
               "options": [
                 "потому что она очень устала",
                 "потому что она злая",
                 "потому что она пожилая",
                 "потому что её волосы короткие"
               ],
+              "options_kk": [
+                "себебі ол өте шаршаған",
+                "себебі ол ашулы",
+                "себебі ол қарт",
+                "себебі оның шашы қысқа"
+              ],
               "correct_index": 0,
-              "accepted": ["потому что устала", "устала", "çok yorgun"]
+              "accepted": [
+                "потому что устала",
+                "устала",
+                "çok yorgun"
+              ],
+              "accepted_kk": [
+                "себебі шаршаған",
+                "шаршаған",
+                "çok yorgun"
+              ]
             }
           ],
           "explain_ru": "Bugün biraz üzgün, çünkü çok yorgun — Сегодня немного грустная, потому что очень устала.",
+          "explain_kk": "Bugün biraz üzgün, çünkü çok yorgun — Бүгін аздап көңілсіз, себебі өте шаршаған.",
           "audio": null
         },
         {
@@ -467,9 +740,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не обозначает эмоцию или состояние настроения):",
-          "items": ["mutlu", "üzgün", "kızgın", "saç"],
+          "prompt_kk": "Артық сөзді табыңыз (сезімді немесе көңіл күйді білдірмейді):",
+          "items": [
+            "mutlu",
+            "üzgün",
+            "kızgın",
+            "saç"
+          ],
           "odd_index": 3,
           "explain_ru": "Saç — волосы (часть внешности), остальные слова описывают эмоции.",
+          "explain_kk": "Saç — шаш (сыртқы келбет бөлігі), қалған сөздер сезімді сипаттайды.",
           "audio": null
         },
         {
@@ -477,6 +757,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите верный перевод фразы «Müdür bugün kızgın»:",
+          "prompt_kk": "«Müdür bugün kızgın» сөйлемінің дұрыс аудармасын таңдаңыз:",
           "question_text": "Müdür bugün kızgın.",
           "options": [
             "Директор сегодня злой.",
@@ -484,8 +765,15 @@
             "Директор сегодня молодой.",
             "Директор сегодня худой."
           ],
+          "options_kk": [
+            "Директор бүгін ашулы.",
+            "Директор бүгін күлкілі.",
+            "Директор бүгін жас.",
+            "Директор бүгін арық."
+          ],
           "correct_index": 0,
           "explain_ru": "Müdür (директор) bugün (сегодня) kızgın (злой/сердитый).",
+          "explain_kk": "Müdür (директор) bugün (бүгін) kızgın (ашулы).",
           "audio": null
         }
       ]

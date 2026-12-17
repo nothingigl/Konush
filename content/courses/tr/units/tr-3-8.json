@@ -5,6 +5,7 @@
   "order": 8,
   "slug": "3-8-polite-requests",
   "title_ru": "Вежливые просьбы и предложения",
+  "title_kk": "Сыпайы өтініштер мен ұсыныстар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-8-w01",
       "text": "buyurun",
       "ru": "пожалуйста (прошу)",
+      "kk": "мархабат (алыңыз / кіріңіз)",
       "audio": "tr/3-8/w01.mp3"
     },
     {
       "id": "tr-3-8-w02",
       "text": "rica etmek",
       "ru": "просить",
+      "kk": "өтіну",
       "audio": "tr/3-8/w02.mp3"
     },
     {
       "id": "tr-3-8-w03",
       "text": "zahmet olmazsa",
       "ru": "если не затруднит",
+      "kk": "қиын болмаса",
       "audio": "tr/3-8/w03.mp3"
     },
     {
       "id": "tr-3-8-w04",
       "text": "sorun değil",
       "ru": "не проблема",
+      "kk": "ештеңе етпейді",
       "audio": "tr/3-8/w04.mp3"
     },
     {
       "id": "tr-3-8-w05",
       "text": "ödünç almak",
       "ru": "брать взаймы",
+      "kk": "қарызға (уақытша) алу",
       "audio": "tr/3-8/w05.mp3"
     },
     {
       "id": "tr-3-8-w06",
       "text": "alabilir miyim",
       "ru": "можно взять",
+      "kk": "алуға бола ма",
       "audio": "tr/3-8/w06.mp3"
     },
     {
       "id": "tr-3-8-w07",
       "text": "ister misiniz",
       "ru": "хотите",
+      "kk": "қалайсыз ба",
       "audio": "tr/3-8/w07.mp3"
     },
     {
       "id": "tr-3-8-w08",
       "text": "bakar mısınız",
       "ru": "позвольте обратиться",
+      "kk": "қарайсыз ба (назар аударыңызшы)",
       "audio": "tr/3-8/w08.mp3"
     },
     {
       "id": "tr-3-8-w09",
       "text": "bir saniye",
       "ru": "секундочку",
+      "kk": "бір секунд",
       "audio": "tr/3-8/w09.mp3"
     },
     {
       "id": "tr-3-8-w10",
       "text": "tekrar edebilir misiniz",
       "ru": "повторите, пожалуйста",
+      "kk": "қайталай аласыз ба",
       "audio": "tr/3-8/w10.mp3"
     },
     {
       "id": "tr-3-8-w11",
       "text": "yardım edebilir miyim",
       "ru": "могу помочь",
+      "kk": "көмектесе аламын ба",
       "audio": "tr/3-8/w11.mp3"
     },
     {
       "id": "tr-3-8-w12",
       "text": "pardon",
       "ru": "простите",
+      "kk": "кешіріңіз",
       "audio": "tr/3-8/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Вежливый турист» (1/2): обратитесь, попросите воду и озвучьте вежливый ответ:",
+          "prompt_kk": "«Сыпайы турист» (1/2): назар аудартып, су сұраңыз және сыпайы жауапты дауыстап айтыңыз:",
           "target_text": "Pardon, bakar mısınız? Bir su alabilir miyim? Tabii, buyurun.",
           "translation_ru": "Простите, позвольте обратиться? Можно взять одну воду? Конечно, пожалуйста.",
+          "translation_kk": "Кешіріңіз, қарайсыз ба? Бір су алуға бола ма? Әрине, мархабат.",
           "explain_ru": "Pardon, bakar mısınız? — стандартный вежливый способ привлечь внимание. Buyurun — «пожалуйста (берите / проходите)».",
+          "explain_kk": "Pardon, bakar mısınız? — назар аудартудың стандартты сыпайы тәсілі. Buyurun — «мархабат (алыңыз / өтіңіз)».",
           "audio": "tr/3-8/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Вежливый турист» (2/2): попросите повторить и одолжить ручку с ответом:",
+          "prompt_kk": "«Сыпайы турист» (2/2): қайталауды және қаламды уақытша беруді сұрап, жауабын айтыңыз:",
           "target_text": "Tekrar edebilir misiniz? Zahmet olmazsa kalemi ödünç alabilir miyim? Tabii, buyurun.",
           "translation_ru": "Повторите, пожалуйста? Если не затруднит, можно взять взаймы ручку? Конечно, пожалуйста.",
+          "translation_kk": "Қайталай аласыз ба? Қиын болмаса, қаламды уақытша алуға бола ма? Әрине, мархабат.",
           "explain_ru": "Tekrar edebilir misiniz — повторите, пожалуйста; zahmet olmazsa — если не затруднит; ödünç almak — брать взаймы.",
+          "explain_kk": "Tekrar edebilir misiniz — қайталай аласыз ба; zahmet olmazsa — қиын болмаса; ödünç almak — қарызға (уақытша) алу.",
           "audio": "tr/3-8/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предложите гостю чай и помощь (ister misiniz и yardım edebilir miyim):",
+          "prompt_kk": "Қонаққа шай мен көмек ұсыныңыз (ister misiniz және yardım edebilir miyim):",
           "target_text": "Hoş geldiniz! Size yardım edebilir miyim? Bir çay ister misiniz?",
           "translation_ru": "Добро пожаловать! Я могу вам помочь? Хотите чаю?",
+          "translation_kk": "Қош келдіңіз! Сізге көмектесе аламын ба? Бір шай қалайсыз ба?",
           "explain_ru": "Yardım edebilir miyim? — Могу я помочь? İster misiniz? — Хотите?",
+          "explain_kk": "Yardım edebilir miyim? — Көмектесе аламын ба? İster misiniz? — Қалайсыз ба?",
           "audio": "tr/3-8/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите подождать секундочку и ответьте «не проблема»:",
+          "prompt_kk": "Бір секунд күте тұруды сұрап, «ештеңе етпейді» деп жауап беріңіз:",
           "target_text": "Bir saniye lütfen! Sorun değil, bekliyorum.",
           "translation_ru": "Секундочку, пожалуйста! Не проблема, я жду.",
+          "translation_kk": "Бір секунд, өтінемін! Ештеңе етпейді, күтіп тұрмын.",
           "explain_ru": "Bir saniye — секундочку; sorun değil — не проблема.",
+          "explain_kk": "Bir saniye — бір секунд; sorun değil — ештеңе етпейді (мәселе емес).",
           "audio": "tr/3-8/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Используйте глагол rica etmek («просить») и вежливый ответ «Rica ederim»:",
+          "prompt_kk": "rica etmek («өтіну») етістігін және сыпайы жауапты қолданыңыз:",
           "target_text": "Sizden bir şey rica etmek istiyorum. Tabii, buyurun!",
           "translation_ru": "Я хочу вас кое о чём попросить. Конечно, прошу!",
+          "translation_kk": "Сізден бір нәрсе өтінгім келеді. Әрине, мархабат!",
           "explain_ru": "Rica etmek — просить (вежливо). От него же происходит ответ на «спасибо»: Rica ederim (не за что).",
+          "explain_kk": "Rica etmek — сыпайы түрде өтіну. Алғысқа берілетін «Rica ederim» (оқасы жоқ) жауабы да осы етістіктен шыққан.",
           "audio": "tr/3-8/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите закрыть дверь, если не затруднит:",
+          "prompt_kk": "Қиын болмаса, есікті жабуды сұраңыз:",
           "target_text": "Zahmet olmazsa kapıyı kapatır mısınız? Sorun değil, hemen!",
           "translation_ru": "Если не затруднит, закроете дверь? Не проблема, сейчас!",
+          "translation_kk": "Қиын болмаса, есікті жабасыз ба? Ештеңе етпейді, қазір!",
           "explain_ru": "Zahmet olmazsa (если не затруднит) делает любую просьбу максимально вежливой.",
+          "explain_kk": "Zahmet olmazsa («қиын болмаса») кез келген өтінішті өте сыпайы етеді.",
           "audio": "tr/3-8/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите повторить медленнее:",
+          "prompt_kk": "Сәл баяуырақ қайталауды сұраңыз:",
           "target_text": "Pardon, anlamadım. Biraz yavaş tekrar edebilir misiniz?",
           "translation_ru": "Простите, я не понял. Не могли бы вы повторить немного медленнее?",
+          "translation_kk": "Кешіріңіз, түсінбедім. Сәл баяуырақ қайталай аласыз ба?",
           "explain_ru": "Pardon — простите; tekrar edebilir misiniz — не могли бы вы повторить.",
+          "explain_kk": "Pardon — кешіріңіз; tekrar edebilir misiniz — қайталай аласыз ба.",
           "audio": "tr/3-8/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите взять взаймы книгу у друга:",
+          "prompt_kk": "Досыңыздан кітапты уақытша (қарызға) алуды сұраңыз:",
           "target_text": "Bu kitabı bir hafta ödünç alabilir miyim? Tabii, sorun değil!",
           "translation_ru": "Можно взять взаймы эту книгу на неделю? Конечно, не проблема!",
+          "translation_kk": "Бұл кітапты бір аптаға уақытша алуға бола ма? Әрине, ештеңе етпейді!",
           "explain_ru": "Ödünç almak (брать взаймы) + alabilir miyim (можно взять) → ödünç alabilir miyim?",
+          "explain_kk": "Ödünç almak (қарызға/уақытша алу) + alabilir miyim (алуға бола ма) → ödünç alabilir miyim?",
           "audio": "tr/3-8/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "У стойки: что просит посетитель?",
+          "prompt_kk": "Касса/тіркеу орнында: келуші не сұрап тұр?",
           "transcript": "Pardon, bakar mısınız? Bir bilet alabilir miyim? Tabii, buyurun.",
           "options": [
             "Билет",
@@ -180,8 +218,15 @@
             "Карту города",
             "Ручку взаймы"
           ],
+          "options_kk": [
+            "Билет",
+            "Су",
+            "Қала картасын",
+            "Уақытша қалам"
+          ],
           "correct_index": 0,
           "explain_ru": "Bir bilet alabilir miyim? — Можно мне один билет?",
+          "explain_kk": "Bir bilet alabilir miyim? — Бір билет алуға бола ма?",
           "audio": "tr/3-8/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «пожалуйста (прошу)»:",
+          "prompt_kk": "Тыңдап, «мархабат (алыңыз / кіріңіз)» сөзін жазыңыз:",
           "transcript": "buyurun",
           "accepted": [
             "buyurun"
           ],
           "explain_ru": "Buyurun — пожалуйста (когда что-то подают, приглашают войти или отвечают на обращение).",
+          "explain_kk": "Buyurun — мархабат (бір нәрсе ұсынғанда, кіруге шақырғанда немесе шақыруға жауап бергенде айтылады).",
           "audio": "tr/3-8/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите фразу «не проблема»:",
+          "prompt_kk": "Тыңдап, «ештеңе етпейді» тіркесін жазыңыз:",
           "transcript": "sorun değil",
           "accepted": [
             "sorun değil"
           ],
           "explain_ru": "Sorun değil — не проблема.",
+          "explain_kk": "Sorun değil — ештеңе етпейді (мәселе емес).",
           "audio": "tr/3-8/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что предлагает продавец покупателю?",
+          "prompt_kk": "Сатушы сатып алушыға не ұсынады?",
           "transcript": "Merhaba! Size yardım edebilir miyim? Kahve ister misiniz?",
           "options": [
             "Помочь и угостить кофе",
@@ -220,8 +270,15 @@
             "Повторить вопрос",
             "Взять ручку взаймы"
           ],
+          "options_kk": [
+            "Көмектесуді және кофе ұсынуды",
+            "Бір секунд күте тұруды",
+            "Сұрақты қайталауды",
+            "Қаламды уақытша алуды"
+          ],
           "correct_index": 0,
           "explain_ru": "Yardım edebilir miyim? (Могу помочь?) и Kahve ister misiniz? (Хотите кофе?).",
+          "explain_kk": "Yardım edebilir miyim? (Көмектесе аламын ба?) және Kahve ister misiniz? (Кофе қалайсыз ба?).",
           "audio": "tr/3-8/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите фразу «секундочку»:",
+          "prompt_kk": "Тыңдап, «бір секунд» тіркесін жазыңыз:",
           "transcript": "bir saniye",
           "accepted": [
             "bir saniye"
           ],
           "explain_ru": "Bir saniye — секундочку.",
+          "explain_kk": "Bir saniye — бір секунд.",
           "audio": "tr/3-8/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «простите»:",
+          "prompt_kk": "Тыңдап, «кешіріңіз» сөзін жазыңыз:",
           "transcript": "pardon",
           "accepted": [
             "pardon"
           ],
           "explain_ru": "Pardon — простите, извините (при обращении к незнакомцу или мелкой неловкости).",
+          "explain_kk": "Pardon — кешіріңіз (бейтаныс адамға тіл қатқанда немесе ұсақ ыңғайсыздық кезінде).",
           "audio": "tr/3-8/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём просит собеседник?",
+          "prompt_kk": "Сұхбаттасушы не сұрайды?",
           "transcript": "Bir saniye, zahmet olmazsa adresi tekrar edebilir misiniz?",
           "options": [
             "Подождать секундочку и повторить адрес",
@@ -260,8 +322,15 @@
             "Дать телефон взаймы",
             "Помочь донести чемодан"
           ],
+          "options_kk": [
+            "Бір секунд күте тұрып, мекенжайды қайталауды",
+            "Есеп пен бір стақан су әкелуді",
+            "Телефонды уақытша беруді",
+            "Чемоданды көтерісуге көмектесуді"
+          ],
           "correct_index": 0,
           "explain_ru": "Bir saniye (секундочку), zahmet olmazsa (если не затруднит), adresi tekrar edebilir misiniz (повторите адрес).",
+          "explain_kk": "Bir saniye (бір секунд), zahmet olmazsa (қиын болмаса), adresi tekrar edebilir misiniz (мекенжайды қайталай аласыз ба).",
           "audio": "tr/3-8/ls-07.mp3"
         },
         {
@@ -269,6 +338,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что хочет сделать говорящий?",
+          "prompt_kk": "Сөйлеуші не істегісі келеді?",
           "transcript": "Sözlüğünü bugün ödünç almak istiyorum. Rica etsem verir misin?",
           "options": [
             "Взять взаймы словарь на сегодня",
@@ -276,8 +346,15 @@
             "Подарить другу словарь",
             "Найти потерянный словарь"
           ],
+          "options_kk": [
+            "Бүгінге сөздікті уақытша (қарызға) алғысы келеді",
+            "Дүкеннен жаңа сөздік сатып алғысы келеді",
+            "Досына сөздік сыйлағысы келеді",
+            "Жоғалған сөздікті тапқысы келеді"
+          ],
           "correct_index": 0,
           "explain_ru": "Ödünç almak — брать взаймы; rica etmek — просить.",
+          "explain_kk": "Ödünç almak — қарызға (уақытша) алу; rica etmek — өтіну.",
           "audio": "tr/3-8/ls-08.mp3"
         }
       ]
@@ -289,7 +366,9 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вежливую просьбу «Можно взять одну воду?»:",
+          "prompt_kk": "Текшелер: «Бір су алуға бола ма?» деген сыпайы өтінішті құрастырыңыз:",
           "source_text": "Можно взять одну воду?",
+          "source_text_kk": "Бір су алуға бола ма?",
           "bank": [
             "alabilir",
             "bir",
@@ -300,6 +379,7 @@
             "Bir su alabilir miyim"
           ],
           "explain_ru": "Bir su alabilir miyim? — Можно мне (взять) воду?",
+          "explain_kk": "Bir su alabilir miyim? — Бір су алуға бола ма?",
           "audio": null
         },
         {
@@ -307,12 +387,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши (1/2): вставьте пропущенное слово в «Yardım ___ miyim?» («Я могу помочь?»):",
+          "prompt_kk": "Толықтыр (1/2): «Yardım ___ miyim?» («Көмектесе аламын ба?») сөйлеміндегі түсіп қалған сөзді жазыңыз:",
           "source_text": "Yardım ___ miyim?",
           "accepted": [
             "edebilir",
             "Yardım edebilir miyim"
           ],
           "explain_ru": "Yardım etmek + -(y)ebilir → yardım edebilir miyim? (t → d перед гласной).",
+          "explain_kk": "Yardım etmek + -(y)ebilir → yardım edebilir miyim? (дауысты дыбыс алдында t → d болып ұяңдайды).",
           "audio": null
         },
         {
@@ -320,12 +402,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши (2/2): вставьте пропущенное слово в «Kalemi ödünç ___ miyim?» («Можно взять ручку взаймы?»):",
+          "prompt_kk": "Толықтыр (2/2): «Kalemi ödünç ___ miyim?» («Қаламды уақытша алуға бола ма?») сөйлеміндегі түсіп қалған сөзді жазыңыз:",
           "source_text": "Kalemi ödünç ___ miyim?",
           "accepted": [
             "alabilir",
             "Kalemi ödünç alabilir miyim"
           ],
           "explain_ru": "Ödünç almak → ödünç alabilir miyim?",
+          "explain_kk": "Ödünç almak → ödünç alabilir miyim?",
           "audio": null
         },
         {
@@ -333,12 +417,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Ответьте вежливо на «Teşekkürler!» («Не за что» или «Не проблема»):",
+          "prompt_kk": "«Teşekkürler!» сөзіне сыпайы жауап беріңіз («Оқасы жоқ» немесе «Ештеңе етпейді»):",
           "source_text": "— Teşekkürler! — ___",
           "accepted": [
             "Rica ederim",
             "Sorun değil"
           ],
           "explain_ru": "На благодарность отвечают «Rica ederim» (не за что) или «Sorun değil» (не проблема).",
+          "explain_kk": "Алғысқа «Rica ederim» (оқасы жоқ) немесе «Sorun değil» (ештеңе етпейді) деп жауап береді.",
           "audio": null
         },
         {
@@ -346,6 +432,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вежливые слова и глаголы с переводом:",
+          "prompt_kk": "Сыпайы сөздер мен етістіктерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "buyurun",
@@ -372,7 +459,34 @@
               "right": "простите"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "buyurun",
+              "right": "мархабат (алыңыз / кіріңіз)"
+            },
+            {
+              "left": "rica etmek",
+              "right": "өтіну"
+            },
+            {
+              "left": "zahmet olmazsa",
+              "right": "қиын болмаса"
+            },
+            {
+              "left": "sorun değil",
+              "right": "ештеңе етпейді"
+            },
+            {
+              "left": "ödünç almak",
+              "right": "қарызға (уақытша) алу"
+            },
+            {
+              "left": "pardon",
+              "right": "кешіріңіз"
+            }
+          ],
           "explain_ru": "Buyurun, rica etmek, zahmet olmazsa, sorun değil, ödünç almak, pardon.",
+          "explain_kk": "Buyurun, rica etmek, zahmet olmazsa, sorun değil, ödünç almak, pardon.",
           "audio": null
         },
         {
@@ -380,6 +494,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вежливые вопросы и фразы с переводом:",
+          "prompt_kk": "Сыпайы сұрақтар мен тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "alabilir miyim",
@@ -406,7 +521,34 @@
               "right": "могу помочь"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "alabilir miyim",
+              "right": "алуға бола ма"
+            },
+            {
+              "left": "ister misiniz",
+              "right": "қалайсыз ба"
+            },
+            {
+              "left": "bakar mısınız",
+              "right": "қарайсыз ба (назар аударыңызшы)"
+            },
+            {
+              "left": "bir saniye",
+              "right": "бір секунд"
+            },
+            {
+              "left": "tekrar edebilir misiniz",
+              "right": "қайталай аласыз ба"
+            },
+            {
+              "left": "yardım edebilir miyim",
+              "right": "көмектесе аламын ба"
+            }
+          ],
           "explain_ru": "Готовые вежливые формулы с -ebilir/-ir — основа ежедневного общения в Турции.",
+          "explain_kk": "-ebilir/-ir жұрнақты дайын сыпайы өтініш үлгілері — Түркиядағы күнделікті қарым-қатынастың негізі.",
           "audio": null
         },
         {
@@ -414,7 +556,9 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите вежливое предложение «Хотите один чай?»:",
+          "prompt_kk": "Текшелер: «Бір шай қалайсыз ба?» деген сыпайы ұсынысты құрастырыңыз:",
           "source_text": "Хотите чаю?",
+          "source_text_kk": "Шай қалайсыз ба?",
           "bank": [
             "misiniz",
             "çay",
@@ -425,6 +569,7 @@
             "Bir çay ister misiniz"
           ],
           "explain_ru": "Bir çay ister misiniz? — Хотите чаю?",
+          "explain_kk": "Bir çay ister misiniz? — Шай қалайсыз ба?",
           "audio": null
         },
         {
@@ -432,11 +577,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: проверьте гармонию гласных в вопросительной частице («Простите, позвольте обратиться?»):",
+          "prompt_kk": "Қатені түзе: сұраулық шылаудағы үндестік заңын тексеріңіз («Кешіріңіз, қарайсыз ба?»):",
           "buggy_text": "Pardon, bakar musunuz?",
           "accepted": [
             "Pardon, bakar mısınız?"
           ],
           "explain_ru": "В слове bakar последняя гласная — a, поэтому по гармонии гласных нужна частица mısınız (не musunuz).",
+          "explain_kk": "Bakar сөзіндегі соңғы дауысты — a, сондықтан үндестік заңы бойынша mısınız шылауы керек (musunuz емес).",
           "audio": null
         }
       ]
@@ -448,24 +595,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В кафе. Прочитайте диалог и ответьте на вопрос:",
+          "prompt_kk": "Дәмханада. Диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Bakar mısınız? — Buyurun. — Bir çay alabilir miyim? Zahmet olmazsa şekersiz (без сахара). — Tabii, sorun değil.",
+          "passage_kk": "— Bakar mısınız? — Buyurun. — Bir çay alabilir miyim? Zahmet olmazsa şekersiz (қантсыз). — Tabii, sorun değil.",
           "questions": [
             {
               "question_ru": "Что заказал гость в кафе?",
+              "question_kk": "Қонақ дәмханада не тапсырыс берді?",
               "options": [
                 "Чай без сахара",
                 "Кофе с молоком и сахаром",
                 "Стакан холодной воды",
                 "Чай с лимоном и торт"
               ],
+              "options_kk": [
+                "Қантсыз шай",
+                "Сүтті әрі қантты кофе",
+                "Бір стақан салқын су",
+                "Лимонды шай мен торт"
+              ],
               "correct_index": 0,
               "accepted": [
                 "чай без сахара",
+                "şekersiz çay"
+              ],
+              "accepted_kk": [
+                "қантсыз шай",
                 "şekersiz çay"
               ]
             }
           ],
           "explain_ru": "Bir çay alabilir miyim? Zahmet olmazsa şekersiz — Можно чай? Если не затруднит, без сахара.",
+          "explain_kk": "Bir çay alabilir miyim? Zahmet olmazsa şekersiz — Шай алуға бола ма? Қиын болмаса, қантсыз.",
           "audio": null
         },
         {
@@ -473,11 +634,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните вежливую фразу «если не затруднит»:",
+          "prompt_kk": "«Қиын болмаса» деген сыпайы тіркесті есте сақтаңыз:",
           "target_text": "zahmet olmazsa",
           "translation_ru": "если не затруднит",
+          "translation_kk": "қиын болмаса",
           "example_text": "Zahmet olmazsa pencereyi açar mısınız?",
           "example_ru": "Если не затруднит, откроете окно?",
+          "example_kk": "Қиын болмаса, терезені ашасыз ба?",
           "explain_ru": "Буквально: «если не будет затруднения» (zahmet — труд, хлопоты).",
+          "explain_kk": "Сөзбе-сөз: «әурешілік болмаса» (zahmet — бейнет, әурешілік).",
           "audio": "tr/3-8/w03.mp3"
         },
         {
@@ -485,15 +650,24 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "В какой ситуации говорят «Buyurun» (а не «Lütfen»)?",
+          "prompt_kk": "Қай жағдайда «Lütfen» емес, «Buyurun» деп айтады?",
           "question_text": "Выберите правильную ситуацию для «Buyurun»:",
+          "question_text_kk": "«Buyurun» сөзіне сай жағдайды таңдаңыз:",
           "options": [
             "Когда подаёте что-то, приглашаете войти или отвечаете на обращение",
             "Когда сами просите официанта принести меню",
             "Когда извиняетесь за опоздание",
             "Когда прощаетесь на ночь"
           ],
+          "options_kk": [
+            "Бір нәрсе ұсынғанда, кіруге шақырғанда немесе шақыруға жауап бергенде",
+            "Даяшыдан мәзір әкелуді өзіңіз сұрағанда",
+            "Кешіккеніңіз үшін кешірім сұрағанда",
+            "Түнге қарай қоштасқанда"
+          ],
           "correct_index": 0,
           "explain_ru": "Lütfen — «пожалуйста» при просьбе; Buyurun — «пожалуйста, прошу» при предложении/вручении.",
+          "explain_kk": "Lütfen — өтініш айтқандағы «өтінемін»; Buyurun — ұсынғанда/тапсырғандағы «мархабат, алыңыз».",
           "audio": "tr/3-8/w01.mp3"
         },
         {
@@ -501,7 +675,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что сказать, если собеседник говорит слишком быстро и вы не расслышали?",
+          "prompt_kk": "Сұхбаттасушы тым жылдам сөйлеп, естімей қалсаңыз не айтасыз?",
           "question_text": "Выберите подходящую просьбу:",
+          "question_text_kk": "Сай келетін өтінішті таңдаңыз:",
           "options": [
             "Pardon, tekrar edebilir misiniz?",
             "Yardım edebilir miyim?",
@@ -510,6 +686,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Pardon, tekrar edebilir misiniz? — Простите, повторите, пожалуйста?",
+          "explain_kk": "Pardon, tekrar edebilir misiniz? — Кешіріңіз, қайталай аласыз ба?",
           "audio": null
         },
         {
@@ -517,6 +694,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «ödünç almak»?",
+          "prompt_kk": "«ödünç almak» етістігі нені білдіреді?",
           "question_text": "ödünç almak",
           "options": [
             "брать взаймы",
@@ -524,8 +702,15 @@
             "помогать",
             "повторять"
           ],
+          "options_kk": [
+            "қарызға (уақытша) алу",
+            "өтіну",
+            "көмектесу",
+            "қайталау"
+          ],
           "correct_index": 0,
           "explain_ru": "Ödünç almak — брать взаймы, одалживать (на время).",
+          "explain_kk": "Ödünç almak — қарызға алу, уақытша сұрап алу.",
           "audio": "tr/3-8/w05.mp3"
         },
         {
@@ -533,7 +718,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой фразой официант или продавец предлагает помощь?",
+          "prompt_kk": "Даяшы немесе сатушы қай тіркеспен көмек ұсынады?",
           "question_text": "Выберите правильный вариант:",
+          "question_text_kk": "Дұрыс нұсқаны таңдаңыз:",
           "options": [
             "Size yardım edebilir miyim?",
             "Bakar mısınız?",
@@ -542,6 +729,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Size yardım edebilir miyim? — Могу я вам помочь?",
+          "explain_kk": "Size yardım edebilir miyim? — Сізге көмектесе аламын ба?",
           "audio": null
         },
         {
@@ -549,6 +737,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «rica etmek»?",
+          "prompt_kk": "«rica etmek» етістігі нені білдіреді?",
           "question_text": "rica etmek",
           "options": [
             "просить",
@@ -556,8 +745,15 @@
             "отдыхать",
             "кричать"
           ],
+          "options_kk": [
+            "өтіну",
+            "бас тарту",
+            "демалу",
+            "айқайлау"
+          ],
           "correct_index": 0,
           "explain_ru": "Rica etmek — просить (вежливо).",
+          "explain_kk": "Rica etmek — сыпайы түрде өтіну.",
           "audio": "tr/3-8/w02.mp3"
         },
         {
@@ -565,25 +761,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте диалог в отеле и ответьте на вопрос:",
+          "prompt_kk": "Қонақүйдегі диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Pardon, bakar mısınız? — Buyurun, size yardım edebilir miyim? — Bir şehir haritası alabilir miyim? — Bir saniye lütfen... Buyurun, sorun değil. Başka bir şey ister misiniz? — Hayır, teşekkürler!",
           "questions": [
             {
               "question_ru": "Что попросил турист на ресепшене?",
+              "question_kk": "Турист тіркеу орнынан не сұрады?",
               "options": [
                 "Карту города",
                 "Ключ от комнаты",
                 "Стакан воды",
                 "Паспорт"
               ],
+              "options_kk": [
+                "Қала картасын",
+                "Бөлме кілтін",
+                "Бір стақан су",
+                "Төлқұжат"
+              ],
               "correct_index": 0,
               "accepted": [
                 "карту города",
                 "карту",
                 "şehir haritası"
+              ],
+              "accepted_kk": [
+                "қала картасын",
+                "карта",
+                "картасын",
+                "şehir haritası"
               ]
             }
           ],
           "explain_ru": "Bir şehir haritası alabilir miyim? — Можно взять карту города?",
+          "explain_kk": "Bir şehir haritası alabilir miyim? — Қала картасын алуға бола ма?",
           "audio": null
         }
       ]

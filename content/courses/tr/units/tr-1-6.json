@@ -5,6 +5,7 @@
   "order": 6,
   "slug": "1-6-animals",
   "title_ru": "Животные",
+  "title_kk": "Жануарлар",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-6-w01",
       "text": "kedi",
       "ru": "кошка",
+      "kk": "мысық",
       "audio": "tr/1-6/w01.mp3"
     },
     {
       "id": "tr-1-6-w02",
       "text": "köpek",
       "ru": "собака",
+      "kk": "ит",
       "audio": "tr/1-6/w02.mp3"
     },
     {
       "id": "tr-1-6-w03",
       "text": "kuş",
       "ru": "птица",
+      "kk": "құс",
       "audio": "tr/1-6/w03.mp3"
     },
     {
       "id": "tr-1-6-w04",
       "text": "at",
       "ru": "лошадь",
+      "kk": "жылқы / ат",
       "audio": "tr/1-6/w04.mp3"
     },
     {
       "id": "tr-1-6-w05",
       "text": "inek",
       "ru": "корова",
+      "kk": "сиыр",
       "audio": "tr/1-6/w05.mp3"
     },
     {
       "id": "tr-1-6-w06",
       "text": "koyun",
       "ru": "овца",
+      "kk": "қой",
       "audio": "tr/1-6/w06.mp3"
     },
     {
       "id": "tr-1-6-w07",
       "text": "tavşan",
       "ru": "кролик",
+      "kk": "қоян",
       "audio": "tr/1-6/w07.mp3"
     },
     {
       "id": "tr-1-6-w08",
       "text": "aslan",
       "ru": "лев",
+      "kk": "арыстан",
       "audio": "tr/1-6/w08.mp3"
     },
     {
       "id": "tr-1-6-w09",
       "text": "fil",
       "ru": "слон",
+      "kk": "піл",
       "audio": "tr/1-6/w09.mp3"
     },
     {
       "id": "tr-1-6-w10",
       "text": "maymun",
       "ru": "обезьяна",
+      "kk": "маймыл",
       "audio": "tr/1-6/w10.mp3"
     },
     {
       "id": "tr-1-6-w11",
       "text": "ördek",
       "ru": "утка",
+      "kk": "үйрек",
       "audio": "tr/1-6/w11.mp3"
     },
     {
       "id": "tr-1-6-w12",
       "text": "kaplan",
       "ru": "тигр",
+      "kk": "жолбарыс",
       "audio": "tr/1-6/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Зоопарк-озвучка (1/2): назовите животных по эмодзи: 🐱 🐶 🐦 🐴 🐮 🐑",
+          "prompt_kk": "Хайуанаттар бағы (1/2): эмодзи бойынша жануарларды атаңыз: 🐱 🐶 🐦 🐴 🐮 🐑",
           "target_text": "kedi, köpek, kuş, at, inek, koyun",
           "translation_ru": "кошка, собака, птица, лошадь, корова, овца",
+          "translation_kk": "мысық, ит, құс, ат, сиыр, қой",
           "explain_ru": "Следите за мягким гласным ö в слове köpek (собака).",
+          "explain_kk": "köpek (ит) сөзіндегі жіңішке ö (қазақша «ө» сияқты) дыбысына назар аударыңыз.",
           "audio": "tr/1-6/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Зоопарк-озвучка (2/2): назовите животных по эмодзи: 🐰 🦁 🐘 🐒 🦆 🐯",
+          "prompt_kk": "Хайуанаттар бағы (2/2): эмодзи бойынша жануарларды атаңыз: 🐰 🦁 🐘 🐒 🦆 🐯",
           "target_text": "tavşan, aslan, fil, maymun, ördek, kaplan",
           "translation_ru": "кролик, лев, слон, обезьяна, утка, тигр",
+          "translation_kk": "қоян, арыстан, піл, маймыл, үйрек, жолбарыс",
           "explain_ru": "В слове ördek первая буква ö, в tavşan буква ş читается как «ш».",
+          "explain_kk": "ördek сөзінің бірінші әрпі ö («ө»), tavşan сөзіндегі ş «ш» болып оқылады.",
           "audio": "tr/1-6/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Скажите о трёх животных по образцу «Bu bir ___» («Это ___»):",
+          "prompt_kk": "Үш жануар туралы «Bu bir ___» («Бұл ___») үлгісімен айтыңыз:",
           "target_text": "Bu bir kedi. Bu bir köpek. Bu bir kuş.",
           "translation_ru": "Это кошка. Это собака. Это птица.",
+          "translation_kk": "Бұл мысық. Бұл ит. Бұл құс.",
           "explain_ru": "Слово bir перед существительным играет роль неопределённого артикля.",
+          "explain_kk": "Зат есім алдындағы bir сөзі белгісіздік артиклі рөлін атқарады.",
           "audio": "tr/1-6/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите большого слона и маленького кролика:",
+          "prompt_kk": "Үлкен піл мен кішкентай қоянды сипаттаңыз:",
           "target_text": "Fil büyük ama tavşan küçük.",
           "translation_ru": "Слон большой, но кролик маленький.",
+          "translation_kk": "Піл үлкен, бірақ қоян кішкентай.",
           "explain_ru": "Fil — слон, tavşan — кролик.",
+          "explain_kk": "Fil — піл, tavşan — қоян.",
           "audio": "tr/1-6/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про льва, тигра и обезьяну:",
+          "prompt_kk": "Арыстан, жолбарыс және маймыл туралы айтыңыз:",
           "target_text": "Bu bir aslan, bu bir kaplan ve şu bir maymun.",
           "translation_ru": "Это лев, это тигр, а то обезьяна.",
+          "translation_kk": "Бұл арыстан, бұл жолбарыс, ал анау маймыл.",
           "explain_ru": "Aslan — лев, kaplan — тигр, maymun — обезьяна.",
+          "explain_kk": "Aslan — арыстан, kaplan — жолбарыс, maymun — маймыл.",
           "audio": "tr/1-6/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про животных на ферме:",
+          "prompt_kk": "Фермадағы жануарлар туралы айтыңыз:",
           "target_text": "At, inek, koyun ve ördek.",
           "translation_ru": "Лошадь, корова, овца и утка.",
+          "translation_kk": "Ат, сиыр, қой және үйрек.",
           "explain_ru": "At — лошадь, inek — корова, koyun — овца, ördek — утка.",
+          "explain_kk": "At — ат, inek — сиыр, koyun — қой, ördek — үйрек.",
           "audio": "tr/1-6/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите кошек и собак:",
+          "prompt_kk": "Мысықтар мен иттерді жақсы көретініңізді айтыңыз:",
           "target_text": "Ben kedileri ve köpekleri seviyorum.",
           "translation_ru": "Я люблю кошек и собак.",
+          "translation_kk": "Мен мысықтар мен иттерді жақсы көремін.",
           "explain_ru": "Kedi → kediler → kedileri, köpek → köpekler → köpekleri: множественное число, затем винительный падеж. Про общий класс («кошек вообще») по-турецки обычно используют винительный.",
+          "explain_kk": "Kedi → kediler → kedileri, köpek → köpekler → köpekleri: алдымен көптік жалғау, сосын табыс септігі. Жалпы топ туралы («мысықтарды жалпы») түрікшеде әдетте табыс септігі қолданылады.",
           "audio": "tr/1-6/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что птица маленькая и лёгкая, а слон тяжёлый:",
+          "prompt_kk": "Құс кішкентай әрі жеңіл, ал піл ауыр деп айтыңыз:",
           "target_text": "Kuş küçük ve hafif, ama fil ağır.",
           "translation_ru": "Птица маленькая и лёгкая, но слон тяжёлый.",
+          "translation_kk": "Құс кішкентай және жеңіл, бірақ піл ауыр.",
           "explain_ru": "Kuş — птица, hafif — лёгкий, ağır — тяжёлый (из юнита 1.3).",
+          "explain_kk": "Kuş — құс, hafif — жеңіл, ağır — ауыр (1.3-юниттен).",
           "audio": "tr/1-6/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто это? Прослушайте аудио: какое животное названо последним?",
+          "prompt_kk": "Бұл кім? Аудионы тыңдаңыз: ең соңғы болып қай жануар аталды?",
           "transcript": "Bu bir kedi. Bu bir köpek. Bu bir kuş.",
           "options": [
             "птица (kuş)",
@@ -180,8 +218,15 @@
             "собака (köpek)",
             "лошадь (at)"
           ],
+          "options_kk": [
+            "құс (kuş)",
+            "мысық (kedi)",
+            "ит (köpek)",
+            "ат (at)"
+          ],
           "correct_index": 0,
           "explain_ru": "Последнее предложение: «Bu bir kuş» — Это птица.",
+          "explain_kk": "Соңғы сөйлем: «Bu bir kuş» — Бұл құс.",
           "audio": "tr/1-6/sp-03.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «кролик»:",
+          "prompt_kk": "Тыңдап, «қоян» сөзін түрікше жазыңыз:",
           "transcript": "tavşan",
-          "accepted": ["tavşan"],
+          "accepted": [
+            "tavşan"
+          ],
           "explain_ru": "Tavşan — кролик.",
+          "explain_kk": "Tavşan — қоян.",
           "audio": "tr/1-6/w07.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «утка»:",
+          "prompt_kk": "Тыңдап, «үйрек» сөзін түрікше жазыңыз:",
           "transcript": "ördek",
-          "accepted": ["ördek"],
+          "accepted": [
+            "ördek"
+          ],
           "explain_ru": "Ördek — утка.",
+          "explain_kk": "Ördek — үйрек.",
           "audio": "tr/1-6/w11.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О каких двух животных говорится во фразе?",
+          "prompt_kk": "Сөйлемде қандай екі жануар туралы айтылды?",
           "transcript": "Fil büyük ama tavşan küçük.",
           "options": [
             "о слоне и кролике",
@@ -216,8 +270,15 @@
             "о корове и овце",
             "о кошке и собаке"
           ],
+          "options_kk": [
+            "піл мен қоян туралы",
+            "арыстан мен жолбарыс туралы",
+            "сиыр мен қой туралы",
+            "мысық пен ит туралы"
+          ],
           "correct_index": 0,
           "explain_ru": "Fil — слон, tavşan — кролик.",
+          "explain_kk": "Fil — піл, tavşan — қоян.",
           "audio": "tr/1-6/sp-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «обезьяна»:",
+          "prompt_kk": "Тыңдап, «маймыл» сөзін түрікше жазыңыз:",
           "transcript": "maymun",
-          "accepted": ["maymun"],
+          "accepted": [
+            "maymun"
+          ],
           "explain_ru": "Maymun — обезьяна.",
+          "explain_kk": "Maymun — маймыл.",
           "audio": "tr/1-6/w10.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «тигр»:",
+          "prompt_kk": "Тыңдап, «жолбарыс» сөзін түрікше жазыңыз:",
           "transcript": "kaplan",
-          "accepted": ["kaplan"],
+          "accepted": [
+            "kaplan"
+          ],
           "explain_ru": "Kaplan — тигр.",
+          "explain_kk": "Kaplan — жолбарыс.",
           "audio": "tr/1-6/w12.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие четыре животных прозвучали?",
+          "prompt_kk": "Қандай төрт жануар аталды?",
           "transcript": "At, inek, koyun ve ördek.",
           "options": [
             "лошадь, корова, овца и утка",
@@ -252,8 +322,15 @@
             "кошка, собака, птица и кролик",
             "рыба, курица, корова и лошадь"
           ],
+          "options_kk": [
+            "ат, сиыр, қой және үйрек",
+            "арыстан, жолбарыс, піл және маймыл",
+            "мысық, ит, құс және қоян",
+            "балық, тауық, сиыр және ат"
+          ],
           "correct_index": 0,
           "explain_ru": "At — лошадь, inek — корова, koyun — овца, ördek — утка.",
+          "explain_kk": "At — ат, inek — сиыр, koyun — қой, ördek — үйрек.",
           "audio": "tr/1-6/sp-06.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «лев»:",
+          "prompt_kk": "Тыңдап, «арыстан» сөзін түрікше жазыңыз:",
           "transcript": "aslan",
-          "accepted": ["aslan"],
+          "accepted": [
+            "aslan"
+          ],
           "explain_ru": "Aslan — лев.",
+          "explain_kk": "Aslan — арыстан.",
           "audio": "tr/1-6/w08.mp3"
         }
       ]
@@ -275,10 +356,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Это не собака, а кошка»",
+          "prompt_kk": "Текшелер: «Бұл ит емес, мысық» сөйлемін құрастырыңыз",
           "source_text": "Это не собака, а кошка.",
-          "bank": ["köpek", "bu", "değil", "kedi"],
-          "accepted": ["Bu köpek değil kedi"],
+          "source_text_kk": "Бұл ит емес, мысық.",
+          "bank": [
+            "köpek",
+            "bu",
+            "değil",
+            "kedi"
+          ],
+          "accepted": [
+            "Bu köpek değil kedi"
+          ],
           "explain_ru": "Bu köpek değil, kedi — Это не собака, (а) кошка.",
+          "explain_kk": "Bu köpek değil, kedi — Бұл ит емес, мысық.",
           "audio": null
         },
         {
@@ -286,13 +377,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Пары: соедините животных фермы с их переводом:",
+          "prompt_kk": "Жұптар: ферма жануарларын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "at", "right": "лошадь" },
-            { "left": "inek", "right": "корова" },
-            { "left": "koyun", "right": "овца" },
-            { "left": "tavşan", "right": "кролик" }
+            {
+              "left": "at",
+              "right": "лошадь"
+            },
+            {
+              "left": "inek",
+              "right": "корова"
+            },
+            {
+              "left": "koyun",
+              "right": "овца"
+            },
+            {
+              "left": "tavşan",
+              "right": "кролик"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "at",
+              "right": "ат"
+            },
+            {
+              "left": "inek",
+              "right": "сиыр"
+            },
+            {
+              "left": "koyun",
+              "right": "қой"
+            },
+            {
+              "left": "tavşan",
+              "right": "қоян"
+            }
           ],
           "explain_ru": "At — лошадь, inek — корова, koyun — овца, tavşan — кролик.",
+          "explain_kk": "At — ат, inek — сиыр, koyun — қой, tavşan — қоян.",
           "audio": null
         },
         {
@@ -300,13 +423,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините диких животных с переводом",
+          "prompt_kk": "Жабайы жануарларды аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "aslan", "right": "лев" },
-            { "left": "fil", "right": "слон" },
-            { "left": "maymun", "right": "обезьяна" },
-            { "left": "kaplan", "right": "тигр" }
+            {
+              "left": "aslan",
+              "right": "лев"
+            },
+            {
+              "left": "fil",
+              "right": "слон"
+            },
+            {
+              "left": "maymun",
+              "right": "обезьяна"
+            },
+            {
+              "left": "kaplan",
+              "right": "тигр"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "aslan",
+              "right": "арыстан"
+            },
+            {
+              "left": "fil",
+              "right": "піл"
+            },
+            {
+              "left": "maymun",
+              "right": "маймыл"
+            },
+            {
+              "left": "kaplan",
+              "right": "жолбарыс"
+            }
           ],
           "explain_ru": "Aslan — лев, fil — слон, maymun — обезьяна, kaplan — тигр.",
+          "explain_kk": "Aslan — арыстан, fil — піл, maymun — маймыл, kaplan — жолбарыс.",
           "audio": null
         },
         {
@@ -314,13 +469,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините домашних животных и птиц с переводом:",
+          "prompt_kk": "Үй жануарлары мен құстарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kedi", "right": "кошка" },
-            { "left": "köpek", "right": "собака" },
-            { "left": "kuş", "right": "птица" },
-            { "left": "ördek", "right": "утка" }
+            {
+              "left": "kedi",
+              "right": "кошка"
+            },
+            {
+              "left": "köpek",
+              "right": "собака"
+            },
+            {
+              "left": "kuş",
+              "right": "птица"
+            },
+            {
+              "left": "ördek",
+              "right": "утка"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kedi",
+              "right": "мысық"
+            },
+            {
+              "left": "köpek",
+              "right": "ит"
+            },
+            {
+              "left": "kuş",
+              "right": "құс"
+            },
+            {
+              "left": "ördek",
+              "right": "үйрек"
+            }
           ],
           "explain_ru": "Kedi — кошка, köpek — собака, kuş — птица, ördek — утка.",
+          "explain_kk": "Kedi — мысық, köpek — ит, kuş — құс, ördek — үйрек.",
           "audio": null
         },
         {
@@ -328,9 +515,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «Это слон»",
+          "prompt_kk": "Түрікше жазыңыз: «Бұл піл»",
           "source_text": "Это слон.",
-          "accepted": ["Bu bir fil.", "Bu fil."],
+          "source_text_kk": "Бұл піл.",
+          "accepted": [
+            "Bu bir fil.",
+            "Bu fil."
+          ],
           "explain_ru": "Bu bir fil — Это слон.",
+          "explain_kk": "Bu bir fil — Бұл піл.",
           "audio": null
         },
         {
@@ -338,10 +531,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Эта лошадь большая и красивая»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Бұл ат үлкен және әдемі»",
           "source_text": "Эта лошадь большая и красивая.",
-          "bank": ["güzel", "bu", "at", "büyük", "ve"],
-          "accepted": ["Bu at büyük ve güzel"],
+          "source_text_kk": "Бұл ат үлкен және әдемі.",
+          "bank": [
+            "güzel",
+            "bu",
+            "at",
+            "büyük",
+            "ve"
+          ],
+          "accepted": [
+            "Bu at büyük ve güzel"
+          ],
           "explain_ru": "Bu at büyük ve güzel.",
+          "explain_kk": "Bu at büyük ve güzel.",
           "audio": null
         },
         {
@@ -349,9 +553,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на турецкий: «корова и овца»",
+          "prompt_kk": "Түрікшеге аударыңыз: «сиыр және қой»",
           "source_text": "корова и овца",
-          "accepted": ["inek ve koyun", "koyun ve inek"],
+          "source_text_kk": "сиыр және қой",
+          "accepted": [
+            "inek ve koyun",
+            "koyun ve inek"
+          ],
           "explain_ru": "İnek — корова, koyun — овца.",
+          "explain_kk": "İnek — сиыр, koyun — қой.",
           "audio": null
         },
         {
@@ -359,9 +569,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не птица):",
-          "items": ["kuş", "ördek", "tavuk", "kaplan"],
+          "prompt_kk": "Артығын табыңыз (құс емес):",
+          "items": [
+            "kuş",
+            "ördek",
+            "tavuk",
+            "kaplan"
+          ],
           "odd_index": 3,
           "explain_ru": "Kaplan — тигр, а kuş (птица), ördek (утка) и tavuk (курица из юнита 1.4) — птицы.",
+          "explain_kk": "Kaplan — жолбарыс, ал kuş (құс), ördek (үйрек) және tavuk (1.4-юниттегі тауық) — құстар.",
           "audio": null
         }
       ]
@@ -373,21 +590,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Ферма. Прочитайте текст и ответьте на вопрос (çiftlikte — на ферме):",
+          "prompt_kk": "Ферма. Мәтінді оқып, сұраққа жауап беріңіз (çiftlikte — фермада):",
           "passage": "Çiftlikte inek, koyun ve at var. Ördek de var. Aslan ve fil yok.",
           "questions": [
             {
               "question_ru": "Кого на ферме нет (yok)?",
+              "question_kk": "Фермада қай жануарлар жоқ (yok)?",
               "options": [
                 "льва и слона (aslan ve fil)",
                 "коровы и овцы",
                 "лошади и утки",
                 "кошки и собаки"
               ],
+              "options_kk": [
+                "арыстан мен піл (aslan ve fil)",
+                "сиыр мен қой",
+                "ат пен үйрек",
+                "мысық пен ит"
+              ],
               "correct_index": 0,
-              "accepted": ["льва и слона", "aslan ve fil"]
+              "accepted": [
+                "льва и слона",
+                "aslan ve fil"
+              ],
+              "accepted_kk": [
+                "арыстан мен піл",
+                "арыстан және піл",
+                "aslan ve fil"
+              ]
             }
           ],
           "explain_ru": "Aslan ve fil yok — Льва и слона нет.",
+          "explain_kk": "Aslan ve fil yok — Арыстан мен піл жоқ.",
           "audio": null
         },
         {
@@ -395,10 +629,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «tavşan»?",
+          "prompt_kk": "«tavşan» сөзі нені білдіреді?",
           "question_text": "tavşan",
-          "options": ["кролик", "тигр", "утка", "овца"],
+          "options": [
+            "кролик",
+            "тигр",
+            "утка",
+            "овца"
+          ],
+          "options_kk": [
+            "қоян",
+            "жолбарыс",
+            "үйрек",
+            "қой"
+          ],
           "correct_index": 0,
           "explain_ru": "Tavşan — кролик.",
+          "explain_kk": "Tavşan — қоян.",
           "audio": "tr/1-6/w07.mp3"
         },
         {
@@ -406,10 +653,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «maymun»:",
+          "prompt_kk": "«maymun» сөзінің аудармасын таңдаңыз:",
           "question_text": "maymun",
-          "options": ["обезьяна", "лев", "слон", "птица"],
+          "options": [
+            "обезьяна",
+            "лев",
+            "слон",
+            "птица"
+          ],
+          "options_kk": [
+            "маймыл",
+            "арыстан",
+            "піл",
+            "құс"
+          ],
           "correct_index": 0,
           "explain_ru": "Maymun — обезьяна.",
+          "explain_kk": "Maymun — маймыл.",
           "audio": "tr/1-6/w10.mp3"
         },
         {
@@ -417,21 +677,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание животных и ответьте на вопрос:",
+          "prompt_kk": "Жануарлардың сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Bu kaplan büyük ve ağır. Şu maymun küçük ve hafif. Tavşan süt değil, su ve elma istiyor.",
           "questions": [
             {
               "question_ru": "Какой тигр (kaplan) в этом тексте?",
+              "question_kk": "Бұл мәтіндегі жолбарыс (kaplan) қандай?",
               "options": [
                 "большой и тяжёлый (büyük ve ağır)",
                 "маленький и лёгкий",
                 "старый",
                 "дешёвый"
               ],
+              "options_kk": [
+                "үлкен және ауыр (büyük ve ağır)",
+                "кішкентай және жеңіл",
+                "ескі",
+                "арзан"
+              ],
               "correct_index": 0,
-              "accepted": ["большой и тяжёлый", "büyük ve ağır"]
+              "accepted": [
+                "большой и тяжёлый",
+                "büyük ve ağır"
+              ],
+              "accepted_kk": [
+                "үлкен және ауыр",
+                "үлкен әрі ауыр",
+                "büyük ve ağır"
+              ]
             }
           ],
           "explain_ru": "Bu kaplan büyük ve ağır — Этот тигр большой и тяжёлый.",
+          "explain_kk": "Bu kaplan büyük ve ağır — Бұл жолбарыс үлкен және ауыр.",
           "audio": null
         },
         {
@@ -439,11 +716,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «утка»:",
+          "prompt_kk": "«Үйрек» сөзін есте сақтаңыз:",
           "target_text": "ördek",
           "translation_ru": "утка",
+          "translation_kk": "үйрек",
           "example_text": "Bu küçük bir ördek.",
           "example_ru": "Это маленькая утка.",
+          "example_kk": "Бұл кішкентай үйрек.",
           "explain_ru": "Ördek — утка.",
+          "explain_kk": "Ördek — үйрек.",
           "audio": "tr/1-6/w11.mp3"
         },
         {
@@ -451,10 +732,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое животное даёт молоко (süt)?",
+          "prompt_kk": "Қай жануар сүт (süt) береді?",
           "question_text": "süt → ?",
-          "options": ["inek (корова)", "kuş (птица)", "ördek (утка)", "balık (рыба)"],
+          "options": [
+            "inek (корова)",
+            "kuş (птица)",
+            "ördek (утка)",
+            "balık (рыба)"
+          ],
+          "options_kk": [
+            "inek (сиыр)",
+            "kuş (құс)",
+            "ördek (үйрек)",
+            "balık (балық)"
+          ],
           "correct_index": 0,
           "explain_ru": "İnek — корова.",
+          "explain_kk": "İnek — сиыр.",
           "audio": null
         },
         {
@@ -462,6 +756,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает предложение «Ben atı ve köpeği görüyorum»?",
+          "prompt_kk": "«Ben atı ve köpeği görüyorum» сөйлемі нені білдіреді?",
           "question_text": "Ben atı ve köpeği görüyorum.",
           "options": [
             "Я вижу лошадь и собаку.",
@@ -469,8 +764,15 @@
             "Лев видит тигра.",
             "Это большая корова."
           ],
+          "options_kk": [
+            "Мен ат пен итті көремін.",
+            "Мен мысық пен құсты аламын.",
+            "Арыстан жолбарысты көреді.",
+            "Бұл үлкен сиыр."
+          ],
           "correct_index": 0,
           "explain_ru": "Atı (лошадь в вин. падеже) ve köpeği (и собаку в вин. падеже) görüyorum (я вижу).",
+          "explain_kk": "Atı (атты — табыс септігі) ve köpeği (және итті — табыс септігі) görüyorum (көремін).",
           "audio": null
         },
         {
@@ -478,9 +780,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте животных от самого маленького к самому большому («птица → собака → слон»):",
-          "items_shuffled": ["fil", "kuş", "köpek"],
-          "correct_order": ["kuş", "köpek", "fil"],
+          "prompt_kk": "Жануарларды ең кішкентайынан ең үлкеніне қарай орналастырыңыз («құс → ит → піл»):",
+          "items_shuffled": [
+            "fil",
+            "kuş",
+            "köpek"
+          ],
+          "correct_order": [
+            "kuş",
+            "köpek",
+            "fil"
+          ],
           "explain_ru": "Kuş (птица) → köpek (собака) → fil (слон).",
+          "explain_kk": "Kuş (құс) → köpek (ит) → fil (піл).",
           "audio": null
         }
       ]

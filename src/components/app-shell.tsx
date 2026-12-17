@@ -20,6 +20,7 @@ import {
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { BrandLogoMark, BrandLogoMono } from './icons/brand-logo';
 import { useAppState } from './providers/app-provider';
 
@@ -37,6 +38,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     setPreferredCourse,
     triggerSync,
   } = useAppState();
+  const { m, t } = useI18n();
 
   const [statusPopoverOpen, setStatusPopoverOpen] = useState(false);
   const [navPendingHref, setNavPendingHref] = useState<string | null>(null);
@@ -93,18 +95,24 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   const syncTitle = !isOnline
-    ? 'Офлайн-режим'
+    ? m.sync.offlineMode
     : !profile.userId
-      ? 'Гостевой режим — статус и уведомления'
+      ? m.sync.guestModeTitle
       : syncStatus.state === 'syncing'
-        ? 'Синхронизация…'
+        ? m.sync.syncing
         : syncStatus.state === 'synced'
-          ? 'Сохранено в облаке'
+          ? m.sync.synced
           : syncStatus.state === 'error'
-            ? 'Ошибка синхронизации — нажмите для подробностей'
-            : 'Статус облачной синхронизации';
+            ? m.sync.errorTitle
+            : m.sync.statusTitle;
 
   const currentTheme = profile.theme ?? 'system';
+  const currentThemeLabel =
+    currentTheme === 'light'
+      ? m.settings.themeLight
+      : currentTheme === 'dark'
+        ? m.settings.themeDark
+        : m.settings.themeSystem;
   const cycleTheme = () => {
     const next = currentTheme === 'light' ? 'dark' : currentTheme === 'dark' ? 'system' : 'light';
     void setTheme(next);
@@ -148,13 +156,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       active ? 'bg-[var(--accent-primary-soft)]' : ''
     }`;
 
+  const activeCourseLabel = activeCourse === 'tr' ? m.app.courses.trShort : m.app.courses.enShort;
+
   return (
     <div className="flex min-h-dvh flex-col bg-[var(--bg-primary)] text-[var(--text-primary)]">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-xl focus:bg-[var(--accent-primary)] focus:px-4 focus:py-2 focus:text-xs focus:font-extrabold focus:text-[var(--accent-on-primary)]"
       >
-        Перейти к содержимому
+        {m.nav.skipToContent}
       </a>
 
       {/* Lightweight GPU top navigation progress indicator */}
@@ -175,7 +185,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 href="/"
                 onClick={() => handleNavClick('/')}
-                aria-label="Konuş! Обучение"
+                aria-label={m.nav.brandAria}
                 className="flex min-h-11 items-center gap-2 font-display text-[var(--accent-primary)] transition hover:opacity-90"
               >
                 <BrandLogoMark className="h-8 w-8 shrink-0" />
@@ -187,8 +197,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <button
                 type="button"
                 onClick={handleToggleCourse}
-                title="Переключить язык курса (Турецкий / Английский)"
-                aria-label={`Текущий курс: ${activeCourse === 'tr' ? 'Турецкий' : 'Английский'}. Нажмите, чтобы переключить`}
+                title={m.nav.switchCourseTitle}
+                aria-label={t('nav.switchCourseAria', { course: activeCourseLabel })}
                 className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-primary)] px-2.5 py-1.5 text-xs font-extrabold text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:bg-[var(--bg-elevated)]"
               >
                 {navPendingHref === '/tr' || navPendingHref === '/en' ? (
@@ -205,14 +215,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
 
             {/* Center: Clear 4-Destination Desktop Navigation */}
-            <nav className="hidden items-center gap-1 md:flex" aria-label="Основная навигация">
+            <nav className="hidden items-center gap-1 md:flex" aria-label={m.nav.mainNavAria}>
               <Link
                 href="/"
                 onClick={() => handleNavClick('/')}
                 className={navLinkClass(isLearnActive, navPendingHref === '/')}
               >
                 <Compass className="h-4 w-4" strokeWidth={2.2} />
-                <span>Обучение</span>
+                <span>{m.nav.courses}</span>
               </Link>
               <Link
                 href="/review"
@@ -224,7 +234,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 ) : (
                   <RotateCw className="h-4 w-4" strokeWidth={2.2} />
                 )}
-                <span>Повтор</span>
+                <span>{m.nav.review}</span>
                 {dueReviews.length > 0 && (
                   <span className="rounded-full bg-[var(--accent-terracotta)] px-1.5 py-0.5 text-[10px] font-extrabold leading-none text-white">
                     {dueReviews.length}
@@ -241,7 +251,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 ) : (
                   <User className="h-4 w-4" strokeWidth={2.2} />
                 )}
-                <span>Профиль</span>
+                <span>{m.nav.profile}</span>
               </Link>
               <Link
                 href="/settings"
@@ -253,7 +263,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 ) : (
                   <Settings className="h-4 w-4" strokeWidth={2.2} />
                 )}
-                <span>Настройки</span>
+                <span>{m.nav.settings}</span>
               </Link>
             </nav>
 
@@ -262,8 +272,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 href="/streak"
                 onClick={() => handleNavClick('/streak')}
-                title="Серия дней подряд — открыть календарь"
-                aria-label={`Серия дней: ${streakDays}`}
+                title={m.nav.streakTitle}
+                aria-label={t('nav.streakAria', { days: streakDays })}
                 className={`btn-3d inline-flex min-h-11 items-center gap-1 rounded-full px-2.5 py-1.5 font-extrabold transition ${
                   isStreakActive
                     ? 'bg-[var(--accent-terracotta)] text-white ring-2 ring-[var(--accent-terracotta)]/35'
@@ -277,8 +287,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 href="/goal"
                 onClick={() => handleNavClick('/goal')}
-                title="Дневная цель XP — открыть прогресс и задачи"
-                aria-label={`Цель дня: ${todayXp} из ${profile.dailyGoalXp} XP`}
+                title={m.nav.goalTitle}
+                aria-label={t('nav.goalAria', { today: todayXp, goal: profile.dailyGoalXp })}
                 className={`btn-3d inline-flex min-h-11 items-center gap-1 rounded-full px-2.5 py-1.5 font-extrabold transition ${
                   isGoalActive
                     ? 'bg-[var(--accent-olive)] text-white ring-2 ring-[var(--accent-olive)]/35'
@@ -329,24 +339,24 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 {statusPopoverOpen && (
                   <div
                     role="dialog"
-                    aria-label="Статус профиля и уведомления"
+                    aria-label={m.sync.dialogAria}
                     className="surface-card animate-pop absolute right-0 top-13 z-50 w-72 rounded-2xl p-4 text-left shadow-lg"
                   >
                     <div className="font-display text-sm font-extrabold text-[var(--text-primary)]">
                       {!isOnline
-                        ? 'Офлайн-режим'
+                        ? m.sync.offlineMode
                         : profile.userId
-                          ? 'Облачная синхронизация'
-                          : 'Гостевой режим'}
+                          ? m.sync.cloudSync
+                          : m.sync.guestMode}
                     </div>
                     <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
                       {!isOnline
-                        ? 'Прогресс надёжно сохраняется в браузере и синхронизируется при подключении.'
+                        ? m.sync.offlineDesc
                         : profile.userId
                           ? syncStatus.pendingCount > 0
-                            ? `Ожидает отправки изменений: ${syncStatus.pendingCount}.`
-                            : 'Все данные синхронизированы. Новых уведомлений нет.'
-                          : 'Новых уведомлений нет. Прогресс хранится локально — войдите в аккаунт для синхронизации между устройствами.'}
+                            ? t('sync.pendingDesc', { count: syncStatus.pendingCount })
+                            : m.sync.syncedDesc
+                          : m.sync.guestDesc}
                     </p>
                     <div className="mt-3 flex flex-wrap gap-2">
                       {profile.userId ? (
@@ -359,7 +369,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                           className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border-b-2 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-3.5 py-1.5 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
                         >
                           <RefreshCw className="h-3.5 w-3.5" strokeWidth={2.3} />
-                          <span>Синхронизировать</span>
+                          <span>{m.sync.syncNow}</span>
                         </button>
                       ) : (
                         <Link
@@ -370,7 +380,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                           }}
                           className="btn-3d inline-flex min-h-10 items-center gap-1.5 rounded-xl border-b-2 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-3.5 py-1.5 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
                         >
-                          <span>Войти / Облако</span>
+                          <span>{m.sync.signInCloud}</span>
                         </Link>
                       )}
                       <button
@@ -378,7 +388,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                         onClick={() => setStatusPopoverOpen(false)}
                         className="min-h-10 rounded-xl px-3 py-1.5 text-xs font-bold text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
                       >
-                        Закрыть
+                        {m.nav.close}
                       </button>
                     </div>
                   </div>
@@ -388,8 +398,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <button
                 type="button"
                 onClick={cycleTheme}
-                aria-label="Переключить тему оформления"
-                title={`Тема: ${currentTheme === 'light' ? 'Светлая' : currentTheme === 'dark' ? 'Тёмная' : 'Системная'}`}
+                aria-label={m.nav.themeSwitchAria}
+                title={t('nav.themeTooltip', { theme: currentThemeLabel })}
                 className="hidden h-11 w-11 items-center justify-center rounded-xl border border-[var(--border-default)] bg-[var(--bg-primary)] text-[var(--text-secondary)] transition hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] sm:flex"
               >
                 {currentTheme === 'dark' ? (
@@ -415,7 +425,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 text-xs text-[var(--text-muted)] sm:px-5">
             <span className="inline-flex items-center gap-1.5 font-semibold">
               <BrandLogoMono className="h-4 w-4 text-[var(--text-secondary)]" />
-              <span>Konuş! · Практика без рекламы и штрафов</span>
+              <span>Konuş! · {m.app.tagline}</span>
             </span>
             <div className="flex flex-wrap items-center gap-4 font-bold">
               <Link
@@ -423,21 +433,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 onClick={() => handleNavClick('/about')}
                 className="transition hover:text-[var(--text-primary)]"
               >
-                О проекте
+                {m.nav.about}
               </Link>
               <Link
                 href="/privacy"
                 onClick={() => handleNavClick('/privacy')}
                 className="transition hover:text-[var(--text-primary)]"
               >
-                Приватность
+                {m.nav.privacy}
               </Link>
               <Link
                 href="/about#feedback"
                 onClick={() => handleNavClick('/about')}
                 className="transition hover:text-[var(--text-primary)]"
               >
-                Обратная связь
+                {m.nav.feedback}
               </Link>
             </div>
           </div>
@@ -447,7 +457,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Native-feeling 4-Tab Mobile Bottom Navigation Bar */}
       {!isPlayerRoute && (
         <nav
-          aria-label="Мобильная навигация"
+          aria-label={m.nav.mobileNavAria}
           className="pb-safe fixed inset-x-0 bottom-0 z-30 select-none border-t border-[var(--border-default)] bg-[var(--bg-surface)]/96 shadow-[0_-4px_20px_-10px_rgba(30,36,43,0.12)] backdrop-blur-md md:hidden"
         >
           <div className="mx-auto grid max-w-lg grid-cols-4 px-1 pt-1">
@@ -459,7 +469,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span className={mobileIconWrapClass(isLearnActive)}>
                 <Compass className="h-5 w-5" strokeWidth={isLearnActive ? 2.4 : 2} />
               </span>
-              <span>Обучение</span>
+              <span>{m.nav.courses}</span>
             </Link>
 
             <Link
@@ -470,7 +480,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span className={mobileIconWrapClass(isReviewActive)}>
                 <RotateCw className="h-5 w-5" strokeWidth={isReviewActive ? 2.4 : 2} />
               </span>
-              <span>Повтор</span>
+              <span>{m.nav.review}</span>
               {dueReviews.length > 0 && (
                 <span className="absolute right-4 top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--accent-terracotta)] px-1 text-[9px] font-black text-white">
                   {dueReviews.length}
@@ -486,7 +496,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span className={mobileIconWrapClass(isProfileActive)}>
                 <User className="h-5 w-5" strokeWidth={isProfileActive ? 2.4 : 2} />
               </span>
-              <span>Профиль</span>
+              <span>{m.nav.profile}</span>
             </Link>
 
             <Link
@@ -497,7 +507,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span className={mobileIconWrapClass(isSettingsActive)}>
                 <Settings className="h-5 w-5" strokeWidth={isSettingsActive ? 2.4 : 2} />
               </span>
-              <span>Настройки</span>
+              <span>{m.nav.settings}</span>
             </Link>
           </div>
         </nav>

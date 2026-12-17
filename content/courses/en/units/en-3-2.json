@@ -5,6 +5,7 @@
   "order": 2,
   "slug": "3-2-talk-about-languages",
   "title_ru": "Языки",
+  "title_kk": "Тілдер",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-2-w01",
       "text": "language",
       "ru": "язык",
+      "kk": "тіл",
       "audio": "en/3-2/w01.mp3"
     },
     {
       "id": "en-3-2-w02",
       "text": "English",
       "ru": "английский",
+      "kk": "ағылшын тілі",
       "audio": "en/3-2/w02.mp3"
     },
     {
       "id": "en-3-2-w03",
       "text": "Russian",
       "ru": "русский",
+      "kk": "орыс тілі",
       "audio": "en/3-2/w03.mp3"
     },
     {
       "id": "en-3-2-w04",
       "text": "Turkish",
       "ru": "турецкий",
+      "kk": "түрік тілі",
       "audio": "en/3-2/w04.mp3"
     },
     {
       "id": "en-3-2-w05",
       "text": "foreign",
       "ru": "иностранный",
+      "kk": "шетелдік, шет",
       "audio": "en/3-2/w05.mp3"
     },
     {
       "id": "en-3-2-w06",
       "text": "learn",
       "ru": "учить",
+      "kk": "үйрену, оқу",
       "audio": "en/3-2/w06.mp3"
     },
     {
       "id": "en-3-2-w07",
       "text": "translate",
       "ru": "переводить",
+      "kk": "аудару",
       "audio": "en/3-2/w07.mp3"
     },
     {
       "id": "en-3-2-w08",
       "text": "word",
       "ru": "слово",
+      "kk": "сөз",
       "audio": "en/3-2/w08.mp3"
     },
     {
       "id": "en-3-2-w09",
       "text": "accent",
       "ru": "акцент",
+      "kk": "акцент",
       "audio": "en/3-2/w09.mp3"
     },
     {
       "id": "en-3-2-w10",
       "text": "fluent",
       "ru": "свободно владеющий",
+      "kk": "еркін меңгерген",
       "audio": "en/3-2/w10.mp3"
     },
     {
       "id": "en-3-2-w11",
       "text": "native",
       "ru": "родной",
+      "kk": "ана (тілі), туған",
       "audio": "en/3-2/w11.mp3"
     },
     {
       "id": "en-3-2-w12",
       "text": "bilingual",
       "ru": "двуязычный",
+      "kk": "қостілді",
       "audio": "en/3-2/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мои языки (1/2): скажите, на каких языках вы говорите и какой учите:",
+          "prompt_kk": "Менің тілдерім (1/2): қай тілдерде сөйлейтініңізді және қай тілді үйреніп жүргеніңізді айтыңыз:",
           "target_text": "I speak Russian and a little English. I learn Turkish too.",
           "translation_ru": "Я говорю по-русски и немного по-английски. Я учу турецкий тоже.",
+          "translation_kk": "Мен орысша және аздап ағылшынша сөйлеймін. Түрік тілін де үйреніп жүрмін.",
           "explain_ru": "Названия языков в английском всегда пишутся с заглавной буквы: Russian, English, Turkish.",
+          "explain_kk": "Ағылшын тілінде тіл атаулары әрқашан бас әріппен жазылады: Russian, English, Turkish.",
           "audio": "en/3-2/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мои языки (2/2): скажите, что английский — иностранный язык для вас:",
+          "prompt_kk": "Менің тілдерім (2/2): ағылшын тілі сіз үшін шет тілі екенін айтыңыз:",
           "target_text": "English is a foreign language for me.",
           "translation_ru": "Английский — иностранный язык для меня.",
+          "translation_kk": "Ағылшын тілі — мен үшін шет тілі.",
           "explain_ru": "Foreign language — иностранный язык.",
+          "explain_kk": "Foreign language — шет тілі.",
           "audio": "en/3-2/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, какой ваш родной язык:",
+          "prompt_kk": "Ана тіліңіз қай тіл екенін айтыңыз:",
           "target_text": "My native language is Russian.",
           "translation_ru": "Мой родной язык — русский.",
+          "translation_kk": "Менің ана тілім — орыс тілі.",
           "explain_ru": "Native language — родной язык.",
+          "explain_kk": "Native language — ана тілі.",
           "audio": "en/3-2/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша подруга двуязычная и свободно говорит по-английски:",
+          "prompt_kk": "Құрбыңыздың қостілді екенін және ағылшынша еркін сөйлейтінін айтыңыз:",
           "target_text": "My friend is bilingual. She speaks fluent English.",
           "translation_ru": "Моя подруга двуязычная. Она свободно говорит по-английски.",
+          "translation_kk": "Менің құрбым қостілді. Ол ағылшынша еркін сөйлейді.",
           "explain_ru": "Bilingual — двуязычный; fluent English — свободный английский.",
+          "explain_kk": "Bilingual — қостілді; fluent English — еркін ағылшын тілі.",
           "audio": "en/3-2/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите перевести новое слово:",
+          "prompt_kk": "Жаңа сөзді аударып беруді сұраңыз:",
           "target_text": "Could you translate this word, please?",
           "translation_ru": "Не могли бы вы перевести это слово, пожалуйста?",
+          "translation_kk": "Осы сөзді аударып бере аласыз ба, өтінемін?",
           "explain_ru": "Translate — переводить, word — слово.",
+          "explain_kk": "Translate — аудару, word — сөз.",
           "audio": "en/3-2/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас небольшой акцент:",
+          "prompt_kk": "Аздаған акцентіңіз бар екенін айтыңыз:",
           "target_text": "I have a small accent in English.",
           "translation_ru": "У меня небольшой акцент в английском.",
+          "translation_kk": "Менің ағылшын тілінде аздаған акцентім бар.",
           "explain_ru": "Accent — акцент. Перед существительным с прилагательным ставится артикль a: a small accent.",
+          "explain_kk": "Accent — акцент. Сын есіммен келген зат есімнің алдында a артиклі қойылады: a small accent.",
           "audio": "en/3-2/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите нового знакомого, говорит ли он по-турецки:",
+          "prompt_kk": "Жаңа танысыңыздан түрікше сөйлей ме деп сұраңыз:",
           "target_text": "Do you speak Turkish or Russian?",
           "translation_ru": "Вы говорите по-турецки или по-русски?",
+          "translation_kk": "Сіз түрікше немесе орысша сөйлейсіз бе?",
           "explain_ru": "После speak название языка ставится без предлога: speak Turkish.",
+          "explain_kk": "speak етістігінен кейін тіл атауы предлогсыз қойылады: speak Turkish.",
           "audio": "en/3-2/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы учите иностранный язык каждый день:",
+          "prompt_kk": "Күн сайын шет тілін үйренетініңізді айтыңыз:",
           "target_text": "I learn a foreign language every day.",
           "translation_ru": "Я учу иностранный язык каждый день.",
+          "translation_kk": "Мен күн сайын шет тілін үйренемін.",
           "explain_ru": "Learn — учить, foreign language — иностранный язык.",
+          "explain_kk": "Learn — үйрену, foreign language — шет тілі.",
           "audio": "en/3-2/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Мария (1/2): прослушайте рассказ о Марии и ответьте, какой язык для неё родной:",
+          "prompt_kk": "Мария (1/2): Мария туралы әңгімені тыңдап, оның ана тілі қай тіл екенін таңдаңыз:",
           "transcript": "Maria is bilingual. Her native language is Spanish, and she speaks fluent English. She has a small accent.",
-          "options": ["испанский", "английский", "русский", "турецкий"],
+          "options": [
+            "испанский",
+            "английский",
+            "русский",
+            "турецкий"
+          ],
+          "options_kk": [
+            "испан тілі",
+            "ағылшын тілі",
+            "орыс тілі",
+            "түрік тілі"
+          ],
           "correct_index": 0,
           "explain_ru": "Her native language is Spanish — Её родной язык — испанский.",
+          "explain_kk": "Her native language is Spanish — Оның ана тілі — испан тілі.",
           "audio": "en/3-2/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Мария (2/2): какой у Марии акцент?",
+          "prompt_kk": "Мария (2/2): Марияның акценті қандай?",
           "transcript": "Maria is bilingual. Her native language is Spanish, and she speaks fluent English. She has a small accent.",
-          "options": ["небольшой", "очень сильный", "у неё нет акцента", "турецкий"],
+          "options": [
+            "небольшой",
+            "очень сильный",
+            "у неё нет акцента",
+            "турецкий"
+          ],
+          "options_kk": [
+            "аздаған",
+            "өте қатты",
+            "оның акценті жоқ",
+            "түрікше"
+          ],
           "correct_index": 0,
           "explain_ru": "She has a small accent — У неё небольшой акцент.",
+          "explain_kk": "She has a small accent — Оның аздаған акценті бар.",
           "audio": "en/3-2/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой язык учит Али?",
+          "prompt_kk": "Әли қай тілді үйреніп жүр?",
           "transcript": "Ali is from Turkey. His native language is Turkish, and now he learns Russian.",
-          "options": ["русский", "турецкий", "английский", "немецкий"],
+          "options": [
+            "русский",
+            "турецкий",
+            "английский",
+            "немецкий"
+          ],
+          "options_kk": [
+            "орыс тілін",
+            "түрік тілін",
+            "ағылшын тілін",
+            "неміс тілін"
+          ],
           "correct_index": 0,
           "explain_ru": "Now he learns Russian — Сейчас он учит русский.",
+          "explain_kk": "Now he learns Russian — Қазір ол орыс тілін үйреніп жүр.",
           "audio": "en/3-2/ls-03.mp3"
         },
         {
@@ -206,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает Анна на уроке?",
+          "prompt_kk": "Анна сабақта не істейді?",
           "transcript": "Anna reads an English book and translates every new word.",
           "options": [
             "переводит каждое новое слово",
@@ -213,8 +290,15 @@
             "пишет письмо боссу",
             "сдаёт экзамен по биологии"
           ],
+          "options_kk": [
+            "әр жаңа сөзді аударады",
+            "музыка тыңдайды",
+            "бастыққа хат жазады",
+            "биологиядан емтихан тапсырады"
+          ],
           "correct_index": 0,
           "explain_ru": "Translates every new word — переводит каждое новое слово.",
+          "explain_kk": "Translates every new word — әр жаңа сөзді аударады.",
           "audio": "en/3-2/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как говорит Кейт?",
+          "prompt_kk": "Кейт қалай сөйлейді?",
           "transcript": "Kate is bilingual. She speaks fluent Russian and fluent English.",
           "options": [
             "она свободно говорит по-русски и по-английски",
@@ -229,8 +314,15 @@
             "она не понимает английский",
             "она учит турецкий"
           ],
+          "options_kk": [
+            "ол орысша және ағылшынша еркін сөйлейді",
+            "ол тек орысша сөйлейді",
+            "ол ағылшынша түсінбейді",
+            "ол түрік тілін үйреніп жүр"
+          ],
           "correct_index": 0,
           "explain_ru": "Bilingual — двуязычная; fluent — свободно владеющая.",
+          "explain_kk": "Bilingual — қостілді; fluent — еркін меңгерген.",
           "audio": "en/3-2/ls-05.mp3"
         },
         {
@@ -238,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему студенту нужна помощь?",
+          "prompt_kk": "Студентке неге көмек керек?",
           "transcript": "Excuse me, I do not understand this foreign word. Could you repeat it slowly?",
           "options": [
             "он не понимает иностранное слово",
@@ -245,8 +338,15 @@
             "он опоздал на урок",
             "он ищет библиотеку"
           ],
+          "options_kk": [
+            "ол шет сөзді түсінбейді",
+            "ол дәптерін ұмытып кетті",
+            "ол сабаққа кешігіп қалды",
+            "ол кітапхананы іздеп жүр"
+          ],
           "correct_index": 0,
           "explain_ru": "Foreign word — иностранное слово.",
+          "explain_kk": "Foreign word — шет сөз.",
           "audio": "en/3-2/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорит учитель про акцент?",
+          "prompt_kk": "Мұғалім акцент туралы не дейді?",
           "transcript": "Your Turkish accent is very good, and you know many words.",
           "options": [
             "турецкий акцент очень хороший",
@@ -261,8 +362,15 @@
             "нужно учить больше грамматики",
             "слово написано с ошибкой"
           ],
+          "options_kk": [
+            "түрікше акцент өте жақсы",
+            "акцент тым қатты",
+            "грамматиканы көбірек оқу керек",
+            "сөз қате жазылған"
+          ],
           "correct_index": 0,
           "explain_ru": "Your Turkish accent is very good — Твой турецкий акцент очень хороший.",
+          "explain_kk": "Your Turkish accent is very good — Сенің түрікше акцентің өте жақсы.",
           "audio": "en/3-2/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I learn English every day.",
-          "accepted": ["I learn English every day."],
+          "accepted": [
+            "I learn English every day."
+          ],
           "explain_ru": "Learn — учить, English — английский.",
+          "explain_kk": "Learn — үйрену, English — ағылшын тілі.",
           "audio": "en/3-2/ls-08.mp3"
         }
       ]
@@ -284,10 +396,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Вы говорите по-английски?»:",
+          "prompt_kk": "Текшелер: «Сіз ағылшынша сөйлейсіз бе?» сұрағын құрастырыңыз:",
           "source_text": "Вы говорите по-английски?",
-          "bank": ["speak", "do", "you", "English"],
-          "accepted": ["Do you speak English"],
+          "source_text_kk": "Сіз ағылшынша сөйлейсіз бе?",
+          "bank": [
+            "speak",
+            "do",
+            "you",
+            "English"
+          ],
+          "accepted": [
+            "Do you speak English"
+          ],
           "explain_ru": "Общий вопрос в Present Simple: Do + you + speak + English.",
+          "explain_kk": "Present Simple-дегі жалпы сұрақ: Do + you + speak + English.",
           "audio": null
         },
         {
@@ -295,9 +417,14 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в отрицательном предложении:",
+          "prompt_kk": "Болымсыз сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "I speak not Turkish",
-          "accepted": ["I do not speak Turkish.", "I don't speak Turkish."],
+          "accepted": [
+            "I do not speak Turkish.",
+            "I don't speak Turkish."
+          ],
           "explain_ru": "В Present Simple отрицание со смысловым глаголом строится через do not (don't) перед глаголом.",
+          "explain_kk": "Present Simple-де негізгі етістіктің болымсыз түрі етістіктің алдына do not (don't) қою арқылы жасалады.",
           "audio": null
         },
         {
@@ -305,10 +432,23 @@
           "type": "multiple_choice",
           "origin": "source",
           "prompt_ru": "Подбери перевод слова «translate»:",
+          "prompt_kk": "«translate» сөзінің аудармасын таңдаңыз:",
           "question_text": "translate",
-          "options": ["переводить", "учить", "повторять", "понимать"],
+          "options": [
+            "переводить",
+            "учить",
+            "повторять",
+            "понимать"
+          ],
+          "options_kk": [
+            "аудару",
+            "үйрену",
+            "қайталау",
+            "түсіну"
+          ],
           "correct_index": 0,
           "explain_ru": "Translate — переводить.",
+          "explain_kk": "Translate — аудару.",
           "audio": null
         },
         {
@@ -316,13 +456,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "language", "right": "язык" },
-            { "left": "foreign", "right": "иностранный" },
-            { "left": "native", "right": "родной" },
-            { "left": "bilingual", "right": "двуязычный" }
+            {
+              "left": "language",
+              "right": "язык"
+            },
+            {
+              "left": "foreign",
+              "right": "иностранный"
+            },
+            {
+              "left": "native",
+              "right": "родной"
+            },
+            {
+              "left": "bilingual",
+              "right": "двуязычный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "language",
+              "right": "тіл"
+            },
+            {
+              "left": "foreign",
+              "right": "шетелдік, шет"
+            },
+            {
+              "left": "native",
+              "right": "ана (тілі), туған"
+            },
+            {
+              "left": "bilingual",
+              "right": "қостілді"
+            }
           ],
           "explain_ru": "Language — язык, foreign — иностранный, native — родной, bilingual — двуязычный.",
+          "explain_kk": "Language — тіл, foreign — шетелдік, шет, native — ана (тілі), туған, bilingual — қостілді.",
           "audio": null
         },
         {
@@ -330,13 +502,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о языке с переводом:",
+          "prompt_kk": "Тілге қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "word", "right": "слово" },
-            { "left": "accent", "right": "акцент" },
-            { "left": "fluent", "right": "свободно владеющий" },
-            { "left": "learn", "right": "учить" }
+            {
+              "left": "word",
+              "right": "слово"
+            },
+            {
+              "left": "accent",
+              "right": "акцент"
+            },
+            {
+              "left": "fluent",
+              "right": "свободно владеющий"
+            },
+            {
+              "left": "learn",
+              "right": "учить"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "word",
+              "right": "сөз"
+            },
+            {
+              "left": "accent",
+              "right": "акцент"
+            },
+            {
+              "left": "fluent",
+              "right": "еркін меңгерген"
+            },
+            {
+              "left": "learn",
+              "right": "үйрену"
+            }
           ],
           "explain_ru": "Word — слово, accent — акцент, fluent — свободно владеющий, learn — учить.",
+          "explain_kk": "Word — сөз, accent — акцент, fluent — еркін меңгерген, learn — үйрену.",
           "audio": null
         },
         {
@@ -344,13 +548,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Мой родной язык — русский»:",
+          "prompt_kk": "«Менің ана тілім — орыс тілі» сөйлемін құрастырыңыз:",
           "source_text": "Мой родной язык — русский.",
-          "bank": ["is", "native", "Russian", "my", "language"],
+          "source_text_kk": "Менің ана тілім — орыс тілі.",
+          "bank": [
+            "is",
+            "native",
+            "Russian",
+            "my",
+            "language"
+          ],
           "accepted": [
             "My native language is Russian",
             "Russian is my native language"
           ],
           "explain_ru": "Native language — родной язык.",
+          "explain_kk": "Native language — ана тілі.",
           "audio": null
         },
         {
@@ -358,9 +571,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении про Тома:",
+          "prompt_kk": "Том туралы сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "Tom translate new words every day.",
-          "accepted": ["Tom translates new words every day."],
+          "accepted": [
+            "Tom translates new words every day."
+          ],
           "explain_ru": "С he / she / it (Tom) в Present Simple к глаголу добавляется окончание -s: translates.",
+          "explain_kk": "Present Simple-де he / she / it (Tom) болса, етістікке -s жалғанады: translates.",
           "audio": null
         },
         {
@@ -368,9 +585,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «турецкий» (с заглавной буквы):",
+          "prompt_kk": "«Түрік тілі» сөзін ағылшынша (бас әріппен) жазыңыз:",
           "source_text": "турецкий",
-          "accepted": ["Turkish"],
+          "source_text_kk": "түрік тілі",
+          "accepted": [
+            "Turkish"
+          ],
           "explain_ru": "Turkish — турецкий (названия языков всегда пишутся с большой буквы).",
+          "explain_kk": "Turkish — түрік тілі (тіл атаулары әрқашан бас әріппен жазылады).",
           "audio": null
         }
       ]
@@ -382,27 +604,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Том учит русский: прочитайте текст (difficult — трудный, practices — тренируется) и ответьте на вопросы:",
+          "prompt_kk": "Том орыс тілін үйреніп жүр: мәтінді оқып (difficult — қиын, practices — жаттығады), сұрақтарға жауап беріңіз:",
           "passage": "Tom learns Russian. He translates new words every day. The Russian accent is difficult for him, but he practices.",
           "questions": [
             {
               "question_ru": "Что делает Том каждый день?",
+              "question_kk": "Том күн сайын не істейді?",
               "options": [
                 "переводит новые слова",
                 "ездит в Россию",
                 "смотрит фильмы",
                 "пишет письма"
               ],
+              "options_kk": [
+                "жаңа сөздерді аударады",
+                "Ресейге барады",
+                "фильм көреді",
+                "хат жазады"
+              ],
               "correct_index": 0,
-              "accepted": ["переводит новые слова", "переводит слова", "translates new words"]
+              "accepted": [
+                "переводит новые слова",
+                "переводит слова",
+                "translates new words"
+              ],
+              "accepted_kk": [
+                "жаңа сөздерді аударады",
+                "сөздерді аударады",
+                "translates new words"
+              ]
             },
             {
               "question_ru": "Что ему даётся трудно?",
-              "options": ["русский акцент", "новые слова", "чтение книг", "английский язык"],
+              "question_kk": "Оған не қиын соғады?",
+              "options": [
+                "русский акцент",
+                "новые слова",
+                "чтение книг",
+                "английский язык"
+              ],
+              "options_kk": [
+                "орыс акценті",
+                "жаңа сөздер",
+                "кітап оқу",
+                "ағылшын тілі"
+              ],
               "correct_index": 0,
-              "accepted": ["русский акцент", "акцент", "accent"]
+              "accepted": [
+                "русский акцент",
+                "акцент",
+                "accent"
+              ],
+              "accepted_kk": [
+                "орыс акценті",
+                "акцент",
+                "accent"
+              ]
             }
           ],
           "explain_ru": "He translates new words every day — Он переводит новые слова каждый день; The Russian accent is difficult for him — Русский акцент труден для него.",
+          "explain_kk": "He translates new words every day — Ол күн сайын жаңа сөздерді аударады; The Russian accent is difficult for him — Орыс акценті оған қиын.",
           "audio": null
         },
         {
@@ -410,10 +671,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bilingual»:",
+          "prompt_kk": "«bilingual» сөзінің аудармасын таңдаңыз:",
           "question_text": "bilingual",
-          "options": ["двуязычный", "иностранный", "родной", "свободно владеющий"],
+          "options": [
+            "двуязычный",
+            "иностранный",
+            "родной",
+            "свободно владеющий"
+          ],
+          "options_kk": [
+            "қостілді",
+            "шетелдік",
+            "туған, ана",
+            "еркін меңгерген"
+          ],
           "correct_index": 0,
           "explain_ru": "Bilingual — двуязычный (владеющий двумя языками).",
+          "explain_kk": "Bilingual — қостілді (екі тілді меңгерген).",
           "audio": null
         },
         {
@@ -421,10 +695,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fluent»:",
+          "prompt_kk": "«fluent» сөзінің аудармасын таңдаңыз:",
           "question_text": "fluent",
-          "options": ["свободно владеющий", "иностранный", "медленный", "новый"],
+          "options": [
+            "свободно владеющий",
+            "иностранный",
+            "медленный",
+            "новый"
+          ],
+          "options_kk": [
+            "еркін меңгерген",
+            "шетелдік",
+            "баяу",
+            "жаңа"
+          ],
           "correct_index": 0,
           "explain_ru": "Fluent — свободно владеющий языком.",
+          "explain_kk": "Fluent — тілді еркін меңгерген.",
           "audio": null
         },
         {
@@ -432,10 +719,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «foreign»:",
+          "prompt_kk": "«foreign» сөзінің аудармасын таңдаңыз:",
           "question_text": "foreign",
-          "options": ["иностранный", "родной", "двуязычный", "знаменитый"],
+          "options": [
+            "иностранный",
+            "родной",
+            "двуязычный",
+            "знаменитый"
+          ],
+          "options_kk": [
+            "шетелдік",
+            "туған, ана",
+            "қостілді",
+            "атақты"
+          ],
           "correct_index": 0,
           "explain_ru": "Foreign — иностранный.",
+          "explain_kk": "Foreign — шетелдік, шет.",
           "audio": null
         },
         {
@@ -443,10 +743,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «native»:",
+          "prompt_kk": "«native» сөзінің аудармасын таңдаңыз:",
           "question_text": "native",
-          "options": ["родной", "иностранный", "сложный", "тихий"],
+          "options": [
+            "родной",
+            "иностранный",
+            "сложный",
+            "тихий"
+          ],
+          "options_kk": [
+            "туған, ана",
+            "шетелдік",
+            "күрделі",
+            "тыныш"
+          ],
           "correct_index": 0,
           "explain_ru": "Native — родной.",
+          "explain_kk": "Native — туған, ана (тілі).",
           "audio": null
         },
         {
@@ -454,10 +767,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «accent»:",
+          "prompt_kk": "«accent» сөзінің аудармасын таңдаңыз:",
           "question_text": "accent",
-          "options": ["акцент", "слово", "язык", "урок"],
+          "options": [
+            "акцент",
+            "слово",
+            "язык",
+            "урок"
+          ],
+          "options_kk": [
+            "акцент",
+            "сөз",
+            "тіл",
+            "сабақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Accent — акцент.",
+          "explain_kk": "Accent — акцент.",
           "audio": null
         },
         {
@@ -465,9 +791,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не название языка):",
-          "items": ["English", "Russian", "Turkish", "word"],
+          "prompt_kk": "Артық сөзді табыңыз (тіл атауы емес):",
+          "items": [
+            "English",
+            "Russian",
+            "Turkish",
+            "word"
+          ],
           "odd_index": 3,
           "explain_ru": "Word («слово») — не название языка, а English, Russian и Turkish — языки.",
+          "explain_kk": "Word («сөз») — тіл атауы емес, ал English, Russian және Turkish — тілдер.",
           "audio": null
         },
         {
@@ -475,16 +808,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий профиль студентки и ответьте на вопрос:",
+          "prompt_kk": "Студенттің қысқаша профилін оқып, сұраққа жауап беріңіз:",
           "passage": "Elif is a student in Istanbul. Her native language is Turkish. She speaks fluent English and learns Russian at the university.",
           "questions": [
             {
               "question_ru": "Какой язык Элиф учит в университете?",
-              "options": ["русский", "турецкий", "английский", "испанский"],
+              "question_kk": "Элиф университетте қай тілді үйреніп жүр?",
+              "options": [
+                "русский",
+                "турецкий",
+                "английский",
+                "испанский"
+              ],
+              "options_kk": [
+                "орыс тілін",
+                "түрік тілін",
+                "ағылшын тілін",
+                "испан тілін"
+              ],
               "correct_index": 0,
-              "accepted": ["русский", "Russian"]
+              "accepted": [
+                "русский",
+                "Russian"
+              ],
+              "accepted_kk": [
+                "орыс тілін",
+                "орыс тілі",
+                "Russian"
+              ]
             }
           ],
           "explain_ru": "She learns Russian at the university — Она учит русский в университете.",
+          "explain_kk": "She learns Russian at the university — Ол университетте орыс тілін үйренеді.",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 18,
   "slug": "3-18-express-preferences",
   "title_ru": "Предпочтения",
+  "title_kk": "Қалау мен таңдау",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-18-w01",
       "text": "prefer",
       "ru": "предпочитать",
+      "kk": "артық көру, қалау",
       "audio": "en/3-18/w01.mp3"
     },
     {
       "id": "en-3-18-w02",
       "text": "better",
       "ru": "лучше",
+      "kk": "жақсырақ",
       "audio": "en/3-18/w02.mp3"
     },
     {
       "id": "en-3-18-w03",
       "text": "would rather",
       "ru": "скорее бы",
+      "kk": "артық көрер едім",
       "audio": "en/3-18/w03.mp3"
     },
     {
       "id": "en-3-18-w04",
       "text": "choose",
       "ru": "выбирать",
+      "kk": "таңдау",
       "audio": "en/3-18/w04.mp3"
     },
     {
       "id": "en-3-18-w05",
       "text": "both",
       "ru": "оба",
+      "kk": "екеуі де",
       "audio": "en/3-18/w05.mp3"
     },
     {
       "id": "en-3-18-w06",
       "text": "neither",
       "ru": "ни тот, ни другой",
+      "kk": "екеуінің ешқайсысы",
       "audio": "en/3-18/w06.mp3"
     },
     {
       "id": "en-3-18-w07",
       "text": "instead",
       "ru": "вместо",
+      "kk": "орнына",
       "audio": "en/3-18/w07.mp3"
     },
     {
       "id": "en-3-18-w08",
       "text": "option",
       "ru": "вариант",
+      "kk": "нұсқа",
       "audio": "en/3-18/w08.mp3"
     },
     {
       "id": "en-3-18-w09",
       "text": "more",
       "ru": "больше",
+      "kk": "көбірек",
       "audio": "en/3-18/w09.mp3"
     },
     {
       "id": "en-3-18-w10",
       "text": "less",
       "ru": "меньше",
+      "kk": "азырақ",
       "audio": "en/3-18/w10.mp3"
     },
     {
       "id": "en-3-18-w11",
       "text": "most",
       "ru": "больше всего",
+      "kk": "бәрінен көп",
       "audio": "en/3-18/w11.mp3"
     },
     {
       "id": "en-3-18-w12",
       "text": "either",
       "ru": "любой из двух",
+      "kk": "екеуінің кез келгені",
       "audio": "en/3-18/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Что выберу: расскажите о своих предпочтениях:",
+          "prompt_kk": "Нені таңдаймын: өз қалауларыңыз туралы айтыңыз:",
           "target_text": "I prefer tea to coffee. I would rather stay home. Which do you like more, cats or dogs?",
           "translation_ru": "Я предпочитаю чай кофе. Я бы лучше остался дома. Кого ты любишь больше — кошек или собак?",
+          "translation_kk": "Мен кофеден гөрі шайды артық көремін. Мен үйде қалғанды жөн көрер едім. Саған мысықтар ма, әлде иттер ме — қайсысы көбірек ұнайды?",
           "explain_ru": "Prefer A to B — предпочитать A, а не B; would rather + глагол (без to) — скорее бы / предпочёл бы.",
+          "explain_kk": "Prefer A to B — B-дан гөрі A-ны артық көру; would rather + етістік (to-сыз) — артық көрер едім.",
           "audio": "en/3-18/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что этот отель лучше старого:",
+          "prompt_kk": "Бұл қонақүй ескісінен жақсырақ екенін айтыңыз:",
           "target_text": "This hotel is better than the old one.",
           "translation_ru": "Этот отель лучше старого.",
+          "translation_kk": "Бұл қонақүй ескісінен жақсырақ.",
           "explain_ru": "Better — сравнительная степень от good («лучше»).",
+          "explain_kk": "Better — good сөзінің салыстырмалы шырайы («жақсырақ»).",
           "audio": "en/3-18/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы бы скорее поехали поездом, чем автобусом:",
+          "prompt_kk": "Автобустан гөрі пойызбен барғанды артық көретініңізді айтыңыз:",
           "target_text": "I would rather take the train than the bus.",
           "translation_ru": "Я бы скорее поехал поездом, чем автобусом.",
+          "translation_kk": "Мен автобустан гөрі пойызбен барғанды артық көрер едім.",
           "explain_ru": "После would rather глагол ставится без частицы to: would rather take.",
+          "explain_kk": "would rather-ден кейін етістік to шылауынсыз қойылады: would rather take.",
           "audio": "en/3-18/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что мы можем выбрать любой хороший вариант:",
+          "prompt_kk": "Кез келген жақсы нұсқаны таңдай алатынымызды айтыңыз:",
           "target_text": "We can choose the first option or the second option.",
           "translation_ru": "Мы можем выбрать первый вариант или второй вариант.",
+          "translation_kk": "Біз бірінші нұсқаны немесе екінші нұсқаны таңдай аламыз.",
           "explain_ru": "Choose — выбирать; option — вариант.",
+          "explain_kk": "Choose — таңдау; option — нұсқа.",
           "audio": "en/3-18/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что любите оба жанра, но музыку — больше всего:",
+          "prompt_kk": "Екі жанрды да ұнататыныңызды, бірақ музыканы бәрінен көп жақсы көретініңізді айтыңыз:",
           "target_text": "I like both books and movies, but I like music most.",
           "translation_ru": "Мне нравятся и книги, и фильмы, но больше всего я люблю музыку.",
+          "translation_kk": "Маған кітаптар да, фильмдер де ұнайды, бірақ бәрінен көп музыканы жақсы көремін.",
           "explain_ru": "Both — оба; most — больше всего.",
+          "explain_kk": "Both — екеуі де; most — бәрінен көп.",
           "audio": "en/3-18/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вам подходит любой из двух дней, а ни один вариант не плохой:",
+          "prompt_kk": "Екі күннің кез келгені сізге ыңғайлы екенін және ешбір нұсқа жаман емес екенін айтыңыз:",
           "target_text": "Either day is fine for me. Neither day is bad.",
           "translation_ru": "Любой из двух дней мне подходит. Ни один из дней не плохой.",
+          "translation_kk": "Екі күннің кез келгені маған сай келеді. Ешбір күн жаман емес.",
           "explain_ru": "Either — любой из двух; neither — ни тот, ни другой.",
+          "explain_kk": "Either — екеуінің кез келгені; neither — екеуінің ешқайсысы.",
           "audio": "en/3-18/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы хотите сок вместо кофе:",
+          "prompt_kk": "Кофенің орнына шырын ішкіңіз келетінін айтыңыз:",
           "target_text": "I want juice instead of coffee.",
           "translation_ru": "Я хочу сок вместо кофе.",
+          "translation_kk": "Мен кофенің орнына шырын ішкім келеді.",
           "explain_ru": "Instead of — вместо чего-либо.",
+          "explain_kk": "Instead of — бір нәрсенің орнына.",
           "audio": "en/3-18/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в этом году вы едите меньше сахара и больше овощей:",
+          "prompt_kk": "Қазір қантты азырақ, көкөністі көбірек жейтініңізді айтыңыз:",
           "target_text": "I eat less sugar and more vegetables now.",
           "translation_ru": "Сейчас я ем меньше сахара и больше овощей.",
+          "translation_kk": "Қазір мен қантты азырақ, ал көкөністі көбірек жеймін.",
           "explain_ru": "Less — меньше, more — больше.",
+          "explain_kk": "Less — азырақ, more — көбірек.",
           "audio": "en/3-18/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Десерт (1/2): прослушайте скрипт (pasta — «паста», ice cream — «мороженое») и ответьте, что говорящий любит больше:",
+          "prompt_kk": "Десерт (1/2): аудионы тыңдап (pasta — «паста», ice cream — «балмұздақ»), сөйлеушінің нені көбірек ұнататынын таңдаңыз:",
           "transcript": "I like both: pizza and pasta. But I like pizza more. For dessert I choose cake instead of ice cream.",
-          "options": ["пиццу", "пасту", "мороженое", "салат"],
+          "options": [
+            "пиццу",
+            "пасту",
+            "мороженое",
+            "салат"
+          ],
+          "options_kk": [
+            "пиццаны",
+            "пастаны",
+            "балмұздақты",
+            "салатты"
+          ],
           "correct_index": 0,
           "explain_ru": "I like pizza more — Я люблю пиццу больше.",
+          "explain_kk": "I like pizza more — Маған пицца көбірек ұнайды.",
           "audio": "en/3-18/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Десерт (2/2): что говорящий выбрал на десерт?",
+          "prompt_kk": "Десерт (2/2): сөйлеуші десертке не таңдады?",
           "transcript": "I like both: pizza and pasta. But I like pizza more. For dessert I choose cake instead of ice cream.",
-          "options": ["торт", "мороженое", "пиццу", "фрукты"],
+          "options": [
+            "торт",
+            "мороженое",
+            "пиццу",
+            "фрукты"
+          ],
+          "options_kk": [
+            "торт",
+            "балмұздақ",
+            "пицца",
+            "жемістер"
+          ],
           "correct_index": 0,
           "explain_ru": "For dessert I choose cake instead of ice cream — На десерт я выбираю торт вместо мороженого.",
+          "explain_kk": "For dessert I choose cake instead of ice cream — Десертке мен балмұздақтың орнына торт таңдаймын.",
           "audio": "en/3-18/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое время года Том любит больше всего?",
+          "prompt_kk": "Том жылдың қай мезгілін бәрінен көп жақсы көреді?",
           "transcript": "Tom prefers warm weather. He likes summer most of all.",
-          "options": ["лето", "зиму", "осень", "весну"],
+          "options": [
+            "лето",
+            "зиму",
+            "осень",
+            "весну"
+          ],
+          "options_kk": [
+            "жазды",
+            "қысты",
+            "күзді",
+            "көктемді"
+          ],
           "correct_index": 0,
           "explain_ru": "He likes summer most of all — Больше всего он любит лето.",
+          "explain_kk": "He likes summer most of all — Ол бәрінен көп жазды жақсы көреді.",
           "audio": "en/3-18/ls-03.mp3"
         },
         {
@@ -206,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой вариант считает лучшим Мария?",
+          "prompt_kk": "Мария қай нұсқаны жақсырақ деп санайды?",
           "transcript": "We have two options: the bus or the train. Maria thinks the train is the better option.",
-          "options": ["поезд", "автобус", "такси", "самолёт"],
+          "options": [
+            "поезд",
+            "автобус",
+            "такси",
+            "самолёт"
+          ],
+          "options_kk": [
+            "пойыз",
+            "автобус",
+            "такси",
+            "ұшақ"
+          ],
           "correct_index": 0,
           "explain_ru": "The train is the better option — Поезд — лучший вариант.",
+          "explain_kk": "The train is the better option — Пойыз — жақсырақ нұсқа.",
           "audio": "en/3-18/ls-04.mp3"
         },
         {
@@ -217,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Бен предпочёл бы сделать в субботу?",
+          "prompt_kk": "Бен сенбіде не істегенді жөн көрер еді?",
           "transcript": "Ben is tired, so he would rather stay home and read instead of going out.",
           "options": [
             "остаться дома и почитать",
@@ -224,8 +314,15 @@
             "поехать в торговый центр",
             "пойти на стадион"
           ],
+          "options_kk": [
+            "үйде қалып, кітап оқу",
+            "әріптестерімен театрға бару",
+            "сауда орталығына бару",
+            "стадионға бару"
+          ],
           "correct_index": 0,
           "explain_ru": "Would rather stay home and read — скорее бы остался дома и почитал.",
+          "explain_kk": "Would rather stay home and read — үйде қалып, кітап оқығанды жөн көрер еді.",
           "audio": "en/3-18/ls-05.mp3"
         },
         {
@@ -233,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая куртка понравилась Сэму?",
+          "prompt_kk": "Сэмге қай күрте ұнады?",
           "transcript": "Sam tried on two jackets, but neither jacket was his size. He could not buy either one.",
           "options": [
             "ни одна не подошла по размеру",
@@ -240,8 +338,15 @@
             "он купил синюю куртку",
             "обе куртки были дешёвыми"
           ],
+          "options_kk": [
+            "ешқайсысы өлшеміне сай келмеді",
+            "оған екі күрте де сай келді",
+            "ол көк күртені сатып алды",
+            "екі күрте де арзан болды"
+          ],
           "correct_index": 0,
           "explain_ru": "Neither jacket was his size — Ни одна куртка не была его размера; either — любой из двух.",
+          "explain_kk": "Neither jacket was his size — Екі күртенің ешқайсысы оның өлшемі емес еді; either — екеуінің кез келгені.",
           "audio": "en/3-18/ls-06.mp3"
         },
         {
@@ -249,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чего Кейт хочет меньше, а чего больше?",
+          "prompt_kk": "Кейт ненің азырақ, ал ненің көбірек болғанын қалайды?",
           "transcript": "Kate wants less stress and more free time this year.",
           "options": [
             "меньше стресса и больше свободного времени",
@@ -256,8 +362,15 @@
             "меньше чая и больше кофе",
             "меньше овощей и больше сладкого"
           ],
+          "options_kk": [
+            "азырақ күйзеліс және көбірек бос уақыт",
+            "азырақ демалыс және көбірек жұмыс",
+            "азырақ шай және көбірек кофе",
+            "азырақ көкөніс және көбірек тәтті"
+          ],
           "correct_index": 0,
           "explain_ru": "Less stress — меньше стресса; more free time — больше свободного времени.",
+          "explain_kk": "Less stress — азырақ күйзеліс; more free time — көбірек бос уақыт.",
           "audio": "en/3-18/ls-07.mp3"
         },
         {
@@ -265,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I prefer tea to coffee.",
-          "accepted": ["I prefer tea to coffee."],
+          "accepted": [
+            "I prefer tea to coffee."
+          ],
           "explain_ru": "I prefer tea to coffee — Я предпочитаю чай кофе.",
+          "explain_kk": "I prefer tea to coffee — Мен кофеден гөрі шайды артық көремін.",
           "audio": "en/3-18/ls-08.mp3"
         }
       ]
@@ -279,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я предпочитаю чай кофе»:",
+          "prompt_kk": "Текшелер: «Мен кофеден гөрі шайды артық көремін» сөйлемін құрастырыңыз:",
           "source_text": "Я предпочитаю чай кофе.",
-          "bank": ["prefer", "I", "tea", "coffee", "to"],
-          "accepted": ["I prefer tea to coffee"],
+          "source_text_kk": "Мен кофеден гөрі шайды артық көремін.",
+          "bank": [
+            "prefer",
+            "I",
+            "tea",
+            "coffee",
+            "to"
+          ],
+          "accepted": [
+            "I prefer tea to coffee"
+          ],
           "explain_ru": "С глаголом prefer для сравнения используется предлог to: prefer tea to coffee.",
+          "explain_kk": "prefer етістігімен салыстыру үшін to предлогы қолданылады: prefer tea to coffee.",
           "audio": null
         },
         {
@@ -290,9 +418,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг после конструкции would rather:",
+          "prompt_kk": "would rather құрылымынан кейінгі қатені түзетіңіз:",
           "buggy_text": "I would rather to stay home.",
-          "accepted": ["I would rather stay home."],
+          "accepted": [
+            "I would rather stay home."
+          ],
           "explain_ru": "После would rather частица to не ставится: I would rather stay home.",
+          "explain_kk": "would rather-ден кейін to шылауы қойылмайды: I would rather stay home.",
           "audio": null
         },
         {
@@ -300,9 +432,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Сравнение: напишите сравнительную степень слова good («лучше»):",
+          "prompt_kk": "Салыстыру: good сөзінің салыстырмалы шырайын («жақсырақ») жазыңыз:",
           "source_text": "good → ___",
-          "accepted": ["better"],
+          "accepted": [
+            "better"
+          ],
           "explain_ru": "Good — исключение: его сравнительная степень — better («лучше»).",
+          "explain_kk": "Good — ерекше сөз: оның салыстырмалы шырайы — better («жақсырақ»).",
           "audio": null
         },
         {
@@ -310,13 +446,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о выборе с переводом:",
+          "prompt_kk": "Таңдауға қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "choose", "right": "выбирать" },
-            { "left": "both", "right": "оба" },
-            { "left": "neither", "right": "ни тот, ни другой" },
-            { "left": "option", "right": "вариант" }
+            {
+              "left": "choose",
+              "right": "выбирать"
+            },
+            {
+              "left": "both",
+              "right": "оба"
+            },
+            {
+              "left": "neither",
+              "right": "ни тот, ни другой"
+            },
+            {
+              "left": "option",
+              "right": "вариант"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "choose",
+              "right": "таңдау"
+            },
+            {
+              "left": "both",
+              "right": "екеуі де"
+            },
+            {
+              "left": "neither",
+              "right": "екеуінің ешқайсысы"
+            },
+            {
+              "left": "option",
+              "right": "нұсқа"
+            }
           ],
           "explain_ru": "Choose — выбирать, both — оба, neither — ни тот, ни другой, option — вариант.",
+          "explain_kk": "Choose — таңдау, both — екеуі де, neither — екеуінің ешқайсысы, option — нұсқа.",
           "audio": null
         },
         {
@@ -324,13 +492,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова сравнения с переводом:",
+          "prompt_kk": "Салыстыру сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "instead", "right": "вместо" },
-            { "left": "more", "right": "больше" },
-            { "left": "less", "right": "меньше" },
-            { "left": "most", "right": "больше всего" }
+            {
+              "left": "instead",
+              "right": "вместо"
+            },
+            {
+              "left": "more",
+              "right": "больше"
+            },
+            {
+              "left": "less",
+              "right": "меньше"
+            },
+            {
+              "left": "most",
+              "right": "больше всего"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "instead",
+              "right": "орнына"
+            },
+            {
+              "left": "more",
+              "right": "көбірек"
+            },
+            {
+              "left": "less",
+              "right": "азырақ"
+            },
+            {
+              "left": "most",
+              "right": "бәрінен көп"
+            }
           ],
           "explain_ru": "Instead — вместо, more — больше, less — меньше, most — больше всего.",
+          "explain_kk": "Instead — орнына, more — көбірек, less — азырақ, most — бәрінен көп.",
           "audio": null
         },
         {
@@ -338,10 +538,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я бы скорее выпил чаю»:",
+          "prompt_kk": "«Мен шай ішкенді артық көрер едім» сөйлемін құрастырыңыз:",
           "source_text": "Я бы скорее выпил чаю.",
-          "bank": ["rather", "tea", "I", "drink", "would"],
-          "accepted": ["I would rather drink tea"],
+          "source_text_kk": "Мен шай ішкенді артық көрер едім.",
+          "bank": [
+            "rather",
+            "tea",
+            "I",
+            "drink",
+            "would"
+          ],
+          "accepted": [
+            "I would rather drink tea"
+          ],
           "explain_ru": "I would rather + глагол (drink) + дополнение (tea).",
+          "explain_kk": "I would rather + етістік (drink) + толықтауыш (tea).",
           "audio": null
         },
         {
@@ -349,9 +560,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку со словом either в значении «любой из двух»:",
+          "prompt_kk": "«Екеуінің кез келгені» мағынасындағы either сөзімен болған қатені түзетіңіз:",
           "buggy_text": "Either options are good.",
-          "accepted": ["Either option is good."],
+          "accepted": [
+            "Either option is good."
+          ],
           "explain_ru": "После either ставится существительное в единственном числе и глагол is: Either option is good.",
+          "explain_kk": "either-ден кейін жекеше түрдегі зат есім мен is етістігі келеді: Either option is good.",
           "audio": null
         },
         {
@@ -359,9 +574,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «любой из двух»:",
+          "prompt_kk": "«Екеуінің кез келгені» сөзін ағылшынша жазыңыз:",
           "source_text": "любой из двух",
-          "accepted": ["either"],
+          "source_text_kk": "екеуінің кез келгені",
+          "accepted": [
+            "either"
+          ],
           "explain_ru": "Either — любой из двух.",
+          "explain_kk": "Either — екеуінің кез келгені.",
           "audio": null
         }
       ]
@@ -373,32 +593,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Выбор Анны: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Аннаның таңдауы: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Anna can choose: a quiet cafe or a loud restaurant. She prefers the cafe. Neither option is cheap, but the cafe is better.",
           "questions": [
             {
               "question_ru": "Что выбирает Анна?",
+              "question_kk": "Анна нені таңдайды?",
               "options": [
                 "тихое кафе",
                 "громкий ресторан",
                 "оба места",
                 "остаться дома"
               ],
+              "options_kk": [
+                "тыныш кафені",
+                "шулы мейрамхананы",
+                "екі орынды да",
+                "үйде қалуды"
+              ],
               "correct_index": 0,
-              "accepted": ["тихое кафе", "кафе", "the cafe"]
+              "accepted": [
+                "тихое кафе",
+                "кафе",
+                "the cafe"
+              ],
+              "accepted_kk": [
+                "тыныш кафені",
+                "кафе",
+                "the cafe"
+              ]
             },
             {
               "question_ru": "Почему Анна выбирает кафе?",
+              "question_kk": "Анна неге кафені таңдайды?",
               "options": [
                 "оно лучше",
                 "оно очень дешёвое",
                 "там играют в игры",
                 "там работает её друг"
               ],
+              "options_kk": [
+                "ол жақсырақ",
+                "ол өте арзан",
+                "онда ойын ойнайды",
+                "онда оның досы жұмыс істейді"
+              ],
               "correct_index": 0,
-              "accepted": ["оно лучше", "the cafe is better", "it is better"]
+              "accepted": [
+                "оно лучше",
+                "the cafe is better",
+                "it is better"
+              ],
+              "accepted_kk": [
+                "ол жақсырақ",
+                "the cafe is better",
+                "it is better"
+              ]
             }
           ],
           "explain_ru": "She prefers the cafe — Она предпочитает кафе; the cafe is better — кафе лучше.",
+          "explain_kk": "She prefers the cafe — Ол кафені артық көреді; the cafe is better — кафе жақсырақ.",
           "audio": null
         },
         {
@@ -406,10 +660,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «both»:",
+          "prompt_kk": "«both» сөзінің аудармасын таңдаңыз:",
           "question_text": "both",
-          "options": ["оба", "ни тот, ни другой", "вместо", "меньше"],
+          "options": [
+            "оба",
+            "ни тот, ни другой",
+            "вместо",
+            "меньше"
+          ],
+          "options_kk": [
+            "екеуі де",
+            "екеуінің ешқайсысы",
+            "орнына",
+            "азырақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Both — оба.",
+          "explain_kk": "Both — екеуі де.",
           "audio": null
         },
         {
@@ -417,10 +684,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «neither»:",
+          "prompt_kk": "«neither» сөзінің аудармасын таңдаңыз:",
           "question_text": "neither",
-          "options": ["ни тот, ни другой", "оба", "любой из двух", "больше всего"],
+          "options": [
+            "ни тот, ни другой",
+            "оба",
+            "любой из двух",
+            "больше всего"
+          ],
+          "options_kk": [
+            "екеуінің ешқайсысы",
+            "екеуі де",
+            "екеуінің кез келгені",
+            "бәрінен көп"
+          ],
           "correct_index": 0,
           "explain_ru": "Neither — ни тот, ни другой.",
+          "explain_kk": "Neither — екеуінің ешқайсысы.",
           "audio": null
         },
         {
@@ -428,10 +708,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «instead»:",
+          "prompt_kk": "«instead» сөзінің аудармасын таңдаңыз:",
           "question_text": "instead",
-          "options": ["вместо", "лучше", "больше", "вариант"],
+          "options": [
+            "вместо",
+            "лучше",
+            "больше",
+            "вариант"
+          ],
+          "options_kk": [
+            "орнына",
+            "жақсырақ",
+            "көбірек",
+            "нұсқа"
+          ],
           "correct_index": 0,
           "explain_ru": "Instead — вместо.",
+          "explain_kk": "Instead — орнына.",
           "audio": null
         },
         {
@@ -439,10 +732,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «option»:",
+          "prompt_kk": "«option» сөзінің аудармасын таңдаңыз:",
           "question_text": "option",
-          "options": ["вариант", "мечта", "результат", "приз"],
+          "options": [
+            "вариант",
+            "мечта",
+            "результат",
+            "приз"
+          ],
+          "options_kk": [
+            "нұсқа",
+            "арман",
+            "нәтиже",
+            "жүлде"
+          ],
           "correct_index": 0,
           "explain_ru": "Option — вариант.",
+          "explain_kk": "Option — нұсқа.",
           "audio": null
         },
         {
@@ -450,10 +756,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «less»:",
+          "prompt_kk": "«less» сөзінің аудармасын таңдаңыз:",
           "question_text": "less",
-          "options": ["меньше", "больше", "лучше", "больше всего"],
+          "options": [
+            "меньше",
+            "больше",
+            "лучше",
+            "больше всего"
+          ],
+          "options_kk": [
+            "азырақ",
+            "көбірек",
+            "жақсырақ",
+            "бәрінен көп"
+          ],
           "correct_index": 0,
           "explain_ru": "Less — меньше.",
+          "explain_kk": "Less — азырақ.",
           "audio": null
         },
         {
@@ -461,9 +780,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не относится к выбору или сравнению):",
-          "items": ["both", "neither", "either", "diploma"],
+          "prompt_kk": "Артық сөзді табыңыз (таңдауға немесе салыстыруға қатысы жоқ):",
+          "items": [
+            "both",
+            "neither",
+            "either",
+            "diploma"
+          ],
           "odd_index": 3,
           "explain_ru": "Diploma — «диплом», а both, neither и either используются при выборе из двух вариантов.",
+          "explain_kk": "Diploma — «диплом», ал both, neither және either екі нұсқадан таңдағанда қолданылады.",
           "audio": null
         },
         {
@@ -471,16 +797,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог о выходных и ответьте на вопрос:",
+          "prompt_kk": "Демалыс туралы қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "Paul: Would you like to go to the park or to the cinema? Lisa: Either place is fine for me, but I like the park more. What do you like most? Paul: The park!",
           "questions": [
             {
               "question_ru": "Куда Пол и Лиза, скорее всего, пойдут?",
-              "options": ["в парк", "в кинотеатр", "в музей", "в ресторан"],
+              "question_kk": "Пол мен Лиза көбінесе қайда барады?",
+              "options": [
+                "в парк",
+                "в кинотеатр",
+                "в музей",
+                "в ресторан"
+              ],
+              "options_kk": [
+                "саябаққа",
+                "кинотеатрға",
+                "мұражайға",
+                "мейрамханаға"
+              ],
               "correct_index": 0,
-              "accepted": ["в парк", "the park"]
+              "accepted": [
+                "в парк",
+                "the park"
+              ],
+              "accepted_kk": [
+                "саябаққа",
+                "the park"
+              ]
             }
           ],
           "explain_ru": "Лиза любит парк больше (I like the park more), а Пол любит парк больше всего.",
+          "explain_kk": "Лиза саябақты көбірек ұнатады (I like the park more), ал Пол саябақты бәрінен көп жақсы көреді.",
           "audio": null
         }
       ]

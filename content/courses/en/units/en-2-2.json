@@ -5,6 +5,7 @@
   "order": 2,
   "slug": "2-2-discuss-personal-life",
   "title_ru": "Личная жизнь",
+  "title_kk": "Жеке өмір",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-2-w01",
       "text": "single",
       "ru": "не женат, не замужем",
+      "kk": "бойдақ, тұрмыс құрмаған",
       "audio": "en/2-2/w01.mp3"
     },
     {
       "id": "en-2-2-w02",
       "text": "married",
       "ru": "женат, замужем",
+      "kk": "үйленген, тұрмыста",
       "audio": "en/2-2/w02.mp3"
     },
     {
       "id": "en-2-2-w03",
       "text": "boyfriend",
       "ru": "парень",
+      "kk": "жігіт (сүйіктісі)",
       "audio": "en/2-2/w03.mp3"
     },
     {
       "id": "en-2-2-w04",
       "text": "girlfriend",
       "ru": "девушка",
+      "kk": "қыз (сүйіктісі)",
       "audio": "en/2-2/w04.mp3"
     },
     {
       "id": "en-2-2-w05",
       "text": "live alone",
       "ru": "жить одному",
+      "kk": "жалғыз тұру",
       "audio": "en/2-2/w05.mp3"
     },
     {
       "id": "en-2-2-w06",
       "text": "roommate",
       "ru": "сосед по комнате",
+      "kk": "бөлмелес көрші",
       "audio": "en/2-2/w06.mp3"
     },
     {
       "id": "en-2-2-w07",
       "text": "age",
       "ru": "возраст",
+      "kk": "жас",
       "audio": "en/2-2/w07.mp3"
     },
     {
       "id": "en-2-2-w08",
       "text": "born",
       "ru": "рождённый",
+      "kk": "туған (дүниеге келген)",
       "audio": "en/2-2/w08.mp3"
     },
     {
       "id": "en-2-2-w09",
       "text": "busy",
       "ru": "занятой",
+      "kk": "қолы бос емес",
       "audio": "en/2-2/w09.mp3"
     },
     {
       "id": "en-2-2-w10",
       "text": "happy",
       "ru": "счастливый",
+      "kk": "бақытты",
       "audio": "en/2-2/w10.mp3"
     },
     {
       "id": "en-2-2-w11",
       "text": "free time",
       "ru": "свободное время",
+      "kk": "бос уақыт",
       "audio": "en/2-2/w11.mp3"
     },
     {
       "id": "en-2-2-w12",
       "text": "together",
       "ru": "вместе",
+      "kk": "бірге",
       "audio": "en/2-2/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "О себе (1/2): расскажите о своей жизни и свободном времени:",
+          "prompt_kk": "Өзім туралы (1/2): өміріңіз бен бос уақытыңыз туралы айтыңыз:",
           "target_text": "I am single. I live alone. I am busy, but I am happy. In my free time I read.",
           "translation_ru": "Я не женат / не замужем. Я живу один / одна. Я занят(а), но счастлив(а). В свободное время я читаю.",
+          "translation_kk": "Мен бойдақпын. Мен жалғыз тұрамын. Менің қолым бос емес, бірақ бақыттымын. Бос уақытымда кітап оқимын.",
           "explain_ru": "Live alone — жить одному; in my free time — в моё свободное время.",
+          "explain_kk": "Live alone — жалғыз тұру; in my free time — менің бос уақытымда.",
           "audio": "en/2-2/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "О себе (2/2): расскажите про женатого друга:",
+          "prompt_kk": "Өзім туралы (2/2): үйленген досыңыз туралы айтыңыз:",
           "target_text": "He is married. He lives with his wife.",
           "translation_ru": "Он женат. Он живёт со своей женой.",
+          "translation_kk": "Ол үйленген. Ол әйелімен бірге тұрады.",
           "explain_ru": "Married — женат / замужем; with — «с».",
+          "explain_kk": "Married — үйленген / тұрмыста; with — «-мен/-бен» (бірге).",
           "audio": "en/2-2/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про своего парня:",
+          "prompt_kk": "Жігітіңіз туралы айтыңыз:",
           "target_text": "My boyfriend is very nice and happy.",
           "translation_ru": "Мой парень очень приятный и счастливый.",
+          "translation_kk": "Менің жігітім өте жағымды әрі бақытты.",
           "explain_ru": "Boyfriend — парень (молодой человек).",
+          "explain_kk": "Boyfriend — жігіт (сүйіктісі).",
           "audio": "en/2-2/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про девушку и совместные прогулки:",
+          "prompt_kk": "Қызыңыз бен бірге серуендеу туралы айтыңыз:",
           "target_text": "My girlfriend and I walk in the park together.",
           "translation_ru": "Моя девушка и я гуляем в парке вместе.",
+          "translation_kk": "Менің қызым екеуміз саябақта бірге серуендейміз.",
           "explain_ru": "Girlfriend — девушка, together — вместе.",
+          "explain_kk": "Girlfriend — қыз (сүйіктісі), together — бірге.",
           "audio": "en/2-2/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, где вы родились:",
+          "prompt_kk": "Қайда туғаныңызды айтыңыз:",
           "target_text": "I was born in Kazakhstan.",
           "translation_ru": "Я родился / родилась в Казахстане.",
+          "translation_kk": "Мен Қазақстанда тудым.",
           "explain_ru": "I was born in... — устойчивая фраза «я родился в...».",
+          "explain_kk": "I was born in... — «мен ... тудым» тұрақты тіркесі.",
           "audio": "en/2-2/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите про соседа по комнате:",
+          "prompt_kk": "Бөлмелес көршіңіз туралы айтыңыз:",
           "target_text": "My roommate is a student. We cook dinner together.",
           "translation_ru": "Мой сосед по комнате — студент. Мы готовим ужин вместе.",
+          "translation_kk": "Менің бөлмелес көршім — студент. Біз кешкі асты бірге пісіреміз.",
           "explain_ru": "Roommate — сосед / соседка по комнате.",
+          "explain_kk": "Roommate — бөлмелес көрші.",
           "audio": "en/2-2/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы и ваш друг одного возраста (same — «одинаковый»):",
+          "prompt_kk": "Досыңыз екеуіңіздің жасыңыз бірдей екенін айтыңыз (same — «бірдей»):",
           "target_text": "My friend and I are the same age.",
           "translation_ru": "Мой друг и я одного возраста.",
+          "translation_kk": "Менің досым екеуміздің жасымыз бірдей.",
           "explain_ru": "Age — возраст; the same age — одного возраста.",
+          "explain_kk": "Age — жас; the same age — бірдей жаста (құрдас).",
           "audio": "en/2-2/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, чем вы занимаетесь в свободное время:",
+          "prompt_kk": "Бос уақытыңызда немен айналысатыныңызды айтыңыз:",
           "target_text": "In my free time I swim and play football.",
           "translation_ru": "В свободное время я плаваю и играю в футбол.",
+          "translation_kk": "Бос уақытымда мен жүземін және футбол ойнаймын.",
           "explain_ru": "Free time — свободное время.",
+          "explain_kk": "Free time — бос уақыт.",
           "audio": "en/2-2/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Сестры (1/2): прослушайте скрипт и ответьте, кто замужем:",
+          "prompt_kk": "Апалы-сіңлілер (1/2): жазбаны тыңдап, кім тұрмыста екенін айтыңыз:",
           "transcript": "Sara is married. She lives with her husband. Her sister is single and lives with a roommate.",
-          "options": ["Сара", "сестра Сары", "обе сестры", "никто"],
+          "options": [
+            "Сара",
+            "сестра Сары",
+            "обе сестры",
+            "никто"
+          ],
+          "options_kk": [
+            "Сара",
+            "Сараның сіңлісі",
+            "екеуі де",
+            "ешкім"
+          ],
           "correct_index": 0,
           "explain_ru": "Sara is married — Сара замужем.",
+          "explain_kk": "Sara is married — Сара тұрмыста.",
           "audio": "en/2-2/ls-01.mp3"
         },
         {
@@ -184,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Сестры (2/2): с кем живёт сестра Сары?",
+          "prompt_kk": "Апалы-сіңлілер (2/2): Сараның сіңлісі кіммен тұрады?",
           "transcript": "Sara is married. She lives with her husband. Her sister is single and lives with a roommate.",
           "options": [
             "с соседкой по комнате",
@@ -191,8 +242,15 @@
             "с родителями",
             "одна"
           ],
+          "options_kk": [
+            "бөлмелес көршісімен",
+            "күйеуімен",
+            "ата-анасымен",
+            "жалғыз"
+          ],
           "correct_index": 0,
           "explain_ru": "Her sister is single and lives with a roommate — Её сестра не замужем и живёт с соседкой по комнате.",
+          "explain_kk": "Her sister is single and lives with a roommate — Оның сіңлісі тұрмыс құрмаған және бөлмелес көршісімен тұрады.",
           "audio": "en/2-2/ls-02.mp3"
         },
         {
@@ -200,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "С кем живёт Том?",
+          "prompt_kk": "Том кіммен тұрады?",
           "transcript": "Tom is not married. He has a girlfriend, and they live together.",
-          "options": ["со своей девушкой", "один", "с братом", "с коллегой"],
+          "options": [
+            "со своей девушкой",
+            "один",
+            "с братом",
+            "с коллегой"
+          ],
+          "options_kk": [
+            "қызымен",
+            "жалғыз",
+            "ағасымен",
+            "әріптесімен"
+          ],
           "correct_index": 0,
           "explain_ru": "He has a girlfriend, and they live together — У него есть девушка, и они живут вместе.",
+          "explain_kk": "He has a girlfriend, and they live together — Оның қызы бар және олар бірге тұрады.",
           "audio": "en/2-2/ls-03.mp3"
         },
         {
@@ -211,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где родилась Анна?",
+          "prompt_kk": "Анна қайда туған?",
           "transcript": "Anna was born in Germany, and now she lives in England.",
-          "options": ["в Германии", "в Англии", "в Турции", "в России"],
+          "options": [
+            "в Германии",
+            "в Англии",
+            "в Турции",
+            "в России"
+          ],
+          "options_kk": [
+            "Германияда",
+            "Англияда",
+            "Түркияда",
+            "Ресейде"
+          ],
           "correct_index": 0,
           "explain_ru": "Anna was born in Germany — Анна родилась в Германии.",
+          "explain_kk": "Anna was born in Germany — Анна Германияда туған.",
           "audio": "en/2-2/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любит делать парень Кейт в свободное время?",
+          "prompt_kk": "Кейттің жігіті бос уақытында не істегенді жақсы көреді?",
           "transcript": "Kate has a boyfriend. In his free time he likes to cook and sing.",
           "options": [
             "готовить и петь",
@@ -229,8 +314,15 @@
             "играть в футбол",
             "читать и гулять"
           ],
+          "options_kk": [
+            "тамақ пісіруді және ән айтуды",
+            "жүзуді және сурет салуды",
+            "футбол ойнауды",
+            "оқуды және серуендеуді"
+          ],
           "correct_index": 0,
           "explain_ru": "In his free time he likes to cook and sing — В свободное время он любит готовить и петь.",
+          "explain_kk": "In his free time he likes to cook and sing — Бос уақытында ол тамақ пісіруді және ән айтуды жақсы көреді.",
           "audio": "en/2-2/ls-05.mp3"
         },
         {
@@ -238,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как живёт Али?",
+          "prompt_kk": "Әли қалай өмір сүреді?",
           "transcript": "Ali is busy every day, but he is happy. He does not live alone.",
           "options": [
             "он занятой, счастливый и живёт не один",
@@ -245,8 +338,15 @@
             "он несчастлив и живёт один",
             "он не работает и всегда свободен"
           ],
+          "options_kk": [
+            "қолы бос емес, бақытты және жалғыз тұрмайды",
+            "жалғыз тұрады және қолы бос",
+            "бақытсыз және жалғыз тұрады",
+            "жұмыс істемейді және әрқашан бос"
+          ],
           "correct_index": 0,
           "explain_ru": "Busy — занятой, happy — счастливый, does not live alone — живёт не один.",
+          "explain_kk": "Busy — қолы бос емес, happy — бақытты, does not live alone — жалғыз тұрмайды.",
           "audio": "en/2-2/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём спрашивает собеседник?",
+          "prompt_kk": "Әңгімелесуші не туралы сұрап тұр?",
           "transcript": "What is your age? Are you twenty or thirty?",
           "options": [
             "о возрасте",
@@ -261,8 +362,15 @@
             "о хобби",
             "о семейном положении"
           ],
+          "options_kk": [
+            "жас туралы",
+            "ел туралы",
+            "хобби туралы",
+            "отбасылық жағдайы туралы"
+          ],
           "correct_index": 0,
           "explain_ru": "Age — возраст.",
+          "explain_kk": "Age — жас.",
           "audio": "en/2-2/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "We are happy together.",
-          "accepted": ["We are happy together."],
+          "accepted": [
+            "We are happy together."
+          ],
           "explain_ru": "We are happy together — Мы счастливы вместе.",
+          "explain_kk": "We are happy together — Біз бірге бақыттымыз.",
           "audio": "en/2-2/ls-08.mp3"
         }
       ]
@@ -284,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я родился / родилась в России»:",
+          "prompt_kk": "Текшелер: «Мен Ресейде тудым» сөйлемін құрастырыңыз:",
           "source_text": "Я родился в России.",
-          "bank": ["born", "I", "was", "in", "Russia"],
-          "accepted": ["I was born in Russia"],
+          "source_text_kk": "Мен Ресейде тудым.",
+          "bank": [
+            "born",
+            "I",
+            "was",
+            "in",
+            "Russia"
+          ],
+          "accepted": [
+            "I was born in Russia"
+          ],
           "explain_ru": "I was born in Russia — Я родился / родилась в России.",
+          "explain_kk": "I was born in Russia — Мен Ресейде тудым.",
           "audio": null
         },
         {
@@ -295,9 +418,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении «Она живёт одна»:",
+          "prompt_kk": "«Ол жалғыз тұрады» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "She live alone.",
-          "accepted": ["She lives alone."],
+          "accepted": [
+            "She lives alone."
+          ],
           "explain_ru": "После she к глаголу в Present Simple добавляется окончание -s: She lives alone.",
+          "explain_kk": "Present Simple шағында she-ден кейін етістікке -s жалғанады: She lives alone.",
           "audio": null
         },
         {
@@ -305,9 +432,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Найди пару (антоним): напишите противоположное слову single (не женат / не замужем):",
+          "prompt_kk": "Жұбын табыңыз (антоним): single (бойдақ / тұрмыс құрмаған) сөзіне қарама-қарсы сөзді жазыңыз:",
           "source_text": "single ↔ ___",
-          "accepted": ["married"],
+          "accepted": [
+            "married"
+          ],
           "explain_ru": "Single (не женат / не замужем) ↔ married (женат / замужем).",
+          "explain_kk": "Single (бойдақ / тұрмыс құрмаған) ↔ married (үйленген / тұрмыста).",
           "audio": null
         },
         {
@@ -315,13 +446,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "boyfriend", "right": "парень" },
-            { "left": "girlfriend", "right": "девушка" },
-            { "left": "roommate", "right": "сосед по комнате" },
-            { "left": "live alone", "right": "жить одному" }
+            {
+              "left": "boyfriend",
+              "right": "парень"
+            },
+            {
+              "left": "girlfriend",
+              "right": "девушка"
+            },
+            {
+              "left": "roommate",
+              "right": "сосед по комнате"
+            },
+            {
+              "left": "live alone",
+              "right": "жить одному"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "boyfriend",
+              "right": "жігіт"
+            },
+            {
+              "left": "girlfriend",
+              "right": "қыз"
+            },
+            {
+              "left": "roommate",
+              "right": "бөлмелес көрші"
+            },
+            {
+              "left": "live alone",
+              "right": "жалғыз тұру"
+            }
           ],
           "explain_ru": "Boyfriend — парень, girlfriend — девушка, roommate — сосед по комнате, live alone — жить одному.",
+          "explain_kk": "Boyfriend — жігіт, girlfriend — қыз, roommate — бөлмелес көрші, live alone — жалғыз тұру.",
           "audio": null
         },
         {
@@ -329,13 +492,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "age", "right": "возраст" },
-            { "left": "busy", "right": "занятой" },
-            { "left": "happy", "right": "счастливый" },
-            { "left": "together", "right": "вместе" }
+            {
+              "left": "age",
+              "right": "возраст"
+            },
+            {
+              "left": "busy",
+              "right": "занятой"
+            },
+            {
+              "left": "happy",
+              "right": "счастливый"
+            },
+            {
+              "left": "together",
+              "right": "вместе"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "age",
+              "right": "жас"
+            },
+            {
+              "left": "busy",
+              "right": "қолы бос емес"
+            },
+            {
+              "left": "happy",
+              "right": "бақытты"
+            },
+            {
+              "left": "together",
+              "right": "бірге"
+            }
           ],
           "explain_ru": "Age — возраст, busy — занятой, happy — счастливый, together — вместе.",
+          "explain_kk": "Age — жас, busy — қолы бос емес, happy — бақытты, together — бірге.",
           "audio": null
         },
         {
@@ -343,10 +538,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я живу один»:",
+          "prompt_kk": "«Мен жалғыз тұрамын» сөйлемін құрастырыңыз:",
           "source_text": "Я живу один.",
-          "bank": ["alone", "I", "live"],
-          "accepted": ["I live alone"],
+          "source_text_kk": "Мен жалғыз тұрамын.",
+          "bank": [
+            "alone",
+            "I",
+            "live"
+          ],
+          "accepted": [
+            "I live alone"
+          ],
           "explain_ru": "Live alone — жить одному.",
+          "explain_kk": "Live alone — жалғыз тұру.",
           "audio": null
         },
         {
@@ -354,9 +558,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "They is married.",
-          "accepted": ["They are married."],
+          "accepted": [
+            "They are married."
+          ],
           "explain_ru": "С they используется форма are: They are married.",
+          "explain_kk": "they есімдігімен are формасы қолданылады: They are married.",
           "audio": null
         },
         {
@@ -364,9 +572,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на английский «свободное время»:",
+          "prompt_kk": "«бос уақыт» тіркесін ағылшыншаға аударыңыз:",
           "source_text": "свободное время",
-          "accepted": ["free time"],
+          "source_text_kk": "бос уақыт",
+          "accepted": [
+            "free time"
+          ],
           "explain_ru": "Free time — свободное время.",
+          "explain_kk": "Free time — бос уақыт.",
           "audio": null
         }
       ]
@@ -378,27 +591,58 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Алекс: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Алекс: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Alex is 25 years old. He is single. He has a roommate. They are busy, but they are happy together.",
           "questions": [
             {
               "question_ru": "Сколько Алексу лет?",
-              "options": ["25", "22", "30", "19"],
+              "question_kk": "Алекс неше жаста?",
+              "options": [
+                "25",
+                "22",
+                "30",
+                "19"
+              ],
               "correct_index": 0,
-              "accepted": ["25", "двадцать пять"]
+              "accepted": [
+                "25",
+                "двадцать пять"
+              ],
+              "accepted_kk": [
+                "25",
+                "жиырма бес"
+              ]
             },
             {
               "question_ru": "С кем живёт Алекс?",
+              "question_kk": "Алекс кіммен тұрады?",
               "options": [
                 "с соседом по комнате",
                 "с женой",
                 "с родителями",
                 "один"
               ],
+              "options_kk": [
+                "бөлмелес көршісімен",
+                "әйелімен",
+                "ата-анасымен",
+                "жалғыз"
+              ],
               "correct_index": 0,
-              "accepted": ["с соседом", "с соседом по комнате", "roommate"]
+              "accepted": [
+                "с соседом",
+                "с соседом по комнате",
+                "roommate"
+              ],
+              "accepted_kk": [
+                "бөлмелес көршісімен",
+                "көршісімен",
+                "roommate"
+              ]
             }
           ],
           "explain_ru": "Alex is 25 years old — Алексу 25 лет; He has a roommate — У него есть сосед по комнате.",
+          "explain_kk": "Alex is 25 years old — Алекс 25 жаста; He has a roommate — Оның бөлмелес көршісі бар.",
           "audio": null
         },
         {
@@ -406,10 +650,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «live alone»:",
+          "prompt_kk": "«live alone» тіркесінің аудармасын таңдаңыз:",
           "question_text": "live alone",
-          "options": ["жить одному", "жить вместе", "быть занятым", "быть счастливым"],
+          "options": [
+            "жить одному",
+            "жить вместе",
+            "быть занятым",
+            "быть счастливым"
+          ],
+          "options_kk": [
+            "жалғыз тұру",
+            "бірге тұру",
+            "қолы бос болмау",
+            "бақытты болу"
+          ],
           "correct_index": 0,
           "explain_ru": "Live alone — жить одному.",
+          "explain_kk": "Live alone — жалғыз тұру.",
           "audio": null
         },
         {
@@ -417,10 +674,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «free time»:",
+          "prompt_kk": "«free time» тіркесінің аудармасын таңдаңыз:",
           "question_text": "free time",
-          "options": ["свободное время", "возраст", "рабочий день", "хорошее время"],
+          "options": [
+            "свободное время",
+            "возраст",
+            "рабочий день",
+            "хорошее время"
+          ],
+          "options_kk": [
+            "бос уақыт",
+            "жас",
+            "жұмыс күні",
+            "жақсы уақыт"
+          ],
           "correct_index": 0,
           "explain_ru": "Free time — свободное время.",
+          "explain_kk": "Free time — бос уақыт.",
           "audio": null
         },
         {
@@ -428,10 +698,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «born»:",
+          "prompt_kk": "«born» сөзінің аудармасын таңдаңыз:",
           "question_text": "born",
-          "options": ["рождённый", "занятой", "женатый", "счастливый"],
+          "options": [
+            "рождённый",
+            "занятой",
+            "женатый",
+            "счастливый"
+          ],
+          "options_kk": [
+            "туған (дүниеге келген)",
+            "қолы бос емес",
+            "үйленген",
+            "бақытты"
+          ],
           "correct_index": 0,
           "explain_ru": "Born — рождённый (I was born in... — я родился в...).",
+          "explain_kk": "Born — туған (I was born in... — мен ... тудым).",
           "audio": null
         },
         {
@@ -439,10 +722,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «boyfriend»:",
+          "prompt_kk": "«boyfriend» сөзінің аудармасын таңдаңыз:",
           "question_text": "boyfriend",
-          "options": ["парень", "девушка", "сосед по комнате", "брат"],
+          "options": [
+            "парень",
+            "девушка",
+            "сосед по комнате",
+            "брат"
+          ],
+          "options_kk": [
+            "жігіт (сүйіктісі)",
+            "қыз (сүйіктісі)",
+            "бөлмелес көрші",
+            "аға"
+          ],
           "correct_index": 0,
           "explain_ru": "Boyfriend — парень.",
+          "explain_kk": "Boyfriend — жігіт.",
           "audio": null
         },
         {
@@ -450,10 +746,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «girlfriend»:",
+          "prompt_kk": "«girlfriend» сөзінің аудармасын таңдаңыз:",
           "question_text": "girlfriend",
-          "options": ["девушка", "парень", "сестра", "жена"],
+          "options": [
+            "девушка",
+            "парень",
+            "сестра",
+            "жена"
+          ],
+          "options_kk": [
+            "қыз (сүйіктісі)",
+            "жігіт (сүйіктісі)",
+            "әпке",
+            "әйел"
+          ],
           "correct_index": 0,
           "explain_ru": "Girlfriend — девушка.",
+          "explain_kk": "Girlfriend — қыз.",
           "audio": null
         },
         {
@@ -461,10 +770,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «age»:",
+          "prompt_kk": "«age» сөзінің аудармасын таңдаңыз:",
           "question_text": "age",
-          "options": ["возраст", "имя", "фамилия", "страна"],
+          "options": [
+            "возраст",
+            "имя",
+            "фамилия",
+            "страна"
+          ],
+          "options_kk": [
+            "жас",
+            "есім",
+            "тегі",
+            "ел"
+          ],
           "correct_index": 0,
           "explain_ru": "Age — возраст.",
+          "explain_kk": "Age — жас.",
           "audio": null
         },
         {
@@ -472,16 +794,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте анкету и ответьте на вопрос:",
+          "prompt_kk": "Сауалнаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Name: Emma. Age: 24. Born in: Turkey. Status: married. Free time: dance and travel with her husband.",
           "questions": [
             {
               "question_ru": "Где родилась Эмма?",
-              "options": ["в Турции", "в Англии", "в Германии", "в России"],
+              "question_kk": "Эмма қайда туған?",
+              "options": [
+                "в Турции",
+                "в Англии",
+                "в Германии",
+                "в России"
+              ],
+              "options_kk": [
+                "Түркияда",
+                "Англияда",
+                "Германияда",
+                "Ресейде"
+              ],
               "correct_index": 0,
-              "accepted": ["в Турции", "Turkey"]
+              "accepted": [
+                "в Турции",
+                "Turkey"
+              ],
+              "accepted_kk": [
+                "Түркияда",
+                "Turkey"
+              ]
             }
           ],
           "explain_ru": "Born in: Turkey — родилась в Турции.",
+          "explain_kk": "Born in: Turkey — Түркияда туған.",
           "audio": null
         }
       ]

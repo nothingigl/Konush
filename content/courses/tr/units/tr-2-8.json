@@ -5,6 +5,7 @@
   "order": 8,
   "slug": "2-8-times-of-day-and-days",
   "title_ru": "Время суток и дни",
+  "title_kk": "Тәулік уақыты және күндер",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-8-w01",
       "text": "dakika",
       "ru": "минута",
+      "kk": "минут",
       "audio": "tr/2-8/w01.mp3"
     },
     {
       "id": "tr-2-8-w02",
       "text": "saniye",
       "ru": "секунда",
+      "kk": "секунд",
       "audio": "tr/2-8/w02.mp3"
     },
     {
       "id": "tr-2-8-w03",
       "text": "sabah",
       "ru": "утро",
+      "kk": "таң",
       "audio": "tr/2-8/w03.mp3"
     },
     {
       "id": "tr-2-8-w04",
       "text": "öğle",
       "ru": "полдень",
+      "kk": "түс (тал түс)",
       "audio": "tr/2-8/w04.mp3"
     },
     {
       "id": "tr-2-8-w05",
       "text": "akşam",
       "ru": "вечер",
+      "kk": "кеш",
       "audio": "tr/2-8/w05.mp3"
     },
     {
       "id": "tr-2-8-w06",
       "text": "gece",
       "ru": "ночь",
+      "kk": "түн",
       "audio": "tr/2-8/w06.mp3"
     },
     {
       "id": "tr-2-8-w07",
       "text": "bugün",
       "ru": "сегодня",
+      "kk": "бүгін",
       "audio": "tr/2-8/w07.mp3"
     },
     {
       "id": "tr-2-8-w08",
       "text": "yarın",
       "ru": "завтра",
+      "kk": "ертең",
       "audio": "tr/2-8/w08.mp3"
     },
     {
       "id": "tr-2-8-w09",
       "text": "dün",
       "ru": "вчера",
+      "kk": "кеше",
       "audio": "tr/2-8/w09.mp3"
     },
     {
       "id": "tr-2-8-w10",
       "text": "erken",
       "ru": "рано",
+      "kk": "ерте",
       "audio": "tr/2-8/w10.mp3"
     },
     {
       "id": "tr-2-8-w11",
       "text": "geç",
       "ru": "поздно",
+      "kk": "кеш (уақыт)",
       "audio": "tr/2-8/w11.mp3"
     },
     {
       "id": "tr-2-8-w12",
       "text": "şimdi",
       "ru": "сейчас",
+      "kk": "қазір",
       "audio": "tr/2-8/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой день: расскажите распорядок суток вслух:",
+          "prompt_kk": "Менің күнім: тәулік тәртібіңізді дауыстап айтып беріңіз:",
           "target_text": "Sabah erken kalkıyorum. Öğlen yemek yiyorum. Akşam film izliyorum. Gece geç yatıyorum.",
           "translation_ru": "Утром я встаю рано. В полдень я ем. Вечером я смотрю фильм. Ночью я ложусь поздно.",
+          "translation_kk": "Таңертең ерте тұрамын. Түсте тамақ ішемін. Кешке фильм көремін. Түнде кеш жатамын.",
           "explain_ru": "Sabah (утро), öğle/öğlen (полдень / в полдень), akşam (вечер), gece (ночь); erken (рано) ↔ geç (поздно).",
+          "explain_kk": "Sabah (таң), öğle/öğlen (түс / түсте), akşam (кеш), gece (түн); erken (ерте) ↔ geç (кеш).",
           "audio": "tr/2-8/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите три дня подряд: «вчера, сегодня, завтра»:",
+          "prompt_kk": "Үш күнді қатарынан атаңыз: «кеше, бүгін, ертең»:",
           "target_text": "dün, bugün, yarın",
           "translation_ru": "вчера, сегодня, завтра",
+          "translation_kk": "кеше, бүгін, ертең",
           "explain_ru": "Dün (вчера), bugün (сегодня, от bu + gün — «этот день»), yarın (завтра).",
+          "explain_kk": "Dün (кеше), bugün (бүгін, bu + gün — «бұл күн»), yarın (ертең).",
           "audio": "tr/2-8/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите подождать одну минуту или секунду:",
+          "prompt_kk": "Бір минут немесе он секунд күтуді өтініңіз:",
           "target_text": "Bir dakika lütfen! On saniye bekliyorum.",
           "translation_ru": "Одну минуту, пожалуйста! Я жду десять секунд.",
+          "translation_kk": "Бір минут, өтінемін! Он секунд күтемін.",
           "explain_ru": "Dakika — минута, saniye — секунда. «Bir dakika!» — очень частая живая фраза.",
+          "explain_kk": "Dakika — минут, saniye — секунд. «Bir dakika!» — күнделікті өмірде өте жиі айтылатын тіркес.",
           "audio": "tr/2-8/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы делаете сейчас и что завтра:",
+          "prompt_kk": "Қазір не істеп жатқаныңызды және ертең не істейтініңізді айтыңыз:",
           "target_text": "Şimdi kahvaltı yapıyorum. Yarın sabah okula gidiyorum.",
           "translation_ru": "Сейчас я делаю завтрак. Завтра утром я иду в школу.",
+          "translation_kk": "Қазір таңғы ас дайындап жатырмын. Ертең таңертең мектепке барамын.",
           "explain_ru": "Şimdi — сейчас, yarın sabah — завтра утром.",
+          "explain_kk": "Şimdi — қазір, yarın sabah — ертең таңертең.",
           "audio": "tr/2-8/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про погоду сегодня и вчера:",
+          "prompt_kk": "Бүгінгі және кешегі ауа райы туралы айтыңыз:",
           "target_text": "Bugün hava sıcak. Dün hava soğuktu.",
           "translation_ru": "Сегодня погода тёплая (жаркая). Вчера погода была холодной.",
+          "translation_kk": "Бүгін ауа райы ыстық. Кеше ауа райы суық болды.",
           "explain_ru": "Bugün — сегодня, dün — вчера.",
+          "explain_kk": "Bugün — бүгін, dün — кеше.",
           "audio": "tr/2-8/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Сравните «рано» и «поздно»:",
+          "prompt_kk": "«Ерте» мен «кеш» сөздерін салыстырыңыз:",
           "target_text": "Şimdi çok erken. Gece çok geç.",
           "translation_ru": "Сейчас очень рано. Ночью очень поздно.",
+          "translation_kk": "Қазір өте ерте. Түнде өте кеш.",
           "explain_ru": "Erken — рано, geç — поздно.",
+          "explain_kk": "Erken — ерте, geç — кеш.",
           "audio": "tr/2-8/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите все четыре времени суток по порядку:",
+          "prompt_kk": "Тәуліктің барлық төрт уақытын ретімен атаңыз:",
           "target_text": "sabah, öğle, akşam, gece",
           "translation_ru": "утро, полдень, вечер, ночь",
+          "translation_kk": "таң, түс, кеш, түн",
           "explain_ru": "В слове öğle буква ğ не читается, а слегка удлиняет ö.",
+          "explain_kk": "öğle сөзіндегі ğ дыбысы оқылмайды, алдындағы ö дыбысын сәл созады.",
           "audio": "tr/2-8/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В одной минуте шестьдесят секунд»:",
+          "prompt_kk": "Айтыңыз: «Бір минутта алпыс секунд бар»:",
           "target_text": "Bir dakikada altmış saniye var.",
           "translation_ru": "В одной минуте есть шестьдесят секунд.",
+          "translation_kk": "Бір минутта алпыс секунд бар.",
           "explain_ru": "Dakika + -da → dakikada (в минуте); altmış saniye — 60 секунд.",
+          "explain_kk": "Dakika + -da → dakikada (минутта); altmış saniye — 60 секунд.",
           "audio": "tr/2-8/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Когда? Прослушайте аудио: когда говорящий лёг спать и когда встал?",
+          "prompt_kk": "Қашан? Аудионы тыңдаңыз: сөйлеуші қашан ұйықтап, қашан оянды?",
           "transcript": "Dün gece geç yattım. Bugün sabah erken kalktım. Şimdi çok yorgunum.",
           "options": [
             "Вчера поздно ночью лёг, сегодня рано утром встал",
@@ -180,8 +218,15 @@
             "Завтра рано утром встаёт, сейчас не устал",
             "В полдень спал, вечером смотрел фильм"
           ],
+          "options_kk": [
+            "Кеше түнде кеш жатты, бүгін таңертең ерте тұрды",
+            "Кеше кешке ерте жатты, бүгін кеш тұрды",
+            "Ертең таңертең ерте тұрады, қазір шаршамаған",
+            "Түсте ұйықтады, кешке фильм көрді"
+          ],
           "correct_index": 0,
           "explain_ru": "Dün gece geç yattım (вчера ночью поздно лёг), bugün sabah erken kalktım (сегодня утром рано встал), şimdi çok yorgunum (сейчас я очень устал).",
+          "explain_kk": "Dün gece geç yattım (кеше түнде кеш жаттым), bugün sabah erken kalktım (бүгін таңертең ерте тұрдым), şimdi çok yorgunum (қазір өте шаршадым).",
           "audio": "tr/2-8/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «завтра»:",
+          "prompt_kk": "Тыңдап, «ертең» сөзін түрікше жазыңыз:",
           "transcript": "yarın",
           "accepted": [
             "yarın"
           ],
           "explain_ru": "Yarın — завтра (с буквой ı без точки).",
+          "explain_kk": "Yarın — ертең (нүктесіз ı әрпімен).",
           "audio": "tr/2-8/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «сейчас»:",
+          "prompt_kk": "Тыңдап, «қазір» сөзін түрікше жазыңыз:",
           "transcript": "şimdi",
           "accepted": [
             "şimdi"
           ],
           "explain_ru": "Şimdi — сейчас.",
+          "explain_kk": "Şimdi — қазір.",
           "audio": "tr/2-8/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько минут ждёт говорящий?",
+          "prompt_kk": "Сөйлеуші неше минут күтіп тұр?",
           "transcript": "Yirmi dakika bekliyorum ama arkadaşım gelmiyor.",
           "options": [
             "20 минут (yirmi dakika)",
@@ -220,8 +270,15 @@
             "10 минут (on dakika)",
             "30 минут (otuz dakika)"
           ],
+          "options_kk": [
+            "20 минут (yirmi dakika)",
+            "20 секунд (yirmi saniye)",
+            "10 минут (on dakika)",
+            "30 минут (otuz dakika)"
+          ],
           "correct_index": 0,
           "explain_ru": "Yirmi dakika — двадцать минут.",
+          "explain_kk": "Yirmi dakika — жиырма минут.",
           "audio": "tr/2-8/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «минута»:",
+          "prompt_kk": "Тыңдап, «минут» сөзін түрікше жазыңыз:",
           "transcript": "dakika",
           "accepted": [
             "dakika"
           ],
           "explain_ru": "Dakika — минута.",
+          "explain_kk": "Dakika — минут.",
           "audio": "tr/2-8/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «секунда»:",
+          "prompt_kk": "Тыңдап, «секунд» сөзін түрікше жазыңыз:",
           "transcript": "saniye",
           "accepted": [
             "saniye"
           ],
           "explain_ru": "Saniye — секунда.",
+          "explain_kk": "Saniye — секунд.",
           "audio": "tr/2-8/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда Али пойдёт в музей?",
+          "prompt_kk": "Али мұражайға қашан барады?",
           "transcript": "Ali bugün parka gidiyor. Yarın öğle müzeye gidiyor.",
           "options": [
             "Завтра в полдень (yarın öğle)",
@@ -260,8 +322,15 @@
             "Вчера вечером",
             "Сейчас"
           ],
+          "options_kk": [
+            "Ертең түсте (yarın öğle)",
+            "Бүгін таңертең",
+            "Кеше кешке",
+            "Қазір"
+          ],
           "correct_index": 0,
           "explain_ru": "Yarın öğle müzeye gidiyor — Завтра в полдень он идёт в музей.",
+          "explain_kk": "Yarın öğle müzeye gidiyor — Ертең түсте мұражайға барады.",
           "audio": "tr/2-8/ls-07.mp3"
         },
         {
@@ -269,11 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «вчера»:",
+          "prompt_kk": "Тыңдап, «кеше» сөзін түрікше жазыңыз:",
           "transcript": "dün",
           "accepted": [
             "dün"
           ],
           "explain_ru": "Dün — вчера.",
+          "explain_kk": "Dün — кеше.",
           "audio": "tr/2-8/ls-08.mp3"
         }
       ]
@@ -285,6 +356,7 @@
           "type": "order_items",
           "origin": "source",
           "prompt_ru": "Порядок суток: расставьте части дня от утра к ночи:",
+          "prompt_kk": "Тәулік реті: күн бөліктерін таңнан түнге қарай орналастырыңыз:",
           "items_shuffled": [
             "akşam",
             "sabah",
@@ -298,6 +370,7 @@
             "gece"
           ],
           "explain_ru": "Sabah (утро) → öğle (полдень) → akşam (вечер) → gece (ночь).",
+          "explain_kk": "Sabah (таң) → öğle (түс) → akşam (кеш) → gece (түн).",
           "audio": null
         },
         {
@@ -305,12 +378,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите слово «сегодня»: «___ hava güzel.» (Сегодня погода хорошая)",
+          "prompt_kk": "«Бүгін» сөзін жазыңыз: «___ hava güzel.» (Бүгін ауа райы жақсы)",
           "source_text": "___ hava güzel.",
           "accepted": [
             "Bugün",
             "Bugün hava güzel"
           ],
           "explain_ru": "Bugün hava güzel — Сегодня погода хорошая.",
+          "explain_kk": "Bugün hava güzel — Бүгін ауа райы жақсы.",
           "audio": null
         },
         {
@@ -318,6 +393,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с их русским переводом (1/2):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
             {
               "left": "dakika",
@@ -336,7 +412,26 @@
               "right": "поздно"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "dakika",
+              "right": "минут"
+            },
+            {
+              "left": "saniye",
+              "right": "секунд"
+            },
+            {
+              "left": "erken",
+              "right": "ерте"
+            },
+            {
+              "left": "geç",
+              "right": "кеш"
+            }
+          ],
           "explain_ru": "Dakika, saniye, erken, geç.",
+          "explain_kk": "Dakika, saniye, erken, geç.",
           "audio": null
         },
         {
@@ -344,6 +439,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с их русским переводом (2/2):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
             {
               "left": "dün",
@@ -362,7 +458,26 @@
               "right": "сейчас"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "dün",
+              "right": "кеше"
+            },
+            {
+              "left": "bugün",
+              "right": "бүгін"
+            },
+            {
+              "left": "yarın",
+              "right": "ертең"
+            },
+            {
+              "left": "şimdi",
+              "right": "қазір"
+            }
+          ],
           "explain_ru": "Dün, bugün, yarın, şimdi.",
+          "explain_kk": "Dün, bugün, yarın, şimdi.",
           "audio": null
         },
         {
@@ -370,7 +485,9 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Сейчас я пью горячий чай» (içiyorum — пью):",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Қазір мен ыстық шай ішіп отырмын» (içiyorum — ішіп отырмын):",
           "source_text": "Сейчас я пью горячий чай.",
+          "source_text_kk": "Қазір мен ыстық шай ішіп отырмын.",
           "bank": [
             "içiyorum",
             "çay",
@@ -381,6 +498,7 @@
             "Şimdi sıcak çay içiyorum"
           ],
           "explain_ru": "Şimdi sıcak çay içiyorum — Сейчас я пью горячий чай.",
+          "explain_kk": "Şimdi sıcak çay içiyorum — Қазір мен ыстық шай ішіп отырмын.",
           "audio": null
         },
         {
@@ -388,11 +506,13 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите антоним к слову «erken» («рано»): «Sabah erken değil, ___»",
+          "prompt_kk": "«erken» («ерте») сөзінің антонимін жазыңыз: «Sabah erken değil, ___»",
           "source_text": "erken ↔ ?",
           "accepted": [
             "geç"
           ],
           "explain_ru": "Erken (рано) ↔ geç (поздно).",
+          "explain_kk": "Erken (ерте) ↔ geç (кеш).",
           "audio": null
         },
         {
@@ -400,11 +520,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: слово «сегодня» пишется слитно и с буквой ü («Сегодня рынок открыт»):",
+          "prompt_kk": "Қатені түзет: «бүгін» сөзі бірге және ü әрпімен жазылады («Бүгін базар ашық»):",
           "buggy_text": "Bu gun market açık.",
           "accepted": [
             "Bugün market açık."
           ],
           "explain_ru": "Bugün («сегодня») всегда пишется слитно и с буквой ü.",
+          "explain_kk": "Bugün («бүгін») әрқашан бірге және ü әрпімен жазылады.",
           "audio": null
         },
         {
@@ -412,6 +534,7 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не относится ко времени):",
+          "prompt_kk": "Артығын табыңыз (уақытқа қатысы жоқ):",
           "items": [
             "sabah",
             "akşam",
@@ -420,6 +543,7 @@
           ],
           "odd_index": 3,
           "explain_ru": "Eldiven — перчатки, а sabah, akşam, gece — времена суток.",
+          "explain_kk": "Eldiven — қолғап, ал sabah, akşam, gece — тәулік уақыттары.",
           "audio": null
         }
       ]
@@ -431,24 +555,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Расписание. Прочитайте план дня и ответьте на вопрос:",
+          "prompt_kk": "Күн тәртібі. Күн жоспарын оқып, сұраққа жауап беріңіз:",
           "passage": "Sabah: ders (урок). Öğle: yemek (еда). Akşam: film. Gece: uyku (сон).",
+          "passage_kk": "Sabah: ders (сабақ). Öğle: yemek (тамақ). Akşam: film. Gece: uyku (ұйқы).",
           "questions": [
             {
               "question_ru": "Когда по расписанию фильм?",
+              "question_kk": "Кесте бойынша фильм қашан?",
               "options": [
                 "вечером (akşam)",
                 "утром (sabah)",
                 "в полдень (öğle)",
                 "ночью (gece)"
               ],
+              "options_kk": [
+                "кешке (akşam)",
+                "таңертең (sabah)",
+                "түсте (öğle)",
+                "түнде (gece)"
+              ],
               "correct_index": 0,
               "accepted": [
                 "вечером",
+                "akşam"
+              ],
+              "accepted_kk": [
+                "кешке",
                 "akşam"
               ]
             }
           ],
           "explain_ru": "Akşam: film — Вечером: фильм.",
+          "explain_kk": "Akşam: film — Кешке: фильм.",
           "audio": null
         },
         {
@@ -456,6 +594,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая единица времени самая короткая?",
+          "prompt_kk": "Ең қысқа уақыт бірлігі қайсысы?",
           "question_text": "saat / dakika / saniye",
           "options": [
             "saniye (секунда)",
@@ -463,8 +602,15 @@
             "saat (час)",
             "sabah (утро)"
           ],
+          "options_kk": [
+            "saniye (секунд)",
+            "dakika (минут)",
+            "saat (сағат)",
+            "sabah (таң)"
+          ],
           "correct_index": 0,
           "explain_ru": "Saniye (секунда) < dakika (минута) < saat (час).",
+          "explain_kk": "Saniye (секунд) < dakika (минут) < saat (сағат).",
           "audio": null
         },
         {
@@ -472,6 +618,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «yarın»:",
+          "prompt_kk": "«yarın» сөзінің аудармасын таңдаңыз:",
           "question_text": "yarın",
           "options": [
             "завтра",
@@ -479,8 +626,15 @@
             "сегодня",
             "сейчас"
           ],
+          "options_kk": [
+            "ертең",
+            "кеше",
+            "бүгін",
+            "қазір"
+          ],
           "correct_index": 0,
           "explain_ru": "Yarın — завтра.",
+          "explain_kk": "Yarın — ертең.",
           "audio": "tr/2-8/w08.mp3"
         },
         {
@@ -488,25 +642,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сообщение и ответьте на вопрос:",
+          "prompt_kk": "Хабарламаны оқып, сұраққа жауап беріңіз:",
           "passage": "Merhaba! Ben şimdi istasyonda bekliyorum. On dakika sonra (через 10 минут) otele gidiyorum. Yarın sabah erken havaalanına gidiyorum.",
+          "passage_kk": "Merhaba! Ben şimdi istasyonda bekliyorum. On dakika sonra (10 минуттан кейін) otele gidiyorum. Yarın sabah erken havaalanına gidiyorum.",
           "questions": [
             {
               "question_ru": "Когда автор едет в аэропорт (havaalanına)?",
+              "question_kk": "Автор әуежайға (havaalanına) қашан барады?",
               "options": [
                 "завтра рано утром (yarın sabah erken)",
                 "сегодня вечером",
                 "через 10 минут",
                 "вчера ночью"
               ],
+              "options_kk": [
+                "ертең таңертең ерте (yarın sabah erken)",
+                "бүгін кешке",
+                "10 минуттан кейін",
+                "кеше түнде"
+              ],
               "correct_index": 0,
               "accepted": [
                 "завтра рано утром",
                 "завтра утром",
                 "yarın sabah erken"
+              ],
+              "accepted_kk": [
+                "ертең таңертең ерте",
+                "ертең таңертең",
+                "yarın sabah erken"
               ]
             }
           ],
           "explain_ru": "Yarın sabah erken havaalanına gidiyorum — Завтра рано утром я еду в аэропорт.",
+          "explain_kk": "Yarın sabah erken havaalanına gidiyorum — Ертең таңертең ерте әуежайға барамын.",
           "audio": null
         },
         {
@@ -514,11 +683,16 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «полдень»:",
+          "prompt_kk": "«Түс (тал түс)» сөзін есте сақтаңыз:",
           "target_text": "öğle",
           "translation_ru": "полдень",
+          "translation_kk": "түс (тал түс)",
           "example_text": "Öğle yemeği (обед) çok lezzetli.",
+          "example_text_kk": "Öğle yemeği (түскі ас) çok lezzetli.",
           "example_ru": "Обед очень вкусный.",
+          "example_kk": "Түскі ас өте дәмді.",
           "explain_ru": "Öğle — полдень; öğlen — в полдень.",
+          "explain_kk": "Öğle — түс; öğlen — түсте.",
           "audio": "tr/2-8/w04.mp3"
         },
         {
@@ -526,6 +700,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает фраза «Çok geç, iyi geceler!»?",
+          "prompt_kk": "«Çok geç, iyi geceler!» тіркесі нені білдіреді?",
           "question_text": "Çok geç, iyi geceler!",
           "options": [
             "Очень поздно, спокойной ночи!",
@@ -533,8 +708,15 @@
             "Сейчас полдень, добрый день!",
             "Вчера было холодно!"
           ],
+          "options_kk": [
+            "Өте кеш болды, қайырлы түн!",
+            "Өте ерте, қайырлы таң!",
+            "Қазір түс, қайырлы күн!",
+            "Кеше суық болды!"
+          ],
           "correct_index": 0,
           "explain_ru": "Geç — поздно, iyi geceler — спокойной ночи.",
+          "explain_kk": "Geç — кеш, iyi geceler — қайырлы түн.",
           "audio": null
         },
         {
@@ -542,6 +724,7 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте дни в хронологическом порядке («вчера → сегодня → завтра»):",
+          "prompt_kk": "Күндерді хронологиялық ретпен орналастырыңыз («кеше → бүгін → ертең»):",
           "items_shuffled": [
             "yarın",
             "dün",
@@ -553,6 +736,7 @@
             "yarın"
           ],
           "explain_ru": "Dün (вчера) → bugün (сегодня) → yarın (завтра).",
+          "explain_kk": "Dün (кеше) → bugün (бүгін) → yarın (ертең).",
           "audio": null
         },
         {
@@ -560,6 +744,7 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте единицы времени от меньшей к большей:",
+          "prompt_kk": "Уақыт бірліктерін кішіден үлкенге қарай орналастырыңыз:",
           "items_shuffled": [
             "saat",
             "saniye",
@@ -571,6 +756,7 @@
             "saat"
           ],
           "explain_ru": "Saniye (секунда) < dakika (минута) < saat (час).",
+          "explain_kk": "Saniye (секунд) < dakika (минут) < saat (сағат).",
           "audio": null
         }
       ]

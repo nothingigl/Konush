@@ -12,73 +12,85 @@
       "id": "tr-3-24-w01",
       "text": "yapılmak",
       "ru": "делаться",
-      "audio": "tr/3-24/w01.mp3"
+      "audio": "tr/3-24/w01.mp3",
+      "kk": "жасалу"
     },
     {
       "id": "tr-3-24-w02",
       "text": "açılmak",
       "ru": "открываться",
-      "audio": "tr/3-24/w02.mp3"
+      "audio": "tr/3-24/w02.mp3",
+      "kk": "ашылу"
     },
     {
       "id": "tr-3-24-w03",
       "text": "kapanmak",
       "ru": "закрываться",
-      "audio": "tr/3-24/w03.mp3"
+      "audio": "tr/3-24/w03.mp3",
+      "kk": "жабылу"
     },
     {
       "id": "tr-3-24-w04",
       "text": "kırılmak",
       "ru": "ломаться",
-      "audio": "tr/3-24/w04.mp3"
+      "audio": "tr/3-24/w04.mp3",
+      "kk": "сыну"
     },
     {
       "id": "tr-3-24-w05",
       "text": "satılmak",
       "ru": "продаваться",
-      "audio": "tr/3-24/w05.mp3"
+      "audio": "tr/3-24/w05.mp3",
+      "kk": "сатылу"
     },
     {
       "id": "tr-3-24-w06",
       "text": "gönderilmek",
       "ru": "отправляться",
-      "audio": "tr/3-24/w06.mp3"
+      "audio": "tr/3-24/w06.mp3",
+      "kk": "жіберілу"
     },
     {
       "id": "tr-3-24-w07",
       "text": "bulunmak",
       "ru": "находиться",
-      "audio": "tr/3-24/w07.mp3"
+      "audio": "tr/3-24/w07.mp3",
+      "kk": "орналасу, табылу"
     },
     {
       "id": "tr-3-24-w08",
       "text": "kurulmak",
       "ru": "основываться",
-      "audio": "tr/3-24/w08.mp3"
+      "audio": "tr/3-24/w08.mp3",
+      "kk": "құрылу, негізі қалану"
     },
     {
       "id": "tr-3-24-w09",
       "text": "yazılmak",
       "ru": "писаться",
-      "audio": "tr/3-24/w09.mp3"
+      "audio": "tr/3-24/w09.mp3",
+      "kk": "жазылу"
     },
     {
       "id": "tr-3-24-w10",
       "text": "söylenmek",
       "ru": "говориться",
-      "audio": "tr/3-24/w10.mp3"
+      "audio": "tr/3-24/w10.mp3",
+      "kk": "айтылу"
     },
     {
       "id": "tr-3-24-w11",
       "text": "kırmak",
       "ru": "ломать",
-      "audio": "tr/3-24/w11.mp3"
+      "audio": "tr/3-24/w11.mp3",
+      "kk": "сындыру"
     },
     {
       "id": "tr-3-24-w12",
       "text": "temizlenmek",
       "ru": "убираться",
-      "audio": "tr/3-24/w12.mp3"
+      "audio": "tr/3-24/w12.mp3",
+      "kk": "тазалану, жиналу"
     }
   ],
   "skills": {
@@ -92,7 +104,10 @@
           "target_text": "Burada çay satılır. Bu kapı sabah açılır.",
           "translation_ru": "Здесь продаётся чай. Эта дверь открывается утром.",
           "explain_ru": "Satılmak (продаваться) → satılır; açılmak (открываться) → açılır.",
-          "audio": "tr/3-24/sp-01.mp3"
+          "audio": "tr/3-24/sp-01.mp3",
+          "prompt_kk": "Маңдайша жазулар (1/2): ырықсыз етістегі хабарландыруларды дауыстап оқыңыз:",
+          "explain_kk": "Satılmak (сатылу) → satılır; açılmak (ашылу) → açılır. Қазақ тіліндегі ырықсыз етіс (-ыл/-іл) дәл осылай жасалады.",
+          "translation_kk": "Мұнда шай сатылады. Бұл есік таңертең ашылады."
         },
         {
           "id": "tr-3-24-sp-02",
@@ -102,7 +117,10 @@
           "target_text": "Türkiye'de Türkçe konuşulur. Bu şehirde eski bir cami bulunuyor.",
           "translation_ru": "В Турции говорят по-турецки. В этом городе находится старая мечеть (cami).",
           "explain_ru": "Konuşmak → konuşulur (говорится); bulunmak (находиться) → bulunuyor.",
-          "audio": "tr/3-24/sp-02.mp3"
+          "audio": "tr/3-24/sp-02.mp3",
+          "prompt_kk": "Маңдайша жазулар (2/2): тіл мен көрікті жер туралы сөйлемдерді айтыңыз:",
+          "explain_kk": "Konuşmak → konuşulur (сөйленеді); bulunmak (орналасу, табылу) → bulunuyor.",
+          "translation_kk": "Түркияда түрікше сөйленеді (сөйлейді). Бұл қалада көне мешіт (cami) орналасқан."
         },
         {
           "id": "tr-3-24-sp-03",
@@ -112,7 +130,10 @@
           "target_text": "Market akşam dokuzda kapanır. Oda her gün temizlenir.",
           "translation_ru": "Магазин закрывается в девять вечера. Комната убирается каждый день.",
           "explain_ru": "Kapanmak (закрываться) → kapanır; temizlenmek (убираться) → temizlenir.",
-          "audio": "tr/3-24/sp-03.mp3"
+          "audio": "tr/3-24/sp-03.mp3",
+          "prompt_kk": "Дүкен сағат нешеде жабылатынын және бөлме қашан тазаланатынын айтыңыз:",
+          "explain_kk": "Kapanmak (жабылу) → kapanır; temizlenmek (тазалану) → temizlenir.",
+          "translation_kk": "Дүкен кешкі тоғызда жабылады. Бөлме күн сайын тазаланады."
         },
         {
           "id": "tr-3-24-sp-04",
@@ -122,7 +143,10 @@
           "target_text": "Bardak kırıldı. Ali bardağı kırmak istemedi.",
           "translation_ru": "Стакан разбился. Али не хотел разбивать стакан.",
           "explain_ru": "Kırmak — ломать/разбивать (актив), kırılmak — ломаться/разбиваться (пассив).",
-          "audio": "tr/3-24/sp-04.mp3"
+          "audio": "tr/3-24/sp-04.mp3",
+          "prompt_kk": "«Сындыру / сыну» етістіктерімен негізгі және ырықсыз етісті салыстырыңыз:",
+          "explain_kk": "Kırmak — сындыру (негізгі етіс), kırılmak — сыну (ырықсыз етіс).",
+          "translation_kk": "Стақан сынды. Али стақанды сындырғысы келмеді."
         },
         {
           "id": "tr-3-24-sp-05",
@@ -132,7 +156,10 @@
           "target_text": "Bu okul 1980'de kuruldu. Bu kelime böyle yazılır.",
           "translation_ru": "Эта школа была основана в 1980 году. Это слово пишется так.",
           "explain_ru": "Kurulmak (основываться) → kuruldu; yazılmak (писаться) → yazılır.",
-          "audio": "tr/3-24/sp-05.mp3"
+          "audio": "tr/3-24/sp-05.mp3",
+          "prompt_kk": "Мектеп қашан құрылғанын және бұл сөздің қалай жазылатынын айтыңыз:",
+          "explain_kk": "Kurulmak (құрылу) → kuruldu; yazılmak (жазылу) → yazılır.",
+          "translation_kk": "Бұл мектеп 1980 жылы құрылды. Бұл сөз осылай жазылады."
         },
         {
           "id": "tr-3-24-sp-06",
@@ -142,7 +169,10 @@
           "target_text": "Bu Türkçe nasıl söylenir? Mektup bugün gönderildi.",
           "translation_ru": "Как это говорится по-турецки? Письмо было отправлено сегодня.",
           "explain_ru": "Söylenmek (говориться) → söylenir; gönderilmek (отправляться) → gönderildi.",
-          "audio": "tr/3-24/sp-06.mp3"
+          "audio": "tr/3-24/sp-06.mp3",
+          "prompt_kk": "Бұл түрікше қалай айтылады деп сұраңыз:",
+          "explain_kk": "Söylenmek (айтылу) → söylenir; gönderilmek (жіберілу) → gönderildi.",
+          "translation_kk": "Бұл түрікше қалай айтылады? Хат бүгін жіберілді."
         },
         {
           "id": "tr-3-24-sp-07",
@@ -152,7 +182,10 @@
           "target_text": "yapılmak, açılmak, kapanmak, kırılmak, satılmak, gönderilmek",
           "translation_ru": "делаться, открываться, закрываться, ломаться, продаваться, отправляться",
           "explain_ru": "Аффикс пассива -ıl/-il/-ul/-ül (после гласной или l — -n/-ın/-in/-un/-ün).",
-          "audio": "tr/3-24/sp-07.mp3"
+          "audio": "tr/3-24/sp-07.mp3",
+          "prompt_kk": "Ырықсыз етістің алты етістігін анық айтыңыз (1/2):",
+          "explain_kk": "Ырықсыз етіс жұрнағы -ıl/-il/-ul/-ül (дауысты дыбыстан не l дыбысынан кейін — -n/-ın/-in/-un/-ün), қазақша -ыл/-іл/-л, -ын/-ін/-н жұрнақтарымен ұқсас.",
+          "translation_kk": "жасалу, ашылу, жабылу, сыну, сатылу, жіберілу"
         },
         {
           "id": "tr-3-24-sp-08",
@@ -162,7 +195,10 @@
           "target_text": "bulunmak, kurulmak, yazılmak, söylenmek, kırmak, temizlenmek",
           "translation_ru": "находиться, основываться, писаться, говориться, ломать, убираться",
           "explain_ru": "Обратите внимание: kırmak — активный глагол («ломать»), а остальные пять — пассивные.",
-          "audio": "tr/3-24/sp-08.mp3"
+          "audio": "tr/3-24/sp-08.mp3",
+          "prompt_kk": "Осы бөлімнің тағы алты етістігін анық айтыңыз (2/2):",
+          "explain_kk": "Назар аударыңыз: kırmak — негізгі етіс («сындыру»), ал қалған бесеуі — ырықсыз етіс.",
+          "translation_kk": "орналасу, құрылу, жазылу, айтылу, сындыру, тазалану"
         }
       ]
     },
@@ -182,7 +218,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Bu bina 1990'da yapıldı (от yapılmak — здание построили в 1990 году). Mektup gönderildi (от gönderilmek — письмо отправили).",
-          "audio": "tr/3-24/ls-01.mp3"
+          "audio": "tr/3-24/ls-01.mp3",
+          "prompt_kk": "Не болды? Жазбаны тыңдап, жауап беріңіз: не салынды және не жіберілді?",
+          "explain_kk": "Bu bina 1990'da yapıldı (yapılmak — ғимарат 1990 жылы салынды). Mektup gönderildi (gönderilmek — хат жіберілді).",
+          "options_kk": [
+            "ғимарат салынды; хат жіберілді",
+            "мектеп салынды; кітаптар жіберілді",
+            "есік жабылды; стақан сынды",
+            "мұражай құрылды; бөлме тазаланды"
+          ]
         },
         {
           "id": "tr-3-24-ls-02",
@@ -194,7 +238,9 @@
             "açılmak"
           ],
           "explain_ru": "Açılmak — открываться (от açmak + -ıl).",
-          "audio": "tr/3-24/ls-02.mp3"
+          "audio": "tr/3-24/ls-02.mp3",
+          "prompt_kk": "Тыңдап, «ашылу» етістігін түрікше жазыңыз:",
+          "explain_kk": "Açılmak — ашылу (açmak + -ıl)."
         },
         {
           "id": "tr-3-24-ls-03",
@@ -206,7 +252,9 @@
             "kapanmak"
           ],
           "explain_ru": "Kapanmak — закрываться.",
-          "audio": "tr/3-24/ls-03.mp3"
+          "audio": "tr/3-24/ls-03.mp3",
+          "prompt_kk": "Тыңдап, «жабылу» етістігін түрікше жазыңыз:",
+          "explain_kk": "Kapanmak — жабылу."
         },
         {
           "id": "tr-3-24-ls-04",
@@ -222,7 +270,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Kapandı (kapanmak — закрылся), temizlenecek (temizlenmek — будет убран), açılacak (açılmak — откроется).",
-          "audio": "tr/3-24/ls-04.mp3"
+          "audio": "tr/3-24/ls-04.mp3",
+          "prompt_kk": "Мұражаймен не болды?",
+          "explain_kk": "Kapandı (kapanmak — жабылды), temizlenecek (temizlenmek — тазаланады), açılacak (açılmak — ашылады).",
+          "options_kk": [
+            "Бесте жабылды; ертең таңертең тазаланады да, тоғызда ашылады",
+            "Бесте ашылды және түні бойы билет сатады",
+            "Бес жыл бұрын құрылды және жөндеуге жабылды",
+            "Вокзалдың жанында орналасқан және демалыссыз жұмыс істейді"
+          ]
         },
         {
           "id": "tr-3-24-ls-05",
@@ -234,7 +290,9 @@
             "satılmak"
           ],
           "explain_ru": "Satılmak — продаваться (от satmak + -ıl).",
-          "audio": "tr/3-24/ls-05.mp3"
+          "audio": "tr/3-24/ls-05.mp3",
+          "prompt_kk": "Тыңдап, «сатылу» етістігін түрікше жазыңыз:",
+          "explain_kk": "Satılmak — сатылу (satmak + -ıl)."
         },
         {
           "id": "tr-3-24-ls-06",
@@ -246,7 +304,9 @@
             "kırmak"
           ],
           "explain_ru": "Kırmak — ломать (актив); kırılmak — ломаться (пассив).",
-          "audio": "tr/3-24/ls-06.mp3"
+          "audio": "tr/3-24/ls-06.mp3",
+          "prompt_kk": "Тыңдап, «сындыру» етістігін түрікше жазыңыз:",
+          "explain_kk": "Kırmak — сындыру (негізгі етіс); kırılmak — сыну (ырықсыз етіс)."
         },
         {
           "id": "tr-3-24-ls-07",
@@ -262,7 +322,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Bulunuyor (от bulunmak — находится), 1950'de kuruldu (от kurulmak — была основана в 1950 году).",
-          "audio": "tr/3-24/ls-07.mp3"
+          "audio": "tr/3-24/ls-07.mp3",
+          "prompt_kk": "Көне кітапхана қайда орналасқан және қашан құрылған?",
+          "explain_kk": "Bulunuyor (bulunmak — орналасқан), 1950'de kuruldu (kurulmak — 1950 жылы құрылды).",
+          "options_kk": [
+            "Бұл қалада; 1950 жылы құрылған",
+            "Ауылда; 1990 жылы салынған",
+            "Теңіз жанында; кеше жабылған",
+            "Мектепте; поштамен жіберілген"
+          ]
         },
         {
           "id": "tr-3-24-ls-08",
@@ -274,7 +342,9 @@
             "Burada çay satılır."
           ],
           "explain_ru": "Burada çay satılır — Здесь продаётся чай (от satılmak).",
-          "audio": "tr/3-24/ls-08.mp3"
+          "audio": "tr/3-24/ls-08.mp3",
+          "prompt_kk": "Тыңдап, «Мұнда шай сатылады» сөйлемін жазыңыз:",
+          "explain_kk": "Burada çay satılır — Мұнда шай сатылады (satılmak етістігінен)."
         }
       ]
     },
@@ -308,7 +378,9 @@
             }
           ],
           "explain_ru": "Пассивные основы: açılmak → açıldı, yapılmak → yapıldı, satılmak → satıldı, gönderilmek → gönderildi, yazılmak → yazıldı.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Негізгі етістен ырықсыз етіске: әр етістікті оның өткен шақтағы ырықсыз тұлғасымен сәйкестендіріңіз:",
+          "explain_kk": "Ырықсыз негіздер: açılmak → açıldı, yapılmak → yapıldı, satılmak → satıldı, gönderilmek → gönderildi, yazılmak → yazıldı."
         },
         {
           "id": "tr-3-24-wr-02",
@@ -320,7 +392,9 @@
             "Kapı açıldı."
           ],
           "explain_ru": "Kapı açtı означает «дверь (кого-то) открыла»; для пассива нужен глагол açılmak → Kapı açıldı.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: мұнда ырықсыз етіспен «Есік ашылды» деп айту керек:",
+          "explain_kk": "Kapı açtı «есік (бірдеңені) ашты» деген мағына береді; ырықсыз етіс үшін açılmak етістігі керек → Kapı açıldı."
         },
         {
           "id": "tr-3-24-wr-03",
@@ -346,7 +420,27 @@
             }
           ],
           "explain_ru": "Kapanmak, kırılmak, bulunmak, kurulmak.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Ырықсыз етістіктерді аудармасымен сәйкестендіріңіз (1/2):",
+          "explain_kk": "Kapanmak, kırılmak, bulunmak, kurulmak.",
+          "pairs_kk": [
+            {
+              "left": "kapanmak",
+              "right": "жабылу"
+            },
+            {
+              "left": "kırılmak",
+              "right": "сыну"
+            },
+            {
+              "left": "bulunmak",
+              "right": "орналасу, табылу"
+            },
+            {
+              "left": "kurulmak",
+              "right": "құрылу"
+            }
+          ]
         },
         {
           "id": "tr-3-24-wr-04",
@@ -372,7 +466,27 @@
             }
           ],
           "explain_ru": "Yazılmak, söylenmek, kırmak, temizlenmek.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Етістіктерді аудармасымен сәйкестендіріңіз (2/2):",
+          "explain_kk": "Yazılmak, söylenmek, kırmak, temizlenmek.",
+          "pairs_kk": [
+            {
+              "left": "yazılmak",
+              "right": "жазылу"
+            },
+            {
+              "left": "söylenmek",
+              "right": "айтылу"
+            },
+            {
+              "left": "kırmak",
+              "right": "сындыру"
+            },
+            {
+              "left": "temizlenmek",
+              "right": "тазалану"
+            }
+          ]
         },
         {
           "id": "tr-3-24-wr-05",
@@ -385,7 +499,10 @@
             "Mektup gönderildi"
           ],
           "explain_ru": "Göndermek → gönderilmek → gönderildi.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«göndermek» етістігінен өткен шақта ырықсыз етіс жасаңыз («Хат жіберілді»): «Mektup ___»",
+          "explain_kk": "Göndermek → gönderilmek → gönderildi.",
+          "source_text_kk": "Mektup ___ (жіберілді)."
         },
         {
           "id": "tr-3-24-wr-06",
@@ -403,7 +520,10 @@
             "Bu bina 1990'da yapıldı"
           ],
           "explain_ru": "Bu bina 1990'da yapıldı (от yapılmak — делаться, строиться).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Бұл ғимарат 1990 жылы салынды» сөйлемін құрастырыңыз:",
+          "explain_kk": "Bu bina 1990'da yapıldı (yapılmak — жасалу, салыну).",
+          "source_text_kk": "Бұл ғимарат 1990 жылы салынды."
         },
         {
           "id": "tr-3-24-wr-07",
@@ -415,7 +535,9 @@
             "Bu nasıl söylenir?"
           ],
           "explain_ru": "Основа söyle- оканчивается на гласную e, поэтому пассив — söylenmek → söylenir.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қатені түзет: дауыстыға аяқталған түбірден кейін (söyle-) ырықсыз етісте -l- емес, -n- қолданылады («Бұл қалай айтылады?»):",
+          "explain_kk": "söyle- түбірі e дауыстысына аяқталады, сондықтан ырықсыз етіс — söylenmek → söylenir."
         },
         {
           "id": "tr-3-24-wr-08",
@@ -427,7 +549,10 @@
             "Oda temizlendi"
           ],
           "explain_ru": "Temizlemek (убирать) → temizlenmek (убираться) → Oda temizlendi.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Түрікше жазыңыз: «Бөлме тазаланды» (temizlenmek етістігінен)",
+          "explain_kk": "Temizlemek (тазалау) → temizlenmek (тазалану) → Oda temizlendi.",
+          "source_text_kk": "Бөлме тазаланды."
         }
       ]
     },
@@ -452,11 +577,24 @@
               "accepted": [
                 "школа; в прошлом году",
                 "новая школа; в прошлом году"
+              ],
+              "question_kk": "Қалада не ашылды және ол қашан салынды?",
+              "options_kk": [
+                "жаңа мектеп ашылды; өткен жылы салынды",
+                "дүкен ашылды; кеше салынды",
+                "мешіт ашылды; 1990 жылы салынды",
+                "стадион ашылды; өткен аптада салынды"
+              ],
+              "accepted_kk": [
+                "мектеп; өткен жылы",
+                "жаңа мектеп; өткен жылы"
               ]
             }
           ],
           "explain_ru": "Yeni bir okul açıldı (açılmak — открылась новая школа), geçen yıl yapıldı (yapılmak — построена в прошлом году), gönderildi (gönderilmek).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Жаңалықтар. Хабарламаны оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Yeni bir okul açıldı (açılmak — жаңа мектеп ашылды), geçen yıl yapıldı (yapılmak — өткен жылы салынды), gönderildi (gönderilmek)."
         },
         {
           "id": "tr-3-24-rd-02",
@@ -468,7 +606,12 @@
           "example_text": "Bu adada eski bir kale (крепость) bulunuyor.",
           "example_ru": "На этом острове находится старая крепость.",
           "explain_ru": "Если основа глагола оканчивается на l (как bul-mak), пассивный аффикс принимает форму -ın/-in/-un/-ün: bul-un-mak.",
-          "audio": "tr/3-24/w07.mp3"
+          "audio": "tr/3-24/w07.mp3",
+          "prompt_kk": "«bulunmak» (орналасу, табылу) мысалында ырықсыз етіс ережесін есте сақтаңыз:",
+          "explain_kk": "Етістік түбірі l дыбысына аяқталса (bul-mak сияқты), ырықсыз етіс жұрнағы -ın/-in/-un/-ün түрінде жалғанады: bul-un-mak (қазақша «табылу / болыну»).",
+          "translation_kk": "орналасу, табылу",
+          "example_kk": "Бұл аралда көне қамал орналасқан.",
+          "example_text_kk": "Bu adada eski bir kale (қамал) bulunuyor."
         },
         {
           "id": "tr-3-24-rd-03",
@@ -484,7 +627,9 @@
           ],
           "correct_index": 0,
           "explain_ru": "После гласной ı и согласной r добавляется -ıl: kırmak → kırılmak (ломаться).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«kırmak» (сындыру) етістігінің дұрыс ырықсыз тұлғасын таңдаңыз:",
+          "explain_kk": "Жуан ı дауыстысы мен r дауыссызынан кейін -ıl жалғанады: kırmak → kırılmak (сыну)."
         },
         {
           "id": "tr-3-24-rd-04",
@@ -500,7 +645,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Kurulmak — основываться (от kurmak — основывать).",
-          "audio": "tr/3-24/w08.mp3"
+          "audio": "tr/3-24/w08.mp3",
+          "prompt_kk": "«kurulmak» етістігі нені білдіреді?",
+          "explain_kk": "Kurulmak — құрылу (kurmak — құру етістігінен).",
+          "options_kk": [
+            "құрылу, негізі қалану",
+            "жабылу",
+            "жіберілу",
+            "тазалану"
+          ]
         },
         {
           "id": "tr-3-24-rd-05",
@@ -523,11 +676,27 @@
                 "в 10 вечера",
                 "в 22:00",
                 "akşam onda"
+              ],
+              "question_kk": "Дәмхана сағат нешеде жабылады?",
+              "options_kk": [
+                "кешкі онда (akşam onda)",
+                "таңғы сегізде (sabah sekizde)",
+                "кешкі тоғызда",
+                "түсте"
+              ],
+              "accepted_kk": [
+                "кешкі онда",
+                "кешкі 10-да",
+                "22:00-де",
+                "akşam onda"
               ]
             }
           ],
           "explain_ru": "Akşam onda kapanır — Закрывается в десять вечера (от kapanmak).",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Дәмханадағы хабарландыруды оқып, сұраққа жауап беріңіз:",
+          "explain_kk": "Akşam onda kapanır — Кешкі онда жабылады (kapanmak етістігінен).",
+          "passage_kk": "Kafemiz sabah sekizde açılır, akşam onda kapanır. Burada taze (жаңа піскен, балғын) çay ve kahve satılır. Masalar her saat temizlenir."
         },
         {
           "id": "tr-3-24-rd-06",
@@ -543,7 +712,15 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yazılmak — писаться; yazılır — пишется.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "«Bu kelime iki n ile yazılır» сөйлемінің аудармасын таңдаңыз:",
+          "explain_kk": "Yazılmak — жазылу; yazılır — жазылады.",
+          "options_kk": [
+            "Бұл сөз екі «n» әрпімен жазылады.",
+            "Бұл сөз тез айтылады.",
+            "Бұл хат кеше жіберілді.",
+            "Бұл кітап осында сатылады."
+          ]
         },
         {
           "id": "tr-3-24-rd-07",
@@ -559,7 +736,10 @@
           ],
           "correct_index": 0,
           "explain_ru": "Temizlenmek — убираться, söylenmek — говориться, gönderilmek — отправляться, satılmak — продаваться.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қай етістік «тазалану» мағынасын береді?",
+          "explain_kk": "Temizlenmek — тазалану, söylenmek — айтылу, gönderilmek — жіберілу, satılmak — сатылу.",
+          "question_text_kk": "тазалану (ырықсыз етіс)"
         },
         {
           "id": "tr-3-24-rd-08",
@@ -575,10 +755,14 @@
           ],
           "correct_index": 0,
           "explain_ru": "Kırmak — активный глагол («ломать/разбивать»), тогда как kırıldı, açıldı, gönderildi — формы пассивного залога.",
-          "audio": null
+          "audio": null,
+          "prompt_kk": "Қай сөйлемде НЕГІЗГІ етіс (ырықсыз етіс емес) қолданылған?",
+          "explain_kk": "Kırmak — негізгі етіс («сындыру»), ал kırıldı, açıldı, gönderildi — ырықсыз етіс тұлғалары.",
+          "question_text_kk": "Негізгі етісті табыңыз:"
         }
       ]
     }
   },
-  "review": "draft"
+  "review": "draft",
+  "title_kk": "Ырықсыз етіс (-ıl/-il/-ul/-ül)"
 }
