@@ -135,7 +135,10 @@ export function computeRms(samples: Float32Array | Uint8Array): number {
 /**
  * Rejects ultra-short taps (< 500 ms) or silent recordings (no voiced frames above RMS threshold).
  */
-export function validateAudioActivity(metrics: AudioActivityMetrics): AudioActivityValidation {
+export function validateAudioActivity(
+  metrics: AudioActivityMetrics,
+  uiLang: 'ru' | 'kk' = 'ru',
+): AudioActivityValidation {
   if (
     metrics.durationMs < MIN_RECORDING_DURATION_MS ||
     metrics.activeVoiceMs < MIN_ACTIVE_VOICE_MS ||
@@ -143,7 +146,10 @@ export function validateAudioActivity(metrics: AudioActivityMetrics): AudioActiv
   ) {
     return {
       valid: false,
-      reasonRu: 'Не слышно голоса, попробуй ещё раз',
+      reasonRu:
+        uiLang === 'kk'
+          ? 'Дауыс естілмейді, тағы бір рет айтып көріңіз'
+          : 'Не слышно голоса, попробуй ещё раз',
     };
   }
 

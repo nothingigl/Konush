@@ -5,6 +5,7 @@
   "order": 18,
   "slug": "3-18-giving-advice",
   "title_ru": "Советы: стоит / не стоит",
+  "title_kk": "Кеңестер: жөн / жөн емес",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-18-w01",
       "text": "tavsiye",
       "ru": "совет",
+      "kk": "кеңес",
       "audio": "tr/3-18/w01.mp3"
     },
     {
       "id": "tr-3-18-w02",
       "text": "sağlıklı",
       "ru": "здоровый",
+      "kk": "салауатты, сау",
       "audio": "tr/3-18/w02.mp3"
     },
     {
       "id": "tr-3-18-w03",
       "text": "zararlı",
       "ru": "вредный",
+      "kk": "зиянды",
       "audio": "tr/3-18/w03.mp3"
     },
     {
       "id": "tr-3-18-w04",
       "text": "faydalı",
       "ru": "полезный",
+      "kk": "пайдалы",
       "audio": "tr/3-18/w04.mp3"
     },
     {
       "id": "tr-3-18-w05",
       "text": "dinlenmek",
       "ru": "отдыхать",
+      "kk": "демалу",
       "audio": "tr/3-18/w05.mp3"
     },
     {
       "id": "tr-3-18-w06",
       "text": "spor yapmak",
       "ru": "заниматься спортом",
+      "kk": "спортпен айналысу",
       "audio": "tr/3-18/w06.mp3"
     },
     {
       "id": "tr-3-18-w07",
       "text": "vitamin",
       "ru": "витамин",
+      "kk": "дәрумен",
       "audio": "tr/3-18/w07.mp3"
     },
     {
       "id": "tr-3-18-w08",
       "text": "uyku",
       "ru": "сон",
+      "kk": "ұйқы",
       "audio": "tr/3-18/w08.mp3"
     },
     {
       "id": "tr-3-18-w09",
       "text": "bol",
       "ru": "много, вдоволь",
+      "kk": "мол, көп",
       "audio": "tr/3-18/w09.mp3"
     },
     {
       "id": "tr-3-18-w10",
       "text": "mutlaka",
       "ru": "обязательно",
+      "kk": "міндетті түрде",
       "audio": "tr/3-18/w10.mp3"
     },
     {
       "id": "tr-3-18-w11",
       "text": "temiz hava",
       "ru": "свежий воздух",
+      "kk": "таза ауа",
       "audio": "tr/3-18/w11.mp3"
     },
     {
       "id": "tr-3-18-w12",
       "text": "yeterince",
       "ru": "достаточно",
+      "kk": "жеткілікті",
       "audio": "tr/3-18/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Врач-советчик (1/2): дайте вслух первые три совета:",
+          "prompt_kk": "Кеңесші дәрігер (1/2): алғашқы үш кеңесті дауыстап айтыңыз:",
           "target_text": "Bol su içmelisin. Erken yatmalısın. Spor yapmalısın.",
           "translation_ru": "Тебе стоит пить много воды. Стоит ложиться рано. Стоит заниматься спортом.",
+          "translation_kk": "Көп су ішкенің жөн. Ерте жатқаның жөн. Спортпен айналысқаның жөн.",
           "explain_ru": "Аффикс -malısın/-melisin во 2-м лице часто используется для дружеского совета («тебе стоит...»).",
+          "explain_kk": "2-жақтағы -malısın/-melisin міндеттілік формасы достық кеңес беру үшін жиі қолданылады («...істегенің жөн»).",
           "audio": "tr/3-18/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Врач-советчик (2/2): дайте ещё два совета и оценку продуктов:",
+          "prompt_kk": "Кеңесші дәрігер (2/2): тағы екі кеңес беріп, өнімдерге баға беріңіз:",
           "target_text": "Çok şeker yememelisin. Mutlaka dinlenmelisin. Şeker zararlı. Sebze faydalı.",
           "translation_ru": "Тебе не стоит есть много сахара. Обязательно отдохни. Сахар вреден. Овощи полезны.",
+          "translation_kk": "Көп қант жемегенің жөн. Міндетті түрде демалуың керек. Қант зиянды. Көкөніс пайдалы.",
           "explain_ru": "Отрицательный совет образуется с -mamalı/-memeli: yememelisin (не стоит есть). Mutlaka — обязательно.",
+          "explain_kk": "Болымсыз кеңес -mamalı/-memeli арқылы жасалады: yememelisin (жемегенің жөн). Mutlaka — міндетті түрде.",
           "audio": "tr/3-18/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что заниматься спортом и отдыхать очень полезно:",
+          "prompt_kk": "Спортпен айналысу мен демалу өте пайдалы екенін айтыңыз:",
           "target_text": "Spor yapmak ve dinlenmek çok faydalı.",
           "translation_ru": "Заниматься спортом и отдыхать очень полезно.",
+          "translation_kk": "Спортпен айналысу және демалу өте пайдалы.",
           "explain_ru": "Spor yapmak — заниматься спортом, dinlenmek — отдыхать, faydalı — полезный.",
+          "explain_kk": "Spor yapmak — спортпен айналысу, dinlenmek — демалу, faydalı — пайдалы.",
           "audio": "tr/3-18/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Дайте совет (hayat — жизнь): «Для здоровой жизни нужны свежий воздух и сон»:",
+          "prompt_kk": "Кеңес беріңіз (hayat — өмір): «Салауатты өмір үшін таза ауа мен ұйқы керек»:",
           "target_text": "Sağlıklı bir hayat için temiz hava ve uyku lazım.",
           "translation_ru": "Для здоровой жизни нужны свежий воздух и сон.",
+          "translation_kk": "Салауатты өмір үшін таза ауа мен ұйқы керек.",
           "explain_ru": "Sağlıklı — здоровый, temiz hava — свежий воздух, uyku — сон.",
+          "explain_kk": "Sağlıklı — салауатты, сау; temiz hava — таза ауа; uyku — ұйқы.",
           "audio": "tr/3-18/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что во фруктах много витаминов:",
+          "prompt_kk": "Жемістерде дәрумен мол екенін айтыңыз:",
           "target_text": "Meyvelerde bol vitamin var, mutlaka yemelisin.",
           "translation_ru": "Во фруктах вдоволь витаминов, тебе обязательно стоит есть их.",
+          "translation_kk": "Жемістерде дәрумен мол, міндетті түрде жегенің жөн.",
           "explain_ru": "Bol — много, вдоволь; vitamin — витамин; mutlaka — обязательно.",
+          "explain_kk": "Bol — мол, көп; vitamin — дәрумен; mutlaka — міндетті түрде.",
           "audio": "tr/3-18/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите совета у врача:",
+          "prompt_kk": "Дәрігерден кеңес сұраңыз:",
           "target_text": "Doktor hanım, bana bir tavsiye verebilir misiniz?",
           "translation_ru": "Госпожа врач, вы можете дать мне совет?",
+          "translation_kk": "Дәрігер ханым, маған бір кеңес бере аласыз ба?",
           "explain_ru": "Tavsiye — совет, tavsiye vermek — давать совет.",
+          "explain_kk": "Tavsiye — кеңес, tavsiye vermek — кеңес беру.",
           "audio": "tr/3-18/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что нужно достаточно спать и пить воду:",
+          "prompt_kk": "Жеткілікті ұйықтап, көп су ішкен жөн екенін айтыңыз:",
           "target_text": "Yeterince uyumalısın ve bol su içmelisin.",
           "translation_ru": "Тебе стоит достаточно спать и пить много воды.",
+          "translation_kk": "Жеткілікті ұйықтағаның және мол су ішкенің жөн.",
           "explain_ru": "Yeterince — достаточно, uyumalısın — тебе стоит спать.",
+          "explain_kk": "Yeterince — жеткілікті, uyumalısın — ұйықтағаның жөн.",
           "audio": "tr/3-18/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сигареты очень вредны:",
+          "prompt_kk": "Темекі өте зиянды екенін айтыңыз:",
           "target_text": "Sigara çok zararlı, içmemelisin.",
           "translation_ru": "Сигареты очень вредны, тебе не стоит курить.",
+          "translation_kk": "Темекі өте зиянды, шекпегенің жөн.",
           "explain_ru": "Zararlı — вредный, içmemelisin — тебе не стоит пить/курить.",
+          "explain_kk": "Zararlı — зиянды, içmemelisin — ішпегенің/шекпегенің жөн.",
           "audio": "tr/3-18/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Совет врача. Прослушайте запись и ответьте: чего не стоит делать и что нужно делать?",
+          "prompt_kk": "Дәрігер кеңесі. Жазбаны тыңдап жауап беріңіз: не істемеген жөн және не істеу керек?",
           "transcript": "Çok kahve içmemelisin. Bol su içmelisin ve yeterince uyumalısın.",
           "options": [
             "Не пить много кофе; пить много воды и достаточно спать",
@@ -180,8 +218,15 @@
             "Есть много сахара и не спать днём",
             "Не пить воду и мало отдыхать"
           ],
+          "options_kk": [
+            "Кофені көп ішпеу; мол су ішу және жеткілікті ұйықтау",
+            "Кофені көп ішу және ерте тұру",
+            "Қантты көп жеу және күндіз ұйықтамау",
+            "Су ішпеу және аз демалу"
+          ],
           "correct_index": 0,
           "explain_ru": "Çok kahve içmemelisin (не стоит пить много кофе); bol su içmelisin ve yeterince uyumalısın (пить вдоволь воды и достаточно спать).",
+          "explain_kk": "Çok kahve içmemelisin (кофені көп ішпеген жөн); bol su içmelisin ve yeterince uyumalısın (мол су ішіп, жеткілікті ұйықтаған жөн).",
           "audio": "tr/3-18/ls-01.mp3"
         },
         {
@@ -189,9 +234,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «совет»:",
+          "prompt_kk": "Тыңдап, «кеңес» сөзін түрікше жазыңыз:",
           "transcript": "tavsiye",
           "accepted": ["tavsiye"],
           "explain_ru": "Tavsiye — совет, рекомендация.",
+          "explain_kk": "Tavsiye — кеңес, ұсыныс.",
           "audio": "tr/3-18/ls-02.mp3"
         },
         {
@@ -199,9 +246,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «здоровый»:",
+          "prompt_kk": "Тыңдап, «салауатты, сау» сөзін түрікше жазыңыз:",
           "transcript": "sağlıklı",
           "accepted": ["sağlıklı"],
           "explain_ru": "Sağlıklı — здоровый (пишется с ğ и двумя ı без точки).",
+          "explain_kk": "Sağlıklı — салауатты, сау (ğ әрпімен және екі жуан ı әрпімен жазылады).",
           "audio": "tr/3-18/ls-03.mp3"
         },
         {
@@ -209,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой совет даёт тренер?",
+          "prompt_kk": "Жаттықтырушы қандай кеңес береді?",
           "transcript": "Benim tavsiyem şu: düzenli spor yapmak ve temiz havada yürümek çok sağlıklı.",
           "options": [
             "Регулярно заниматься спортом и гулять на свежем воздухе",
@@ -216,8 +266,15 @@
             "Покупать больше сладкого",
             "Сидеть дома весь день"
           ],
+          "options_kk": [
+            "Тұрақты түрде спортпен айналысу және таза ауада серуендеу",
+            "Аз ұйықтап, кофе ішу",
+            "Тәттіні көбірек сатып алу",
+            "Күні бойы үйде отыру"
+          ],
           "correct_index": 0,
           "explain_ru": "Spor yapmak (заниматься спортом), temiz havada yürümek (гулять на свежем воздухе), sağlıklı (здоровый).",
+          "explain_kk": "Spor yapmak (спортпен айналысу), temiz havada yürümek (таза ауада серуендеу), sağlıklı (салауатты, пайдалы).",
           "audio": "tr/3-18/ls-04.mp3"
         },
         {
@@ -225,9 +282,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «сон»:",
+          "prompt_kk": "Тыңдап, «ұйқы» сөзін түрікше жазыңыз:",
           "transcript": "uyku",
           "accepted": ["uyku"],
           "explain_ru": "Uyku — сон.",
+          "explain_kk": "Uyku — ұйқы.",
           "audio": "tr/3-18/ls-05.mp3"
         },
         {
@@ -235,9 +294,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «обязательно»:",
+          "prompt_kk": "Тыңдап, «міндетті түрде» сөзін түрікше жазыңыз:",
           "transcript": "mutlaka",
           "accepted": ["mutlaka"],
           "explain_ru": "Mutlaka — обязательно, непременно.",
+          "explain_kk": "Mutlaka — міндетті түрде, сөзсіз.",
           "audio": "tr/3-18/ls-06.mp3"
         },
         {
@@ -245,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что нужно человеку, который устал?",
+          "prompt_kk": "Шаршаған адамға не керек?",
           "transcript": "Çok yorgunsun! Bugün mutlaka dinlenmelisin, iyi bir uyku ve vitamin lazım.",
           "options": [
             "Обязательно отдохнуть, хорошо поспать и принять витамины",
@@ -252,8 +314,15 @@
             "Выпить три чашки кофе",
             "Сделать уборку дома"
           ],
+          "options_kk": [
+            "Міндетті түрде демалу, жақсы ұйықтау және дәрумен ішу",
+            "Кешке дейін жұмысқа бару",
+            "Үш шыныаяқ кофе ішу",
+            "Үй жинау"
+          ],
           "correct_index": 0,
           "explain_ru": "Mutlaka dinlenmelisin (обязательно отдохни), uyku (сон), vitamin (витамин).",
+          "explain_kk": "Mutlaka dinlenmelisin (міндетті түрде демал), uyku (ұйқы), vitamin (дәрумен).",
           "audio": "tr/3-18/ls-07.mp3"
         },
         {
@@ -261,9 +330,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «достаточно»:",
+          "prompt_kk": "Тыңдап, «жеткілікті» сөзін түрікше жазыңыз:",
           "transcript": "yeterince",
           "accepted": ["yeterince"],
           "explain_ru": "Yeterince — достаточно, в достаточной мере.",
+          "explain_kk": "Yeterince — жеткілікті, жеткілікті мөлшерде.",
           "audio": "tr/3-18/ls-08.mp3"
         }
       ]
@@ -275,9 +346,12 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Совет (1/3): напишите обе формы через слэш для «içmek, sen» («стоит пить / не стоит пить»):",
+          "prompt_kk": "Кеңес (1/3): «içmek, sen» үшін екі форманы қиғаш сызықпен бөліп жазыңыз («ішкенің жөн / ішпегенің жөн»):",
           "source_text": "içmek, sen → стоит / не стоит",
+          "source_text_kk": "içmek, sen → жөн / жөн емес",
           "accepted": ["içmelisin / içmemelisin", "içmelisin, içmemelisin"],
           "explain_ru": "İç-meli-sin (стоит пить) / iç-me-meli-sin (не стоит пить).",
+          "explain_kk": "İç-meli-sin (ішкенің жөн) / iç-me-meli-sin (ішпегенің жөн).",
           "audio": null
         },
         {
@@ -285,9 +359,12 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Совет (2/3): напишите обе формы через слэш для «yemek, sen» («стоит есть / не стоит есть»):",
+          "prompt_kk": "Кеңес (2/3): «yemek, sen» үшін екі форманы қиғаш сызықпен бөліп жазыңыз («жегенің жөн / жемегенің жөн»):",
           "source_text": "yemek, sen → стоит / не стоит",
+          "source_text_kk": "yemek, sen → жөн / жөн емес",
           "accepted": ["yemelisin / yememelisin", "yemelisin, yememelisin"],
           "explain_ru": "Ye-meli-sin (стоит есть) / ye-me-meli-sin (не стоит есть).",
+          "explain_kk": "Ye-meli-sin (жегенің жөн) / ye-me-meli-sin (жемегенің жөн).",
           "audio": null
         },
         {
@@ -295,9 +372,12 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Совет (3/3): напишите обе формы через слэш для «uyumak, sen» («стоит спать / не стоит спать»):",
+          "prompt_kk": "Кеңес (3/3): «uyumak, sen» үшін екі форманы қиғаш сызықпен бөліп жазыңыз («ұйықтағаның жөн / ұйықтамағаның жөн»):",
           "source_text": "uyumak, sen → стоит / не стоит",
+          "source_text_kk": "uyumak, sen → жөн / жөн емес",
           "accepted": ["uyumalısın / uyumamalısın", "uyumalısın, uyumamalısın"],
           "explain_ru": "Uyu-malı-sın (стоит спать) / uyu-ma-malı-sın (не стоит спать).",
+          "explain_kk": "Uyu-malı-sın (ұйықтағаның жөн) / uyu-ma-malı-sın (ұйықтамағаның жөн).",
           "audio": null
         },
         {
@@ -305,9 +385,11 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найдите лишнее (единственное слово с отрицательным значением):",
+          "prompt_kk": "Артығын табыңыз (жағымсыз мағынасы бар жалғыз сөз):",
           "items": ["faydalı", "sağlıklı", "zararlı", "vitamin"],
           "odd_index": 2,
           "explain_ru": "Zararlı — вредный, тогда как faydalı (полезный), sağlıklı (здоровый) и vitamin (витамин) связаны с пользой.",
+          "explain_kk": "Zararlı — зиянды, ал faydalı (пайдалы), sağlıklı (салауатты) және vitamin (дәрумен) пайдалы ұғымдар.",
           "audio": null
         },
         {
@@ -315,13 +397,21 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о здоровых привычках с переводом (1/2):",
+          "prompt_kk": "Салауатты әдеттерге қатысты сөздерді қазақша аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
             { "left": "tavsiye", "right": "совет" },
             { "left": "dinlenmek", "right": "отдыхать" },
             { "left": "spor yapmak", "right": "заниматься спортом" },
             { "left": "temiz hava", "right": "свежий воздух" }
           ],
+          "pairs_kk": [
+            { "left": "tavsiye", "right": "кеңес" },
+            { "left": "dinlenmek", "right": "демалу" },
+            { "left": "spor yapmak", "right": "спортпен айналысу" },
+            { "left": "temiz hava", "right": "таза ауа" }
+          ],
           "explain_ru": "Tavsiye, dinlenmek, spor yapmak, temiz hava.",
+          "explain_kk": "Tavsiye, dinlenmek, spor yapmak, temiz hava.",
           "audio": null
         },
         {
@@ -329,13 +419,21 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с их переводом (2/2):",
+          "prompt_kk": "Сөздерді олардың қазақша аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
             { "left": "vitamin", "right": "витамин" },
             { "left": "uyku", "right": "сон" },
             { "left": "bol", "right": "много, вдоволь" },
             { "left": "yeterince", "right": "достаточно" }
           ],
+          "pairs_kk": [
+            { "left": "vitamin", "right": "дәрумен" },
+            { "left": "uyku", "right": "ұйқы" },
+            { "left": "bol", "right": "мол, көп" },
+            { "left": "yeterince", "right": "жеткілікті" }
+          ],
           "explain_ru": "Vitamin, uyku, bol, yeterince.",
+          "explain_kk": "Vitamin, uyku, bol, yeterince.",
           "audio": null
         },
         {
@@ -343,9 +441,11 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: исправьте гармонию гласных в отрицательном совете («Тебе не стоит есть много сахара»):",
+          "prompt_kk": "Қатені түзет: болымсыз кеңестегі үндестік заңын түзетіңіз («Көп қант жемегенің жөн»):",
           "buggy_text": "Çok şeker yemamalısın.",
           "accepted": ["Çok şeker yememelisin."],
           "explain_ru": "Корень ye- содержит гласную переднего ряда e, поэтому оба аффикса переднего ряда: ye-me-meli-sin.",
+          "explain_kk": "Ye- түбіріндегі e — жіңішке дауысты, сондықтан екі жұрнақ та жіңішке болады: ye-me-meli-sin.",
           "audio": null
         },
         {
@@ -353,13 +453,16 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите совет «Сегодня тебе обязательно нужно отдохнуть»:",
+          "prompt_kk": "Сөздерден құрастыр: «Бүгін сен міндетті түрде демалуың керек» кеңесін құрастырыңыз:",
           "source_text": "Сегодня тебе обязательно нужно отдохнуть.",
+          "source_text_kk": "Бүгін сен міндетті түрде демалуың керек.",
           "bank": ["dinlenmelisin", "mutlaka", "bugün", "sen"],
           "accepted": [
             "Sen bugün mutlaka dinlenmelisin",
             "Bugün sen mutlaka dinlenmelisin"
           ],
           "explain_ru": "Sen bugün mutlaka dinlenmelisin.",
+          "explain_kk": "Sen bugün mutlaka dinlenmelisin.",
           "audio": null
         }
       ]
@@ -371,21 +474,31 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Совет бабушки. Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Әженің кеңесі. Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Anneannem her zaman der ki: «Sebze ve meyve yemelisin. Temiz havada yürümelisin. Gece geç yatmamalısın.»",
           "questions": [
             {
               "question_ru": "Чего бабушка советует НЕ делать?",
+              "question_kk": "Әже не істеМЕУГЕ кеңес береді?",
               "options": [
                 "поздно ложиться спать (gece geç yatmamalısın)",
                 "есть овощи и фрукты",
                 "гулять на свежем воздухе",
                 "пить воду"
               ],
+              "options_kk": [
+                "кеш жату (gece geç yatmamalısın)",
+                "көкөніс пен жеміс жеу",
+                "таза ауада серуендеу",
+                "су ішу"
+              ],
               "correct_index": 0,
-              "accepted": ["поздно ложиться", "поздно ложиться спать", "gece geç yatmamalısın"]
+              "accepted": ["поздно ложиться", "поздно ложиться спать", "gece geç yatmamalısın"],
+              "accepted_kk": ["кеш жату", "түнде кеш жату", "gece geç yatmamalısın"]
             }
           ],
           "explain_ru": "Gece geç yatmamalısın — Ночью не стоит ложиться поздно.",
+          "explain_kk": "Gece geç yatmamalısın — Түнде кеш жатпағаның жөн.",
           "audio": null
         },
         {
@@ -393,11 +506,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните пару антонимов «faydalı / zararlı»:",
+          "prompt_kk": "«faydalı / zararlı» антоним жұбын есте сақтаңыз:",
           "target_text": "faydalı",
           "translation_ru": "полезный",
+          "translation_kk": "пайдалы",
           "example_text": "Sebze faydalı ama çok şeker zararlı.",
           "example_ru": "Овощи полезны, а много сахара вредно.",
+          "example_kk": "Көкөніс пайдалы, бірақ көп қант зиянды.",
           "explain_ru": "Faydalı (полезный) ↔ zararlı (вредный). Оба слова образованы суффиксом -lı.",
+          "explain_kk": "Faydalı (пайдалы) ↔ zararlı (зиянды). Екі сөз де қазақша -лы/-ды сияқты -lı жұрнағымен жасалған.",
           "audio": "tr/3-18/w04.mp3"
         },
         {
@@ -405,10 +522,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «sağlıklı»:",
+          "prompt_kk": "«sağlıklı» сөзінің қазақша аудармасын таңдаңыз:",
           "question_text": "sağlıklı",
           "options": ["здоровый", "вредный", "тихий", "срочный"],
+          "options_kk": ["салауатты, сау", "зиянды", "тыныш", "шұғыл"],
           "correct_index": 0,
           "explain_ru": "Sağlık — здоровье, sağlıklı — здоровый.",
+          "explain_kk": "Sağlık — денсаулық, sağlıklı — салауатты, сау.",
           "audio": "tr/3-18/w02.mp3"
         },
         {
@@ -416,6 +536,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «temiz hava»:",
+          "prompt_kk": "«temiz hava» тіркесінің қазақша аудармасын таңдаңыз:",
           "question_text": "temiz hava",
           "options": [
             "свежий воздух",
@@ -423,8 +544,15 @@
             "хороший сон",
             "здоровый совет"
           ],
+          "options_kk": [
+            "таза ауа",
+            "жылы су",
+            "жақсы ұйқы",
+            "пайдалы кеңес"
+          ],
           "correct_index": 0,
           "explain_ru": "Temiz — чистый, hava — воздух; temiz hava — свежий воздух.",
+          "explain_kk": "Temiz — таза, hava — ауа; temiz hava — таза ауа.",
           "audio": "tr/3-18/w11.mp3"
         },
         {
@@ -432,10 +560,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «dinlenmek»:",
+          "prompt_kk": "«dinlenmek» сөзінің қазақша аудармасын таңдаңыз:",
           "question_text": "dinlenmek",
           "options": ["отдыхать", "заниматься спортом", "бегать", "готовить"],
+          "options_kk": ["демалу", "спортпен айналысу", "жүгіру", "тамақ пісіру"],
           "correct_index": 0,
           "explain_ru": "Dinlenmek — отдыхать (не путать с dinlemek — слушать).",
+          "explain_kk": "Dinlenmek — демалу (dinlemek — тыңдау сөзімен шатастырмаңыз).",
           "audio": "tr/3-18/w05.mp3"
         },
         {
@@ -443,21 +574,32 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте памятку о здоровье и ответьте на вопрос:",
+          "prompt_kk": "Денсаулық туралы жадынаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Sağlıklı kalmak (оставаться) için haftada üç kez spor yapmak gerek. Her gün bol su ve vitamin almalısın. Yeterince uyku çok önemli.",
+          "passage_kk": "Sağlıklı kalmak (қалу) için haftada üç kez spor yapmak gerek. Her gün bol su ve vitamin almalısın. Yeterince uyku çok önemli.",
           "questions": [
             {
               "question_ru": "Сколько раз в неделю памятка советует заниматься спортом?",
+              "question_kk": "Жадынама аптасына неше рет спортпен айналысуға кеңес береді?",
               "options": [
                 "три раза в неделю (haftada üç kez)",
                 "каждый день",
                 "один раз в неделю",
                 "два раза в месяц"
               ],
+              "options_kk": [
+                "аптасына үш рет (haftada üç kez)",
+                "күн сайын",
+                "аптасына бір рет",
+                "айына екі рет"
+              ],
               "correct_index": 0,
-              "accepted": ["три раза", "три", "3", "haftada üç kez"]
+              "accepted": ["три раза", "три", "3", "haftada üç kez"],
+              "accepted_kk": ["үш рет", "үш", "3", "haftada üç kez"]
             }
           ],
           "explain_ru": "Haftada üç kez spor yapmak gerek — Надо заниматься спортом три раза в неделю.",
+          "explain_kk": "Haftada üç kez spor yapmak gerek — Аптасына үш рет спортпен айналысу қажет.",
           "audio": null
         },
         {
@@ -465,6 +607,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bol»:",
+          "prompt_kk": "«bol» сөзінің қазақша аудармасын таңдаңыз:",
           "question_text": "bol su",
           "options": [
             "много (вдоволь) воды",
@@ -472,8 +615,15 @@
             "холодной воды",
             "без воды"
           ],
+          "options_kk": [
+            "мол (көп) су",
+            "аз су",
+            "суық су",
+            "сусыз"
+          ],
           "correct_index": 0,
           "explain_ru": "Bol — обильный, много, вдоволь.",
+          "explain_kk": "Bol — мол, көп.",
           "audio": "tr/3-18/w09.mp3"
         },
         {
@@ -481,10 +631,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tavsiye»:",
+          "prompt_kk": "«tavsiye» сөзінің қазақша аудармасын таңдаңыз:",
           "question_text": "tavsiye",
           "options": ["совет", "сон", "витамин", "обязанность"],
+          "options_kk": ["кеңес", "ұйқы", "дәрумен", "міндет"],
           "correct_index": 0,
           "explain_ru": "Tavsiye — совет.",
+          "explain_kk": "Tavsiye — кеңес.",
           "audio": "tr/3-18/w01.mp3"
         }
       ]

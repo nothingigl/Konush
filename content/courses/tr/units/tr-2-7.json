@@ -5,6 +5,7 @@
   "order": 7,
   "slug": "2-7-present-continuous",
   "title_ru": "Что происходит сейчас",
+  "title_kk": "Қазір не болып жатыр",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-7-w01",
       "text": "gelmek",
       "ru": "приходить",
+      "kk": "келу",
       "audio": "tr/2-7/w01.mp3"
     },
     {
       "id": "tr-2-7-w02",
       "text": "gitmek",
       "ru": "идти/ехать",
+      "kk": "бару / кету",
       "audio": "tr/2-7/w02.mp3"
     },
     {
       "id": "tr-2-7-w03",
       "text": "beklemek",
       "ru": "ждать",
+      "kk": "күту",
       "audio": "tr/2-7/w03.mp3"
     },
     {
       "id": "tr-2-7-w04",
       "text": "oynamak",
       "ru": "играть",
+      "kk": "ойнау",
       "audio": "tr/2-7/w04.mp3"
     },
     {
       "id": "tr-2-7-w05",
       "text": "koşmak",
       "ru": "бежать",
+      "kk": "жүгіру",
       "audio": "tr/2-7/w05.mp3"
     },
     {
       "id": "tr-2-7-w06",
       "text": "yürümek",
       "ru": "идти пешком",
+      "kk": "жаяу жүру",
       "audio": "tr/2-7/w06.mp3"
     },
     {
       "id": "tr-2-7-w07",
       "text": "yazmak",
       "ru": "писать",
+      "kk": "жазу",
       "audio": "tr/2-7/w07.mp3"
     },
     {
       "id": "tr-2-7-w08",
       "text": "konuşmak",
       "ru": "говорить",
+      "kk": "сөйлеу",
       "audio": "tr/2-7/w08.mp3"
     },
     {
       "id": "tr-2-7-w09",
       "text": "dinlemek",
       "ru": "слушать",
+      "kk": "тыңдау",
       "audio": "tr/2-7/w09.mp3"
     },
     {
       "id": "tr-2-7-w10",
       "text": "izlemek",
       "ru": "смотреть",
+      "kk": "көру (фильм, бағдарлама)",
       "audio": "tr/2-7/w10.mp3"
     },
     {
       "id": "tr-2-7-w11",
       "text": "bakmak",
       "ru": "смотреть (на)",
+      "kk": "қарау",
       "audio": "tr/2-7/w11.mp3"
     },
     {
       "id": "tr-2-7-w12",
       "text": "yapmak",
       "ru": "делать",
+      "kk": "жасау / істеу",
       "audio": "tr/2-7/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Пантомима вслух (1/2): покажите и скажите о себе (ben):",
+          "prompt_kk": "Дауыстап пантомима (1/2): өзіңіз туралы көрсетіп айтыңыз (ben):",
           "target_text": "Koşuyorum, yürüyorum, yazıyorum, dinliyorum, izliyorum, bekliyorum.",
           "translation_ru": "Я бегу, я иду пешком, я пишу, я слушаю, я смотрю, я жду.",
+          "translation_kk": "Мен жүгіріп барамын, жаяу жүріп барамын, жазып жатырмын, тыңдап отырмын, көріп отырмын, күтіп тұрмын.",
           "explain_ru": "Настоящее длительное время (-ıyor/-iyor/-uyor/-üyor + -um): от глаголов koşmak, yürümek, yazmak, dinlemek, izlemek, beklemek.",
+          "explain_kk": "Нақ осы шақ (-ıyor/-iyor/-uyor/-üyor + -um): koşmak, yürümek, yazmak, dinlemek, izlemek, beklemek етістіктерінен.",
           "audio": "tr/2-7/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Пантомима вслух (2/2): скажите то же самое про «он/она» (o):",
+          "prompt_kk": "Дауыстап пантомима (2/2): дәл соны «ол» (o) туралы айтыңыз:",
           "target_text": "Koşuyor, yürüyor, yazıyor, dinliyor, izliyor, bekliyor.",
           "translation_ru": "Он/она бежит, идёт пешком, пишет, слушает, смотрит, ждёт.",
+          "translation_kk": "Ол жүгіріп барады, жаяу жүріп барады, жазып жатыр, тыңдап отыр, көріп отыр, күтіп тұр.",
           "explain_ru": "В 3-м лице единственного числа личный аффикс не добавляется — форма оканчивается на -yor.",
+          "explain_kk": "3-жақ жекеше түрде жіктік жалғауы қосылмайды — тұлға -yor жұрнағымен аяқталады.",
           "audio": "tr/2-7/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите шесть глаголов движения и действия в инфинитиве:",
+          "prompt_kk": "Қозғалыс пен әрекеттің алты етістігін тұйық етістік түрінде айтыңыз:",
           "target_text": "gelmek, gitmek, beklemek, oynamak, koşmak, yürümek",
           "translation_ru": "приходить, идти/ехать, ждать, играть, бежать, идти пешком",
+          "translation_kk": "келу, бару, күту, ойнау, жүгіру, жаяу жүру",
           "explain_ru": "Запомните пары антонимов: gelmek ↔ gitmek, koşmak ↔ yürümek.",
+          "explain_kk": "Антоним жұптарын есте сақтаңыз: gelmek ↔ gitmek, koşmak ↔ yürümek.",
           "audio": "tr/2-7/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вторые шесть глаголов юнита в инфинитиве:",
+          "prompt_kk": "Юниттің екінші алты етістігін тұйық етістік түрінде айтыңыз:",
           "target_text": "yazmak, konuşmak, dinlemek, izlemek, bakmak, yapmak",
           "translation_ru": "писать, говорить, слушать, смотреть, смотреть (на), делать",
+          "translation_kk": "жазу, сөйлеу, тыңдау, көру, қарау, жасау",
           "explain_ru": "İzlemek — смотреть фильм/передачу (следить), bakmak — смотреть на что-то (требует дательного падежа -a/-e).",
+          "explain_kk": "İzlemek — фильм/бағдарлама көру (тамашалау), bakmak — бір нәрсеге қарау (барыс септігін -a/-e талап етеді).",
           "audio": "tr/2-7/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я прихожу домой и иду в парк»:",
+          "prompt_kk": "Айтыңыз: «Мен үйге келе жатырмын. Кейін саябаққа барамын»:",
           "target_text": "Ben eve geliyorum. Sonra parka gidiyorum.",
           "translation_ru": "Я прихожу домой. Потом я иду в парк.",
+          "translation_kk": "Мен үйге келе жатырмын. Кейін саябаққа барамын.",
           "explain_ru": "В глаголе gitmek буква t озвончается в d перед гласной: gidiyorum (исключение, как и etmek).",
+          "explain_kk": "gitmek етістігінде дауысты алдында t дыбысы d-ға ұяңдайды: gidiyorum (etmek сияқты ерекшелік).",
           "audio": "tr/2-7/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы говорим по-турецки и делаем завтрак»:",
+          "prompt_kk": "Айтыңыз: «Біз түрікше сөйлеп, таңғы ас дайындап жатырмыз»:",
           "target_text": "Biz Türkçe konuşuyoruz ve kahvaltı yapıyoruz.",
           "translation_ru": "Мы говорим по-турецки и делаем завтрак.",
+          "translation_kk": "Біз түрікше сөйлеп, таңғы ас дайындап жатырмыз.",
           "explain_ru": "Konuşmak → konuşuyoruz, yapmak → yapıyoruz.",
+          "explain_kk": "Konuşmak → konuşuyoruz, yapmak → yapıyoruz.",
           "audio": "tr/2-7/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Дети играют в парке, а я смотрю на деревья»:",
+          "prompt_kk": "Айтыңыз: «Балалар саябақта ойнап жүр, ал мен ағаштарға қарап тұрмын»:",
           "target_text": "Çocuklar parkta oynuyor. Ben ağaçlara bakıyorum.",
           "translation_ru": "Дети играют в парке. Я смотрю на деревья.",
+          "translation_kk": "Балалар саябақта ойнап жүр. Мен ағаштарға қарап тұрмын.",
           "explain_ru": "Oynamak → oynuyor (сужение a → u), bakmak → bakıyorum (кому/на что — ağaçlara).",
+          "explain_kk": "Oynamak → oynuyor (a → u тарылуы), bakmak → bakıyorum (неге — ağaçlara, барыс септігі).",
           "audio": "tr/2-7/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите и ответьте: «Что ты делаешь? — Я пишу письмо»:",
+          "prompt_kk": "Сұрап, жауап беріңіз: «Не істеп жатырсың? — Хат жазып жатырмын»:",
           "target_text": "Ne yapıyorsun? Mektup yazıyorum.",
           "translation_ru": "Что ты делаешь? Я пишу письмо.",
+          "translation_kk": "Не істеп жатырсың? Хат жазып жатырмын.",
           "explain_ru": "Yapmak → yapıyorsun, yazmak → yazıyorum.",
+          "explain_kk": "Yapmak → yapıyorsun, yazmak → yazıyorum.",
           "audio": "tr/2-7/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто что? Прослушайте аудио и выберите правильный перевод:",
+          "prompt_kk": "Кім не істеп жатыр? Аудионы тыңдап, дұрыс аудармасын таңдаңыз:",
           "transcript": "Ben müzik dinliyorum. Sen film izliyorsun. O arkadaşını bekliyor.",
           "options": [
             "Я слушаю музыку; ты смотришь фильм; он/она ждёт друга",
@@ -180,8 +218,15 @@
             "Я пишу письмо; ты бежишь; он/она играет",
             "Я иду пешком; ты говоришь; он/она делает завтрак"
           ],
+          "options_kk": [
+            "Мен музыка тыңдап отырмын; сен фильм көріп отырсың; ол досын күтіп тұр",
+            "Мен фильм көріп отырмын; сен досыңды күтіп тұрсың; ол музыка тыңдап отыр",
+            "Мен хат жазып жатырмын; сен жүгіріп барасың; ол ойнап жүр",
+            "Мен жаяу жүрмін; сен сөйлеп тұрсың; ол таңғы ас жасап жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Dinliyorum (dinlemek), izliyorsun (izlemek), bekliyor (beklemek).",
+          "explain_kk": "Dinliyorum (dinlemek), izliyorsun (izlemek), bekliyor (beklemek).",
           "audio": "tr/2-7/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки инфинитив «говорить»:",
+          "prompt_kk": "Тыңдап, «сөйлеу» тұйық етістігін түрікше жазыңыз:",
           "transcript": "konuşmak",
           "accepted": [
             "konuşmak"
           ],
           "explain_ru": "Konuşmak — говорить.",
+          "explain_kk": "Konuşmak — сөйлеу.",
           "audio": "tr/2-7/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки инфинитив «смотреть (на)»:",
+          "prompt_kk": "Тыңдап, «қарау» тұйық етістігін түрікше жазыңыз:",
           "transcript": "bakmak",
           "accepted": [
             "bakmak"
           ],
           "explain_ru": "Bakmak — смотреть (на кого-то / на что-то).",
+          "explain_kk": "Bakmak — қарау (біреуге / бір нәрсеге).",
           "audio": "tr/2-7/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает Али в записи?",
+          "prompt_kk": "Жазбада Али не істеп жатыр?",
           "transcript": "Ali sokakta hızlı koşuyor, yürümüyor.",
           "options": [
             "Он быстро бежит по улице, а не идёт пешком",
@@ -220,8 +270,15 @@
             "Он ждёт друга у магазина",
             "Он смотрит фильм дома"
           ],
+          "options_kk": [
+            "Ол көшеде жылдам жүгіріп барады, жаяу жүрген жоқ",
+            "Ол саябақта баяу жаяу жүріп барады",
+            "Ол дүкен жанында досын күтіп тұр",
+            "Ол үйде фильм көріп отыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Koşuyor (от koşmak — бежать), yürümüyor (от yürümek — не идёт пешком).",
+          "explain_kk": "Koşuyor (koşmak — жүгіру), yürümüyor (yürümek — жаяу жүрмейді).",
           "audio": "tr/2-7/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки инфинитив «делать»:",
+          "prompt_kk": "Тыңдап, «жасау / істеу» тұйық етістігін түрікше жазыңыз:",
           "transcript": "yapmak",
           "accepted": [
             "yapmak"
           ],
           "explain_ru": "Yapmak — делать.",
+          "explain_kk": "Yapmak — жасау, істеу.",
           "audio": "tr/2-7/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки инфинитив «идти/ехать»:",
+          "prompt_kk": "Тыңдап, «бару / кету» тұйық етістігін түрікше жазыңыз:",
           "transcript": "gitmek",
           "accepted": [
             "gitmek"
           ],
           "explain_ru": "Gitmek — идти/ехать (в настоящем времени gidiyor).",
+          "explain_kk": "Gitmek — бару/кету (осы шақта gidiyor).",
           "audio": "tr/2-7/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда смотрят дети?",
+          "prompt_kk": "Балалар қайда қарап тұр?",
           "transcript": "Çocuklar yıldızlara bakıyor ve çok konuşuyor.",
           "options": [
             "На звёзды (и много говорят)",
@@ -260,8 +322,15 @@
             "В тетрадь и книгу",
             "На новую машину"
           ],
+          "options_kk": [
+            "Жұлдыздарға (және көп сөйлейді)",
+            "Мысық пен итке",
+            "Дәптер мен кітапқа",
+            "Жаңа көлікке"
+          ],
           "correct_index": 0,
           "explain_ru": "Yıldızlara bakıyor (смотрят на звёзды, от bakmak), çok konuşuyor (много говорят, от konuşmak).",
+          "explain_kk": "Yıldızlara bakıyor (жұлдыздарға қарап тұр, bakmak етістігінен), çok konuşuyor (көп сөйлейді, konuşmak етістігінен).",
           "audio": "tr/2-7/ls-07.mp3"
         },
         {
@@ -269,11 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки инфинитив «слушать»:",
+          "prompt_kk": "Тыңдап, «тыңдау» тұйық етістігін түрікше жазыңыз:",
           "transcript": "dinlemek",
           "accepted": [
             "dinlemek"
           ],
           "explain_ru": "Dinlemek — слушать.",
+          "explain_kk": "Dinlemek — тыңдау.",
           "audio": "tr/2-7/ls-08.mp3"
         }
       ]
@@ -285,12 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Проспрягайте глагол в настоящем времени (-yor): gelmek, ben →",
+          "prompt_kk": "Етістікті нақ осы шақта (-yor) жіктеңіз: gelmek, ben →",
           "source_text": "gelmek (ben)",
           "accepted": [
             "geliyorum",
             "Ben geliyorum"
           ],
           "explain_ru": "Gel- + -iyor + -um → geliyorum (я прихожу).",
+          "explain_kk": "Gel- + -iyor + -um → geliyorum (мен келе жатырмын).",
           "audio": null
         },
         {
@@ -298,12 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Проспрягайте глагол в настоящем времени (-yor): beklemek, sen →",
+          "prompt_kk": "Етістікті нақ осы шақта (-yor) жіктеңіз: beklemek, sen →",
           "source_text": "beklemek (sen)",
           "accepted": [
             "bekliyorsun",
             "Sen bekliyorsun"
           ],
           "explain_ru": "У глаголов на -e/-a перед -yor конечная гласная сужается: bekle- → bekli- → bekliyorsun (ты ждёшь).",
+          "explain_kk": "-e/-a дауыстысына бітетін етістіктерде -yor алдында соңғы дауысты тарылады: bekle- → bekli- → bekliyorsun (сен күтіп тұрсың).",
           "audio": null
         },
         {
@@ -311,12 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Проспрягайте глагол в настоящем времени (-yor): oynamak, o →",
+          "prompt_kk": "Етістікті нақ осы шақта (-yor) жіктеңіз: oynamak, o →",
           "source_text": "oynamak (o)",
           "accepted": [
             "oynuyor",
             "O oynuyor"
           ],
           "explain_ru": "В глаголе oynamak конечная a сужается до u под влиянием o: oyna- → oynu- → oynuyor.",
+          "explain_kk": "oynamak етістігінде o дауыстысының әсерінен соңғы a дыбысы u-ға тарылады: oyna- → oynu- → oynuyor.",
           "audio": null
         },
         {
@@ -324,12 +401,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Проспрягайте глагол в настоящем времени (-yor): yürümek, biz →",
+          "prompt_kk": "Етістікті нақ осы шақта (-yor) жіктеңіз: yürümek, biz →",
           "source_text": "yürümek (biz)",
           "accepted": [
             "yürüyoruz",
             "Biz yürüyoruz"
           ],
           "explain_ru": "Основа yürü- уже оканчивается на узкую гласную ü, поэтому просто добавляется -yor + -uz: yürüyoruz.",
+          "explain_kk": "yürü- түбірі онсыз да қысаң ü дауыстысына бітеді, сондықтан тікелей -yor + -uz қосылады: yürüyoruz.",
           "audio": null
         },
         {
@@ -337,12 +416,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Проспрягайте глагол в настоящем времени (-yor): yazmak, onlar →",
+          "prompt_kk": "Етістікті нақ осы шақта (-yor) жіктеңіз: yazmak, onlar →",
           "source_text": "yazmak (onlar)",
           "accepted": [
             "yazıyorlar",
             "Onlar yazıyorlar"
           ],
           "explain_ru": "Yaz- + -ıyor + -lar → yazıyorlar (они пишут).",
+          "explain_kk": "Yaz- + -ıyor + -lar → yazıyorlar (олар жазып жатыр).",
           "audio": null
         },
         {
@@ -350,6 +431,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы в инфинитиве с переводом (1/2):",
+          "prompt_kk": "Тұйық етістіктерді аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
             {
               "left": "gelmek",
@@ -368,7 +450,26 @@
               "right": "смотреть (фильм)"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "gelmek",
+              "right": "келу"
+            },
+            {
+              "left": "gitmek",
+              "right": "бару / кету"
+            },
+            {
+              "left": "koşmak",
+              "right": "жүгіру"
+            },
+            {
+              "left": "izlemek",
+              "right": "көру (фильм)"
+            }
+          ],
           "explain_ru": "Gelmek, gitmek, koşmak, izlemek.",
+          "explain_kk": "Gelmek, gitmek, koşmak, izlemek.",
           "audio": null
         },
         {
@@ -376,6 +477,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы в инфинитиве с переводом (2/2):",
+          "prompt_kk": "Тұйық етістіктерді аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
             {
               "left": "konuşmak",
@@ -394,7 +496,26 @@
               "right": "делать"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "konuşmak",
+              "right": "сөйлеу"
+            },
+            {
+              "left": "dinlemek",
+              "right": "тыңдау"
+            },
+            {
+              "left": "bakmak",
+              "right": "қарау"
+            },
+            {
+              "left": "yapmak",
+              "right": "жасау / істеу"
+            }
+          ],
           "explain_ru": "Konuşmak, dinlemek, bakmak, yapmak.",
+          "explain_kk": "Konuşmak, dinlemek, bakmak, yapmak.",
           "audio": null
         },
         {
@@ -402,11 +523,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: в глаголе «gitmek» перед гласной t переходит в d («Я иду в школу»):",
+          "prompt_kk": "Қатені түзет: «gitmek» етістігінде дауысты алдында t дыбысы d-ға ауысады («Мен мектепке бара жатырмын»):",
           "buggy_text": "Ben okula gitiyorum.",
           "accepted": [
             "Ben okula gidiyorum."
           ],
           "explain_ru": "Gitmek — один из немногих глаголов, где t озвончается в d перед гласной: gidiyorum.",
+          "explain_kk": "Gitmek — дауысты алдында t дыбысы d-ға ұяңдайтын санаулы етістіктердің бірі: gidiyorum.",
           "audio": null
         }
       ]
@@ -418,39 +541,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В парке. Прочитайте текст и ответьте на оба вопроса:",
+          "prompt_kk": "Саябақта. Мәтінді оқып, екі сұраққа да жауап беріңіз:",
           "passage": "Saat beş (пять). Ali parkta koşuyor. Ayşe parkta kitap okuyor. Çocuklar oynuyor.",
+          "passage_kk": "Saat beş (бес). Ali parkta koşuyor. Ayşe parkta kitap okuyor. Çocuklar oynuyor.",
           "questions": [
             {
               "question_ru": "Кто бежит (koşuyor)?",
+              "question_kk": "Кім жүгіріп жүр (koşuyor)?",
               "options": [
                 "Али (Ali)",
                 "Айше (Ayşe)",
                 "дети (çocuklar)",
                 "никто"
               ],
+              "options_kk": [
+                "Али (Ali)",
+                "Айше (Ayşe)",
+                "балалар (çocuklar)",
+                "ешкім"
+              ],
               "correct_index": 0,
               "accepted": [
+                "Али",
+                "Ali"
+              ],
+              "accepted_kk": [
                 "Али",
                 "Ali"
               ]
             },
             {
               "question_ru": "Что делают дети?",
+              "question_kk": "Балалар не істеп жүр?",
               "options": [
                 "играют (oynuyor)",
                 "читают книгу",
                 "бегут",
                 "пишут письмо"
               ],
+              "options_kk": [
+                "ойнап жүр (oynuyor)",
+                "кітап оқып отыр",
+                "жүгіріп жүр",
+                "хат жазып отыр"
+              ],
               "correct_index": 0,
               "accepted": [
                 "играют",
+                "oynuyor",
+                "oynuyorlar"
+              ],
+              "accepted_kk": [
+                "ойнап жүр",
+                "ойнайды",
                 "oynuyor",
                 "oynuyorlar"
               ]
             }
           ],
           "explain_ru": "Ali parkta koşuyor (Али бежит в парке). Çocuklar oynuyor (дети играют).",
+          "explain_kk": "Ali parkta koşuyor (Али саябақта жүгіріп жүр). Çocuklar oynuyor (балалар ойнап жүр).",
           "audio": null
         },
         {
@@ -458,6 +608,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какую форму даст глагол «izlemek» в настоящем времени (o)?",
+          "prompt_kk": "«izlemek» етістігі осы шақта (o) қандай тұлға береді?",
           "question_text": "izlemek (o) → ?",
           "options": [
             "izliyor",
@@ -467,6 +618,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Перед -yor широкая гласная e сужается в i: izle- → izli- → izliyor.",
+          "explain_kk": "-yor алдында кең e дауыстысы i-ге тарылады: izle- → izli- → izliyor.",
           "audio": null
         },
         {
@@ -474,6 +626,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «beklemek»:",
+          "prompt_kk": "«beklemek» етістігінің аудармасын таңдаңыз:",
           "question_text": "beklemek",
           "options": [
             "ждать",
@@ -481,8 +634,15 @@
             "писать",
             "играть"
           ],
+          "options_kk": [
+            "күту",
+            "жүгіру",
+            "жазу",
+            "ойнау"
+          ],
           "correct_index": 0,
           "explain_ru": "Beklemek — ждать.",
+          "explain_kk": "Beklemek — күту.",
           "audio": "tr/2-7/w03.mp3"
         },
         {
@@ -490,25 +650,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку и ответьте на вопрос:",
+          "prompt_kk": "Жазбаны оқып, сұраққа жауап беріңіз:",
           "passage": "Ben kütüphanede deftere yazıyorum. Arkadaşım müzik dinliyor ve mesaj gönderiyor. Biz akşam sinemaya (в кино) gidiyoruz.",
+          "passage_kk": "Ben kütüphanede deftere yazıyorum. Arkadaşım müzik dinliyor ve mesaj gönderiyor. Biz akşam sinemaya (киноға) gidiyoruz.",
           "questions": [
             {
               "question_ru": "Что делает говорящий в библиотеке?",
+              "question_kk": "Сөйлеуші кітапханада не істеп отыр?",
               "options": [
                 "пишет в тетрадь (deftere yazıyorum)",
                 "слушает музыку",
                 "смотрит фильм",
                 "ждёт друга"
               ],
+              "options_kk": [
+                "дәптерге жазып отыр (deftere yazıyorum)",
+                "музыка тыңдап отыр",
+                "фильм көріп отыр",
+                "досын күтіп тұр"
+              ],
               "correct_index": 0,
               "accepted": [
                 "пишет в тетрадь",
                 "пишет",
                 "yazıyorum"
+              ],
+              "accepted_kk": [
+                "дәптерге жазып отыр",
+                "жазып отыр",
+                "yazıyorum"
               ]
             }
           ],
           "explain_ru": "Deftere yazıyorum — я пишу в тетрадь (от yazmak).",
+          "explain_kk": "Deftere yazıyorum — дәптерге жазып отырмын (yazmak етістігінен).",
           "audio": null
         },
         {
@@ -516,11 +691,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «идти пешком»:",
+          "prompt_kk": "«Жаяу жүру» етістігін есте сақтаңыз:",
           "target_text": "yürümek",
           "translation_ru": "идти пешком",
+          "translation_kk": "жаяу жүру",
           "example_text": "Parkta yavaş yürüyorum.",
           "example_ru": "Я медленно иду пешком в парке.",
+          "example_kk": "Мен саябақта баяу жаяу жүріп барамын.",
           "explain_ru": "Yürümek — идти пешком (в отличие от gitmek — идти/ехать куда-либо).",
+          "explain_kk": "Yürümek — жаяу жүру (бір жерге баруды білдіретін gitmek-тен өзгеше).",
           "audio": "tr/2-7/w06.mp3"
         },
         {
@@ -528,6 +707,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются глаголы «izlemek» и «bakmak»?",
+          "prompt_kk": "«izlemek» пен «bakmak» етістіктерінің айырмашылығы неде?",
           "question_text": "izlemek / bakmak",
           "options": [
             "izlemek — смотреть фильм/передачу (следить), bakmak — смотреть на что-то",
@@ -535,8 +715,15 @@
             "они полностью взаимозаменяемы во всех случаях",
             "bakmak — делать, izlemek — писать"
           ],
+          "options_kk": [
+            "izlemek — фильм/бағдарлама көру (тамашалау), bakmak — бір нәрсеге қарау",
+            "izlemek — тыңдау, bakmak — сөйлеу",
+            "екеуі барлық жағдайда бірін-бірі толық алмастырады",
+            "bakmak — жасау, izlemek — жазу"
+          ],
           "correct_index": 0,
           "explain_ru": "Film izlemek — смотреть фильм; kapıya bakmak — смотреть на дверь.",
+          "explain_kk": "Film izlemek — фильм көру; kapıya bakmak — есікке қарау.",
           "audio": null
         },
         {
@@ -544,6 +731,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним глагола «gelmek» (приходить):",
+          "prompt_kk": "«gelmek» (келу) етістігінің антонимін таңдаңыз:",
           "question_text": "gelmek ↔ ?",
           "options": [
             "gitmek",
@@ -553,6 +741,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Gelmek (приходить) ↔ gitmek (уходить/идти).",
+          "explain_kk": "Gelmek (келу) ↔ gitmek (кету/бару).",
           "audio": null
         },
         {
@@ -560,6 +749,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Onlar Türkçe konuşuyorlar»?",
+          "prompt_kk": "«Onlar Türkçe konuşuyorlar» нені білдіреді?",
           "question_text": "Onlar Türkçe konuşuyorlar.",
           "options": [
             "Они говорят по-турецки.",
@@ -567,8 +757,15 @@
             "Они бегут в парк.",
             "Они ждут в отеле."
           ],
+          "options_kk": [
+            "Олар түрікше сөйлеп жатыр.",
+            "Олар музыка тыңдап отыр.",
+            "Олар саябаққа жүгіріп барады.",
+            "Олар қонақүйде күтіп тұр."
+          ],
           "correct_index": 0,
           "explain_ru": "Konuşuyorlar — они говорят (от konuşmak).",
+          "explain_kk": "Konuşuyorlar — олар сөйлеп жатыр (konuşmak етістігінен).",
           "audio": null
         }
       ]

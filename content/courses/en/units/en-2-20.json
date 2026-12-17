@@ -5,6 +5,7 @@
   "order": 20,
   "slug": "2-20-talk-about-shopping",
   "title_ru": "Покупки",
+  "title_kk": "Сауда жасау",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-20-w01",
       "text": "buy",
       "ru": "покупать",
+      "kk": "сатып алу",
       "audio": "en/2-20/w01.mp3"
     },
     {
       "id": "en-2-20-w02",
       "text": "sell",
       "ru": "продавать",
+      "kk": "сату",
       "audio": "en/2-20/w02.mp3"
     },
     {
       "id": "en-2-20-w03",
       "text": "discount",
       "ru": "скидка",
+      "kk": "жеңілдік",
       "audio": "en/2-20/w03.mp3"
     },
     {
       "id": "en-2-20-w04",
       "text": "receipt",
       "ru": "чек",
+      "kk": "түбіртек",
       "audio": "en/2-20/w04.mp3"
     },
     {
       "id": "en-2-20-w05",
       "text": "cash",
       "ru": "наличные",
+      "kk": "қолма-қол ақша",
       "audio": "en/2-20/w05.mp3"
     },
     {
       "id": "en-2-20-w06",
       "text": "card",
       "ru": "карта",
+      "kk": "карта",
       "audio": "en/2-20/w06.mp3"
     },
     {
       "id": "en-2-20-w07",
       "text": "try on",
       "ru": "примерять",
+      "kk": "киіп көру",
       "audio": "en/2-20/w07.mp3"
     },
     {
       "id": "en-2-20-w08",
       "text": "mall",
       "ru": "торговый центр",
+      "kk": "сауда орталығы",
       "audio": "en/2-20/w08.mp3"
     },
     {
       "id": "en-2-20-w09",
       "text": "customer",
       "ru": "покупатель",
+      "kk": "сатып алушы",
       "audio": "en/2-20/w09.mp3"
     },
     {
       "id": "en-2-20-w10",
       "text": "pay",
       "ru": "платить",
+      "kk": "төлеу",
       "audio": "en/2-20/w10.mp3"
     },
     {
       "id": "en-2-20-w11",
       "text": "sale",
       "ru": "распродажа",
+      "kk": "жаппай сатылым",
       "audio": "en/2-20/w11.mp3"
     },
     {
       "id": "en-2-20-w12",
       "text": "change",
       "ru": "сдача",
+      "kk": "қайтарым ақша",
       "audio": "en/2-20/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В магазине (1/2): попросите примерить куртку:",
+          "prompt_kk": "Дүкенде (1/2): күртешені киіп көруді сұраңыз:",
           "target_text": "I want to buy a jacket. Can I try it on?",
           "translation_ru": "Я хочу купить куртку. Можно её примерить?",
+          "translation_kk": "Мен күртеше сатып алғым келеді. Оны киіп көруге бола ма?",
           "explain_ru": "Try on — примерять; местоимение it ставится между try и on: try it on.",
+          "explain_kk": "Try on — киіп көру; it есімдігі try мен on арасына қойылады: try it on.",
           "audio": "en/2-20/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В магазине (2/2): спросите о скидке и скажите про оплату картой:",
+          "prompt_kk": "Дүкенде (2/2): жеңілдік туралы сұрап, картамен төлейтініңізді айтыңыз:",
           "target_text": "Do you have a discount? I pay by card.",
           "translation_ru": "У вас есть скидка? Я плачу картой.",
+          "translation_kk": "Сіздерде жеңілдік бар ма? Мен картамен төлеймін.",
           "explain_ru": "Pay by card — платить картой; discount — скидка.",
+          "explain_kk": "Pay by card — картамен төлеу; discount — жеңілдік.",
           "audio": "en/2-20/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что хотите примерить это платье:",
+          "prompt_kk": "Осы көйлекті киіп көргіңіз келетінін айтыңыз:",
           "target_text": "I want to try on this dress.",
           "translation_ru": "Я хочу примерить это платье.",
+          "translation_kk": "Мен мына көйлекті киіп көргім келеді.",
           "explain_ru": "Перед существительным фразовый глагол идёт слитно: try on this dress.",
+          "explain_kk": "Зат есімнің алдында фразалық етістік бірге келеді: try on this dress.",
           "audio": "en/2-20/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что этот магазин продаёт дешёвые рубашки:",
+          "prompt_kk": "Бұл дүкен арзан жейделер сататынын айтыңыз:",
           "target_text": "This shop sells cheap shirts and shoes.",
           "translation_ru": "Этот магазин продаёт дешёвые рубашки и туфли.",
+          "translation_kk": "Бұл дүкен арзан жейделер мен аяқ киім сатады.",
           "explain_ru": "Sell — продавать (с this shop добавляем -s: sells).",
+          "explain_kk": "Sell — сату (this shop сөзімен -s жалғанады: sells).",
           "audio": "en/2-20/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, можно ли заплатить наличными:",
+          "prompt_kk": "Қолма-қол ақшамен төлеуге бола ма деп сұраңыз:",
           "target_text": "Can I pay in cash, please?",
           "translation_ru": "Можно заплатить наличными, пожалуйста?",
+          "translation_kk": "Қолма-қол ақшамен төлеуге бола ма, өтінемін?",
           "explain_ru": "Pay in cash — платить наличными (предлог in, но by card).",
+          "explain_kk": "Pay in cash — қолма-қол ақшамен төлеу (in демеулігі, бірақ by card).",
           "audio": "en/2-20/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу кассира про чек и сдачу:",
+          "prompt_kk": "Кассирдің түбіртек пен қайтарым ақша туралы сөзін айтыңыз:",
           "target_text": "Here is your receipt and your change.",
           "translation_ru": "Вот ваш чек и ваша сдача.",
+          "translation_kk": "Міне, түбіртегіңіз және қайтарым ақшаңыз.",
           "explain_ru": "В слове receipt буква p не читается: [rɪˈsiːt]. Change — сдача.",
+          "explain_kk": "Receipt сөзінде p әрпі оқылмайды: [rɪˈsiːt]. Change — қайтарым ақша.",
           "audio": "en/2-20/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня в торговом центре большая распродажа:",
+          "prompt_kk": "Бүгін сауда орталығында үлкен жаппай сатылым бар екенін айтыңыз:",
           "target_text": "There is a big sale at the mall today.",
           "translation_ru": "Сегодня в торговом центре большая распродажа.",
+          "translation_kk": "Бүгін сауда орталығында үлкен жаппай сатылым бар.",
           "explain_ru": "Sale — распродажа; at the mall — в торговом центре.",
+          "explain_kk": "Sale — жаппай сатылым; at the mall — сауда орталығында.",
           "audio": "en/2-20/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что покупатель спрашивает о скидке:",
+          "prompt_kk": "Сатып алушы жеңілдік туралы сұрап жатқанын айтыңыз:",
           "target_text": "The customer asks about the discount.",
           "translation_ru": "Покупатель спрашивает о скидке.",
+          "translation_kk": "Сатып алушы жеңілдік туралы сұрайды.",
           "explain_ru": "Customer — покупатель; discount — скидка.",
+          "explain_kk": "Customer — сатып алушы; discount — жеңілдік.",
           "audio": "en/2-20/sp-08.mp3"
         }
       ]
@@ -173,10 +210,17 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Распродажа (1/2): прослушайте объявление и ответьте, какая скидка в торговом центре (thirty percent off — скидка 30%):",
+          "prompt_kk": "Жаппай сатылым (1/2): хабарландыруды тыңдап, сауда орталығында қандай жеңілдік бар екеніне жауап беріңіз (thirty percent off — 30% жеңілдік):",
           "transcript": "There is a sale at the mall. Everything is thirty percent off. You can pay in cash or by card.",
-          "options": ["30%", "10%", "50%", "20%"],
+          "options": [
+            "30%",
+            "10%",
+            "50%",
+            "20%"
+          ],
           "correct_index": 0,
           "explain_ru": "Everything is thirty percent off — На всё скидка 30%.",
+          "explain_kk": "Everything is thirty percent off — Бәріне 30% жеңілдік.",
           "audio": "en/2-20/ls-01.mp3"
         },
         {
@@ -184,6 +228,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Распродажа (2/2): как можно оплатить покупки?",
+          "prompt_kk": "Жаппай сатылым (2/2): сатып алынған заттарды қалай төлеуге болады?",
           "transcript": "There is a sale at the mall. Everything is thirty percent off. You can pay in cash or by card.",
           "options": [
             "наличными или картой",
@@ -191,8 +236,15 @@
             "только картой",
             "оплата закрыта"
           ],
+          "options_kk": [
+            "қолма-қол ақшамен немесе картамен",
+            "тек қолма-қол ақшамен",
+            "тек картамен",
+            "төлем жабық"
+          ],
           "correct_index": 0,
           "explain_ru": "You can pay in cash or by card — Можно заплатить наличными или картой.",
+          "explain_kk": "You can pay in cash or by card — Қолма-қол ақшамен немесе картамен төлеуге болады.",
           "audio": "en/2-20/ls-02.mp3"
         },
         {
@@ -200,6 +252,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что хочет примерить покупатель?",
+          "prompt_kk": "Сатып алушы нені киіп көргісі келеді?",
           "transcript": "A customer wants to try on a sweater and jeans.",
           "options": [
             "свитер и джинсы",
@@ -207,8 +260,15 @@
             "юбку и туфли",
             "рубашку и носки"
           ],
+          "options_kk": [
+            "жемпір мен джинсы",
+            "пальто мен қалпақ",
+            "белдемше мен аяқ киім",
+            "жейде мен шұлық"
+          ],
           "correct_index": 0,
           "explain_ru": "Try on a sweater and jeans — примерить свитер и джинсы.",
+          "explain_kk": "Try on a sweater and jeans — жемпір мен джинсы киіп көру.",
           "audio": "en/2-20/ls-03.mp3"
         },
         {
@@ -216,6 +276,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что продаёт этот маленький магазин?",
+          "prompt_kk": "Бұл шағын дүкен не сатады?",
           "transcript": "This small shop sells fresh fruit and delicious bread.",
           "options": [
             "свежие фрукты и вкусный хлеб",
@@ -223,8 +284,15 @@
             "одежду и обувь",
             "книги и тетради"
           ],
+          "options_kk": [
+            "балғын жемістер мен дәмді нан",
+            "кәдесыйлар мен карталар",
+            "киім мен аяқ киім",
+            "кітаптар мен дәптерлер"
+          ],
           "correct_index": 0,
           "explain_ru": "Sells fresh fruit and delicious bread — продаёт свежие фрукты и вкусный хлеб.",
+          "explain_kk": "Sells fresh fruit and delicious bread — балғын жемістер мен дәмді нан сатады.",
           "audio": "en/2-20/ls-04.mp3"
         },
         {
@@ -232,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему говорящий всё-таки покупает дорогую куртку?",
+          "prompt_kk": "Сөйлеуші қымбат күртешені неге бәрібір сатып алады?",
           "transcript": "The jacket is expensive, but I have a discount.",
           "options": [
             "у него есть скидка",
@@ -239,8 +308,15 @@
             "это подарок маме",
             "она нужна для отпуска"
           ],
+          "options_kk": [
+            "онда жеңілдік бар",
+            "бұл оның өлшемі",
+            "бұл анасына сыйлық",
+            "бұл демалысқа керек"
+          ],
           "correct_index": 0,
           "explain_ru": "I have a discount — У меня есть скидка.",
+          "explain_kk": "I have a discount — Менде жеңілдік бар.",
           "audio": "en/2-20/ls-05.mp3"
         },
         {
@@ -248,6 +324,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что кассир отдаёт Анне после оплаты наличными?",
+          "prompt_kk": "Қолма-қол төлегеннен кейін кассир Аннаға не береді?",
           "transcript": "Anna pays in cash. The cashier gives her a receipt and her change.",
           "options": [
             "чек и сдачу",
@@ -255,8 +332,15 @@
             "карту и корзину",
             "куртку и чемодан"
           ],
+          "options_kk": [
+            "түбіртек пен қайтарым ақша",
+            "пакет пен жеңілдік",
+            "карта мен себет",
+            "күртеше мен чемодан"
+          ],
           "correct_index": 0,
           "explain_ru": "A receipt and her change — чек и сдачу.",
+          "explain_kk": "A receipt and her change — түбіртек пен қайтарым ақша.",
           "audio": "en/2-20/ls-06.mp3"
         },
         {
@@ -264,6 +348,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Зачем Том идёт в торговый центр?",
+          "prompt_kk": "Том сауда орталығына не үшін барады?",
           "transcript": "Tom goes to the mall to buy a gift for his sister.",
           "options": [
             "купить подарок сестре",
@@ -271,8 +356,15 @@
             "пообедать в ресторане",
             "посмотреть фильм"
           ],
+          "options_kk": [
+            "қарындасына сыйлық сатып алу үшін",
+            "досын кездестіру үшін",
+            "мейрамханада түскі ас ішу үшін",
+            "фильм көру үшін"
+          ],
           "correct_index": 0,
           "explain_ru": "To buy a gift for his sister — купить подарок своей сестре.",
+          "explain_kk": "To buy a gift for his sister — қарындасына сыйлық сатып алу үшін.",
           "audio": "en/2-20/ls-07.mp3"
         },
         {
@@ -280,9 +372,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "I pay by card.",
-          "accepted": ["I pay by card."],
+          "accepted": [
+            "I pay by card."
+          ],
           "explain_ru": "I pay by card — Я плачу картой.",
+          "explain_kk": "I pay by card — Мен картамен төлеймін.",
           "audio": "en/2-20/ls-08.mp3"
         }
       ]
@@ -294,10 +390,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Можно это примерить?»:",
+          "prompt_kk": "Текшелер: «Мұны киіп көруге бола ма?» сұрағын құрастырыңыз:",
           "source_text": "Можно это примерить?",
-          "bank": ["try", "can", "it", "on", "I"],
-          "accepted": ["Can I try it on"],
+          "source_text_kk": "Мұны киіп көруге бола ма?",
+          "bank": [
+            "try",
+            "can",
+            "it",
+            "on",
+            "I"
+          ],
+          "accepted": [
+            "Can I try it on"
+          ],
           "explain_ru": "Can I try it on? — Можно мне это примерить?",
+          "explain_kk": "Can I try it on? — Мұны киіп көруге бола ма?",
           "audio": null
         },
         {
@@ -305,9 +412,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите ошибку в числе существительного и напишите верно:",
+          "prompt_kk": "Қатені түзет: зат есімнің санындағы қатені тауып, дұрыс жазыңыз:",
           "buggy_text": "I buy a jackets.",
-          "accepted": ["I buy a jacket."],
+          "accepted": [
+            "I buy a jacket."
+          ],
           "explain_ru": "С артиклем a существительное ставится в единственном числе: a jacket.",
+          "explain_kk": "a артиклімен зат есім жекеше түрде қойылады: a jacket.",
           "audio": null
         },
         {
@@ -315,9 +426,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антоним: напишите противоположное по смыслу слово к buy (покупать):",
+          "prompt_kk": "Антоним: buy (сатып алу) сөзінің қарама-қарсы мағыналы сөзін жазыңыз:",
           "source_text": "buy ↔ ___ (продавать)",
-          "accepted": ["sell"],
+          "source_text_kk": "buy ↔ ___ (сату)",
+          "accepted": [
+            "sell"
+          ],
           "explain_ru": "Buy (покупать) ↔ sell (продавать).",
+          "explain_kk": "Buy (сатып алу) ↔ sell (сату).",
           "audio": null
         },
         {
@@ -325,13 +441,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о покупках с переводом:",
+          "prompt_kk": "Сауда туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "discount", "right": "скидка" },
-            { "left": "receipt", "right": "чек" },
-            { "left": "sale", "right": "распродажа" },
-            { "left": "change", "right": "сдача" }
+            {
+              "left": "discount",
+              "right": "скидка"
+            },
+            {
+              "left": "receipt",
+              "right": "чек"
+            },
+            {
+              "left": "sale",
+              "right": "распродажа"
+            },
+            {
+              "left": "change",
+              "right": "сдача"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "discount",
+              "right": "жеңілдік"
+            },
+            {
+              "left": "receipt",
+              "right": "түбіртек"
+            },
+            {
+              "left": "sale",
+              "right": "жаппай сатылым"
+            },
+            {
+              "left": "change",
+              "right": "қайтарым ақша"
+            }
           ],
           "explain_ru": "Discount — скидка, receipt — чек, sale — распродажа, change — сдача.",
+          "explain_kk": "Discount — жеңілдік, receipt — түбіртек, sale — жаппай сатылым, change — қайтарым ақша.",
           "audio": null
         },
         {
@@ -339,13 +487,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова и фразы с переводом:",
+          "prompt_kk": "Сөздер мен тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "try on", "right": "примерять" },
-            { "left": "customer", "right": "покупатель" },
-            { "left": "mall", "right": "торговый центр" },
-            { "left": "cash", "right": "наличные" }
+            {
+              "left": "try on",
+              "right": "примерять"
+            },
+            {
+              "left": "customer",
+              "right": "покупатель"
+            },
+            {
+              "left": "mall",
+              "right": "торговый центр"
+            },
+            {
+              "left": "cash",
+              "right": "наличные"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "try on",
+              "right": "киіп көру"
+            },
+            {
+              "left": "customer",
+              "right": "сатып алушы"
+            },
+            {
+              "left": "mall",
+              "right": "сауда орталығы"
+            },
+            {
+              "left": "cash",
+              "right": "қолма-қол ақша"
+            }
           ],
           "explain_ru": "Try on — примерять, customer — покупатель, mall — торговый центр, cash — наличные.",
+          "explain_kk": "Try on — киіп көру, customer — сатып алушы, mall — сауда орталығы, cash — қолма-қол ақша.",
           "audio": null
         },
         {
@@ -353,10 +533,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я плачу картой»:",
+          "prompt_kk": "«Мен картамен төлеймін» сөйлемін құрастырыңыз:",
           "source_text": "Я плачу картой.",
-          "bank": ["pay", "card", "I", "by"],
-          "accepted": ["I pay by card"],
+          "source_text_kk": "Мен картамен төлеймін.",
+          "bank": [
+            "pay",
+            "card",
+            "I",
+            "by"
+          ],
+          "accepted": [
+            "I pay by card"
+          ],
           "explain_ru": "I pay by card — Я плачу картой.",
+          "explain_kk": "I pay by card — Мен картамен төлеймін.",
           "audio": null
         },
         {
@@ -364,9 +554,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "She pay in cash at the store.",
-          "accepted": ["She pays in cash at the store."],
+          "accepted": [
+            "She pays in cash at the store."
+          ],
           "explain_ru": "После she к глаголу добавляется -s: She pays in cash at the store.",
+          "explain_kk": "She есімдігінен кейін етістікке -s жалғанады: She pays in cash at the store.",
           "audio": null
         },
         {
@@ -374,9 +568,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите пропущенное слово «чек» по-английски:",
+          "prompt_kk": "Қалып қойған «түбіртек» сөзін ағылшынша толықтырыңыз:",
           "source_text": "Do you need a ___? (чек)",
-          "accepted": ["receipt"],
+          "source_text_kk": "Do you need a ___? (түбіртек)",
+          "accepted": [
+            "receipt"
+          ],
           "explain_ru": "Receipt — чек (буква p пишется, но не читается).",
+          "explain_kk": "Receipt — түбіртек (p әрпі жазылады, бірақ оқылмайды).",
           "audio": null
         }
       ]
@@ -388,27 +587,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Покупательница: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Сатып алушы: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "The customer wants a coat. It is expensive, but there is a sale. She pays by card and takes the receipt.",
           "questions": [
             {
               "question_ru": "Почему покупательница решает купить дорогое пальто?",
+              "question_kk": "Сатып алушы қымбат пальтоны неге сатып алуға шешім қабылдайды?",
               "options": [
                 "идёт распродажа",
                 "у неё день рождения",
                 "это подарок мужу",
                 "она уезжает в отпуск"
               ],
+              "options_kk": [
+                "жаппай сатылым жүріп жатыр",
+                "оның туған күні",
+                "бұл күйеуіне сыйлық",
+                "ол демалысқа кетіп барады"
+              ],
               "correct_index": 0,
-              "accepted": ["идёт распродажа", "распродажа", "скидки"]
+              "accepted": [
+                "идёт распродажа",
+                "распродажа",
+                "скидки"
+              ],
+              "accepted_kk": [
+                "жаппай сатылым жүріп жатыр",
+                "жаппай сатылым",
+                "жеңілдіктер"
+              ]
             },
             {
               "question_ru": "Что она забирает после оплаты?",
-              "options": ["чек", "сдачу", "корзину", "подарок"],
+              "question_kk": "Төлегеннен кейін ол не алады?",
+              "options": [
+                "чек",
+                "сдачу",
+                "корзину",
+                "подарок"
+              ],
+              "options_kk": [
+                "түбіртек",
+                "қайтарым ақша",
+                "себет",
+                "сыйлық"
+              ],
               "correct_index": 0,
-              "accepted": ["чек", "receipt"]
+              "accepted": [
+                "чек",
+                "receipt"
+              ],
+              "accepted_kk": [
+                "түбіртек",
+                "receipt"
+              ]
             }
           ],
           "explain_ru": "There is a sale — идёт распродажа; takes the receipt — берёт чек.",
+          "explain_kk": "There is a sale — жаппай сатылым жүріп жатыр; takes the receipt — түбіртекті алады.",
           "audio": null
         },
         {
@@ -416,10 +652,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «try on»:",
+          "prompt_kk": "«try on» тіркесінің аудармасын таңдаңыз:",
           "question_text": "try on",
-          "options": ["примерять", "покупать", "продавать", "платить"],
+          "options": [
+            "примерять",
+            "покупать",
+            "продавать",
+            "платить"
+          ],
+          "options_kk": [
+            "киіп көру",
+            "сатып алу",
+            "сату",
+            "төлеу"
+          ],
           "correct_index": 0,
           "explain_ru": "Try on — примерять одежду или обувь.",
+          "explain_kk": "Try on — киім немесе аяқ киім киіп көру.",
           "audio": null
         },
         {
@@ -427,10 +676,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «discount»:",
+          "prompt_kk": "«discount» сөзінің аудармасын таңдаңыз:",
           "question_text": "discount",
-          "options": ["скидка", "сдача", "чек", "цена"],
+          "options": [
+            "скидка",
+            "сдача",
+            "чек",
+            "цена"
+          ],
+          "options_kk": [
+            "жеңілдік",
+            "қайтарым ақша",
+            "түбіртек",
+            "баға"
+          ],
           "correct_index": 0,
           "explain_ru": "Discount — скидка.",
+          "explain_kk": "Discount — жеңілдік.",
           "audio": null
         },
         {
@@ -438,10 +700,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «change» в контексте покупок:",
+          "prompt_kk": "Сауда контекстіндегі «change» сөзінің аудармасын таңдаңыз:",
           "question_text": "change",
-          "options": ["сдача", "чек", "карта", "корзина"],
+          "options": [
+            "сдача",
+            "чек",
+            "карта",
+            "корзина"
+          ],
+          "options_kk": [
+            "қайтарым ақша",
+            "түбіртек",
+            "карта",
+            "себет"
+          ],
           "correct_index": 0,
           "explain_ru": "В магазине change означает «сдача».",
+          "explain_kk": "Дүкенде change сөзі «қайтарым ақша» дегенді білдіреді.",
           "audio": null
         },
         {
@@ -449,10 +724,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «mall»:",
+          "prompt_kk": "«mall» сөзінің аудармасын таңдаңыз:",
           "question_text": "mall",
-          "options": ["торговый центр", "рынок", "площадь", "вокзал"],
+          "options": [
+            "торговый центр",
+            "рынок",
+            "площадь",
+            "вокзал"
+          ],
+          "options_kk": [
+            "сауда орталығы",
+            "базар",
+            "алаң",
+            "вокзал"
+          ],
           "correct_index": 0,
           "explain_ru": "Mall — торговый центр.",
+          "explain_kk": "Mall — сауда орталығы.",
           "audio": null
         },
         {
@@ -460,10 +748,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «sell»:",
+          "prompt_kk": "«sell» сөзінің аудармасын таңдаңыз:",
           "question_text": "sell",
-          "options": ["продавать", "покупать", "платить", "упаковывать"],
+          "options": [
+            "продавать",
+            "покупать",
+            "платить",
+            "упаковывать"
+          ],
+          "options_kk": [
+            "сату",
+            "сатып алу",
+            "төлеу",
+            "буып-түю"
+          ],
           "correct_index": 0,
           "explain_ru": "Sell — продавать.",
+          "explain_kk": "Sell — сату.",
           "audio": null
         },
         {
@@ -471,10 +772,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cash»:",
+          "prompt_kk": "«cash» сөзінің аудармасын таңдаңыз:",
           "question_text": "cash",
-          "options": ["наличные", "карта", "чек", "скидка"],
+          "options": [
+            "наличные",
+            "карта",
+            "чек",
+            "скидка"
+          ],
+          "options_kk": [
+            "қолма-қол ақша",
+            "карта",
+            "түбіртек",
+            "жеңілдік"
+          ],
           "correct_index": 0,
           "explain_ru": "Cash — наличные деньги.",
+          "explain_kk": "Cash — қолма-қол ақша.",
           "audio": null
         },
         {
@@ -482,16 +796,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую историю о покупках и ответьте на вопрос (gets — получает):",
+          "prompt_kk": "Сауда туралы қысқа оқиғаны оқып, сұраққа жауап беріңіз (gets — алады):",
           "passage": "Kate goes to the mall on Friday. There is a big sale. She wants to try on a new skirt. She pays in cash and gets her change and receipt.",
           "questions": [
             {
               "question_ru": "Как Кейт платит за юбку?",
-              "options": ["наличными", "картой", "не покупает её", "в тексте не сказано"],
+              "question_kk": "Кейт белдемше үшін қалай төлейді?",
+              "options": [
+                "наличными",
+                "картой",
+                "не покупает её",
+                "в тексте не сказано"
+              ],
+              "options_kk": [
+                "қолма-қол ақшамен",
+                "картамен",
+                "оны сатып алмайды",
+                "мәтінде айтылмаған"
+              ],
               "correct_index": 0,
-              "accepted": ["наличными", "in cash", "cash"]
+              "accepted": [
+                "наличными",
+                "in cash",
+                "cash"
+              ],
+              "accepted_kk": [
+                "қолма-қол ақшамен",
+                "in cash",
+                "cash"
+              ]
             }
           ],
           "explain_ru": "She pays in cash — Она платит наличными.",
+          "explain_kk": "She pays in cash — Ол қолма-қол ақшамен төлейді.",
           "audio": null
         }
       ]

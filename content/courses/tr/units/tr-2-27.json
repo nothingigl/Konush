@@ -5,6 +5,7 @@
   "order": 27,
   "slug": "2-27-household-items",
   "title_ru": "Предметы в доме",
+  "title_kk": "Үйдегі заттар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-27-w01",
       "text": "masa",
       "ru": "стол",
+      "kk": "үстел",
       "audio": "tr/2-27/w01.mp3"
     },
     {
       "id": "tr-2-27-w02",
       "text": "yatak",
       "ru": "кровать",
+      "kk": "кереует, төсек",
       "audio": "tr/2-27/w02.mp3"
     },
     {
       "id": "tr-2-27-w03",
       "text": "kanepe",
       "ru": "диван",
+      "kk": "диван",
       "audio": "tr/2-27/w03.mp3"
     },
     {
       "id": "tr-2-27-w04",
       "text": "dolap",
       "ru": "шкаф",
+      "kk": "шкаф",
       "audio": "tr/2-27/w04.mp3"
     },
     {
       "id": "tr-2-27-w05",
       "text": "lamba",
       "ru": "лампа",
+      "kk": "шам, лампа",
       "audio": "tr/2-27/w05.mp3"
     },
     {
       "id": "tr-2-27-w06",
       "text": "halı",
       "ru": "ковёр",
+      "kk": "кілем",
       "audio": "tr/2-27/w06.mp3"
     },
     {
       "id": "tr-2-27-w07",
       "text": "ayna",
       "ru": "зеркало",
+      "kk": "айна",
       "audio": "tr/2-27/w07.mp3"
     },
     {
       "id": "tr-2-27-w08",
       "text": "televizyon",
       "ru": "телевизор",
+      "kk": "теледидар",
       "audio": "tr/2-27/w08.mp3"
     },
     {
       "id": "tr-2-27-w09",
       "text": "buzdolabı",
       "ru": "холодильник",
+      "kk": "тоңазытқыш",
       "audio": "tr/2-27/w09.mp3"
     },
     {
       "id": "tr-2-27-w10",
       "text": "kaşık",
       "ru": "ложка",
+      "kk": "қасық",
       "audio": "tr/2-27/w10.mp3"
     },
     {
       "id": "tr-2-27-w11",
       "text": "çatal",
       "ru": "вилка",
+      "kk": "шанышқы",
       "audio": "tr/2-27/w11.mp3"
     },
     {
       "id": "tr-2-27-w12",
       "text": "bıçak",
       "ru": "нож",
+      "kk": "пышақ",
       "audio": "tr/2-27/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Экскурсия по дому: задайте вопрос «Bu ne?» и назовите предметы в комнате:",
+          "prompt_kk": "Үй ішіне экскурсия: «Bu ne?» деп сұрап, бөлмедегі заттарды атаңыз:",
           "target_text": "Bu ne? Bu bir lamba. Şu bir ayna. Bu bir kanepe.",
           "translation_ru": "Что это? Это лампа. То зеркало. Это диван.",
+          "translation_kk": "Бұл не? Бұл шам. Анау айна. Бұл диван.",
           "explain_ru": "Lamba — лампа, ayna — зеркало, kanepe — диван.",
+          "explain_kk": "Lamba — шам/лампа, ayna — айна, kanepe — диван.",
           "audio": "tr/2-27/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В комнате есть стол, кровать и большой шкаф»:",
+          "prompt_kk": "«Бөлмеде үстел, кереует және үлкен шкаф бар» деп айтыңыз:",
           "target_text": "Odada bir masa, bir yatak ve büyük bir dolap var.",
           "translation_ru": "В комнате есть стол, кровать и большой шкаф.",
+          "translation_kk": "Бөлмеде бір үстел, бір кереует және үлкен шкаф бар.",
           "explain_ru": "Masa — стол, yatak — кровать, dolap — шкаф.",
+          "explain_kk": "Masa — үстел, yatak — кереует/төсек, dolap — шкаф.",
           "audio": "tr/2-27/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «На полу красивый ковёр, а напротив дивана телевизор» (yerde — на полу):",
+          "prompt_kk": "«Еденде әдемі кілем, ал диванның қарсысында теледидар бар» (yerde — еденде) деп айтыңыз:",
           "target_text": "Yerde güzel bir halı, kanepenin karşısında televizyon var.",
           "translation_ru": "На полу красивый ковёр, напротив дивана телевизор.",
+          "translation_kk": "Еденде әдемі кілем, диванның қарсысында теледидар бар.",
           "explain_ru": "Halı — ковёр, televizyon — телевизор, karşısında — напротив.",
+          "explain_kk": "Halı — кілем, televizyon — теледидар, karşısında — қарсысында.",
           "audio": "tr/2-27/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В холодильнике есть сыр, молоко и овощи»:",
+          "prompt_kk": "«Тоңазытқышта ірімшік, сүт және көкөніс бар» деп айтыңыз:",
           "target_text": "Buzdolabında peynir, süt ve sebze var.",
           "translation_ru": "В холодильнике есть сыр, молоко и овощи.",
+          "translation_kk": "Тоңазытқышта ірімшік, сүт және көкөніс бар.",
           "explain_ru": "Buzdolabı (дословно «ледяной шкаф»); с местным падежом вставляется n: buzdolabında.",
+          "explain_kk": "Buzdolabı (сөзбе-сөз «мұз шкаф»); жатыс септігінің алдында n дәнекер дыбысы қойылады: buzdolabında.",
           "audio": "tr/2-27/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите в ресторане ложку, вилку и нож:",
+          "prompt_kk": "Мейрамханада қасық, шанышқы және пышақ сұраңыз:",
           "target_text": "Bir kaşık, bir çatal ve bir bıçak lütfen.",
           "translation_ru": "Ложку, вилку и нож, пожалуйста.",
+          "translation_kk": "Бір қасық, бір шанышқы және бір пышақ, өтінемін.",
           "explain_ru": "Kaşık — ложка, çatal — вилка, bıçak — нож.",
+          "explain_kk": "Kaşık — қасық, çatal — шанышқы, bıçak — пышақ.",
           "audio": "tr/2-27/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Лампа стоит в углу, а зеркало рядом со шкафом»:",
+          "prompt_kk": "«Шам бұрышта, ал айна шкафтың жанында» деп айтыңыз:",
           "target_text": "Lamba köşede, ayna dolabın yanında.",
           "translation_ru": "Лампа в углу, зеркало рядом со шкафом.",
+          "translation_kk": "Шам бұрышта, айна шкафтың жанында.",
           "explain_ru": "В слове dolap перед гласной p озвончается в b: dolabın.",
+          "explain_kk": "dolap сөзінде дауысты дыбыс алдында p ұяңданып b-ға айналады: dolabın.",
           "audio": "tr/2-27/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «На столе есть тарелка, стакан и чистая ложка»:",
+          "prompt_kk": "«Үстелдің үстінде тәрелке, стақан және таза қасық бар» деп айтыңыз:",
           "target_text": "Masanın üstünde tabak, bardak ve temiz bir kaşık var.",
           "translation_ru": "На столе есть тарелка, стакан и чистая ложка.",
+          "translation_kk": "Үстелдің үстінде тәрелке, стақан және таза қасық бар.",
           "explain_ru": "Masanın üstünde — на столе (на верхней поверхности стола).",
+          "explain_kk": "Masanın üstünde — үстелдің үстінде.",
           "audio": "tr/2-27/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Вечером мы сидим на диване и смотрим телевизор» (oturuyoruz — сидим):",
+          "prompt_kk": "«Кешке біз диванда отырып, теледидар көреміз» (oturuyoruz — отырамыз) деп айтыңыз:",
           "target_text": "Akşam kanepede oturuyoruz ve televizyon izliyoruz.",
           "translation_ru": "Вечером мы сидим на диване и смотрим телевизор.",
+          "translation_kk": "Кешке диванда отырамыз және теледидар көреміз.",
           "explain_ru": "Kanepede — на диване, televizyon izliyoruz — смотрим телевизор.",
+          "explain_kk": "Kanepede — диванда, televizyon izliyoruz — теледидар көреміз.",
           "audio": "tr/2-27/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Холодильник и ящик: прослушайте скрипт и ответьте, где молоко (çekmecede — в ящике):",
+          "prompt_kk": "Тоңазытқыш пен суырма: аудионы тыңдап, сүттің қайда екенін табыңыз (çekmecede — суырмада):",
           "transcript": "Buzdolabında süt var. Çekmecede kaşık, çatal ve bıçak var.",
           "options": [
             "в холодильнике (buzdolabında)",
@@ -180,8 +218,15 @@
             "на столе (masada)",
             "в шкафу (dolapta)"
           ],
+          "options_kk": [
+            "тоңазытқышта (buzdolabında)",
+            "суырмада (çekmecede)",
+            "үстелде (masada)",
+            "шкафта (dolapta)"
+          ],
           "correct_index": 0,
           "explain_ru": "Buzdolabında süt var — В холодильнике есть молоко.",
+          "explain_kk": "Buzdolabında süt var — Тоңазытқышта сүт бар.",
           "audio": "tr/2-27/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «ковёр» по-турецки:",
+          "prompt_kk": "«Кілем» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "halı",
-          "accepted": ["halı"],
+          "accepted": [
+            "halı"
+          ],
           "explain_ru": "Halı — ковёр (пишется с ı без точки).",
+          "explain_kk": "Halı — кілем (нүктесіз ı әрпімен жазылады).",
           "audio": "tr/2-27/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «зеркало» по-турецки:",
+          "prompt_kk": "«Айна» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "ayna",
-          "accepted": ["ayna"],
+          "accepted": [
+            "ayna"
+          ],
           "explain_ru": "Ayna — зеркало.",
+          "explain_kk": "Ayna — айна.",
           "audio": "tr/2-27/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где спит кошка?",
+          "prompt_kk": "Мысық қайда ұйықтап жатыр?",
           "transcript": "Kedi yatağın üstünde değil, halının üstünde uyuyor.",
           "options": [
             "на ковре (halının üstünde)",
@@ -216,8 +270,15 @@
             "под столом (masanın altında)",
             "на диване (kanepede)"
           ],
+          "options_kk": [
+            "кілемнің үстінде (halının üstünde)",
+            "кереуеттің үстінде (yatağın üstünde)",
+            "үстелдің астында (masanın altında)",
+            "диванда (kanepede)"
+          ],
           "correct_index": 0,
           "explain_ru": "Yatağın üstünde değil (не на кровати), halının üstünde uyuyor (спит на ковре).",
+          "explain_kk": "Yatağın üstünde değil (кереуеттің үстінде емес), halının üstünde uyuyor (кілемнің үстінде ұйықтап жатыр).",
           "audio": "tr/2-27/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «вилка» по-турецки:",
+          "prompt_kk": "«Шанышқы» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "çatal",
-          "accepted": ["çatal"],
+          "accepted": [
+            "çatal"
+          ],
           "explain_ru": "Çatal — вилка.",
+          "explain_kk": "Çatal — шанышқы.",
           "audio": "tr/2-27/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «нож» по-турецки:",
+          "prompt_kk": "«Пышақ» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "bıçak",
-          "accepted": ["bıçak"],
+          "accepted": [
+            "bıçak"
+          ],
           "explain_ru": "Bıçak — нож.",
+          "explain_kk": "Bıçak — пышақ.",
           "audio": "tr/2-27/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что находится в комнате Али?",
+          "prompt_kk": "Әлидің бөлмесінде не бар?",
           "transcript": "Ali'nin odasında bir masa, bir yatak, bir dolap ve yeni bir lamba var.",
           "options": [
             "стол, кровать, шкаф и новая лампа",
@@ -252,8 +322,15 @@
             "диван, ковёр и зеркало",
             "телевизор и старый стул"
           ],
+          "options_kk": [
+            "үстел, кереует, шкаф және жаңа шам",
+            "тоңазытқыш, қасық және шанышқы",
+            "диван, кілем және айна",
+            "теледидар және ескі орындық"
+          ],
           "correct_index": 0,
           "explain_ru": "Masa (стол), yatak (кровать), dolap (шкаф), yeni bir lamba (новая лампа).",
+          "explain_kk": "Masa (үстел), yatak (кереует), dolap (шкаф), yeni bir lamba (жаңа шам).",
           "audio": "tr/2-27/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «холодильник» по-турецки:",
+          "prompt_kk": "«Тоңазытқыш» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "buzdolabı",
-          "accepted": ["buzdolabı"],
+          "accepted": [
+            "buzdolabı"
+          ],
           "explain_ru": "Buzdolabı — холодильник (buz — лёд + dolap — шкаф + -ı).",
+          "explain_kk": "Buzdolabı — тоңазытқыш (buz — мұз + dolap — шкаф + -ı).",
           "audio": "tr/2-27/ls-08.mp3"
         }
       ]
@@ -275,12 +356,37 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Что где? (1/2): распределите предметы по комнатам — mutfak (кухня), salon (гостиная), yatak odası (спальня):",
+          "prompt_kk": "Не қайда? (1/2): заттарды бөлмелерге бөліңіз — mutfak (асүй), salon (қонақ бөлме), yatak odası (жатын бөлме):",
           "pairs": [
-            { "left": "buzdolabı", "right": "mutfak (кухня)" },
-            { "left": "kanepe", "right": "salon (гостиная)" },
-            { "left": "yatak", "right": "yatak odası (спальня)" }
+            {
+              "left": "buzdolabı",
+              "right": "mutfak (кухня)"
+            },
+            {
+              "left": "kanepe",
+              "right": "salon (гостиная)"
+            },
+            {
+              "left": "yatak",
+              "right": "yatak odası (спальня)"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "buzdolabı",
+              "right": "mutfak (асүй)"
+            },
+            {
+              "left": "kanepe",
+              "right": "salon (қонақ бөлме)"
+            },
+            {
+              "left": "yatak",
+              "right": "yatak odası (жатын бөлме)"
+            }
           ],
           "explain_ru": "Холодильник (buzdolabı) — на кухне, диван (kanepe) — в гостиной, кровать (yatak) — в спальне.",
+          "explain_kk": "Тоңазытқыш (buzdolabı) — асүйде, диван (kanepe) — қонақ бөлмеде, кереует (yatak) — жатын бөлмеде.",
           "audio": null
         },
         {
@@ -288,12 +394,37 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Что где? (2/2): распределите оставшиеся предметы по комнатам:",
+          "prompt_kk": "Не қайда? (2/2): қалған заттарды бөлмелерге бөліңіз:",
           "pairs": [
-            { "left": "kaşık", "right": "mutfak (кухня)" },
-            { "left": "televizyon", "right": "salon (гостиная)" },
-            { "left": "dolap", "right": "yatak odası (спальня)" }
+            {
+              "left": "kaşık",
+              "right": "mutfak (кухня)"
+            },
+            {
+              "left": "televizyon",
+              "right": "salon (гостиная)"
+            },
+            {
+              "left": "dolap",
+              "right": "yatak odası (спальня)"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kaşık",
+              "right": "mutfak (асүй)"
+            },
+            {
+              "left": "televizyon",
+              "right": "salon (қонақ бөлме)"
+            },
+            {
+              "left": "dolap",
+              "right": "yatak odası (жатын бөлме)"
+            }
           ],
           "explain_ru": "Ложка (kaşık) — на кухне, телевизор (televizyon) — в гостиной, шкаф (dolap) — в спальне.",
+          "explain_kk": "Қасық (kaşık) — асүйде, теледидар (televizyon) — қонақ бөлмеде, шкаф (dolap) — жатын бөлмеде.",
           "audio": null
         },
         {
@@ -301,13 +432,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы интерьера с переводом:",
+          "prompt_kk": "Интерьер заттарын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "masa", "right": "стол" },
-            { "left": "lamba", "right": "лампа" },
-            { "left": "halı", "right": "ковёр" },
-            { "left": "ayna", "right": "зеркало" }
+            {
+              "left": "masa",
+              "right": "стол"
+            },
+            {
+              "left": "lamba",
+              "right": "лампа"
+            },
+            {
+              "left": "halı",
+              "right": "ковёр"
+            },
+            {
+              "left": "ayna",
+              "right": "зеркало"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "masa",
+              "right": "үстел"
+            },
+            {
+              "left": "lamba",
+              "right": "шам, лампа"
+            },
+            {
+              "left": "halı",
+              "right": "кілем"
+            },
+            {
+              "left": "ayna",
+              "right": "айна"
+            }
           ],
           "explain_ru": "Masa — стол, lamba — лампа, halı — ковёр, ayna — зеркало.",
+          "explain_kk": "Masa — үстел, lamba — шам, halı — кілем, ayna — айна.",
           "audio": null
         },
         {
@@ -315,13 +478,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините столовые приборы и мебель с переводом:",
+          "prompt_kk": "Ас құралдары мен жиһазды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kaşık", "right": "ложка" },
-            { "left": "çatal", "right": "вилка" },
-            { "left": "bıçak", "right": "нож" },
-            { "left": "dolap", "right": "шкаф" }
+            {
+              "left": "kaşık",
+              "right": "ложка"
+            },
+            {
+              "left": "çatal",
+              "right": "вилка"
+            },
+            {
+              "left": "bıçak",
+              "right": "нож"
+            },
+            {
+              "left": "dolap",
+              "right": "шкаф"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kaşık",
+              "right": "қасық"
+            },
+            {
+              "left": "çatal",
+              "right": "шанышқы"
+            },
+            {
+              "left": "bıçak",
+              "right": "пышақ"
+            },
+            {
+              "left": "dolap",
+              "right": "шкаф"
+            }
           ],
           "explain_ru": "Kaşık — ложка, çatal — вилка, bıçak — нож, dolap — шкаф.",
+          "explain_kk": "Kaşık — қасық, çatal — шанышқы, bıçak — пышақ, dolap — шкаф.",
           "audio": null
         },
         {
@@ -329,10 +524,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «В гостиной есть диван и телевизор» (salonda — в гостиной):",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Қонақ бөлмеде диван мен теледидар бар» (salonda — қонақ бөлмеде):",
           "source_text": "В гостиной есть диван и телевизор.",
-          "bank": ["var", "televizyon", "salonda", "ve", "kanepe"],
-          "accepted": ["Salonda kanepe ve televizyon var", "Salonda televizyon ve kanepe var"],
+          "source_text_kk": "Қонақ бөлмеде диван мен теледидар бар.",
+          "bank": [
+            "var",
+            "televizyon",
+            "salonda",
+            "ve",
+            "kanepe"
+          ],
+          "accepted": [
+            "Salonda kanepe ve televizyon var",
+            "Salonda televizyon ve kanepe var"
+          ],
           "explain_ru": "Salonda kanepe ve televizyon var — В гостиной есть диван и телевизор.",
+          "explain_kk": "Salonda kanepe ve televizyon var — Қонақ бөлмеде диван мен теледидар бар.",
           "audio": null
         },
         {
@@ -340,9 +547,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «на столе» (с простым местным падежом -da):",
+          "prompt_kk": "Түрікше жазыңыз: «үстелде» (жай -da жатыс септігімен):",
           "source_text": "на столе",
-          "accepted": ["masada"],
+          "source_text_kk": "үстелде",
+          "accepted": [
+            "masada"
+          ],
           "explain_ru": "Masa + -da = masada (на столе).",
+          "explain_kk": "Masa + -da = masada (үстелде).",
           "audio": null
         },
         {
@@ -350,9 +562,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в местном падеже («В холодильнике есть вода»):",
+          "prompt_kk": "Жатыс септігіндегі қатені түзетіңіз («Тоңазытқышта су бар»):",
           "buggy_text": "Buzdolabıda su var.",
-          "accepted": ["Buzdolabında su var."],
+          "accepted": [
+            "Buzdolabında su var."
+          ],
           "explain_ru": "Слово buzdolabı оканчивается на притяжательный аффикс -ı (изафет), поэтому перед падежом обязательно вставляется буферная -n-: buzdolabında.",
+          "explain_kk": "buzdolabı сөзі -ı тәуелдік жалғауымен аяқталады, сондықтан септік алдында міндетті түрде -n- дәнекер дыбысы қойылады: buzdolabında.",
           "audio": null
         },
         {
@@ -360,9 +576,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не столовый прибор):",
-          "items": ["kaşık", "çatal", "bıçak", "halı"],
+          "prompt_kk": "Артық сөзді табыңыз (ас құралы емес):",
+          "items": [
+            "kaşık",
+            "çatal",
+            "bıçak",
+            "halı"
+          ],
           "odd_index": 3,
           "explain_ru": "Halı — ковёр, а kaşık (ложка), çatal (вилка) и bıçak (нож) — столовые приборы.",
+          "explain_kk": "Halı — кілем, ал kaşık (қасық), çatal (шанышқы) және bıçak (пышақ) — ас құралдары.",
           "audio": null
         }
       ]
@@ -374,21 +597,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Наша квартира: прочитайте текст и ответьте на вопрос (salon — гостиная, mutfak — кухня, yatak odası — спальня):",
+          "prompt_kk": "Біздің пәтер: мәтінді оқып, сұраққа жауап беріңіз (salon — қонақ бөлме, mutfak — асүй, yatak odası — жатын бөлме):",
           "passage": "Evimizde üç oda var. Salonda kanepe ve televizyon var. Mutfakta buzdolabı var. Yatak odasında yatak ve dolap var.",
           "questions": [
             {
               "question_ru": "Где находится диван (kanepe)?",
+              "question_kk": "Диван (kanepe) қайда тұр?",
               "options": [
                 "в гостиной (salonda)",
                 "на кухне (mutfakta)",
                 "в спальне (yatak odasında)",
                 "на улице"
               ],
+              "options_kk": [
+                "қонақ бөлмеде (salonda)",
+                "асүйде (mutfakta)",
+                "жатын бөлмеде (yatak odasında)",
+                "көшеде"
+              ],
               "correct_index": 0,
-              "accepted": ["в гостиной", "salonda"]
+              "accepted": [
+                "в гостиной",
+                "salonda"
+              ],
+              "accepted_kk": [
+                "қонақ бөлмеде",
+                "salonda"
+              ]
             }
           ],
           "explain_ru": "Salonda kanepe ve televizyon var — В гостиной есть диван и телевизор.",
+          "explain_kk": "Salonda kanepe ve televizyon var — Қонақ бөлмеде диван мен теледидар бар.",
           "audio": null
         },
         {
@@ -396,10 +635,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем мы обычно едим суп (çorba)?",
+          "prompt_kk": "Сорпаны (çorba) әдетте немен ішеміз?",
           "question_text": "Çorba için ne lazım?",
-          "options": ["kaşık", "ayna", "lamba", "halı"],
+          "options": [
+            "kaşık",
+            "ayna",
+            "lamba",
+            "halı"
+          ],
           "correct_index": 0,
           "explain_ru": "Kaşık — ложка.",
+          "explain_kk": "Kaşık — қасық.",
           "audio": "tr/2-27/w10.mp3"
         },
         {
@@ -407,10 +653,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «yatak»?",
+          "prompt_kk": "«yatak» сөзі нені білдіреді?",
           "question_text": "yatak",
-          "options": ["кровать", "шкаф", "стол", "диван"],
+          "options": [
+            "кровать",
+            "шкаф",
+            "стол",
+            "диван"
+          ],
+          "options_kk": [
+            "кереует, төсек",
+            "шкаф",
+            "үстел",
+            "диван"
+          ],
           "correct_index": 0,
           "explain_ru": "Yatak — кровать (от глагола yatmak — ложиться).",
+          "explain_kk": "Yatak — кереует, төсек (yatmak — жату етістігінен).",
           "audio": "tr/2-27/w02.mp3"
         },
         {
@@ -418,21 +677,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание стола и ответьте на вопрос:",
+          "prompt_kk": "Үстел сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Masanın üstünde sıcak çorba, ekmek ve salata var. İki tabak, iki kaşık ve iki çatal var ama bıçak yok.",
           "questions": [
             {
               "question_ru": "Какого прибора нет на столе?",
+              "question_kk": "Үстелде қай ас құралы жоқ?",
               "options": [
                 "ножа (bıçak)",
                 "ложки (kaşık)",
                 "вилки (çatal)",
                 "тарелки (tabak)"
               ],
+              "options_kk": [
+                "пышақ (bıçak)",
+                "қасық (kaşık)",
+                "шанышқы (çatal)",
+                "тәрелке (tabak)"
+              ],
               "correct_index": 0,
-              "accepted": ["ножа", "нож", "bıçak"]
+              "accepted": [
+                "ножа",
+                "нож",
+                "bıçak"
+              ],
+              "accepted_kk": [
+                "пышақ",
+                "bıçak"
+              ]
             }
           ],
           "explain_ru": "Ama bıçak yok — Но ножа нет.",
+          "explain_kk": "Ama bıçak yok — Бірақ пышақ жоқ.",
           "audio": null
         },
         {
@@ -440,11 +716,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните сложное слово «buzdolabı» (холодильник):",
+          "prompt_kk": "«buzdolabı» (тоңазытқыш) біріккен сөзін есте сақтаңыз:",
           "target_text": "buzdolabı",
           "translation_ru": "холодильник",
+          "translation_kk": "тоңазытқыш",
           "example_text": "Buzdolabı mutfakta, kapının yanında.",
           "example_ru": "Холодильник на кухне, рядом с дверью.",
+          "example_kk": "Тоңазытқыш асүйде, есіктің жанында.",
           "explain_ru": "Сложено из buz (лёд) + dolap (шкаф) + -ı (p → b): буквально «ледяной шкаф».",
+          "explain_kk": "buz (мұз) + dolap (шкаф) + -ı (p → b) сөздерінен құралған: сөзбе-сөз «мұз шкаф».",
           "audio": "tr/2-27/w09.mp3"
         },
         {
@@ -452,10 +732,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму слова «в шкафу» (от dolap):",
+          "prompt_kk": "«Шкафта» (dolap сөзінен) тұлғасының дұрыс нұсқасын таңдаңыз:",
           "question_text": "Elbiseler ___.",
-          "options": ["dolapta", "dolapda", "dolabta", "dolapte"],
+          "options": [
+            "dolapta",
+            "dolapda",
+            "dolabta",
+            "dolapte"
+          ],
           "correct_index": 0,
           "explain_ru": "Dolap оканчивается на глухую p (fıstıkçı şahap), гласная a твёрдая → -ta: dolapta.",
+          "explain_kk": "Dolap қатаң p дыбысына аяқталады (fıstıkçı şahap), жуан a дауыстысы → -ta: dolapta.",
           "audio": null
         },
         {
@@ -463,6 +750,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Lamba açık ama televizyon kapalı»?",
+          "prompt_kk": "«Lamba açık ama televizyon kapalı» нені білдіреді?",
           "question_text": "Lamba açık ama televizyon kapalı.",
           "options": [
             "Лампа включена (открыта), а телевизор выключен (закрыт).",
@@ -470,8 +758,15 @@
             "На столе стоит лампа и зеркало.",
             "Ковёр новый, а диван старый."
           ],
+          "options_kk": [
+            "Шам қосулы (жанып тұр), ал теледидар өшірулі.",
+            "Шам өшірулі, ал теледидар жұмыс істеп тұр.",
+            "Үстелде шам мен айна тұр.",
+            "Кілем жаңа, ал диван ескі."
+          ],
           "correct_index": 0,
           "explain_ru": "В турецком açık/kapalı также означают «включён/выключен» для света и техники.",
+          "explain_kk": "Түрік тілінде açık/kapalı жарық пен техника үшін «қосулы/өшірулі» дегенді де білдіреді.",
           "audio": null
         },
         {
@@ -479,10 +774,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Куда мы смотрим, чтобы увидеть себя перед выходом?",
+          "prompt_kk": "Үйден шығар алдында өзімізді көру үшін неге қараймыз?",
           "question_text": "Nereye bakıyoruz?",
-          "options": ["aynaya (ayna)", "halıya (halı)", "çatala (çatal)", "bıçağa (bıçak)"],
+          "options": [
+            "aynaya (ayna)",
+            "halıya (halı)",
+            "çatala (çatal)",
+            "bıçağa (bıçak)"
+          ],
           "correct_index": 0,
           "explain_ru": "Ayna — зеркало; aynaya bakıyoruz — смотримся в зеркало.",
+          "explain_kk": "Ayna — айна; aynaya bakıyoruz — айнаға қараймыз.",
           "audio": null
         }
       ]

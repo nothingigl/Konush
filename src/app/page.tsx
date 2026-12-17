@@ -10,6 +10,7 @@ function buildUnitSummaries(courseId: CourseId): CourseUnitSummary[] {
     order: u.order,
     slug: u.slug,
     title_ru: u.title_ru,
+    title_kk: u.title_kk,
     boss: u.boss,
     wordCount: u.words.length,
     exerciseCount:

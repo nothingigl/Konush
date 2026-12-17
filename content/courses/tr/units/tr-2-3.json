@@ -5,6 +5,7 @@
   "order": 3,
   "slug": "2-3-questions",
   "title_ru": "Вопросы",
+  "title_kk": "Сұрақтар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,66 +13,77 @@
       "id": "tr-2-3-w01",
       "text": "ne",
       "ru": "что",
+      "kk": "не",
       "audio": "tr/2-3/w01.mp3"
     },
     {
       "id": "tr-2-3-w02",
       "text": "kim",
       "ru": "кто",
+      "kk": "кім",
       "audio": "tr/2-3/w02.mp3"
     },
     {
       "id": "tr-2-3-w03",
       "text": "nerede",
       "ru": "где",
+      "kk": "қайда",
       "audio": "tr/2-3/w03.mp3"
     },
     {
       "id": "tr-2-3-w04",
       "text": "nereye",
       "ru": "куда",
+      "kk": "қайда (бағыт)",
       "audio": "tr/2-3/w04.mp3"
     },
     {
       "id": "tr-2-3-w05",
       "text": "ne zaman",
       "ru": "когда",
+      "kk": "қашан",
       "audio": "tr/2-3/w05.mp3"
     },
     {
       "id": "tr-2-3-w06",
       "text": "neden",
       "ru": "почему",
+      "kk": "неге / неліктен",
       "audio": "tr/2-3/w06.mp3"
     },
     {
       "id": "tr-2-3-w07",
       "text": "nasıl",
       "ru": "как",
+      "kk": "қалай",
       "audio": "tr/2-3/w07.mp3"
     },
     {
       "id": "tr-2-3-w08",
       "text": "kaç",
       "ru": "сколько",
+      "kk": "қанша / неше",
       "audio": "tr/2-3/w08.mp3"
     },
     {
       "id": "tr-2-3-w09",
       "text": "hangi",
       "ru": "какой",
+      "kk": "қай / қандай",
       "audio": "tr/2-3/w09.mp3"
     },
     {
       "id": "tr-2-3-w10",
       "text": "ne kadar",
       "ru": "сколько стоит",
+      "kk": "қанша тұрады",
       "audio": "tr/2-3/w10.mp3"
     },
     {
       "id": "tr-2-3-w11",
       "text": "mi",
       "ru": "вопросительная частица",
+      "kk": "сұраулық шылау (ма/ме)",
       "audio": "tr/2-3/w11.mp3"
     }
   ],
@@ -83,9 +95,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Интервью: задайте пять главных вопросов знакомства вслух:",
+          "prompt_kk": "Сұхбат: танысудың бес негізгі сұрағын дауыстап қойыңыз:",
           "target_text": "Sen kimsin? Nerelisin? Nasılsın? Ne yapıyorsun? Nereye gidiyorsun?",
           "translation_ru": "Кто ты? Откуда ты? Как ты? Что ты делаешь? Куда ты идёшь?",
+          "translation_kk": "Сен кімсің? Қай жерденсің? Қалың қалай? Не істеп жатырсың? Қайда бара жатырсың?",
           "explain_ru": "Kim (кто), nasıl (как), ne (что), nereye (куда). Nerelisin — откуда ты родом.",
+          "explain_kk": "Kim (кім), nasıl (қалай), ne (не), nereye (қайда). Nerelisin — қай жерденсің.",
           "audio": "tr/2-3/sp-01.mp3"
         },
         {
@@ -93,9 +108,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите про цену в магазине:",
+          "prompt_kk": "Дүкенде бағасын сұраңыз:",
           "target_text": "Bu çanta ne kadar? Bu kahve ne kadar?",
           "translation_ru": "Сколько стоит эта сумка? Сколько стоит этот кофе?",
+          "translation_kk": "Бұл сөмке қанша тұрады? Бұл кофе қанша тұрады?",
           "explain_ru": "Ne kadar — сколько (стоит / по количеству).",
+          "explain_kk": "Ne kadar — қанша (тұрады / мөлшері).",
           "audio": "tr/2-3/sp-02.mp3"
         },
         {
@@ -103,9 +121,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите «какой» и «сколько»:",
+          "prompt_kk": "«Қайсысы» және «неше» деп сұраңыз:",
           "target_text": "Hangi kitap yeni? Kaç elma istiyorsun?",
           "translation_ru": "Какая книга новая? Сколько яблок ты хочешь?",
+          "translation_kk": "Қай кітап жаңа? Неше алма қалайсың?",
           "explain_ru": "Hangi — какой (выбор из нескольких), kaç — сколько (счётных предметов; после kaç существительное в единственном числе).",
+          "explain_kk": "Hangi — қай (бірнешеуінің ішінен таңдау), kaç — неше/қанша (саналатын заттар үшін; kaç-тан кейін зат есім жекеше түрде тұрады).",
           "audio": "tr/2-3/sp-03.mp3"
         },
         {
@@ -113,9 +134,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Потренируйте вопросы «где?», «когда?» и «почему?»:",
+          "prompt_kk": "«Қайда?», «қашан?» және «неге?» сұрақтарын жаттықтырыңыз:",
           "target_text": "Nerede yaşıyorsun? Ne zaman geliyorsun? Neden gülüyorsun?",
           "translation_ru": "Где ты живёшь? Когда ты приходишь? Почему ты смеёшься?",
+          "translation_kk": "Қайда тұрасың? Қашан келесің? Неге күліп жатырсың?",
           "explain_ru": "Nerede — где, ne zaman — когда, neden — почему.",
+          "explain_kk": "Nerede — қайда (жатыс), ne zaman — қашан, neden — неге.",
           "audio": "tr/2-3/sp-04.mp3"
         },
         {
@@ -123,9 +147,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Потренируйте вопросительную частицу «mi» с передними гласными:",
+          "prompt_kk": "Жіңішке дауыстылармен «mi» сұраулық шылауын жаттықтырыңыз:",
           "target_text": "Bu yeni mi? Bu temiz mi? Bu ev güzel mi?",
           "translation_ru": "Это новое? Это чистое? Этот дом красивый?",
+          "translation_kk": "Бұл жаңа ма? Бұл таза ма? Бұл үй әдемі ме?",
           "explain_ru": "Вопросительная частица mi (варианты mı/mi/mu/mü) всегда пишется отдельно от предыдущего слова.",
+          "explain_kk": "mi сұраулық шылауы (түрлері mı/mi/mu/mü — қазақша ма/ме/ба/бе/па/пе сияқты) әрқашан алдыңғы сөзден бөлек жазылады.",
           "audio": "tr/2-3/sp-05.mp3"
         },
         {
@@ -133,9 +160,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Различайте «где?» (nerede) и «куда?» (nereye):",
+          "prompt_kk": "«Қайда (орны)?» (nerede) мен «қайда (бағыты)?» (nereye) сөздерін ажыратыңыз:",
           "target_text": "Arkadaşın nerede? Arkadaşın nereye gidiyor?",
           "translation_ru": "Где твой друг? Куда идёт твой друг?",
+          "translation_kk": "Досың қайда? Досың қайда бара жатыр?",
           "explain_ru": "Nerede — в местном падеже (-de, «где»), nereye — в дательном падеже (-ye, «куда»).",
+          "explain_kk": "Nerede — жатыс септігінде (-de, «қай жерде?»), nereye — барыс септігінде (-ye, «қай жаққа?»).",
           "audio": "tr/2-3/sp-06.mp3"
         },
         {
@@ -143,9 +173,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите про предмет и человека:",
+          "prompt_kk": "Зат пен адам туралы сұраңыз:",
           "target_text": "Bu ne? O kim? Bu hangi şehir?",
           "translation_ru": "Что это? Кто это? Какой это город?",
+          "translation_kk": "Бұл не? Ол кім? Бұл қай қала?",
           "explain_ru": "Ne — о предметах («что»), kim — о людях («кто»), hangi — «какой».",
+          "explain_kk": "Ne — заттар туралы («не»), kim — адамдар туралы («кім»), hangi — «қай».",
           "audio": "tr/2-3/sp-07.mp3"
         },
         {
@@ -153,9 +186,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Ответьте на приветствие и спросите «как дела?»:",
+          "prompt_kk": "Амандасуға жауап беріп, «қалың қалай?» деп сұраңыз:",
           "target_text": "Merhaba! Nasılsın? İyiyim, teşekkürler.",
           "translation_ru": "Привет! Как ты? Хорошо, спасибо.",
+          "translation_kk": "Сәлем! Қалың қалай? Жақсымын, рахмет.",
           "explain_ru": "Nasıl (как) + -sın (2-е лицо) → nasılsın? İyiyim — у меня всё хорошо.",
+          "explain_kk": "Nasıl (қалай) + -sın (2-жақ) → nasılsın? İyiyim — жақсымын.",
           "audio": "tr/2-3/sp-08.mp3"
         }
       ]
@@ -167,9 +203,13 @@
           "type": "listen_type",
           "origin": "source",
           "prompt_ru": "Ловец вопросов: прослушайте три вопроса и запишите через запятую три вопросительных слова:",
+          "prompt_kk": "Сұрақ аулаушы: үш сұрақты тыңдап, үш сұрау есімдігін үтір арқылы жазыңыз:",
           "transcript": "Nerede yaşıyorsun? Ne zaman geliyorsun? Neden gülüyorsun?",
-          "accepted": ["nerede, ne zaman, neden"],
+          "accepted": [
+            "nerede, ne zaman, neden"
+          ],
           "explain_ru": "Nerede (где), ne zaman (когда), neden (почему).",
+          "explain_kk": "Nerede (қайда), ne zaman (қашан), neden (неге).",
           "audio": "tr/2-3/ls-01.mp3"
         },
         {
@@ -177,9 +217,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «куда»:",
+          "prompt_kk": "Тыңдап, «қайда (бағыт)» сөзін түрікше жазыңыз:",
           "transcript": "nereye",
-          "accepted": ["nereye"],
+          "accepted": [
+            "nereye"
+          ],
           "explain_ru": "Nereye — куда.",
+          "explain_kk": "Nereye — қайда (бағыт).",
           "audio": "tr/2-3/ls-02.mp3"
         },
         {
@@ -187,9 +231,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «какой»:",
+          "prompt_kk": "Тыңдап, «қай» сөзін түрікше жазыңыз:",
           "transcript": "hangi",
-          "accepted": ["hangi"],
+          "accepted": [
+            "hangi"
+          ],
           "explain_ru": "Hangi — какой.",
+          "explain_kk": "Hangi — қай / қандай.",
           "audio": "tr/2-3/ls-03.mp3"
         },
         {
@@ -197,6 +245,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём спрашивает покупатель?",
+          "prompt_kk": "Сатып алушы не туралы сұрап жатыр?",
           "transcript": "Merhaba! Bu elma ne kadar?",
           "options": [
             "Сколько стоит это яблоко?",
@@ -204,8 +253,15 @@
             "Почему это яблоко красное?",
             "Когда привозят яблоки?"
           ],
+          "options_kk": [
+            "Бұл алма қанша тұрады?",
+            "Бұл алма қайда өседі?",
+            "Бұл алма неге қызыл?",
+            "Алмаларды қашан әкеледі?"
+          ],
           "correct_index": 0,
           "explain_ru": "Ne kadar? — Сколько стоит?",
+          "explain_kk": "Ne kadar? — Қанша тұрады?",
           "audio": "tr/2-3/ls-04.mp3"
         },
         {
@@ -213,9 +269,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «как»:",
+          "prompt_kk": "Тыңдап, «қалай» сөзін түрікше жазыңыз:",
           "transcript": "nasıl",
-          "accepted": ["nasıl"],
+          "accepted": [
+            "nasıl"
+          ],
           "explain_ru": "Nasıl — как (вторая гласная ı без точки).",
+          "explain_kk": "Nasıl — қалай (екінші дауысты нүктесіз ı).",
           "audio": "tr/2-3/ls-05.mp3"
         },
         {
@@ -223,9 +283,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «сколько»:",
+          "prompt_kk": "Тыңдап, «қанша / неше» сөзін түрікше жазыңыз:",
           "transcript": "kaç",
-          "accepted": ["kaç"],
+          "accepted": [
+            "kaç"
+          ],
           "explain_ru": "Kaç — сколько.",
+          "explain_kk": "Kaç — қанша / неше.",
           "audio": "tr/2-3/ls-06.mp3"
         },
         {
@@ -233,6 +297,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой вопрос прозвучал в записи?",
+          "prompt_kk": "Жазбада қандай сұрақ естілді?",
           "transcript": "Bu defter yeni mi?",
           "options": [
             "Эта тетрадь новая?",
@@ -240,8 +305,15 @@
             "Где эта тетрадь?",
             "Сколько стоит эта тетрадь?"
           ],
+          "options_kk": [
+            "Бұл дәптер жаңа ма?",
+            "Бұл кімнің дәптері?",
+            "Бұл дәптер қайда?",
+            "Бұл дәптер қанша тұрады?"
+          ],
           "correct_index": 0,
           "explain_ru": "Частица mi превращает утверждение в общий вопрос: Bu defter yeni mi?",
+          "explain_kk": "mi шылауы хабарлы сөйлемді жалпы сұраққа айналдырады: Bu defter yeni mi?",
           "audio": "tr/2-3/ls-07.mp3"
         },
         {
@@ -249,9 +321,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки фразу «сколько стоит»:",
+          "prompt_kk": "Тыңдап, «қанша тұрады» тіркесін түрікше жазыңыз:",
           "transcript": "ne kadar",
-          "accepted": ["ne kadar"],
+          "accepted": [
+            "ne kadar"
+          ],
           "explain_ru": "Ne kadar — сколько стоит.",
+          "explain_kk": "Ne kadar — қанша тұрады.",
           "audio": "tr/2-3/ls-08.mp3"
         }
       ]
@@ -263,9 +339,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подберите вопросительное слово («Где ты живёшь?»): «___ yaşıyorsun?»",
+          "prompt_kk": "Сұрау есімдігін табыңыз («Қайда тұрасың?»): «___ yaşıyorsun?»",
           "source_text": "___ yaşıyorsun?",
-          "accepted": ["Nerede", "Nerede yaşıyorsun"],
+          "accepted": [
+            "Nerede",
+            "Nerede yaşıyorsun"
+          ],
           "explain_ru": "Nerede yaşıyorsun? — Где ты живёшь?",
+          "explain_kk": "Nerede yaşıyorsun? — Қайда тұрасың?",
           "audio": null
         },
         {
@@ -273,9 +354,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подберите вопросительное слово («Сколько у тебя детей?»): «___ çocuğun var?»",
+          "prompt_kk": "Сұрау есімдігін табыңыз («Сенің неше балаң бар?»): «___ çocuğun var?»",
           "source_text": "___ çocuğun var?",
-          "accepted": ["Kaç", "Kaç çocuğun var"],
+          "accepted": [
+            "Kaç",
+            "Kaç çocuğun var"
+          ],
           "explain_ru": "Kaç çocuğun var? — Сколько у тебя детей? После kaç существительное стоит в единственном числе.",
+          "explain_kk": "Kaç çocuğun var? — Сенің неше балаң бар? kaç сөзінен кейін зат есім жекеше түрде тұрады.",
           "audio": null
         },
         {
@@ -283,9 +369,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подберите вопросительное слово («Что это?»): «Bu ___?»",
+          "prompt_kk": "Сұрау есімдігін табыңыз («Бұл не?»): «Bu ___?»",
           "source_text": "Bu ___?",
-          "accepted": ["ne", "Bu ne"],
+          "accepted": [
+            "ne",
+            "Bu ne"
+          ],
           "explain_ru": "Bu ne? — Что это?",
+          "explain_kk": "Bu ne? — Бұл не?",
           "audio": null
         },
         {
@@ -293,9 +384,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите вопросительную частицу с личным окончанием («Ты студент?»): «Sen öğrenci ___?»",
+          "prompt_kk": "Жіктік жалғаулы сұраулық шылауды жазыңыз («Сен студентсің бе?»): «Sen öğrenci ___?»",
           "source_text": "Sen öğrenci ___?",
-          "accepted": ["misin", "Sen öğrenci misin"],
+          "accepted": [
+            "misin",
+            "Sen öğrenci misin"
+          ],
           "explain_ru": "Öğrenci (студент/ученик) оканчивается на i → частица mi + окончание -sin → misin.",
+          "explain_kk": "Öğrenci (студент/оқушы) i дыбысына бітеді → mi шылауы + -sin жалғауы → misin.",
           "audio": null
         },
         {
@@ -303,13 +399,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вопросительные слова с переводом (1/2):",
+          "prompt_kk": "Сұрау сөздерін аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
-            { "left": "ne", "right": "что" },
-            { "left": "kim", "right": "кто" },
-            { "left": "nerede", "right": "где" },
-            { "left": "nereye", "right": "куда" }
+            {
+              "left": "ne",
+              "right": "что"
+            },
+            {
+              "left": "kim",
+              "right": "кто"
+            },
+            {
+              "left": "nerede",
+              "right": "где"
+            },
+            {
+              "left": "nereye",
+              "right": "куда"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ne",
+              "right": "не"
+            },
+            {
+              "left": "kim",
+              "right": "кім"
+            },
+            {
+              "left": "nerede",
+              "right": "қайда (орны)"
+            },
+            {
+              "left": "nereye",
+              "right": "қайда (бағыт)"
+            }
           ],
           "explain_ru": "Ne, kim, nerede, nereye.",
+          "explain_kk": "Ne, kim, nerede, nereye.",
           "audio": null
         },
         {
@@ -317,13 +445,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вопросительные слова с переводом (2/2):",
+          "prompt_kk": "Сұрау сөздерін аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
-            { "left": "ne zaman", "right": "когда" },
-            { "left": "neden", "right": "почему" },
-            { "left": "nasıl", "right": "как" },
-            { "left": "hangi", "right": "какой" }
+            {
+              "left": "ne zaman",
+              "right": "когда"
+            },
+            {
+              "left": "neden",
+              "right": "почему"
+            },
+            {
+              "left": "nasıl",
+              "right": "как"
+            },
+            {
+              "left": "hangi",
+              "right": "какой"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ne zaman",
+              "right": "қашан"
+            },
+            {
+              "left": "neden",
+              "right": "неге"
+            },
+            {
+              "left": "nasıl",
+              "right": "қалай"
+            },
+            {
+              "left": "hangi",
+              "right": "қай"
+            }
           ],
           "explain_ru": "Ne zaman, neden, nasıl, hangi.",
+          "explain_kk": "Ne zaman, neden, nasıl, hangi.",
           "audio": null
         },
         {
@@ -331,10 +491,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите вопрос: «Сколько стоит эта книга?»:",
+          "prompt_kk": "Сұрақты құрастырыңыз: «Бұл кітап қанша тұрады?»:",
           "source_text": "Сколько стоит эта книга?",
-          "bank": ["kadar", "kitap", "ne", "bu"],
-          "accepted": ["Bu kitap ne kadar"],
+          "source_text_kk": "Бұл кітап қанша тұрады?",
+          "bank": [
+            "kadar",
+            "kitap",
+            "ne",
+            "bu"
+          ],
+          "accepted": [
+            "Bu kitap ne kadar"
+          ],
           "explain_ru": "Bu kitap ne kadar? — Сколько стоит эта книга?",
+          "explain_kk": "Bu kitap ne kadar? — Бұл кітап қанша тұрады?",
           "audio": null
         },
         {
@@ -342,9 +512,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: вопросительная частица mi пишется отдельно от слова («Эта комната чистая?»):",
+          "prompt_kk": "Қатені түзет: mi сұраулық шылауы сөзден бөлек жазылады («Бұл бөлме таза ма?»):",
           "buggy_text": "Bu oda temizmi?",
-          "accepted": ["Bu oda temiz mi?"],
+          "accepted": [
+            "Bu oda temiz mi?"
+          ],
           "explain_ru": "Вопросительная частица mi/mı/mu/mü в турецком всегда пишется раздельно: temiz mi?",
+          "explain_kk": "Түрік тілінде mi/mı/mu/mü сұраулық шылауы әрқашан бөлек жазылады: temiz mi?",
           "audio": null
         }
       ]
@@ -356,32 +530,68 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Знакомство. Прочитайте диалог и ответьте на оба вопроса:",
+          "prompt_kk": "Танысу. Диалогты оқып, екі сұраққа да жауап беріңіз:",
           "passage": "— Ben Ayşe. Sen kimsin?\n— Ben Ali.\n— Nerelisin?\n— İzmirliyim.\n— Nereye gidiyorsun?\n— Okula.",
           "questions": [
             {
               "question_ru": "Откуда родом Али?",
+              "question_kk": "Али қай қаладан?",
               "options": [
                 "из Измира (İzmirliyim)",
                 "из Анкары",
                 "из Стамбула",
                 "в тексте не сказано"
               ],
+              "options_kk": [
+                "Измирден (İzmirliyim)",
+                "Анкарадан",
+                "Ыстамбұлдан",
+                "мәтінде айтылмаған"
+              ],
               "correct_index": 0,
-              "accepted": ["из Измира", "Измир", "İzmir", "İzmirliyim"]
+              "accepted": [
+                "из Измира",
+                "Измир",
+                "İzmir",
+                "İzmirliyim"
+              ],
+              "accepted_kk": [
+                "Измирден",
+                "Измир",
+                "İzmir",
+                "İzmirliyim"
+              ]
             },
             {
               "question_ru": "Куда идёт Али?",
+              "question_kk": "Али қайда бара жатыр?",
               "options": [
                 "в школу (Okula)",
                 "домой",
                 "в ресторан",
                 "в парк"
               ],
+              "options_kk": [
+                "мектепке (Okula)",
+                "үйге",
+                "мейрамханаға",
+                "саябаққа"
+              ],
               "correct_index": 0,
-              "accepted": ["в школу", "школа", "Okula"]
+              "accepted": [
+                "в школу",
+                "школа",
+                "Okula"
+              ],
+              "accepted_kk": [
+                "мектепке",
+                "мектеп",
+                "Okula"
+              ]
             }
           ],
           "explain_ru": "İzmirliyim — я из Измира; Okula — в школу (дательный падеж от okul).",
+          "explain_kk": "İzmirliyim — мен Измирденмін; Okula — мектепке (okul сөзінің барыс септігі).",
           "audio": null
         },
         {
@@ -389,10 +599,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «neden»:",
+          "prompt_kk": "«neden» сөзінің аудармасын таңдаңыз:",
           "question_text": "neden",
-          "options": ["почему", "когда", "куда", "сколько"],
+          "options": [
+            "почему",
+            "когда",
+            "куда",
+            "сколько"
+          ],
+          "options_kk": [
+            "неге",
+            "қашан",
+            "қайда",
+            "қанша"
+          ],
           "correct_index": 0,
           "explain_ru": "Neden — почему.",
+          "explain_kk": "Neden — неге / неліктен.",
           "audio": "tr/2-3/w06.mp3"
         },
         {
@@ -400,6 +623,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются «nerede» и «nereye»?",
+          "prompt_kk": "«nerede» мен «nereye» сөздерінің айырмашылығы неде?",
           "question_text": "nerede / nereye",
           "options": [
             "nerede — «где», nereye — «куда»",
@@ -407,8 +631,15 @@
             "nerede — «когда», nereye — «почему»",
             "они означают одно и то же"
           ],
+          "options_kk": [
+            "nerede — «қайда (орны)», nereye — «қайда (бағыт)»",
+            "nerede — «қайда (бағыт)», nereye — «қайда (орны)»",
+            "nerede — «қашан», nereye — «неге»",
+            "екеуі бір мағынаны білдіреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Nerede (местный падеж -de) — «где?», nereye (дательный падеж -ye) — «куда?».",
+          "explain_kk": "Nerede (жатыс септігі -de) — «қай жерде?», nereye (барыс септігі -ye) — «қай жаққа?».",
           "audio": null
         },
         {
@@ -416,21 +647,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог и ответьте на вопрос:",
+          "prompt_kk": "Қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Hangi kahve sıcak?\n— Şu büyük kahve sıcak.\n— Ne kadar?\n— Çok ucuz!",
           "questions": [
             {
               "question_ru": "Какой кофе горячий?",
+              "question_kk": "Қай кофе ыстық?",
               "options": [
                 "тот большой кофе (şu büyük kahve)",
                 "маленький кофе",
                 "холодный кофе",
                 "никакой"
               ],
+              "options_kk": [
+                "ана үлкен кофе (şu büyük kahve)",
+                "кішкентай кофе",
+                "суық кофе",
+                "ешқайсысы"
+              ],
               "correct_index": 0,
-              "accepted": ["тот большой кофе", "большой кофе", "şu büyük kahve"]
+              "accepted": [
+                "тот большой кофе",
+                "большой кофе",
+                "şu büyük kahve"
+              ],
+              "accepted_kk": [
+                "ана үлкен кофе",
+                "үлкен кофе",
+                "şu büyük kahve"
+              ]
             }
           ],
           "explain_ru": "Hangi — какой; şu büyük kahve sıcak — тот большой кофе горячий.",
+          "explain_kk": "Hangi — қай; şu büyük kahve sıcak — ана үлкен кофе ыстық.",
           "audio": null
         },
         {
@@ -438,11 +687,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните вопросительную частицу «mi»:",
+          "prompt_kk": "«mi» сұраулық шылауын есте сақтаңыз:",
           "target_text": "mi",
           "translation_ru": "вопросительная частица",
+          "translation_kk": "сұраулық шылау (ма/ме)",
           "example_text": "Bu çay lezzetli mi?",
           "example_ru": "Этот чай вкусный?",
+          "example_kk": "Бұл шай дәмді ме?",
           "explain_ru": "Частица mi меняется по 4-вариантной гармонии гласных (mı, mi, mu, mü) и всегда пишется отдельно.",
+          "explain_kk": "mi шылауы 4-түрлі үндестік заңымен өзгереді (mı, mi, mu, mü) және әрқашан бөлек жазылады.",
           "audio": "tr/2-3/w11.mp3"
         },
         {
@@ -450,10 +703,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой вопрос подходит к ответу «Üç kitap» (Три книги)?",
+          "prompt_kk": "«Üç kitap» (Үш кітап) жауабына қай сұрақ сәйкес келеді?",
           "question_text": "— ___? — Üç kitap.",
-          "options": ["Kaç kitap var?", "Kim var?", "Nereye gidiyorsun?", "Neden?"],
+          "options": [
+            "Kaç kitap var?",
+            "Kim var?",
+            "Nereye gidiyorsun?",
+            "Neden?"
+          ],
           "correct_index": 0,
           "explain_ru": "Kaç — сколько (при счёте предметов).",
+          "explain_kk": "Kaç — неше / қанша (заттарды санауда).",
           "audio": null
         },
         {
@@ -461,6 +721,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Ne zaman geliyorsun?»",
+          "prompt_kk": "«Ne zaman geliyorsun?» нені білдіреді?",
           "question_text": "Ne zaman geliyorsun?",
           "options": [
             "Когда ты приходишь?",
@@ -468,8 +729,15 @@
             "Почему ты уходишь?",
             "Как тебя зовут?"
           ],
+          "options_kk": [
+            "Қашан келесің?",
+            "Қайда барасың?",
+            "Неге кетіп барасың?",
+            "Атың кім?"
+          ],
           "correct_index": 0,
           "explain_ru": "Ne zaman — когда.",
+          "explain_kk": "Ne zaman — қашан.",
           "audio": null
         },
         {
@@ -477,6 +745,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "В турецком вопросе с «kim» или «ne» нужна ли ещё частица «mi»?",
+          "prompt_kk": "Түрікше «kim» немесе «ne» бар сұрақта қосымша «mi» шылауы керек пе?",
           "question_text": "Sen kimsin? / Bu ne?",
           "options": [
             "Нет, при наличии вопросительного слова частица mi не ставится",
@@ -484,8 +753,15 @@
             "Только с kim",
             "Только с ne"
           ],
+          "options_kk": [
+            "Жоқ, сұрау есімдігі болса, mi шылауы қойылмайды",
+            "Иә, mi кез келген сұрақтың соңында әрқашан қойылады",
+            "Тек kim сөзімен",
+            "Тек ne сөзімен"
+          ],
           "correct_index": 0,
           "explain_ru": "Частица mi используется в общих вопросах («да/нет»), а с вопросительными словами (kim, ne, nerede и др.) не употребляется.",
+          "explain_kk": "mi шылауы жалпы сұрақтарда («иә/жоқ») қолданылады, ал сұрау есімдіктерімен (kim, ne, nerede т.б.) қолданылмайды (қазақ тіліндегідей).",
           "audio": null
         }
       ]

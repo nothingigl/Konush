@@ -5,6 +5,7 @@
   "order": 11,
   "slug": "2-11-talk-on-a-date",
   "title_ru": "Свидание",
+  "title_kk": "Кездесу",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-11-w01",
       "text": "date",
       "ru": "свидание",
+      "kk": "кездесу",
       "audio": "en/2-11/w01.mp3"
     },
     {
       "id": "en-2-11-w02",
       "text": "flowers",
       "ru": "цветы",
+      "kk": "гүлдер",
       "audio": "en/2-11/w02.mp3"
     },
     {
       "id": "en-2-11-w03",
       "text": "romantic",
       "ru": "романтичный",
+      "kk": "романтикалық",
       "audio": "en/2-11/w03.mp3"
     },
     {
       "id": "en-2-11-w04",
       "text": "beautiful",
       "ru": "красивый",
+      "kk": "әдемі",
       "audio": "en/2-11/w04.mp3"
     },
     {
       "id": "en-2-11-w05",
       "text": "invite",
       "ru": "приглашать",
+      "kk": "шақыру",
       "audio": "en/2-11/w05.mp3"
     },
     {
       "id": "en-2-11-w06",
       "text": "smile",
       "ru": "улыбаться",
+      "kk": "күлімсіреу",
       "audio": "en/2-11/w06.mp3"
     },
     {
       "id": "en-2-11-w07",
       "text": "walk",
       "ru": "прогулка",
+      "kk": "серуен",
       "audio": "en/2-11/w07.mp3"
     },
     {
       "id": "en-2-11-w08",
       "text": "compliment",
       "ru": "комплимент",
+      "kk": "комплимент",
       "audio": "en/2-11/w08.mp3"
     },
     {
       "id": "en-2-11-w09",
       "text": "nervous",
       "ru": "нервничающий",
+      "kk": "қобалжыған",
       "audio": "en/2-11/w09.mp3"
     },
     {
       "id": "en-2-11-w10",
       "text": "gift",
       "ru": "подарок",
+      "kk": "сыйлық",
       "audio": "en/2-11/w10.mp3"
     },
     {
       "id": "en-2-11-w11",
       "text": "candle",
       "ru": "свеча",
+      "kk": "майшам",
       "audio": "en/2-11/w11.mp3"
     },
     {
       "id": "en-2-11-w12",
       "text": "tonight",
       "ru": "сегодня вечером",
+      "kk": "бүгін кешке",
       "audio": "en/2-11/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Приглашение: пригласите собеседника на ужин и подарите цветы:",
+          "prompt_kk": "Шақыру: сұхбаттасыңызды кешкі асқа шақырып, гүл сыйлаңыз:",
           "target_text": "Would you like to have dinner with me tonight? You look beautiful. These flowers are for you.",
           "translation_ru": "Хочешь поужинать со мной сегодня вечером? Ты выглядишь прекрасно. Эти цветы для тебя.",
+          "translation_kk": "Бүгін кешке менімен бірге кешкі ас ішкің келе ме? Сен өте әдемі көрінесің. Мына гүлдер саған арналған.",
           "explain_ru": "Would you like to...? — вежливое приглашение; tonight — сегодня вечером.",
+          "explain_kk": "Would you like to...? — сыпайы шақыру; tonight — бүгін кешке.",
           "audio": "en/2-11/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас сегодня вечером свидание:",
+          "prompt_kk": "Бүгін кешке кездесуіңіз бар екенін айтыңыз:",
           "target_text": "I have a date tonight. I am nervous, but I am happy.",
           "translation_ru": "У меня сегодня вечером свидание. Я нервничаю, но я счастлив.",
+          "translation_kk": "Бүгін кешке менің кездесуім бар. Мен қобалжып тұрмын, бірақ бақыттымын.",
           "explain_ru": "Have a date — быть на свидании / иметь свидание; nervous — нервничающий.",
+          "explain_kk": "Have a date — кездесуге бару / кездесуі болу; nervous — қобалжыған.",
           "audio": "en/2-11/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что это романтичный ресторан со свечой:",
+          "prompt_kk": "Бұл майшамы бар романтикалық мейрамхана екенін айтыңыз:",
           "target_text": "This is a romantic restaurant. There is a candle on the table.",
           "translation_ru": "Это романтичный ресторан. На столе стоит свеча.",
+          "translation_kk": "Бұл романтикалық мейрамхана. Үстелде майшам тұр.",
           "explain_ru": "Romantic — романтичный; candle — свеча.",
+          "explain_kk": "Romantic — романтикалық; candle — майшам.",
           "audio": "en/2-11/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пригласите на прогулку в парк:",
+          "prompt_kk": "Саябаққа серуендеуге шақырыңыз:",
           "target_text": "I invite you for a walk in the park.",
           "translation_ru": "Я приглашаю тебя на прогулку в парк.",
+          "translation_kk": "Мен сені саябаққа серуендеуге шақырамын.",
           "explain_ru": "Invite — приглашать; a walk — прогулка (существительное).",
+          "explain_kk": "Invite — шақыру; a walk — серуен (зат есім).",
           "audio": "en/2-11/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Сделайте комплимент улыбке:",
+          "prompt_kk": "Күлімсіреуіне комплимент айтыңыз:",
           "target_text": "You have a beautiful smile.",
           "translation_ru": "У тебя красивая улыбка.",
+          "translation_kk": "Сенің күлімсіреуің өте әдемі.",
           "explain_ru": "Smile может быть и глаголом (улыбаться), и существительным (улыбка).",
+          "explain_kk": "Smile етістік те (күлімсіреу), зат есім де (күлімсіреу, күлкі) бола алады.",
           "audio": "en/2-11/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поблагодарите за комплимент:",
+          "prompt_kk": "Комплимент үшін алғыс айтыңыз:",
           "target_text": "Thank you for the nice compliment.",
           "translation_ru": "Спасибо за приятный комплимент.",
+          "translation_kk": "Жағымды комплимент үшін рақмет.",
           "explain_ru": "Thank you for... — спасибо за...; compliment — комплимент.",
+          "explain_kk": "Thank you for... — ... үшін рақмет; compliment — комплимент.",
           "audio": "en/2-11/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас есть небольшой подарок:",
+          "prompt_kk": "Кішкентай сыйлығыңыз бар екенін айтыңыз:",
           "target_text": "I have a small gift for you.",
           "translation_ru": "У меня есть для тебя небольшой подарок.",
+          "translation_kk": "Менде саған арналған кішкентай сыйлық бар.",
           "explain_ru": "Gift — подарок.",
+          "explain_kk": "Gift — сыйлық.",
           "audio": "en/2-11/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что прогулка сегодня вечером очень романтичная:",
+          "prompt_kk": "Бүгін кешкі серуен өте романтикалық екенін айтыңыз:",
           "target_text": "Our walk tonight is very romantic.",
           "translation_ru": "Наша прогулка сегодня вечером очень романтичная.",
+          "translation_kk": "Бүгін кешкі серуеніміз өте романтикалық.",
           "explain_ru": "Walk — прогулка; tonight — сегодня вечером.",
+          "explain_kk": "Walk — серуен; tonight — бүгін кешке.",
           "audio": "en/2-11/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ужин (1/2): прослушайте скрипт («brings» — приносит) и ответьте, кого пригласил Том:",
+          "prompt_kk": "Кешкі ас (1/2): жазбаны тыңдап («brings» — әкеледі), Томның кімді шақырғанына жауап беріңіз:",
           "transcript": "Tom invites Anna to dinner. He brings flowers. She smiles. They are beautiful, she says.",
-          "options": ["Анну", "Сару", "Кейт", "Эмму"],
+          "options": [
+            "Анну",
+            "Сару",
+            "Кейт",
+            "Эмму"
+          ],
+          "options_kk": [
+            "Аннаны",
+            "Сараны",
+            "Кейтті",
+            "Эмманы"
+          ],
           "correct_index": 0,
           "explain_ru": "Tom invites Anna to dinner — Том приглашает Анну на ужин.",
+          "explain_kk": "Tom invites Anna to dinner — Том Аннаны кешкі асқа шақырады.",
           "audio": "en/2-11/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ужин (2/2): что принёс Том?",
+          "prompt_kk": "Кешкі ас (2/2): Том не әкелді?",
           "transcript": "Tom invites Anna to dinner. He brings flowers. She smiles. They are beautiful, she says.",
-          "options": ["цветы", "торт", "книгу", "кофе"],
+          "options": [
+            "цветы",
+            "торт",
+            "книгу",
+            "кофе"
+          ],
+          "options_kk": [
+            "гүлдер",
+            "торт",
+            "кітап",
+            "кофе"
+          ],
           "correct_index": 0,
           "explain_ru": "He brings flowers — Он приносит цветы.",
+          "explain_kk": "He brings flowers — Ол гүлдер әкеледі.",
           "audio": "en/2-11/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как себя чувствует Алекс перед свиданием?",
+          "prompt_kk": "Алекс кездесу алдында өзін қалай сезінеді?",
           "transcript": "Alex has a date tonight. He is nervous, so he takes a walk in the park.",
-          "options": ["он нервничает", "он голоден", "он устал от работы", "он опаздывает на поезд"],
+          "options": [
+            "он нервничает",
+            "он голоден",
+            "он устал от работы",
+            "он опаздывает на поезд"
+          ],
+          "options_kk": [
+            "ол қобалжып тұр",
+            "ол аш",
+            "ол жұмыстан шаршады",
+            "ол пойызға кешігіп жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "He is nervous — Он нервничает.",
+          "explain_kk": "He is nervous — Ол қобалжып тұр.",
           "audio": "en/2-11/ls-03.mp3"
         },
         {
@@ -206,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть на столе в ресторане?",
+          "prompt_kk": "Мейрамханада үстелдің үстінде не бар?",
           "transcript": "The dinner is romantic. There is a red candle and a small gift on the table.",
           "options": [
             "красная свеча и маленький подарок",
@@ -213,8 +290,15 @@
             "меню и счёт",
             "тетрадь и книга"
           ],
+          "options_kk": [
+            "қызыл майшам мен кішкентай сыйлық",
+            "сорпа мен салат",
+            "мәзір мен есепшот",
+            "дәптер мен кітап"
+          ],
           "correct_index": 0,
           "explain_ru": "A red candle and a small gift — красная свеча и маленький подарок.",
+          "explain_kk": "A red candle and a small gift — қызыл майшам мен кішкентай сыйлық.",
           "audio": "en/2-11/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему девушка улыбается?",
+          "prompt_kk": "Қыз неге күлімсіреп тұр?",
           "transcript": "He gives her a nice compliment. She smiles and says thank you.",
           "options": [
             "он сделал ей приятный комплимент",
@@ -229,8 +314,15 @@
             "она нашла свой ключ",
             "она приехала в отель"
           ],
+          "options_kk": [
+            "ол оған жағымды комплимент айтты",
+            "ол емтихан тапсырды",
+            "ол кілтін тауып алды",
+            "ол қонақүйге келді"
+          ],
           "correct_index": 0,
           "explain_ru": "He gives her a nice compliment — Он делает ей приятный комплимент.",
+          "explain_kk": "He gives her a nice compliment — Ол оған жағымды комплимент айтады.",
           "audio": "en/2-11/ls-05.mp3"
         },
         {
@@ -238,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда пара идёт после ужина?",
+          "prompt_kk": "Кешкі астан кейін жұп қайда барады?",
           "transcript": "After dinner they go for a walk in the quiet park.",
-          "options": ["на прогулку в тихий парк", "в библиотеку", "в аэропорт", "в магазин одежды"],
+          "options": [
+            "на прогулку в тихий парк",
+            "в библиотеку",
+            "в аэропорт",
+            "в магазин одежды"
+          ],
+          "options_kk": [
+            "тыныш саябаққа серуендеуге",
+            "кітапханаға",
+            "әуежайға",
+            "киім дүкеніне"
+          ],
           "correct_index": 0,
           "explain_ru": "Go for a walk in the quiet park — идти на прогулку в тихий парк.",
+          "explain_kk": "Go for a walk in the quiet park — тыныш саябаққа серуендеуге бару.",
           "audio": "en/2-11/ls-06.mp3"
         },
         {
@@ -249,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда свидание у Сары?",
+          "prompt_kk": "Сараның кездесуі қашан?",
           "transcript": "Sara wears a beautiful dress. Her romantic date is tonight at seven.",
-          "options": ["сегодня вечером в семь", "утром в девять", "днём в два", "в понедельник утром"],
+          "options": [
+            "сегодня вечером в семь",
+            "утром в девять",
+            "днём в два",
+            "в понедельник утром"
+          ],
+          "options_kk": [
+            "бүгін кешке сағат жетіде",
+            "таңертең сағат тоғызда",
+            "күндіз сағат екіде",
+            "дүйсенбі таңертең"
+          ],
           "correct_index": 0,
           "explain_ru": "Tonight at seven — сегодня вечером в семь.",
+          "explain_kk": "Tonight at seven — бүгін кешке сағат жетіде.",
           "audio": "en/2-11/ls-07.mp3"
         },
         {
@@ -260,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "You look beautiful tonight.",
-          "accepted": ["You look beautiful tonight."],
+          "accepted": [
+            "You look beautiful tonight."
+          ],
           "explain_ru": "You look beautiful tonight — Ты выглядишь прекрасно сегодня вечером.",
+          "explain_kk": "You look beautiful tonight — Бүгін кешке сен өте әдемі көрінесің.",
           "audio": "en/2-11/ls-08.mp3"
         }
       ]
@@ -274,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я приглашаю тебя на ужин»:",
+          "prompt_kk": "Текшелер: «Мен сені кешкі асқа шақырамын» сөйлемін құрастырыңыз:",
           "source_text": "Я приглашаю тебя на ужин.",
-          "bank": ["invite", "you", "I", "dinner", "to"],
-          "accepted": ["I invite you to dinner"],
+          "source_text_kk": "Мен сені кешкі асқа шақырамын.",
+          "bank": [
+            "invite",
+            "you",
+            "I",
+            "dinner",
+            "to"
+          ],
+          "accepted": [
+            "I invite you to dinner"
+          ],
           "explain_ru": "Invite someone to dinner — приглашать кого-либо на ужин.",
+          "explain_kk": "Invite someone to dinner — біреуді кешкі асқа шақыру.",
           "audio": null
         },
         {
@@ -285,9 +418,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в комплименте:",
+          "prompt_kk": "Қатені түзет: комплименттегі қатені тауып, түзетіңіз:",
           "buggy_text": "You looks beautiful.",
-          "accepted": ["You look beautiful."],
+          "accepted": [
+            "You look beautiful."
+          ],
           "explain_ru": "С you глагол употребляется без окончания -s: You look beautiful.",
+          "explain_kk": "You есімдігімен етістік -s жалғауынсыз қолданылады: You look beautiful.",
           "audio": null
         },
         {
@@ -295,10 +432,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Соберите комплимент со словами beautiful и smile («У тебя красивая улыбка»):",
+          "prompt_kk": "beautiful және smile сөздерімен комплимент құрастырыңыз («Сенің күлімсіреуің әдемі»):",
           "source_text": "У тебя красивая улыбка.",
-          "bank": ["have", "you", "beautiful", "a", "smile"],
-          "accepted": ["You have a beautiful smile"],
+          "source_text_kk": "Сенің күлімсіреуің әдемі.",
+          "bank": [
+            "have",
+            "you",
+            "beautiful",
+            "a",
+            "smile"
+          ],
+          "accepted": [
+            "You have a beautiful smile"
+          ],
           "explain_ru": "You have a beautiful smile — естественный комплимент по-английски.",
+          "explain_kk": "You have a beautiful smile — ағылшын тіліндегі табиғи комплимент.",
           "audio": null
         },
         {
@@ -306,13 +454,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "date", "right": "свидание" },
-            { "left": "flowers", "right": "цветы" },
-            { "left": "gift", "right": "подарок" },
-            { "left": "candle", "right": "свеча" }
+            {
+              "left": "date",
+              "right": "свидание"
+            },
+            {
+              "left": "flowers",
+              "right": "цветы"
+            },
+            {
+              "left": "gift",
+              "right": "подарок"
+            },
+            {
+              "left": "candle",
+              "right": "свеча"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "date",
+              "right": "кездесу"
+            },
+            {
+              "left": "flowers",
+              "right": "гүлдер"
+            },
+            {
+              "left": "gift",
+              "right": "сыйлық"
+            },
+            {
+              "left": "candle",
+              "right": "майшам"
+            }
           ],
           "explain_ru": "Date — свидание, flowers — цветы, gift — подарок, candle — свеча.",
+          "explain_kk": "Date — кездесу, flowers — гүлдер, gift — сыйлық, candle — майшам.",
           "audio": null
         },
         {
@@ -320,13 +500,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "romantic", "right": "романтичный" },
-            { "left": "nervous", "right": "нервничающий" },
-            { "left": "compliment", "right": "комплимент" },
-            { "left": "tonight", "right": "сегодня вечером" }
+            {
+              "left": "romantic",
+              "right": "романтичный"
+            },
+            {
+              "left": "nervous",
+              "right": "нервничающий"
+            },
+            {
+              "left": "compliment",
+              "right": "комплимент"
+            },
+            {
+              "left": "tonight",
+              "right": "сегодня вечером"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "romantic",
+              "right": "романтикалық"
+            },
+            {
+              "left": "nervous",
+              "right": "қобалжыған"
+            },
+            {
+              "left": "compliment",
+              "right": "комплимент"
+            },
+            {
+              "left": "tonight",
+              "right": "бүгін кешке"
+            }
           ],
           "explain_ru": "Romantic — романтичный, nervous — нервничающий, compliment — комплимент, tonight — сегодня вечером.",
+          "explain_kk": "Romantic — романтикалық, nervous — қобалжыған, compliment — комплимент, tonight — бүгін кешке.",
           "audio": null
         },
         {
@@ -334,9 +546,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "He invite Anna to a walk.",
-          "accepted": ["He invites Anna to a walk."],
+          "accepted": [
+            "He invites Anna to a walk."
+          ],
           "explain_ru": "После he к глаголу добавляется -s: He invites Anna.",
+          "explain_kk": "He есімдігінен кейін етістікке -s жалғанады: He invites Anna.",
           "audio": null
         },
         {
@@ -344,10 +560,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Эти цветы для тебя»:",
+          "prompt_kk": "«Мына гүлдер саған арналған» сөйлемін құрастырыңыз:",
           "source_text": "Эти цветы для тебя.",
-          "bank": ["flowers", "for", "these", "you", "are"],
-          "accepted": ["These flowers are for you"],
+          "source_text_kk": "Мына гүлдер саған арналған.",
+          "bank": [
+            "flowers",
+            "for",
+            "these",
+            "you",
+            "are"
+          ],
+          "accepted": [
+            "These flowers are for you"
+          ],
           "explain_ru": "These flowers are for you — Эти цветы для тебя.",
+          "explain_kk": "These flowers are for you — Мына гүлдер саған арналған.",
           "audio": null
         },
         {
@@ -355,9 +582,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «свидание» по-английски:",
+          "prompt_kk": "«Кездесу» сөзін ағылшынша аударыңыз:",
           "source_text": "свидание",
-          "accepted": ["date"],
+          "source_text_kk": "кездесу",
+          "accepted": [
+            "date"
+          ],
           "explain_ru": "Date — свидание.",
+          "explain_kk": "Date — кездесу.",
           "audio": null
         }
       ]
@@ -369,22 +601,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Ресторан: прочитайте текст («gives» — даёт) и ответьте на вопросы:",
+          "prompt_kk": "Мейрамхана: мәтінді оқып («gives» — береді), сұрақтарға жауап беріңіз:",
           "passage": "The restaurant is romantic. There are candles on the table. Tom is nervous, but he smiles. He gives Anna a small gift.",
           "questions": [
             {
               "question_ru": "Что на столе?",
-              "options": ["свечи", "книги", "тетради", "ключи"],
+              "question_kk": "Үстелдің үстінде не бар?",
+              "options": [
+                "свечи",
+                "книги",
+                "тетради",
+                "ключи"
+              ],
+              "options_kk": [
+                "майшамдар",
+                "кітаптар",
+                "дәптерлер",
+                "кілттер"
+              ],
               "correct_index": 0,
-              "accepted": ["свечи", "candles"]
+              "accepted": [
+                "свечи",
+                "candles"
+              ],
+              "accepted_kk": [
+                "майшамдар",
+                "candles"
+              ]
             },
             {
               "question_ru": "Что даёт Том?",
-              "options": ["маленький подарок", "карту города", "билет на поезд", "полотенце"],
+              "question_kk": "Том не береді?",
+              "options": [
+                "маленький подарок",
+                "карту города",
+                "билет на поезд",
+                "полотенце"
+              ],
+              "options_kk": [
+                "кішкентай сыйлық",
+                "қала картасы",
+                "пойыз билеті",
+                "сүлгі"
+              ],
               "correct_index": 0,
-              "accepted": ["маленький подарок", "подарок", "a small gift", "gift"]
+              "accepted": [
+                "маленький подарок",
+                "подарок",
+                "a small gift",
+                "gift"
+              ],
+              "accepted_kk": [
+                "кішкентай сыйлық",
+                "сыйлық",
+                "a small gift",
+                "gift"
+              ]
             }
           ],
           "explain_ru": "There are candles on the table — На столе свечи; He gives Anna a small gift — Он даёт Анне маленький подарок.",
+          "explain_kk": "There are candles on the table — Үстелде майшамдар бар; He gives Anna a small gift — Ол Аннаға кішкентай сыйлық береді.",
           "audio": null
         },
         {
@@ -392,10 +668,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «invite»:",
+          "prompt_kk": "«invite» сөзінің аудармасын таңдаңыз:",
           "question_text": "invite",
-          "options": ["приглашать", "улыбаться", "нервничать", "готовить"],
+          "options": [
+            "приглашать",
+            "улыбаться",
+            "нервничать",
+            "готовить"
+          ],
+          "options_kk": [
+            "шақыру",
+            "күлімсіреу",
+            "қобалжу",
+            "тамақ пісіру"
+          ],
           "correct_index": 0,
           "explain_ru": "Invite — приглашать.",
+          "explain_kk": "Invite — шақыру.",
           "audio": null
         },
         {
@@ -403,10 +692,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «nervous»:",
+          "prompt_kk": "«nervous» сөзінің аудармасын таңдаңыз:",
           "question_text": "nervous",
-          "options": ["нервничающий", "счастливый", "голодный", "красивый"],
+          "options": [
+            "нервничающий",
+            "счастливый",
+            "голодный",
+            "красивый"
+          ],
+          "options_kk": [
+            "қобалжыған",
+            "бақытты",
+            "аш",
+            "әдемі"
+          ],
           "correct_index": 0,
           "explain_ru": "Nervous — нервничающий.",
+          "explain_kk": "Nervous — қобалжыған.",
           "audio": null
         },
         {
@@ -414,10 +716,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «compliment»:",
+          "prompt_kk": "«compliment» сөзінің аудармасын таңдаңыз:",
           "question_text": "compliment",
-          "options": ["комплимент", "свидание", "подарок", "прогулка"],
+          "options": [
+            "комплимент",
+            "свидание",
+            "подарок",
+            "прогулка"
+          ],
+          "options_kk": [
+            "комплимент",
+            "кездесу",
+            "сыйлық",
+            "серуен"
+          ],
           "correct_index": 0,
           "explain_ru": "Compliment — комплимент.",
+          "explain_kk": "Compliment — комплимент.",
           "audio": null
         },
         {
@@ -425,10 +740,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «candle»:",
+          "prompt_kk": "«candle» сөзінің аудармасын таңдаңыз:",
           "question_text": "candle",
-          "options": ["свеча", "цветы", "подарок", "улыбка"],
+          "options": [
+            "свеча",
+            "цветы",
+            "подарок",
+            "улыбка"
+          ],
+          "options_kk": [
+            "майшам",
+            "гүлдер",
+            "сыйлық",
+            "күлімсіреу"
+          ],
           "correct_index": 0,
           "explain_ru": "Candle — свеча.",
+          "explain_kk": "Candle — майшам.",
           "audio": null
         },
         {
@@ -436,10 +764,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tonight»:",
+          "prompt_kk": "«tonight» сөзінің аудармасын таңдаңыз:",
           "question_text": "tonight",
-          "options": ["сегодня вечером", "завтра утром", "каждый день", "поздно ночью"],
+          "options": [
+            "сегодня вечером",
+            "завтра утром",
+            "каждый день",
+            "поздно ночью"
+          ],
+          "options_kk": [
+            "бүгін кешке",
+            "ертең таңертең",
+            "күн сайын",
+            "түн ортасында"
+          ],
           "correct_index": 0,
           "explain_ru": "Tonight — сегодня вечером.",
+          "explain_kk": "Tonight — бүгін кешке.",
           "audio": null
         },
         {
@@ -447,10 +788,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «gift»:",
+          "prompt_kk": "«gift» сөзінің аудармасын таңдаңыз:",
           "question_text": "gift",
-          "options": ["подарок", "свеча", "прогулка", "цветы"],
+          "options": [
+            "подарок",
+            "свеча",
+            "прогулка",
+            "цветы"
+          ],
+          "options_kk": [
+            "сыйлық",
+            "майшам",
+            "серуен",
+            "гүлдер"
+          ],
           "correct_index": 0,
           "explain_ru": "Gift — подарок.",
+          "explain_kk": "Gift — сыйлық.",
           "audio": null
         },
         {
@@ -458,21 +812,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую историю о свидании и ответьте на вопрос:",
+          "prompt_kk": "Кездесу туралы қысқа оқиғаны оқып, сұраққа жауап беріңіз:",
           "passage": "Tonight Max and Kate have their first date. Max brings flowers and gives Kate a nice compliment. After dinner they take a walk near the bridge.",
           "questions": [
             {
               "question_ru": "Что Макс и Кейт делают после ужина?",
+              "question_kk": "Макс пен Кейт кешкі астан кейін не істейді?",
               "options": [
                 "идут на прогулку рядом с мостом",
                 "идут в университет",
                 "едут в аэропорт",
                 "смотрят фильм дома"
               ],
+              "options_kk": [
+                "көпірдің жанында серуендеуге барады",
+                "университетке барады",
+                "әуежайға барады",
+                "үйде фильм көреді"
+              ],
               "correct_index": 0,
-              "accepted": ["идут на прогулку рядом с мостом", "идут на прогулку"]
+              "accepted": [
+                "идут на прогулку рядом с мостом",
+                "идут на прогулку"
+              ],
+              "accepted_kk": [
+                "көпірдің жанында серуендеуге барады",
+                "серуендеуге барады"
+              ]
             }
           ],
           "explain_ru": "Take a walk near the bridge — идут на прогулку рядом с мостом.",
+          "explain_kk": "Take a walk near the bridge — көпірдің жанында серуендеуге барады.",
           "audio": null
         }
       ]

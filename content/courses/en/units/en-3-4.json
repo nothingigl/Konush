@@ -5,6 +5,7 @@
   "order": 4,
   "slug": "3-4-talk-about-family-part-2",
   "title_ru": "Семья (часть 2)",
+  "title_kk": "Отбасы (2-бөлім)",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-4-w01",
       "text": "uncle",
       "ru": "дядя",
+      "kk": "аға, нағашы аға",
       "audio": "en/3-4/w01.mp3"
     },
     {
       "id": "en-3-4-w02",
       "text": "aunt",
       "ru": "тётя",
+      "kk": "әпке, тәте",
       "audio": "en/3-4/w02.mp3"
     },
     {
       "id": "en-3-4-w03",
       "text": "cousin",
       "ru": "двоюродный брат, сестра",
+      "kk": "немере аға / іні, бөле",
       "audio": "en/3-4/w03.mp3"
     },
     {
       "id": "en-3-4-w04",
       "text": "nephew",
       "ru": "племянник",
+      "kk": "жиен (ұл), інішек",
       "audio": "en/3-4/w04.mp3"
     },
     {
       "id": "en-3-4-w05",
       "text": "niece",
       "ru": "племянница",
+      "kk": "жиен (қыз), қарындас",
       "audio": "en/3-4/w05.mp3"
     },
     {
       "id": "en-3-4-w06",
       "text": "grandson",
       "ru": "внук",
+      "kk": "немере (ұл)",
       "audio": "en/3-4/w06.mp3"
     },
     {
       "id": "en-3-4-w07",
       "text": "granddaughter",
       "ru": "внучка",
+      "kk": "немере (қыз)",
       "audio": "en/3-4/w07.mp3"
     },
     {
       "id": "en-3-4-w08",
       "text": "relatives",
       "ru": "родственники",
+      "kk": "туыстар",
       "audio": "en/3-4/w08.mp3"
     },
     {
       "id": "en-3-4-w09",
       "text": "twins",
       "ru": "близнецы",
+      "kk": "егіздер",
       "audio": "en/3-4/w09.mp3"
     },
     {
       "id": "en-3-4-w10",
       "text": "baby",
       "ru": "малыш",
+      "kk": "сәби, бөпе",
       "audio": "en/3-4/w10.mp3"
     },
     {
       "id": "en-3-4-w11",
       "text": "oldest",
       "ru": "самый старший",
+      "kk": "ең үлкен",
       "audio": "en/3-4/w11.mp3"
     },
     {
       "id": "en-3-4-w12",
       "text": "youngest",
       "ru": "самый младший",
+      "kk": "ең кіші",
       "audio": "en/3-4/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Большая семья (1/2): расскажите о дядях, тёте и самом младшем двоюродном брате:",
+          "prompt_kk": "Үлкен отбасы (1/2): ағаларыңыз, тәтеңіз және ең кіші немере бауырыңыз туралы айтыңыз:",
           "target_text": "I have two uncles and an aunt. My cousin is the youngest in the family.",
           "translation_ru": "У меня два дяди и тётя. Мой двоюродный брат — самый младший в семье.",
+          "translation_kk": "Менің екі ағам және бір тәтем бар. Менің немере інім — отбасындағы ең кішісі.",
           "explain_ru": "Перед словом aunt ставится артикль an (гласный звук); the youngest — самый младший.",
+          "explain_kk": "aunt сөзінің алдында an артиклі қойылады (дауысты дыбыс); the youngest — ең кіші.",
           "audio": "en/3-4/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Большая семья (2/2): скажите, что у вашей сестры близнецы:",
+          "prompt_kk": "Үлкен отбасы (2/2): әпкеңіздің егіздері бар екенін айтыңыз:",
           "target_text": "My sister has twins.",
           "translation_ru": "У моей сестры близнецы.",
+          "translation_kk": "Менің әпкемнің егіздері бар.",
           "explain_ru": "Twins — близнецы.",
+          "explain_kk": "Twins — егіздер.",
           "audio": "en/3-4/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про племянника и племянницу:",
+          "prompt_kk": "Жиен ұл мен жиен қыз туралы айтыңыз:",
           "target_text": "I have a nephew and a niece.",
           "translation_ru": "У меня есть племянник и племянница.",
+          "translation_kk": "Менің жиен інім мен жиен қарындасым бар.",
           "explain_ru": "Nephew — племянник, niece — племянница.",
+          "explain_kk": "Nephew — жиен (ұл), niece — жиен (қыз).",
           "audio": "en/3-4/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о внуке и внучке бабушки:",
+          "prompt_kk": "Әжеңіздің ұл немересі мен қыз немересі туралы айтыңыз:",
           "target_text": "My grandmother loves her grandson and her granddaughter.",
           "translation_ru": "Моя бабушка любит своего внука и свою внучку.",
+          "translation_kk": "Менің әжем ұл немересі мен қыз немересін жақсы көреді.",
           "explain_ru": "Grandson — внук, granddaughter — внучка.",
+          "explain_kk": "Grandson — немере (ұл), granddaughter — немере (қыз).",
           "audio": "en/3-4/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваши родственники живут в большом городе:",
+          "prompt_kk": "Туыстарыңыз үлкен қалада тұратынын айтыңыз:",
           "target_text": "My relatives live in a big city.",
           "translation_ru": "Мои родственники живут в большом городе.",
+          "translation_kk": "Менің туыстарым үлкен қалада тұрады.",
           "explain_ru": "Relatives — родственники.",
+          "explain_kk": "Relatives — туыстар.",
           "audio": "en/3-4/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша старшая сестра — врач:",
+          "prompt_kk": "Ең үлкен әпкеңіз дәрігер екенін айтыңыз:",
           "target_text": "My oldest sister is a doctor.",
           "translation_ru": "Моя самая старшая сестра — врач.",
+          "translation_kk": "Менің ең үлкен әпкем — дәрігер.",
           "explain_ru": "Oldest — самый старший.",
+          "explain_kk": "Oldest — ең үлкен.",
           "audio": "en/3-4/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что малыш улыбается:",
+          "prompt_kk": "Сәбидің күлімдеп тұрғанын айтыңыз:",
           "target_text": "The baby is happy and smiles.",
           "translation_ru": "Малыш счастлив и улыбается.",
+          "translation_kk": "Сәби бақытты және күлімдеп тұр.",
           "explain_ru": "Baby — малыш.",
+          "explain_kk": "Baby — сәби, бөпе.",
           "audio": "en/3-4/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваши дядя и тётя очень дружелюбные:",
+          "prompt_kk": "Ағаңыз бен тәтеңіз өте ақжарқын екенін айтыңыз:",
           "target_text": "My uncle and my aunt are very friendly.",
           "translation_ru": "Мой дядя и моя тётя очень дружелюбные.",
+          "translation_kk": "Менің ағам мен тәтем өте ақжарқын.",
           "explain_ru": "Uncle — дядя, aunt — тётя, friendly — дружелюбный.",
+          "explain_kk": "Uncle — аға, нағашы аға, aunt — тәте, friendly — ақжарқын, тату.",
           "audio": "en/3-4/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Анна (1/2): прослушайте рассказ о семье Анны и ответьте, кто малыш:",
+          "prompt_kk": "Анна (1/2): Аннаның отбасы туралы әңгімені тыңдап, сәби кім екенін таңдаңыз:",
           "transcript": "Anna is the oldest sister. Her nephew is a baby. Her cousins live in Canada.",
-          "options": ["племянник", "двоюродный брат", "внук", "племянница"],
+          "options": [
+            "племянник",
+            "двоюродный брат",
+            "внук",
+            "племянница"
+          ],
+          "options_kk": [
+            "жиен (ұл)",
+            "немере бауыры",
+            "немересі (ұл)",
+            "жиен (қыз)"
+          ],
           "correct_index": 0,
           "explain_ru": "Her nephew is a baby — Её племянник — малыш.",
+          "explain_kk": "Her nephew is a baby — Оның жиені (ұл) — сәби.",
           "audio": "en/3-4/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Анна (2/2): где живут двоюродные братья и сёстры Анны?",
+          "prompt_kk": "Анна (2/2): Аннаның немере аға-әпкелері қайда тұрады?",
           "transcript": "Anna is the oldest sister. Her nephew is a baby. Her cousins live in Canada.",
-          "options": ["в Канаде", "в Англии", "в Германии", "в Турции"],
+          "options": [
+            "в Канаде",
+            "в Англии",
+            "в Германии",
+            "в Турции"
+          ],
+          "options_kk": [
+            "Канадада",
+            "Англияда",
+            "Германияда",
+            "Түркияда"
+          ],
           "correct_index": 0,
           "explain_ru": "Her cousins live in Canada — Её двоюродные живут в Канаде.",
+          "explain_kk": "Her cousins live in Canada — Оның немере бауырлары Канадада тұрады.",
           "audio": "en/3-4/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто у дедушки с бабушкой живёт рядом?",
+          "prompt_kk": "Атасы мен әжесінің жанында кімдер тұрады?",
           "transcript": "My grandfather has one grandson and two granddaughters. They live near his house.",
           "options": [
             "один внук и две внучки",
@@ -202,8 +266,15 @@
             "близнецы и малыш",
             "дядя и тётя"
           ],
+          "options_kk": [
+            "бір ұл немере және екі қыз немере",
+            "екі жиен ұл және бір жиен қыз",
+            "егіздер және сәби",
+            "ағасы мен тәтесі"
+          ],
           "correct_index": 0,
           "explain_ru": "One grandson and two granddaughters — один внук и две внучки.",
+          "explain_kk": "One grandson and two granddaughters — бір ұл немере және екі қыз немере.",
           "audio": "en/3-4/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто близнецы в семье Тома?",
+          "prompt_kk": "Томның отбасында кімдер егіз?",
           "transcript": "Tom's brother and sister are twins. They are ten years old.",
           "options": [
             "брат и сестра Тома",
@@ -218,8 +290,15 @@
             "двоюродные братья Тома",
             "племянник и племянница Тома"
           ],
+          "options_kk": [
+            "Томның інісі мен қарындасы",
+            "Томның ағасы мен тәтесі",
+            "Томның немере бауырлары",
+            "Томның жиен ұлы мен жиен қызы"
+          ],
           "correct_index": 0,
           "explain_ru": "Tom's brother and sister are twins — Брат и сестра Тома — близнецы.",
+          "explain_kk": "Tom's brother and sister are twins — Томның інісі мен қарындасы — егіздер.",
           "audio": "en/3-4/ls-04.mp3"
         },
         {
@@ -227,10 +306,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто самая младшая в семье?",
+          "prompt_kk": "Отбасындағы ең кішісі кім?",
           "transcript": "My niece is the youngest in our family. She is a small baby.",
-          "options": ["племянница", "внучка", "тётя", "двоюродная сестра"],
+          "options": [
+            "племянница",
+            "внучка",
+            "тётя",
+            "двоюродная сестра"
+          ],
+          "options_kk": [
+            "жиен (қыз)",
+            "немере (қыз)",
+            "тәтесі",
+            "немере әпкесі"
+          ],
           "correct_index": 0,
           "explain_ru": "My niece is the youngest — Моя племянница — самая младшая.",
+          "explain_kk": "My niece is the youngest — Менің жиен қызым — ең кішісі.",
           "audio": "en/3-4/ls-05.mp3"
         },
         {
@@ -238,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда приедут все родственники в пятницу?",
+          "prompt_kk": "Жұма күні барлық туыстар қайда келеді?",
           "transcript": "All our relatives come to our new apartment on Friday for a big dinner.",
           "options": [
             "в новую квартиру на большой ужин",
@@ -245,8 +338,15 @@
             "в отель на берегу моря",
             "в ресторан в центре"
           ],
+          "options_kk": [
+            "үлкен кешкі асқа жаңа пәтерге",
+            "саябаққа пикникке",
+            "теңіз жағасындағы қонақүйге",
+            "орталықтағы мейрамханаға"
+          ],
           "correct_index": 0,
           "explain_ru": "All our relatives come to our new apartment — Все наши родственники приходят в нашу новую квартиру.",
+          "explain_kk": "All our relatives come to our new apartment — Барлық туыстарымыз жаңа пәтерімізге келеді.",
           "audio": "en/3-4/ls-06.mp3"
         },
         {
@@ -254,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кем работает дядя Марии?",
+          "prompt_kk": "Марияның ағасы кім болып жұмыс істейді?",
           "transcript": "Maria's uncle is an engineer, and her aunt is a teacher.",
-          "options": ["инженером", "учителем", "поваром", "врачом"],
+          "options": [
+            "инженером",
+            "учителем",
+            "поваром",
+            "врачом"
+          ],
+          "options_kk": [
+            "инженер",
+            "мұғалім",
+            "аспаз",
+            "дәрігер"
+          ],
           "correct_index": 0,
           "explain_ru": "Maria's uncle is an engineer — Дядя Марии — инженер.",
+          "explain_kk": "Maria's uncle is an engineer — Марияның ағасы — инженер.",
           "audio": "en/3-4/ls-07.mp3"
         },
         {
@@ -265,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "My cousin is very nice.",
-          "accepted": ["My cousin is very nice."],
+          "accepted": [
+            "My cousin is very nice."
+          ],
           "explain_ru": "Cousin — двоюродный брат или двоюродная сестра.",
+          "explain_kk": "Cousin — немере аға / іні немесе немере әпке / қарындас (бөле).",
           "audio": "en/3-4/ls-08.mp3"
         }
       ]
@@ -279,12 +396,23 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Пары: соедините парных родственников:",
+          "prompt_kk": "Жұптар: жұп туыстарды сәйкестендіріңіз:",
           "pairs": [
-            { "left": "uncle", "right": "aunt" },
-            { "left": "nephew", "right": "niece" },
-            { "left": "grandson", "right": "granddaughter" }
+            {
+              "left": "uncle",
+              "right": "aunt"
+            },
+            {
+              "left": "nephew",
+              "right": "niece"
+            },
+            {
+              "left": "grandson",
+              "right": "granddaughter"
+            }
           ],
           "explain_ru": "Uncle ↔ aunt (дядя и тётя); nephew ↔ niece (племянник и племянница); grandson ↔ granddaughter (внук и внучка).",
+          "explain_kk": "Uncle ↔ aunt (аға мен тәте); nephew ↔ niece (жиен ұл мен жиен қыз); grandson ↔ granddaughter (ұл немере мен қыз немере).",
           "audio": null
         },
         {
@@ -292,10 +420,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Мой брат — самый старший»:",
+          "prompt_kk": "Текшелер: «Менің ағам — ең үлкені» сөйлемін құрастырыңыз:",
           "source_text": "Мой брат — самый старший.",
-          "bank": ["oldest", "is", "brother", "my", "the"],
-          "accepted": ["My brother is the oldest"],
+          "source_text_kk": "Менің ағам — ең үлкені.",
+          "bank": [
+            "oldest",
+            "is",
+            "brother",
+            "my",
+            "the"
+          ],
+          "accepted": [
+            "My brother is the oldest"
+          ],
           "explain_ru": "Перед превосходной степенью (oldest) ставится артикль the: My brother is the oldest.",
+          "explain_kk": "Күшейтпелі шырайдың (oldest) алдында the артиклі қойылады: My brother is the oldest.",
           "audio": null
         },
         {
@@ -303,9 +442,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении о двоюродных братьях:",
+          "prompt_kk": "Немере бауырлар туралы сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "She have two cousin",
-          "accepted": ["She has two cousins."],
+          "accepted": [
+            "She has two cousins."
+          ],
           "explain_ru": "С местоимением she используется has, а после two нужно множественное число cousins.",
+          "explain_kk": "she есімдігімен has қолданылады, ал two санынан кейін көпше түрде cousins керек.",
           "audio": null
         },
         {
@@ -313,13 +456,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "relatives", "right": "родственники" },
-            { "left": "twins", "right": "близнецы" },
-            { "left": "baby", "right": "малыш" },
-            { "left": "cousin", "right": "двоюродный брат, сестра" }
+            {
+              "left": "relatives",
+              "right": "родственники"
+            },
+            {
+              "left": "twins",
+              "right": "близнецы"
+            },
+            {
+              "left": "baby",
+              "right": "малыш"
+            },
+            {
+              "left": "cousin",
+              "right": "двоюродный брат, сестра"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "relatives",
+              "right": "туыстар"
+            },
+            {
+              "left": "twins",
+              "right": "егіздер"
+            },
+            {
+              "left": "baby",
+              "right": "сәби, бөпе"
+            },
+            {
+              "left": "cousin",
+              "right": "немере аға / іні, бөле"
+            }
           ],
           "explain_ru": "Relatives — родственники, twins — близнецы, baby — малыш, cousin — двоюродный брат / сестра.",
+          "explain_kk": "Relatives — туыстар, twins — егіздер, baby — сәби, cousin — немере аға / іні, бөле.",
           "audio": null
         },
         {
@@ -327,13 +502,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о возрасте и семье с переводом:",
+          "prompt_kk": "Жас пен отбасына қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "oldest", "right": "самый старший" },
-            { "left": "youngest", "right": "самый младший" },
-            { "left": "grandson", "right": "внук" },
-            { "left": "granddaughter", "right": "внучка" }
+            {
+              "left": "oldest",
+              "right": "самый старший"
+            },
+            {
+              "left": "youngest",
+              "right": "самый младший"
+            },
+            {
+              "left": "grandson",
+              "right": "внук"
+            },
+            {
+              "left": "granddaughter",
+              "right": "внучка"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "oldest",
+              "right": "ең үлкен"
+            },
+            {
+              "left": "youngest",
+              "right": "ең кіші"
+            },
+            {
+              "left": "grandson",
+              "right": "немере (ұл)"
+            },
+            {
+              "left": "granddaughter",
+              "right": "немере (қыз)"
+            }
           ],
           "explain_ru": "Oldest — самый старший, youngest — самый младший, grandson — внук, granddaughter — внучка.",
+          "explain_kk": "Oldest — ең үлкен, youngest — ең кіші, grandson — немере (ұл), granddaughter — немере (қыз).",
           "audio": null
         },
         {
@@ -341,10 +548,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «У моей тёти есть близнецы»:",
+          "prompt_kk": "«Менің тәтемнің егіздері бар» сөйлемін құрастырыңыз:",
           "source_text": "У моей тёти есть близнецы.",
-          "bank": ["twins", "my", "has", "aunt"],
-          "accepted": ["My aunt has twins"],
+          "source_text_kk": "Менің тәтемнің егіздері бар.",
+          "bank": [
+            "twins",
+            "my",
+            "has",
+            "aunt"
+          ],
+          "accepted": [
+            "My aunt has twins"
+          ],
           "explain_ru": "My aunt has twins — У моей тёти близнецы.",
+          "explain_kk": "My aunt has twins — Менің тәтемнің егіздері бар.",
           "audio": null
         },
         {
@@ -352,9 +569,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении про племянницу:",
+          "prompt_kk": "Жиен қыз туралы сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "My niece are the youngest.",
-          "accepted": ["My niece is the youngest."],
+          "accepted": [
+            "My niece is the youngest."
+          ],
           "explain_ru": "Niece — единственное число, поэтому нужен глагол is.",
+          "explain_kk": "Niece — жекеше түр, сондықтан is етістігі керек.",
           "audio": null
         },
         {
@@ -362,9 +583,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «родственники»:",
+          "prompt_kk": "«Туыстар» сөзін ағылшынша жазыңыз:",
           "source_text": "родственники",
-          "accepted": ["relatives"],
+          "source_text_kk": "туыстар",
+          "accepted": [
+            "relatives"
+          ],
           "explain_ru": "Relatives — родственники.",
+          "explain_kk": "Relatives — туыстар.",
           "audio": null
         }
       ]
@@ -376,22 +602,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Воскресный ужин: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Жексенбілік кешкі ас: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "On Sunday all our relatives come to dinner: two uncles, an aunt, three cousins and a baby nephew.",
           "questions": [
             {
               "question_ru": "Сколько двоюродных приходят на ужин?",
-              "options": ["три", "два", "один", "четыре"],
+              "question_kk": "Кешкі асқа неше немере бауыр келеді?",
+              "options": [
+                "три",
+                "два",
+                "один",
+                "четыре"
+              ],
+              "options_kk": [
+                "үш",
+                "екі",
+                "бір",
+                "төрт"
+              ],
               "correct_index": 0,
-              "accepted": ["три", "three", "3"]
+              "accepted": [
+                "три",
+                "three",
+                "3"
+              ],
+              "accepted_kk": [
+                "үш",
+                "three",
+                "3"
+              ]
             },
             {
               "question_ru": "Кто малыш на этом ужине?",
-              "options": ["племянник", "внук", "племянница", "двоюродный брат"],
+              "question_kk": "Бұл кешкі аста сәби кім?",
+              "options": [
+                "племянник",
+                "внук",
+                "племянница",
+                "двоюродный брат"
+              ],
+              "options_kk": [
+                "жиен (ұл)",
+                "немере (ұл)",
+                "жиен (қыз)",
+                "немере ағасы"
+              ],
               "correct_index": 0,
-              "accepted": ["племянник", "nephew"]
+              "accepted": [
+                "племянник",
+                "nephew"
+              ],
+              "accepted_kk": [
+                "жиен (ұл)",
+                "жиен",
+                "nephew"
+              ]
             }
           ],
           "explain_ru": "Three cousins — три двоюродных; a baby nephew — малыш-племянник.",
+          "explain_kk": "Three cousins — үш немере бауыр; a baby nephew — сәби жиен (ұл).",
           "audio": null
         },
         {
@@ -399,10 +668,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «niece»:",
+          "prompt_kk": "«niece» сөзінің аудармасын таңдаңыз:",
           "question_text": "niece",
-          "options": ["племянница", "племянник", "тётя", "внучка"],
+          "options": [
+            "племянница",
+            "племянник",
+            "тётя",
+            "внучка"
+          ],
+          "options_kk": [
+            "жиен (қыз)",
+            "жиен (ұл)",
+            "тәте",
+            "немере (қыз)"
+          ],
           "correct_index": 0,
           "explain_ru": "Niece — племянница; nephew — племянник.",
+          "explain_kk": "Niece — жиен (қыз); nephew — жиен (ұл).",
           "audio": null
         },
         {
@@ -410,10 +692,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «grandson»:",
+          "prompt_kk": "«grandson» сөзінің аудармасын таңдаңыз:",
           "question_text": "grandson",
-          "options": ["внук", "внучка", "дедушка", "сын"],
+          "options": [
+            "внук",
+            "внучка",
+            "дедушка",
+            "сын"
+          ],
+          "options_kk": [
+            "немере (ұл)",
+            "немере (қыз)",
+            "ата",
+            "ұл"
+          ],
           "correct_index": 0,
           "explain_ru": "Grandson — внук.",
+          "explain_kk": "Grandson — немере (ұл).",
           "audio": null
         },
         {
@@ -421,10 +716,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «granddaughter»:",
+          "prompt_kk": "«granddaughter» сөзінің аудармасын таңдаңыз:",
           "question_text": "granddaughter",
-          "options": ["внучка", "внук", "дочь", "бабушка"],
+          "options": [
+            "внучка",
+            "внук",
+            "дочь",
+            "бабушка"
+          ],
+          "options_kk": [
+            "немере (қыз)",
+            "немере (ұл)",
+            "қыз",
+            "әже"
+          ],
           "correct_index": 0,
           "explain_ru": "Granddaughter — внучка.",
+          "explain_kk": "Granddaughter — немере (қыз).",
           "audio": null
         },
         {
@@ -432,10 +740,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «twins»:",
+          "prompt_kk": "«twins» сөзінің аудармасын таңдаңыз:",
           "question_text": "twins",
-          "options": ["близнецы", "родственники", "малыши", "родители"],
+          "options": [
+            "близнецы",
+            "родственники",
+            "малыши",
+            "родители"
+          ],
+          "options_kk": [
+            "егіздер",
+            "туыстар",
+            "сәбилер",
+            "ата-ана"
+          ],
           "correct_index": 0,
           "explain_ru": "Twins — близнецы.",
+          "explain_kk": "Twins — егіздер.",
           "audio": null
         },
         {
@@ -443,10 +764,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «youngest»:",
+          "prompt_kk": "«youngest» сөзінің аудармасын таңдаңыз:",
           "question_text": "youngest",
-          "options": ["самый младший", "самый старший", "высокий", "дружелюбный"],
+          "options": [
+            "самый младший",
+            "самый старший",
+            "высокий",
+            "дружелюбный"
+          ],
+          "options_kk": [
+            "ең кіші",
+            "ең үлкен",
+            "биік",
+            "ақжарқын"
+          ],
           "correct_index": 0,
           "explain_ru": "Youngest — самый младший; oldest — самый старший.",
+          "explain_kk": "Youngest — ең кіші; oldest — ең үлкен.",
           "audio": null
         },
         {
@@ -454,9 +788,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не член семьи):",
-          "items": ["uncle", "aunt", "nephew", "oldest"],
+          "prompt_kk": "Артық сөзді табыңыз (отбасы мүшесі емес):",
+          "items": [
+            "uncle",
+            "aunt",
+            "nephew",
+            "oldest"
+          ],
           "odd_index": 3,
           "explain_ru": "Oldest («самый старший») — прилагательное, а uncle, aunt и nephew — члены семьи.",
+          "explain_kk": "Oldest («ең үлкен») — сын есім, ал uncle, aunt және nephew — отбасы мүшелері.",
           "audio": null
         },
         {
@@ -464,21 +805,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую открытку от бабушки и ответьте на вопрос:",
+          "prompt_kk": "Әжеден келген қысқа ашықхатты оқып, сұраққа жауап беріңіз:",
           "passage": "Dear family, my oldest grandson turns twenty today! My youngest granddaughter draws a card for him. All relatives are very happy.",
           "questions": [
             {
               "question_ru": "Что делает самая младшая внучка?",
+              "question_kk": "Ең кіші немере қыз не істеп жатыр?",
               "options": [
                 "рисует открытку для брата",
                 "печёт торт",
                 "звонит тёте",
                 "играет в футбол"
               ],
+              "options_kk": [
+                "ағасына ашықхат салып жатыр",
+                "торт пісіріп жатыр",
+                "тәтесіне қоңырау шалып жатыр",
+                "футбол ойнап жатыр"
+              ],
               "correct_index": 0,
-              "accepted": ["рисует открытку", "рисует открытку для брата"]
+              "accepted": [
+                "рисует открытку",
+                "рисует открытку для брата"
+              ],
+              "accepted_kk": [
+                "ағасына ашықхат салып жатыр",
+                "ашықхат салып жатыр"
+              ]
             }
           ],
           "explain_ru": "My youngest granddaughter draws a card for him — Моя самая младшая внучка рисует ему открытку.",
+          "explain_kk": "My youngest granddaughter draws a card for him — Менің ең кіші немере қызым оған ашықхат салып жатыр.",
           "audio": null
         }
       ]

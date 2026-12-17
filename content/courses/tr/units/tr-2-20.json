@@ -5,6 +5,7 @@
   "order": 20,
   "slug": "2-20-existence-and-absence",
   "title_ru": "«Чего нет»",
+  "title_kk": "«Не жоқ?»",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-20-w01",
       "text": "yok",
       "ru": "нет (в наличии)",
+      "kk": "жоқ",
       "audio": "tr/2-20/w01.mp3"
     },
     {
       "id": "tr-2-20-w02",
       "text": "var",
       "ru": "есть",
+      "kk": "бар",
       "audio": "tr/2-20/w02.mp3"
     },
     {
       "id": "tr-2-20-w03",
       "text": "hiç",
       "ru": "совсем",
+      "kk": "мүлде, тіпті",
       "audio": "tr/2-20/w03.mp3"
     },
     {
       "id": "tr-2-20-w04",
       "text": "hiçbir şey",
       "ru": "ничего",
+      "kk": "ештеңе",
       "audio": "tr/2-20/w04.mp3"
     },
     {
       "id": "tr-2-20-w05",
       "text": "hiç kimse",
       "ru": "никого",
+      "kk": "ешкім",
       "audio": "tr/2-20/w05.mp3"
     },
     {
       "id": "tr-2-20-w06",
       "text": "eksik",
       "ru": "недостающий",
+      "kk": "жетіспейтін, кем",
       "audio": "tr/2-20/w06.mp3"
     },
     {
       "id": "tr-2-20-w07",
       "text": "fazla",
       "ru": "лишний",
+      "kk": "артық",
       "audio": "tr/2-20/w07.mp3"
     },
     {
       "id": "tr-2-20-w08",
       "text": "bitti",
       "ru": "закончилось",
+      "kk": "бітті, таусылды",
       "audio": "tr/2-20/w08.mp3"
     },
     {
       "id": "tr-2-20-w09",
       "text": "kaybetmek",
       "ru": "терять",
+      "kk": "жоғалту",
       "audio": "tr/2-20/w09.mp3"
     },
     {
       "id": "tr-2-20-w10",
       "text": "bulmak",
       "ru": "находить",
+      "kk": "табу",
       "audio": "tr/2-20/w10.mp3"
     },
     {
       "id": "tr-2-20-w11",
       "text": "aramak",
       "ru": "искать",
+      "kk": "іздеу",
       "audio": "tr/2-20/w11.mp3"
     },
     {
       "id": "tr-2-20-w12",
       "text": "kalmak",
       "ru": "оставаться",
+      "kk": "қалу",
       "audio": "tr/2-20/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Детектив (1/2): разыграйте вслух поиск пропавшего ключа:",
+          "prompt_kk": "Детектив (1/2): жоғалған кілтті іздеу көрінісін дауыстап ойнап беріңіз:",
           "target_text": "Anahtarımı arıyorum. Anahtarım yok! Çantada yok. Masada yok. Buldum!",
           "translation_ru": "Ищу свой ключ. Моего ключа нет! В сумке нет. На столе нет. Нашёл!",
+          "translation_kk": "Кілтімді іздеп жүрмін. Кілтім жоқ! Сөмкеде жоқ. Үстелде жоқ. Таптым!",
           "explain_ru": "Arıyorum (ищу, от aramak), yok (нет в наличии), buldum (нашёл, прошедшее время от bulmak).",
+          "explain_kk": "Arıyorum (іздеймін, aramak етістігінен), yok (жоқ), buldum (таптым, bulmak етістігінің өткен шағы).",
           "audio": "tr/2-20/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Детектив (2/2): скажите «У меня закончился сахар, дома совсем нет сахара»:",
+          "prompt_kk": "Детектив (2/2): «Қантым таусылды, үйде мүлде қант жоқ» деп айтыңыз:",
           "target_text": "Şekerim bitti. Evde hiç şeker yok.",
           "translation_ru": "Мой сахар закончился. Дома совсем нет сахара.",
+          "translation_kk": "Қантым таусылды. Үйде мүлде қант жоқ.",
           "explain_ru": "Bitti — закончилось; hiç ... yok — совсем нет.",
+          "explain_kk": "Bitti — бітті, таусылды; hiç ... yok — мүлде жоқ.",
           "audio": "tr/2-20/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В комнате никого нет и на столе ничего нет»:",
+          "prompt_kk": "«Бөлмеде ешкім жоқ және үстелде ештеңе жоқ» деп айтыңыз:",
           "target_text": "Odada hiç kimse yok ve masada hiçbir şey yok.",
           "translation_ru": "В комнате никого нет и на столе ничего нет.",
+          "translation_kk": "Бөлмеде ешкім жоқ және үстелде ештеңе жоқ.",
           "explain_ru": "Hiç kimse (никого) и hiçbir şey (ничего) всегда требуют отрицания (yok или глагола с -mı/-mi).",
+          "explain_kk": "Hiç kimse (ешкім) және hiçbir şey (ештеңе) әрдайым болымсыздықты талап етеді (yok немесе -mı/-mi).",
           "audio": "tr/2-20/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Не хватает одной книги, а один стул лишний»:",
+          "prompt_kk": "«Бір кітап жетіспейді, ал бір орындық артық» деп айтыңыз:",
           "target_text": "Bir kitap eksik ama bir sandalye fazla.",
           "translation_ru": "Одной книги не хватает, а один стул лишний.",
+          "translation_kk": "Бір кітап жетіспейді, бірақ бір орындық артық.",
           "explain_ru": "Eksik (недостающий / не хватает) ↔ fazla (лишний / избыточный).",
+          "explain_kk": "Eksik (жетіспейтін, кем) ↔ fazla (артық).",
           "audio": "tr/2-20/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я теряю очки, потом долго ищу и нахожу»:",
+          "prompt_kk": "«Мен көзілдірігімді жоғалтамын, сосын іздеймін де табамын» деп айтыңыз:",
           "target_text": "Gözlüğümü kaybediyorum, sonra arıyorum ve buluyorum.",
           "translation_ru": "Я теряю свои очки, потом ищу и нахожу.",
+          "translation_kk": "Мен көзілдірігімді жоғалтамын, сосын іздеймін де табамын.",
           "explain_ru": "От глаголов kaybetmek (терять; t → d: kaybediyorum), aramak (искать; a → ı: arıyorum), bulmak (находить: buluyorum).",
+          "explain_kk": "kaybetmek (жоғалту; t → d: kaybediyorum), aramak (іздеу; a → ı: arıyorum), bulmak (табу: buluyorum) етістіктерінен.",
           "audio": "tr/2-20/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Сегодня я остаюсь дома, потому что совсем нет денег»:",
+          "prompt_kk": "«Бүгін үйде қаламын, себебі мүлде ақшам жоқ» деп айтыңыз:",
           "target_text": "Bugün evde kalıyorum çünkü hiç param yok.",
           "translation_ru": "Сегодня я остаюсь дома, потому что у меня совсем нет денег.",
+          "translation_kk": "Бүгін үйде қаламын, себебі мүлде ақшам жоқ.",
           "explain_ru": "Kalıyorum — от глагола kalmak (оставаться).",
+          "explain_kk": "Kalıyorum — kalmak (қалу) етістігінен.",
           "audio": "tr/2-20/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите и ответьте: «Дома есть хлеб? Нет, хлеб закончился, остался только (sadece) сыр»:",
+          "prompt_kk": "«Үйде нан бар ма? Жоқ, нан бітті, тек (sadece) ірімшік қалды» деп сұрап, жауап беріңіз:",
           "target_text": "Evde ekmek var mı? Hayır, ekmek bitti, sadece peynir kaldı.",
           "translation_ru": "Дома есть хлеб? Нет, хлеб закончился, остался только сыр.",
+          "translation_kk": "Үйде нан бар ма? Жоқ, нан таусылды, тек ірімшік қалды.",
           "explain_ru": "Var mı? — Есть ли?; kaldı — остался (от kalmak).",
+          "explain_kk": "Var mı? — Бар ма?; kaldı — қалды (kalmak етістігінен).",
           "audio": "tr/2-20/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я ничего не знаю, здесь никого нет»:",
+          "prompt_kk": "«Мен ештеңе білмеймін, мұнда ешкім жоқ» деп айтыңыз:",
           "target_text": "Hiçbir şey bilmiyorum, burada hiç kimse yok.",
           "translation_ru": "Я ничего не знаю, здесь никого нет.",
+          "translation_kk": "Мен ештеңе білмеймін, мұнда ешкім жоқ.",
           "explain_ru": "Hiçbir şey bilmiyorum — Я ничего не знаю.",
+          "explain_kk": "Hiçbir şey bilmiyorum — Мен ештеңе білмеймін.",
           "audio": "tr/2-20/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Холодильник: прослушайте скрипт и ответьте, что осталось дома?",
+          "prompt_kk": "Тоңазытқыш: аудионы тыңдап, үйде не қалғанын табыңыз:",
           "transcript": "Evde süt yok. Ekmek de bitti. Ama peynir var.",
           "options": [
             "сыр (peynir)",
@@ -180,8 +218,15 @@
             "хлеб (ekmek)",
             "ничего не осталось"
           ],
+          "options_kk": [
+            "ірімшік (peynir)",
+            "сүт (süt)",
+            "нан (ekmek)",
+            "ештеңе қалмады"
+          ],
           "correct_index": 0,
           "explain_ru": "Süt yok (молока нет), ekmek de bitti (и хлеб закончился), ama peynir var (но сыр есть).",
+          "explain_kk": "Süt yok (сүт жоқ), ekmek de bitti (нан да бітті), ama peynir var (бірақ ірімшік бар).",
           "audio": "tr/2-20/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «закончилось»:",
+          "prompt_kk": "«Бітті / таусылды» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "bitti",
-          "accepted": ["bitti"],
+          "accepted": [
+            "bitti"
+          ],
           "explain_ru": "Bitti — закончилось, кончилось.",
+          "explain_kk": "Bitti — бітті, таусылды.",
           "audio": "tr/2-20/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «ничего» (два слова):",
+          "prompt_kk": "«Ештеңе» тіркесін (екі сөз) тыңдап, түрікше жазыңыз:",
           "transcript": "hiçbir şey",
-          "accepted": ["hiçbir şey"],
+          "accepted": [
+            "hiçbir şey"
+          ],
           "explain_ru": "Hiçbir şey — ничего (hiçbir слитно, şey отдельно).",
+          "explain_kk": "Hiçbir şey — ештеңе (hiçbir бірге, şey бөлек жазылады).",
           "audio": "tr/2-20/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что случилось с вещами Али?",
+          "prompt_kk": "Әлидің заттарымен не болды?",
           "transcript": "Ali telefonunu kaybetti. Odasında arıyor ama bulamıyor.",
           "options": [
             "Али потерял телефон, ищет в комнате, но не может найти",
@@ -216,8 +270,15 @@
             "Али купил лишний телефон",
             "Али остался в отеле"
           ],
+          "options_kk": [
+            "Әли телефонын жоғалтып алды, бөлмесінде іздеп жүр, бірақ таба алмай жатыр",
+            "Әли телефонын үстелден тапты",
+            "Әли артық телефон сатып алды",
+            "Әли қонақүйде қалды"
+          ],
           "correct_index": 0,
           "explain_ru": "Kaybetti (потерял, от kaybetmek), arıyor (ищет, от aramak), bulamıyor (не может найти, от bulmak).",
+          "explain_kk": "Kaybetti (жоғалтты, kaybetmek), arıyor (іздеп жүр, aramak), bulamıyor (таба алмай жатыр, bulmak).",
           "audio": "tr/2-20/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «недостающий»:",
+          "prompt_kk": "«Жетіспейтін / кем» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "eksik",
-          "accepted": ["eksik"],
+          "accepted": [
+            "eksik"
+          ],
           "explain_ru": "Eksik — недостающий, неполный.",
+          "explain_kk": "Eksik — жетіспейтін, кем.",
           "audio": "tr/2-20/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «лишний»:",
+          "prompt_kk": "«Артық» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "fazla",
-          "accepted": ["fazla"],
+          "accepted": [
+            "fazla"
+          ],
           "explain_ru": "Fazla — лишний, чрезмерный.",
+          "explain_kk": "Fazla — артық, шамадан тыс.",
           "audio": "tr/2-20/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано о классе и уроке?",
+          "prompt_kk": "Сынып пен сабақ туралы не айтылған?",
           "transcript": "Ders bitti. Sınıfta hiç kimse yok. Masada bir defter fazla, iki kalem eksik.",
           "options": [
             "урок закончился, никого нет, одна тетрадь лишняя, двух ручек не хватает",
@@ -252,8 +322,15 @@
             "урок закончился, на столе ничего нет",
             "учитель ищет две тетради"
           ],
+          "options_kk": [
+            "сабақ бітті, ешкім жоқ, бір дәптер артық, екі қалам жетіспейді",
+            "сабақ басталады, бәрі сыныпта",
+            "сабақ бітті, үстелде ештеңе жоқ",
+            "мұғалім екі дәптер іздеп жүр"
+          ],
           "correct_index": 0,
           "explain_ru": "Ders bitti (урок закончился), hiç kimse yok (никого нет), fazla (лишний), eksik (недостающий).",
+          "explain_kk": "Ders bitti (сабақ бітті), hiç kimse yok (ешкім жоқ), fazla (артық), eksik (жетіспейтін).",
           "audio": "tr/2-20/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «оставаться»:",
+          "prompt_kk": "«Қалу» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "kalmak",
-          "accepted": ["kalmak"],
+          "accepted": [
+            "kalmak"
+          ],
           "explain_ru": "Kalmak — оставаться.",
+          "explain_kk": "Kalmak — қалу.",
           "audio": "tr/2-20/ls-08.mp3"
         }
       ]
@@ -275,9 +356,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Var или yok? (1/3): «Çantada kitap ___» (книга есть):",
+          "prompt_kk": "Var ма, yok па? (1/3): «Çantada kitap ___» (кітап бар):",
           "source_text": "Çantada kitap ___ (книга есть)",
-          "accepted": ["var", "Çantada kitap var"],
+          "source_text_kk": "Çantada kitap ___ (кітап бар)",
+          "accepted": [
+            "var",
+            "Çantada kitap var"
+          ],
           "explain_ru": "Наличие выражается словом var: Çantada kitap var.",
+          "explain_kk": "Бар болуы var сөзімен беріледі: Çantada kitap var.",
           "audio": null
         },
         {
@@ -285,9 +372,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Var или yok? (2/3): «Cüzdanda para ___» (денег нет):",
+          "prompt_kk": "Var ма, yok па? (2/3): «Cüzdanda para ___» (ақша жоқ):",
           "source_text": "Cüzdanda para ___ (денег нет)",
-          "accepted": ["yok", "Cüzdanda para yok"],
+          "source_text_kk": "Cüzdanda para ___ (ақша жоқ)",
+          "accepted": [
+            "yok",
+            "Cüzdanda para yok"
+          ],
           "explain_ru": "Отсутствие выражается словом yok: Cüzdanda para yok.",
+          "explain_kk": "Жоқ болуы yok сөзімен беріледі: Cüzdanda para yok.",
           "audio": null
         },
         {
@@ -295,9 +388,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Var или yok? (3/3): «Evde kimse ___» (дома никого нет):",
+          "prompt_kk": "Var ма, yok па? (3/3): «Evde kimse ___» (үйде ешкім жоқ):",
           "source_text": "Evde kimse ___ (никого нет)",
-          "accepted": ["yok", "Evde kimse yok"],
+          "source_text_kk": "Evde kimse ___ (ешкім жоқ)",
+          "accepted": [
+            "yok",
+            "Evde kimse yok"
+          ],
           "explain_ru": "С kimse («никого») используется yok: Evde kimse yok.",
+          "explain_kk": "kimse («ешкім») сөзімен yok қолданылады: Evde kimse yok.",
           "audio": null
         },
         {
@@ -305,13 +404,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы юнита с переводом:",
+          "prompt_kk": "Бөлім етістіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kaybetmek", "right": "терять" },
-            { "left": "bulmak", "right": "находить" },
-            { "left": "aramak", "right": "искать" },
-            { "left": "kalmak", "right": "оставаться" }
+            {
+              "left": "kaybetmek",
+              "right": "терять"
+            },
+            {
+              "left": "bulmak",
+              "right": "находить"
+            },
+            {
+              "left": "aramak",
+              "right": "искать"
+            },
+            {
+              "left": "kalmak",
+              "right": "оставаться"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kaybetmek",
+              "right": "жоғалту"
+            },
+            {
+              "left": "bulmak",
+              "right": "табу"
+            },
+            {
+              "left": "aramak",
+              "right": "іздеу"
+            },
+            {
+              "left": "kalmak",
+              "right": "қалу"
+            }
           ],
           "explain_ru": "Kaybetmek — терять, bulmak — находить, aramak — искать, kalmak — оставаться.",
+          "explain_kk": "Kaybetmek — жоғалту, bulmak — табу, aramak — іздеу, kalmak — қалу.",
           "audio": null
         },
         {
@@ -319,13 +450,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова наличия и отсутствия с переводом:",
+          "prompt_kk": "Бар/жоқ және жеткіліктілік сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "var", "right": "есть" },
-            { "left": "yok", "right": "нет (в наличии)" },
-            { "left": "eksik", "right": "недостающий" },
-            { "left": "fazla", "right": "лишний" }
+            {
+              "left": "var",
+              "right": "есть"
+            },
+            {
+              "left": "yok",
+              "right": "нет (в наличии)"
+            },
+            {
+              "left": "eksik",
+              "right": "недостающий"
+            },
+            {
+              "left": "fazla",
+              "right": "лишний"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "var",
+              "right": "бар"
+            },
+            {
+              "left": "yok",
+              "right": "жоқ"
+            },
+            {
+              "left": "eksik",
+              "right": "жетіспейтін, кем"
+            },
+            {
+              "left": "fazla",
+              "right": "артық"
+            }
           ],
           "explain_ru": "Var ↔ yok, eksik ↔ fazla.",
+          "explain_kk": "Var ↔ yok, eksik ↔ fazla.",
           "audio": null
         },
         {
@@ -333,13 +496,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините отрицательные слова и «bitti» с переводом:",
+          "prompt_kk": "Болымсыз сөздер мен «bitti» сөзін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hiç", "right": "совсем" },
-            { "left": "hiçbir şey", "right": "ничего" },
-            { "left": "hiç kimse", "right": "никого" },
-            { "left": "bitti", "right": "закончилось" }
+            {
+              "left": "hiç",
+              "right": "совсем"
+            },
+            {
+              "left": "hiçbir şey",
+              "right": "ничего"
+            },
+            {
+              "left": "hiç kimse",
+              "right": "никого"
+            },
+            {
+              "left": "bitti",
+              "right": "закончилось"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hiç",
+              "right": "мүлде, тіпті"
+            },
+            {
+              "left": "hiçbir şey",
+              "right": "ештеңе"
+            },
+            {
+              "left": "hiç kimse",
+              "right": "ешкім"
+            },
+            {
+              "left": "bitti",
+              "right": "бітті, таусылды"
+            }
           ],
           "explain_ru": "Hiç, hiçbir şey, hiç kimse, bitti.",
+          "explain_kk": "Hiç, hiçbir şey, hiç kimse, bitti.",
           "audio": null
         },
         {
@@ -347,10 +542,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «В комнате никого нет»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Бөлмеде ешкім жоқ»",
           "source_text": "В комнате никого нет.",
-          "bank": ["yok", "odada", "kimse", "hiç"],
-          "accepted": ["Odada hiç kimse yok"],
+          "source_text_kk": "Бөлмеде ешкім жоқ.",
+          "bank": [
+            "yok",
+            "odada",
+            "kimse",
+            "hiç"
+          ],
+          "accepted": [
+            "Odada hiç kimse yok"
+          ],
           "explain_ru": "Odada hiç kimse yok — В комнате совсем никого нет.",
+          "explain_kk": "Odada hiç kimse yok — Бөлмеде мүлде ешкім жоқ.",
           "audio": null
         },
         {
@@ -358,9 +563,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: со словами «hiçbir şey» нужно отрицание «yok», а не «var» («На столе ничего нет»):",
+          "prompt_kk": "Қатені түзетіңіз: «hiçbir şey» тіркесімен «var» емес, «yok» қолданылады («Үстелде ештеңе жоқ»):",
           "buggy_text": "Masada hiçbir şey var.",
-          "accepted": ["Masada hiçbir şey yok."],
+          "accepted": [
+            "Masada hiçbir şey yok."
+          ],
           "explain_ru": "Отрицательные местоимения hiçbir şey и hiç kimse употребляются только с отрицанием (yok).",
+          "explain_kk": "hiçbir şey және hiç kimse болымсыз есімдіктері тек болымсыздықпен (yok) қолданылады.",
           "audio": null
         }
       ]
@@ -372,21 +581,40 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Пропажа: прочитайте историю (her yerde — везде, cebinde — в кармане) и ответьте на вопрос:",
+          "prompt_kk": "Жоғалған зат: оқиғаны оқып (her yerde — барлық жерде, cebinde — қалтасында), сұраққа жауап беріңіз:",
           "passage": "Ayşe cüzdanını kaybetti. Her yerde arıyor. Çantada yok, masada yok. Sonunda cebinde buluyor.",
           "questions": [
             {
               "question_ru": "Где Айше нашла кошелёк?",
+              "question_kk": "Айше әмиянын қайдан тапты?",
               "options": [
                 "в кармане (cebinde)",
                 "в сумке (çantada)",
                 "на столе (masada)",
                 "под стулом (sandalyenin altında)"
               ],
+              "options_kk": [
+                "қалтасынан (cebinde)",
+                "сөмкесінен (çantada)",
+                "үстелдің үстінен (masada)",
+                "орындықтың астынан (sandalyenin altında)"
+              ],
               "correct_index": 0,
-              "accepted": ["в кармане", "кармане", "cebinde"]
+              "accepted": [
+                "в кармане",
+                "кармане",
+                "cebinde"
+              ],
+              "accepted_kk": [
+                "қалтасынан",
+                "қалтасында",
+                "қалта",
+                "cebinde"
+              ]
             }
           ],
           "explain_ru": "Sonunda cebinde buluyor — В конце концов находит в своём кармане.",
+          "explain_kk": "Sonunda cebinde buluyor — Ақырында қалтасынан табады.",
           "audio": null
         },
         {
@@ -394,10 +622,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «kaybetmek»:",
+          "prompt_kk": "«kaybetmek» етістігінің аудармасын таңдаңыз:",
           "question_text": "kaybetmek",
-          "options": ["терять", "находить", "искать", "оставаться"],
+          "options": [
+            "терять",
+            "находить",
+            "искать",
+            "оставаться"
+          ],
+          "options_kk": [
+            "жоғалту",
+            "табу",
+            "іздеу",
+            "қалу"
+          ],
           "correct_index": 0,
           "explain_ru": "Kaybetmek — терять (kaybediyorum — теряю, kaybetti — потерял).",
+          "explain_kk": "Kaybetmek — жоғалту (kaybediyorum — жоғалтамын, kaybetti — жоғалтты).",
           "audio": "tr/2-20/w09.mp3"
         },
         {
@@ -405,11 +646,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «находить»:",
+          "prompt_kk": "«Табу» етістігін есте сақтаңыз:",
           "target_text": "bulmak",
           "translation_ru": "находить",
+          "translation_kk": "табу",
           "example_text": "Anahtarımı buldum!",
           "example_ru": "Я нашёл свой ключ!",
+          "example_kk": "Кілтімді таптым!",
           "explain_ru": "Bulmak — антоним глагола kaybetmek (терять).",
+          "explain_kk": "Bulmak — kaybetmek (жоғалту) етістігінің антонимі.",
           "audio": "tr/2-20/w10.mp3"
         },
         {
@@ -417,10 +662,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «aramak»:",
+          "prompt_kk": "«aramak» етістігінің аудармасын таңдаңыз:",
           "question_text": "aramak",
-          "options": ["искать", "оставаться", "терять", "заканчиваться"],
+          "options": [
+            "искать",
+            "оставаться",
+            "терять",
+            "заканчиваться"
+          ],
+          "options_kk": [
+            "іздеу",
+            "қалу",
+            "жоғалту",
+            "біту"
+          ],
           "correct_index": 0,
           "explain_ru": "Aramak — искать (а также звонить по телефону).",
+          "explain_kk": "Aramak — іздеу (сонымен қатар телефон шалу).",
           "audio": "tr/2-20/w11.mp3"
         },
         {
@@ -428,10 +686,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой антоним у слова «eksik» (недостающий)?",
+          "prompt_kk": "«eksik» (жетіспейтін) сөзінің антонимі қандай?",
           "question_text": "eksik ↔ ?",
-          "options": ["fazla", "yok", "hiç", "bitti"],
+          "options": [
+            "fazla",
+            "yok",
+            "hiç",
+            "bitti"
+          ],
           "correct_index": 0,
           "explain_ru": "Eksik (не хватает / недостающий) ↔ fazla (лишний / слишком много).",
+          "explain_kk": "Eksik (кем / жетіспейтін) ↔ fazla (артық / тым көп).",
           "audio": null
         },
         {
@@ -439,21 +704,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку с кухни:",
+          "prompt_kk": "Асүйдегі жазбаны оқыңыз:",
           "passage": "Bugün markete gidiyorum çünkü evde çay ve şeker bitti. Hiç yumurta yok, ayrıca süt de eksik. Sadece biraz ekmek ve peynir kaldı.",
           "questions": [
             {
               "question_ru": "Что ещё осталось дома?",
+              "question_kk": "Үйде әлі не қалды?",
               "options": [
                 "немного хлеба и сыра (biraz ekmek ve peynir)",
                 "чай и сахар",
                 "яйца и молоко",
                 "дома совсем ничего нет"
               ],
+              "options_kk": [
+                "біраз нан мен ірімшік (biraz ekmek ve peynir)",
+                "шай мен қант",
+                "жұмыртқа мен сүт",
+                "үйде мүлде ештеңе жоқ"
+              ],
               "correct_index": 0,
-              "accepted": ["хлеб и сыр", "немного хлеба и сыра", "ekmek ve peynir"]
+              "accepted": [
+                "хлеб и сыр",
+                "немного хлеба и сыра",
+                "ekmek ve peynir"
+              ],
+              "accepted_kk": [
+                "нан мен ірімшік",
+                "біраз нан мен ірімшік",
+                "ekmek ve peynir"
+              ]
             }
           ],
           "explain_ru": "Sadece biraz ekmek ve peynir kaldı — Осталось только немного хлеба и сыра.",
+          "explain_kk": "Sadece biraz ekmek ve peynir kaldı — Тек біраз нан мен ірімшік қалды.",
           "audio": null
         },
         {
@@ -461,9 +744,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не глагол в инфинитиве):",
-          "items": ["kaybetmek", "bulmak", "aramak", "eksik"],
+          "prompt_kk": "Артық сөзді табыңыз (тұйық етістік емес):",
+          "items": [
+            "kaybetmek",
+            "bulmak",
+            "aramak",
+            "eksik"
+          ],
           "odd_index": 3,
           "explain_ru": "Eksik — прилагательное («недостающий»), остальные три слова — глаголы в инфинитиве.",
+          "explain_kk": "Eksik — сын есім («жетіспейтін»), қалған үш сөз — тұйық етістіктер.",
           "audio": null
         },
         {
@@ -471,6 +761,7 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте шаги «детективной истории» в логическом порядке:",
+          "prompt_kk": "«Детектив оқиғаның» қадамдарын логикалық ретімен қойыңыз:",
           "items_shuffled": [
             "Sonunda cebinde buluyor.",
             "Ayşe cüzdanını kaybetti.",
@@ -482,6 +773,7 @@
             "Sonunda cebinde buluyor."
           ],
           "explain_ru": "Сначала потеряла (kaybetmek), затем ищет (aramak), потом находит (bulmak).",
+          "explain_kk": "Алдымен жоғалтты (kaybetmek), сосын іздейді (aramak), одан кейін табады (bulmak).",
           "audio": null
         }
       ]

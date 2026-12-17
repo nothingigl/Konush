@@ -5,6 +5,7 @@
   "order": 18,
   "slug": "2-18-pronouns",
   "title_ru": "Местоимения",
+  "title_kk": "Есімдіктер",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-18-w01",
       "text": "ben",
       "ru": "я",
+      "kk": "мен",
       "audio": "tr/2-18/w01.mp3"
     },
     {
       "id": "tr-2-18-w02",
       "text": "sen",
       "ru": "ты",
+      "kk": "сен",
       "audio": "tr/2-18/w02.mp3"
     },
     {
       "id": "tr-2-18-w03",
       "text": "o",
       "ru": "он/она",
+      "kk": "ол",
       "audio": "tr/2-18/w03.mp3"
     },
     {
       "id": "tr-2-18-w04",
       "text": "biz",
       "ru": "мы",
+      "kk": "біз",
       "audio": "tr/2-18/w04.mp3"
     },
     {
       "id": "tr-2-18-w05",
       "text": "siz",
       "ru": "вы",
+      "kk": "сіз",
       "audio": "tr/2-18/w05.mp3"
     },
     {
       "id": "tr-2-18-w06",
       "text": "onlar",
       "ru": "они",
+      "kk": "олар",
       "audio": "tr/2-18/w06.mp3"
     },
     {
       "id": "tr-2-18-w07",
       "text": "bu",
       "ru": "этот",
+      "kk": "бұл",
       "audio": "tr/2-18/w07.mp3"
     },
     {
       "id": "tr-2-18-w08",
       "text": "şu",
       "ru": "тот",
+      "kk": "анау, сол",
       "audio": "tr/2-18/w08.mp3"
     },
     {
       "id": "tr-2-18-w09",
       "text": "herkes",
       "ru": "все (люди)",
+      "kk": "бәрі (адамдар)",
       "audio": "tr/2-18/w09.mp3"
     },
     {
       "id": "tr-2-18-w10",
       "text": "kimse",
       "ru": "никто/кто-то",
+      "kk": "ешкім / біреу",
       "audio": "tr/2-18/w10.mp3"
     },
     {
       "id": "tr-2-18-w11",
       "text": "hepsi",
       "ru": "всё/все они",
+      "kk": "бәрі / барлығы",
       "audio": "tr/2-18/w11.mp3"
     },
     {
       "id": "tr-2-18-w12",
       "text": "başka",
       "ru": "другой",
+      "kk": "басқа",
       "audio": "tr/2-18/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Кто есть кто (1/2): укажите на предметы и людей (komşu — сосед):",
+          "prompt_kk": "Кімнің кім екені (1/2): заттар мен адамдарды көрсетіңіз (komşu — көрші):",
           "target_text": "Bu bir kitap. Şu bir kalem. Biz arkadaşız. Onlar komşu.",
           "translation_ru": "Это книга. То ручка. Мы друзья. Они соседи.",
+          "translation_kk": "Бұл кітап. Анау қалам. Біз доспыз. Олар көрші.",
           "explain_ru": "Bu указывает на близкий предмет, şu — на более отдалённый; biz arkadaşız — мы друзья.",
+          "explain_kk": "Bu жақын затты, şu алысырақ затты көрсетеді; biz arkadaşız — біз доспыз.",
           "audio": "tr/2-18/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Кто есть кто (2/2): скажите «Все здесь. Никого нет» (burada — здесь):",
+          "prompt_kk": "Кімнің кім екені (2/2): «Бәрі осында. Ешкім жоқ» деп айтыңыз (burada — осында):",
           "target_text": "Herkes burada. Kimse yok.",
           "translation_ru": "Все здесь. Никого нет.",
+          "translation_kk": "Бәрі осында. Ешкім жоқ.",
           "explain_ru": "Herkes — все люди (глагол в единственном числе). Kimse yok — никого нет.",
+          "explain_kk": "Herkes — барлық адамдар (етістік жекеше түрде келеді). Kimse yok — ешкім жоқ.",
           "audio": "tr/2-18/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите все шесть личных местоимений подряд:",
+          "prompt_kk": "Алты жіктеу есімдігін қатарынан дауыстап айтыңыз:",
           "target_text": "ben, sen, o, biz, siz, onlar",
           "translation_ru": "я, ты, он/она, мы, вы, они",
+          "translation_kk": "мен, сен, ол, біз, сіз, олар",
           "explain_ru": "В турецком местоимение o не различает род (он, она, оно).",
+          "explain_kk": "Түрік тілінде де қазақ тіліндегідей род категориясы жоқ: o — «ол».",
           "audio": "tr/2-18/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я студент, ты врач, а вы учитель?»:",
+          "prompt_kk": "«Мен студентпін, сен дәрігерсің, ал сіз мұғалімсіз бе?» деп айтыңыз:",
           "target_text": "Ben öğrenciyim, sen doktorsun, siz öğretmen misiniz?",
           "translation_ru": "Я студент, ты врач, а вы учитель?",
+          "translation_kk": "Мен студентпін, сен дәрігерсің, сіз мұғалімсіз бе?",
           "explain_ru": "Личные окончания сказуемого согласуются с местоимением: -yim (ben), -sun (sen), -siniz (siz).",
+          "explain_kk": "Жіктік жалғаулары есімдікпен қиысады (қазақша сияқты): -yim (ben), -sun (sen), -siniz (siz).",
           "audio": "tr/2-18/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Яблоки свежие, все они вкусные»:",
+          "prompt_kk": "«Алмалар жаңа, бәрі өте дәмді» деп айтыңыз:",
           "target_text": "Elmalar yeni, hepsi çok lezzetli.",
           "translation_ru": "Яблоки свежие, все они очень вкусные.",
+          "translation_kk": "Алмалар жаңа, бәрі өте дәмді.",
           "explain_ru": "Hepsi означает «всё» или «все они» (о предметах и людях).",
+          "explain_kk": "Hepsi «бәрі» немесе «олардың барлығы» дегенді білдіреді (заттар мен адамдарға қатысты).",
           "audio": "tr/2-18/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите: «Есть ли другой вопрос? Нет, это всё»:",
+          "prompt_kk": "«Басқа сұрақ бар ма? Жоқ, бәрі осы» деп сұрап, жауап беріңіз:",
           "target_text": "Başka soru var mı? Hayır, hepsi bu.",
           "translation_ru": "Есть ещё (другой) вопрос? Нет, это всё.",
+          "translation_kk": "Басқа сұрақ бар ма? Жоқ, бәрі осы.",
           "explain_ru": "Başka — другой/ещё; hepsi bu — это всё.",
+          "explain_kk": "Başka — басқа/тағы; hepsi bu — бәрі осы.",
           "audio": "tr/2-18/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Он мой друг, она моя старшая сестра, они счастливы»:",
+          "prompt_kk": "«Ол менің досым, ол менің әпкем, олар өте бақытты» деп айтыңыз:",
           "target_text": "O benim arkadaşım, o benim ablam, onlar çok mutlu.",
           "translation_ru": "Он мой друг, она моя старшая сестра, они очень счастливы.",
+          "translation_kk": "Ол менің досым, ол менің әпкем, олар өте бақытты.",
           "explain_ru": "Одно и то же местоимение o используется и для «он», и для «она».",
+          "explain_kk": "o есімдігі ер адамға да, әйел адамға да бірдей қолданылады.",
           "audio": "tr/2-18/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В комнате есть кто-нибудь? Нет, никого нет»:",
+          "prompt_kk": "«Бөлмеде біреу бар ма? Жоқ, ешкім жоқ» деп айтыңыз:",
           "target_text": "Odada kimse var mı? Hayır, kimse yok.",
           "translation_ru": "В комнате есть кто-нибудь? Нет, никого нет.",
+          "translation_kk": "Бөлмеде біреу бар ма? Жоқ, ешкім жоқ.",
           "explain_ru": "В вопросе kimse значит «кто-нибудь», а с отрицанием (yok / değil) — «никто».",
+          "explain_kk": "Сұраулы сөйлемде kimse «біреу» дегенді, ал болымсыздықпен (yok / değil) «ешкім» дегенді білдіреді.",
           "audio": "tr/2-18/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто здесь? Прослушайте аудио и ответьте: есть ли кто-то в последней фразе?",
+          "prompt_kk": "Кім осында? Аудионы тыңдап, соңғы сөйлемде біреу бар-жоғын анықтаңыз:",
           "transcript": "Biz öğrenciyiz. Onlar öğretmen. Herkes burada. Kimse yok.",
           "options": [
             "никого нет (последняя фраза — Kimse yok)",
@@ -180,8 +218,15 @@
             "здесь только учителя",
             "здесь только студенты"
           ],
+          "options_kk": [
+            "ешкім жоқ (соңғы сөйлем — Kimse yok)",
+            "бәрі осында",
+            "осында тек мұғалімдер",
+            "осында тек студенттер"
+          ],
           "correct_index": 0,
           "explain_ru": "Последняя фраза скрипта — «Kimse yok» («Никого нет»).",
+          "explain_kk": "Скрипттің соңғы сөйлемі — «Kimse yok» («Ешкім жоқ»).",
           "audio": "tr/2-18/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «все (люди)»:",
+          "prompt_kk": "«Бәрі (адамдар)» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "herkes",
-          "accepted": ["herkes"],
+          "accepted": [
+            "herkes"
+          ],
           "explain_ru": "Herkes — все (о людях); пишется с s на конце, не с z.",
+          "explain_kk": "Herkes — бәрі (адамдар туралы); соңында z емес, s жазылады.",
           "audio": "tr/2-18/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «всё / все они»:",
+          "prompt_kk": "«Бәрі / барлығы» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "hepsi",
-          "accepted": ["hepsi"],
+          "accepted": [
+            "hepsi"
+          ],
           "explain_ru": "Hepsi — всё / все они.",
+          "explain_kk": "Hepsi — бәрі / барлығы.",
           "audio": "tr/2-18/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что просит покупатель?",
+          "prompt_kk": "Сатып алушы не сұрайды?",
           "transcript": "Bu gömlek çok küçük. Başka bir gömlek var mı?",
           "options": [
             "эта рубашка мала, он спрашивает другую рубашку",
@@ -216,8 +270,15 @@
             "он покупает все рубашки сразу",
             "он ищет свои брюки"
           ],
+          "options_kk": [
+            "бұл көйлек кішкентай, ол басқа көйлек бар ма деп сұрайды",
+            "бұл көйлек қымбат, ол соны алады",
+            "ол барлық көйлекті бірден сатып алады",
+            "ол өз шалбарын іздеп жүр"
+          ],
           "correct_index": 0,
           "explain_ru": "Başka bir gömlek var mı? — Есть ли другая рубашка?",
+          "explain_kk": "Başka bir gömlek var mı? — Басқа көйлек бар ма?",
           "audio": "tr/2-18/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «другой»:",
+          "prompt_kk": "«Басқа» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "başka",
-          "accepted": ["başka"],
+          "accepted": [
+            "başka"
+          ],
           "explain_ru": "Başka — другой, иной, ещё.",
+          "explain_kk": "Başka — басқа, өзге, тағы.",
           "audio": "tr/2-18/ls-05.mp3"
         },
         {
@@ -235,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто присутствует на собрании?",
+          "prompt_kk": "Жиналыста кімдер бар?",
           "transcript": "Siz hazır mısınız? Evet, herkes toplantıda. Hepsi burada.",
           "options": [
             "все на собрании, все они здесь",
@@ -242,8 +308,15 @@
             "пришёл только один человек",
             "собрание перенесли на завтра"
           ],
+          "options_kk": [
+            "бәрі жиналыста, барлығы осында",
+            "жиналыста ешкім жоқ",
+            "тек бір адам келді",
+            "жиналыс ертеңге ауыстырылды"
+          ],
           "correct_index": 0,
           "explain_ru": "Herkes toplantıda. Hepsi burada — Все на собрании. Все они здесь.",
+          "explain_kk": "Herkes toplantıda. Hepsi burada — Бәрі жиналыста. Барлығы осында.",
           "audio": "tr/2-18/ls-06.mp3"
         },
         {
@@ -251,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «никто / кто-то»:",
+          "prompt_kk": "«Ешкім / біреу» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "kimse",
-          "accepted": ["kimse"],
+          "accepted": [
+            "kimse"
+          ],
           "explain_ru": "Kimse — никто (с отрицанием) / кто-то (в вопросе).",
+          "explain_kk": "Kimse — ешкім (болымсыздықпен) / біреу (сұрақта).",
           "audio": "tr/2-18/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите местоимение «они»:",
+          "prompt_kk": "«Олар» есімдігін тыңдап, түрікше жазыңыз:",
           "transcript": "onlar",
-          "accepted": ["onlar"],
+          "accepted": [
+            "onlar"
+          ],
           "explain_ru": "Onlar — они.",
+          "explain_kk": "Onlar — олар.",
           "audio": "tr/2-18/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте местоимение (1/4): «___ öğrenciyim» («Я студент»):",
+          "prompt_kk": "Есімдікті қойыңыз (1/4): «___ öğrenciyim» («Мен студентпін»):",
           "source_text": "___ öğrenciyim",
-          "accepted": ["Ben", "Ben öğrenciyim"],
+          "accepted": [
+            "Ben",
+            "Ben öğrenciyim"
+          ],
           "explain_ru": "Окончание -yim указывает на 1-е лицо единственного числа → Ben.",
+          "explain_kk": "-yim жіктік жалғауы 1-жақ жекеше түрді көрсетеді → Ben.",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте местоимение (2/4): «___ doktorsun» («Ты врач»):",
+          "prompt_kk": "Есімдікті қойыңыз (2/4): «___ doktorsun» («Сен дәрігерсің»):",
           "source_text": "___ doktorsun",
-          "accepted": ["Sen", "Sen doktorsun"],
+          "accepted": [
+            "Sen",
+            "Sen doktorsun"
+          ],
           "explain_ru": "Окончание -sun указывает на 2-е лицо единственного числа → Sen.",
+          "explain_kk": "-sun жіктік жалғауы 2-жақ жекеше түрді көрсетеді → Sen.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте местоимение (3/4): «___ evdeyiz» («Мы дома»):",
+          "prompt_kk": "Есімдікті қойыңыз (3/4): «___ evdeyiz» («Біз үйдеміз»):",
           "source_text": "___ evdeyiz",
-          "accepted": ["Biz", "Biz evdeyiz"],
+          "accepted": [
+            "Biz",
+            "Biz evdeyiz"
+          ],
           "explain_ru": "Окончание -yiz указывает на 1-е лицо множественного числа → Biz.",
+          "explain_kk": "-yiz жіктік жалғауы 1-жақ көпше түрді көрсетеді → Biz.",
           "audio": null
         },
         {
@@ -305,9 +401,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Вставьте местоимение (4/4): «___ burada» («Они здесь»):",
+          "prompt_kk": "Есімдікті қойыңыз (4/4): «___ burada» («Олар осында»):",
           "source_text": "___ burada (Они здесь)",
-          "accepted": ["Onlar", "Onlar burada"],
+          "source_text_kk": "___ burada (Олар осында)",
+          "accepted": [
+            "Onlar",
+            "Onlar burada"
+          ],
           "explain_ru": "Onlar — «они»: Onlar burada.",
+          "explain_kk": "Onlar — «олар»: Onlar burada.",
           "audio": null
         },
         {
@@ -315,13 +417,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините личные местоимения с переводом:",
+          "prompt_kk": "Жіктеу есімдіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "ben", "right": "я" },
-            { "left": "sen", "right": "ты" },
-            { "left": "o", "right": "он/она" },
-            { "left": "siz", "right": "вы" }
+            {
+              "left": "ben",
+              "right": "я"
+            },
+            {
+              "left": "sen",
+              "right": "ты"
+            },
+            {
+              "left": "o",
+              "right": "он/она"
+            },
+            {
+              "left": "siz",
+              "right": "вы"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ben",
+              "right": "мен"
+            },
+            {
+              "left": "sen",
+              "right": "сен"
+            },
+            {
+              "left": "o",
+              "right": "ол"
+            },
+            {
+              "left": "siz",
+              "right": "сіз"
+            }
           ],
           "explain_ru": "Ben — я, sen — ты, o — он/она, siz — вы.",
+          "explain_kk": "Ben — мен, sen — сен, o — ол, siz — сіз.",
           "audio": null
         },
         {
@@ -329,13 +463,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините указательные и обобщительные местоимения с переводом:",
+          "prompt_kk": "Сілтеу және жалпылау есімдіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "bu", "right": "этот" },
-            { "left": "şu", "right": "тот" },
-            { "left": "herkes", "right": "все (люди)" },
-            { "left": "kimse", "right": "никто/кто-то" }
+            {
+              "left": "bu",
+              "right": "этот"
+            },
+            {
+              "left": "şu",
+              "right": "тот"
+            },
+            {
+              "left": "herkes",
+              "right": "все (люди)"
+            },
+            {
+              "left": "kimse",
+              "right": "никто/кто-то"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bu",
+              "right": "бұл"
+            },
+            {
+              "left": "şu",
+              "right": "анау, сол"
+            },
+            {
+              "left": "herkes",
+              "right": "бәрі (адамдар)"
+            },
+            {
+              "left": "kimse",
+              "right": "ешкім / біреу"
+            }
           ],
           "explain_ru": "Bu — этот, şu — тот, herkes — все, kimse — никто/кто-то.",
+          "explain_kk": "Bu — бұл, şu — анау/сол, herkes — бәрі, kimse — ешкім/біреу.",
           "audio": null
         },
         {
@@ -343,10 +509,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Все его любят»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Оны бәрі жақсы көреді»",
           "source_text": "Все его любят.",
-          "bank": ["seviyor", "herkes", "onu"],
-          "accepted": ["Herkes onu seviyor"],
+          "source_text_kk": "Оны бәрі жақсы көреді.",
+          "bank": [
+            "seviyor",
+            "herkes",
+            "onu"
+          ],
+          "accepted": [
+            "Herkes onu seviyor"
+          ],
           "explain_ru": "Herkes onu seviyor — Все его/её любят (после herkes глагол в 3-м лице ед. ч.).",
+          "explain_kk": "Herkes onu seviyor — Оны бәрі жақсы көреді (herkes сөзінен кейін етістік 3-жақ жекеше түрде келеді).",
           "audio": null
         },
         {
@@ -354,9 +529,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: исправьте опечатку в слове «все» (на конце пишется s, не z):",
+          "prompt_kk": "Қатені түзетіңіз: «бәрі» сөзіндегі қатені жөндеңіз (соңында z емес, s жазылады):",
           "buggy_text": "Herkez burada.",
-          "accepted": ["Herkes burada."],
+          "accepted": [
+            "Herkes burada."
+          ],
           "explain_ru": "Правильное написание — herkes (через s на конце).",
+          "explain_kk": "Дұрыс жазылуы — herkes (соңында s).",
           "audio": null
         }
       ]
@@ -368,16 +547,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Мой друг: прочитайте текст (birlikte — вместе) и ответьте на вопрос:",
+          "prompt_kk": "Менің досым: мәтінді оқып (birlikte — бірге), сұраққа жауап беріңіз:",
           "passage": "Bu benim arkadaşım. O çok nazik. Biz her gün birlikte çalışıyoruz. Herkes onu seviyor.",
           "questions": [
             {
               "question_ru": "Кто его любит?",
-              "options": ["все (herkes)", "только я", "никто (kimse)", "только его семья"],
+              "question_kk": "Оны кім жақсы көреді?",
+              "options": [
+                "все (herkes)",
+                "только я",
+                "никто (kimse)",
+                "только его семья"
+              ],
+              "options_kk": [
+                "бәрі (herkes)",
+                "тек мен",
+                "ешкім (kimse)",
+                "тек оның отбасы"
+              ],
               "correct_index": 0,
-              "accepted": ["все", "herkes"]
+              "accepted": [
+                "все",
+                "herkes"
+              ],
+              "accepted_kk": [
+                "бәрі",
+                "herkes"
+              ]
             }
           ],
           "explain_ru": "Herkes onu seviyor — Все его любят.",
+          "explain_kk": "Herkes onu seviyor — Оны бәрі жақсы көреді.",
           "audio": null
         },
         {
@@ -385,6 +585,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличаются «herkes» и «hepsi»?",
+          "prompt_kk": "«herkes» пен «hepsi» сөздерінің айырмашылығы неде?",
           "question_text": "herkes vs hepsi",
           "options": [
             "herkes — только о людях («все люди»), а hepsi — «всё» или «все они» (о вещах и людях)",
@@ -392,8 +593,15 @@
             "herkes — «этот», а hepsi — «тот»",
             "Разницы нет"
           ],
+          "options_kk": [
+            "herkes — тек адамдар туралы («бәрі»), ал hepsi — «бәрі/барлығы» (заттар мен адамдар туралы)",
+            "herkes «ешкім», ал hepsi «біреу» дегенді білдіреді",
+            "herkes — «бұл», ал hepsi — «анау»",
+            "Айырмашылық жоқ"
+          ],
           "correct_index": 0,
           "explain_ru": "Herkes geldi (Все пришли — о людях); kitapların hepsi yeni (Все книги новые).",
+          "explain_kk": "Herkes geldi (Бәрі келді — адамдар); kitapların hepsi yeni (Кітаптардың бәрі жаңа).",
           "audio": null
         },
         {
@@ -401,11 +609,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «другой»:",
+          "prompt_kk": "«Басқа» сөзін есте сақтаңыз:",
           "target_text": "başka",
           "translation_ru": "другой / ещё",
+          "translation_kk": "басқа / тағы",
           "example_text": "Başka bir çay istiyorum.",
           "example_ru": "Я хочу другой (ещё один) чай.",
+          "example_kk": "Мен тағы бір (басқа) шай қалаймын.",
           "explain_ru": "Başka ставится перед существительным (часто с bir): başka bir kitap.",
+          "explain_kk": "Başka зат есімнің алдында (көбіне bir сөзімен) тұрады: başka bir kitap.",
           "audio": "tr/2-18/w12.mp3"
         },
         {
@@ -413,6 +625,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите верный перевод фразы «Siz nerelisiniz?»:",
+          "prompt_kk": "«Siz nerelisiniz?» сөйлемінің дұрыс аудармасын таңдаңыз:",
           "question_text": "Siz nerelisiniz?",
           "options": [
             "Откуда вы?",
@@ -420,8 +633,15 @@
             "Откуда они?",
             "Откуда мы?"
           ],
+          "options_kk": [
+            "Сіз қайдансыз?",
+            "Сен қайдансың?",
+            "Олар қайдан?",
+            "Біз қайданбыз?"
+          ],
           "correct_index": 0,
           "explain_ru": "Siz — вежливое «Вы» или множественное «вы».",
+          "explain_kk": "Siz — сыпайы «Сіз» немесе көпше «сіздер».",
           "audio": null
         },
         {
@@ -429,6 +649,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Bu çanta eski, şu çanta yeni»?",
+          "prompt_kk": "«Bu çanta eski, şu çanta yeni» нені білдіреді?",
           "question_text": "Bu çanta eski, şu çanta yeni.",
           "options": [
             "Эта сумка старая, та сумка новая.",
@@ -436,8 +657,15 @@
             "Все сумки новые.",
             "Никакой сумки нет."
           ],
+          "options_kk": [
+            "Бұл сөмке ескі, ана сөмке жаңа.",
+            "Ана сөмке ескі, бұл сөмке жаңа.",
+            "Барлық сөмке жаңа.",
+            "Ешқандай сөмке жоқ."
+          ],
           "correct_index": 0,
           "explain_ru": "Bu — этот (близко), şu — тот (дальше).",
+          "explain_kk": "Bu — бұл (жақын), şu — анау/сол (алысырақ).",
           "audio": null
         },
         {
@@ -445,21 +673,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог в классе:",
+          "prompt_kk": "Сыныптағы қысқа диалогты оқыңыз:",
           "passage": "— Bugün herkes derste mi? — Hayır, Ali ve Ayşe yok ama diğer (другие) öğrenciler burada. — Başka kimse yok mu? — Hayır, hepsi bu.",
+          "passage_kk": "— Bugün herkes derste mi? — Hayır, Ali ve Ayşe yok ama diğer (басқа) öğrenciler burada. — Başka kimse yok mu? — Hayır, hepsi bu.",
           "questions": [
             {
               "question_ru": "Кого нет сегодня на уроке?",
+              "question_kk": "Бүгін сабақта кімдер жоқ?",
               "options": [
                 "Али и Айше",
                 "никого нет на уроке",
                 "все на месте",
                 "учителя нет"
               ],
+              "options_kk": [
+                "Әли мен Айше",
+                "сабақта ешкім жоқ",
+                "бәрі орнында",
+                "мұғалім жоқ"
+              ],
               "correct_index": 0,
-              "accepted": ["Али и Айше", "Ali ve Ayşe"]
+              "accepted": [
+                "Али и Айше",
+                "Ali ve Ayşe"
+              ],
+              "accepted_kk": [
+                "Әли мен Айше",
+                "Ali ve Ayşe"
+              ]
             }
           ],
           "explain_ru": "Hayır, Ali ve Ayşe yok — Нет, Али и Айше отсутствуют.",
+          "explain_kk": "Hayır, Ali ve Ayşe yok — Жоқ, Әли мен Айше жоқ.",
           "audio": null
         },
         {
@@ -467,9 +712,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не личное местоимение):",
-          "items": ["ben", "biz", "onlar", "başka"],
+          "prompt_kk": "Артық сөзді табыңыз (жіктеу есімдігі емес):",
+          "items": [
+            "ben",
+            "biz",
+            "onlar",
+            "başka"
+          ],
           "odd_index": 3,
           "explain_ru": "Başka («другой») — определительное слово, остальные три — личные местоимения.",
+          "explain_kk": "Başka («басқа») — анықтауыш сөз, қалған үшеуі — жіктеу есімдіктері.",
           "audio": null
         },
         {
@@ -477,9 +729,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте личные местоимения единственного числа по порядку (1-е → 2-е → 3-е лицо):",
-          "items_shuffled": ["o", "ben", "sen"],
-          "correct_order": ["ben", "sen", "o"],
+          "prompt_kk": "Жекеше жіктеу есімдіктерін ретімен қойыңыз (1-жақ → 2-жақ → 3-жақ):",
+          "items_shuffled": [
+            "o",
+            "ben",
+            "sen"
+          ],
+          "correct_order": [
+            "ben",
+            "sen",
+            "o"
+          ],
           "explain_ru": "Ben (я) → sen (ты) → o (он/она).",
+          "explain_kk": "Ben (мен) → sen (сен) → o (ол).",
           "audio": null
         }
       ]

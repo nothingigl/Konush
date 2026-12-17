@@ -5,6 +5,7 @@
   "order": 19,
   "slug": "3-19-talk-about-unusual-things",
   "title_ru": "Необычное",
+  "title_kk": "Ерекше нәрселер",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-19-w01",
       "text": "strange",
       "ru": "странный",
+      "kk": "біртүрлі, оғаш",
       "audio": "en/3-19/w01.mp3"
     },
     {
       "id": "en-3-19-w02",
       "text": "unusual",
       "ru": "необычный",
+      "kk": "ерекше, әдеттен тыс",
       "audio": "en/3-19/w02.mp3"
     },
     {
       "id": "en-3-19-w03",
       "text": "weird",
       "ru": "чудной",
+      "kk": "таңсық, оғаш",
       "audio": "en/3-19/w03.mp3"
     },
     {
       "id": "en-3-19-w04",
       "text": "rare",
       "ru": "редкий",
+      "kk": "сирек",
       "audio": "en/3-19/w04.mp3"
     },
     {
       "id": "en-3-19-w05",
       "text": "unique",
       "ru": "уникальный",
+      "kk": "бірегей",
       "audio": "en/3-19/w05.mp3"
     },
     {
       "id": "en-3-19-w06",
       "text": "surprising",
       "ru": "удивительный",
+      "kk": "таңғаларлық",
       "audio": "en/3-19/w06.mp3"
     },
     {
       "id": "en-3-19-w07",
       "text": "mysterious",
       "ru": "загадочный",
+      "kk": "жұмбақ",
       "audio": "en/3-19/w07.mp3"
     },
     {
       "id": "en-3-19-w08",
       "text": "ordinary",
       "ru": "обычный",
+      "kk": "қарапайым, әдеттегі",
       "audio": "en/3-19/w08.mp3"
     },
     {
       "id": "en-3-19-w09",
       "text": "amazing",
       "ru": "потрясающий",
+      "kk": "таңғажайып, керемет",
       "audio": "en/3-19/w09.mp3"
     },
     {
       "id": "en-3-19-w10",
       "text": "bizarre",
       "ru": "причудливый",
+      "kk": "ғажайып, таңсық",
       "audio": "en/3-19/w10.mp3"
     },
     {
       "id": "en-3-19-w11",
       "text": "incredible",
       "ru": "невероятный",
+      "kk": "сенгісіз, керемет",
       "audio": "en/3-19/w11.mp3"
     },
     {
       "id": "en-3-19-w12",
       "text": "curious",
       "ru": "любопытный",
+      "kk": "білуге құмар, әуесқой",
       "audio": "en/3-19/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Странная находка: расскажите о необычной птице, которую вы видели вчера:",
+          "prompt_kk": "Біртүрлі олжа: кеше көрген ерекше құс туралы айтыңыз:",
           "target_text": "Yesterday I saw something strange. It was an unusual bird, rare and beautiful. It was amazing!",
           "translation_ru": "Вчера я видел кое-что странное. Это была необычная птица, редкая и красивая. Это было потрясающе!",
+          "translation_kk": "Кеше мен біртүрлі бір нәрсе көрдім. Бұл ерекше, сирек кездесетін әрі әдемі құс болды. Бұл таңғажайып еді!",
           "explain_ru": "Strange — странный, unusual — необычный, rare — редкий, amazing — потрясающий.",
+          "explain_kk": "Strange — біртүрлі, unusual — ерекше, rare — сирек, amazing — таңғажайып.",
           "audio": "en/3-19/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите старый загадочный и уникальный дом:",
+          "prompt_kk": "Ескі жұмбақ әрі бірегей үйді сипаттаңыз:",
           "target_text": "This old house looks mysterious and unique.",
           "translation_ru": "Этот старый дом выглядит загадочным и уникальным.",
+          "translation_kk": "Бұл ескі үй жұмбақ әрі бірегей болып көрінеді.",
           "explain_ru": "Mysterious — загадочный, unique — уникальный.",
+          "explain_kk": "Mysterious — жұмбақ, unique — бірегей.",
           "audio": "en/3-19/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что картина причудливая, а не обычная:",
+          "prompt_kk": "Суреттің қарапайым емес, таңсық екенін айтыңыз:",
           "target_text": "That picture is bizarre, not ordinary.",
           "translation_ru": "Та картина причудливая, а не обычная.",
+          "translation_kk": "Ол сурет қарапайым емес, таңсық.",
           "explain_ru": "Bizarre — причудливый, ordinary — обычный.",
+          "explain_kk": "Bizarre — таңсық, ғажайып, ordinary — қарапайым, әдеттегі.",
           "audio": "en/3-19/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что это невероятная и удивительная история:",
+          "prompt_kk": "Бұл сенгісіз әрі таңғаларлық оқиға екенін айтыңыз:",
           "target_text": "It is an incredible and surprising story.",
           "translation_ru": "Это невероятная и удивительная история.",
+          "translation_kk": "Бұл сенгісіз әрі таңғаларлық оқиға.",
           "explain_ru": "Перед гласным звуком ставится артикль an: an incredible story.",
+          "explain_kk": "Дауысты дыбыстың алдында an артиклі қойылады: an incredible story.",
           "audio": "en/3-19/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш брат очень любопытный:",
+          "prompt_kk": "Ағаңыздың өте білуге құмар екенін айтыңыз:",
           "target_text": "My brother is very curious about weird things.",
           "translation_ru": "Мой брат очень любопытен насчёт чудных вещей.",
+          "translation_kk": "Менің ағам оғаш нәрселерді білуге өте құмар.",
           "explain_ru": "Curious — любопытный, weird — чудной.",
+          "explain_kk": "Curious — білуге құмар, weird — оғаш, таңсық.",
           "audio": "en/3-19/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о редкой находке в саду:",
+          "prompt_kk": "Бақтағы сирек олжа туралы айтыңыз:",
           "target_text": "We found a rare book in the old house yesterday.",
           "translation_ru": "Вчера мы нашли редкую книгу в старом доме.",
+          "translation_kk": "Кеше біз ескі үйден сирек кездесетін кітап таптық.",
           "explain_ru": "Rare — редкий, found — прошедшее время от find.",
+          "explain_kk": "Rare — сирек, found — find етістігінің өткен шағы.",
           "audio": "en/3-19/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Похвалите потрясающий и невероятный вид с гор:",
+          "prompt_kk": "Таудан ашылатын таңғажайып әрі сенгісіз көріністі мақтаңыз:",
           "target_text": "The view from the mountains was amazing and incredible.",
           "translation_ru": "Вид с гор был потрясающим и невероятным.",
+          "translation_kk": "Таудан ашылатын көрініс таңғажайып әрі сенгісіз болды.",
           "explain_ru": "Amazing — потрясающий, incredible — невероятный.",
+          "explain_kk": "Amazing — таңғажайып, incredible — сенгісіз.",
           "audio": "en/3-19/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня не обычный, а необычный день:",
+          "prompt_kk": "Бүгін қарапайым емес, ерекше күн екенін айтыңыз:",
           "target_text": "Today is not an ordinary day. It is very unusual.",
           "translation_ru": "Сегодня не обычный день. Он очень необычный.",
+          "translation_kk": "Бүгін қарапайым күн емес. Бүгін өте ерекше күн.",
           "explain_ru": "Ordinary (обычный) и unusual (необычный) — антонимы.",
+          "explain_kk": "Ordinary (қарапайым) және unusual (ерекше) — антонимдер.",
           "audio": "en/3-19/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Загадочный дом (1/2): прослушайте текст (nobody — «никто») и ответьте, какой это дом:",
+          "prompt_kk": "Жұмбақ үй (1/2): мәтінді тыңдап (nobody — «ешкім»), бұл қандай үй екенін таңдаңыз:",
           "transcript": "This house is unique. It is mysterious, and nobody lives here. The door is always open.",
           "options": [
             "уникальный и загадочный",
@@ -180,8 +218,15 @@
             "новый и просторный",
             "маленький и дешёвый"
           ],
+          "options_kk": [
+            "бірегей және жұмбақ",
+            "қарапайым және шулы",
+            "жаңа және кең",
+            "кішкентай және арзан"
+          ],
           "correct_index": 0,
           "explain_ru": "This house is unique. It is mysterious — Этот дом уникальный и загадочный.",
+          "explain_kk": "This house is unique. It is mysterious — Бұл үй бірегей және жұмбақ.",
           "audio": "en/3-19/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Загадочный дом (2/2): кто живёт в этом доме?",
+          "prompt_kk": "Жұмбақ үй (2/2): бұл үйде кім тұрады?",
           "transcript": "This house is unique. It is mysterious, and nobody lives here. The door is always open.",
           "options": [
             "никто",
@@ -196,8 +242,15 @@
             "большая семья",
             "молодая актриса"
           ],
+          "options_kk": [
+            "ешкім",
+            "ақжарқын көрші",
+            "үлкен отбасы",
+            "жас актриса"
+          ],
           "correct_index": 0,
           "explain_ru": "Nobody lives here — Здесь никто не живёт.",
+          "explain_kk": "Nobody lives here — Мұнда ешкім тұрмайды.",
           "audio": "en/3-19/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна увидела в парке?",
+          "prompt_kk": "Анна саябақта не көрді?",
           "transcript": "Anna saw a rare and unusual flower in the park. She took a photo because it was amazing.",
           "options": [
             "редкий и необычный цветок",
@@ -212,8 +266,15 @@
             "загадочные часы",
             "старую машину"
           ],
+          "options_kk": [
+            "сирек әрі ерекше гүл",
+            "қарапайым құс",
+            "жұмбақ сағат",
+            "ескі көлік"
+          ],
           "correct_index": 0,
           "explain_ru": "A rare and unusual flower — редкий и необычный цветок.",
+          "explain_kk": "A rare and unusual flower — сирек әрі ерекше гүл.",
           "audio": "en/3-19/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой была концовка фильма?",
+          "prompt_kk": "Фильмнің соңы қандай болды?",
           "transcript": "The movie had a surprising ending. My friend thought it was bizarre, but I liked it.",
           "options": [
             "удивительной",
@@ -228,8 +290,15 @@
             "скучной",
             "короткой"
           ],
+          "options_kk": [
+            "таңғаларлық",
+            "қарапайым",
+            "зеріктірерлік",
+            "қысқа"
+          ],
           "correct_index": 0,
           "explain_ru": "A surprising ending — удивительная концовка; bizarre — причудливый.",
+          "explain_kk": "A surprising ending — таңғаларлық соңы; bizarre — таңсық.",
           "audio": "en/3-19/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Том услышал вчера?",
+          "prompt_kk": "Том кеше не естіді?",
           "transcript": "Tom is a curious boy. Yesterday he heard a strange noise upstairs and went to look.",
           "options": [
             "странный шум наверху",
@@ -244,8 +314,15 @@
             "звонок телефона",
             "разговор соседей во дворе"
           ],
+          "options_kk": [
+            "жоғарыдан шыққан біртүрлі шуды",
+            "көшедегі қатты музыканы",
+            "телефон қоңырауын",
+            "ауладағы көршілердің әңгімесін"
+          ],
           "correct_index": 0,
           "explain_ru": "Curious — любопытный; a strange noise upstairs — странный шум наверху.",
+          "explain_kk": "Curious — білуге құмар; a strange noise upstairs — жоғарыдан шыққан біртүрлі шу.",
           "audio": "en/3-19/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что можно увидеть в музее?",
+          "prompt_kk": "Мұражайда не көруге болады?",
           "transcript": "This museum has an incredible collection of weird old toys. Every toy is unique.",
           "options": [
             "невероятную коллекцию чудных старых игрушек",
@@ -260,8 +338,15 @@
             "новые картины и лампы",
             "современную одежду"
           ],
+          "options_kk": [
+            "оғаш ескі ойыншықтардың сенгісіз топтамасын",
+            "қарапайым мектеп сөмкелерін",
+            "жаңа картиналар мен шамдарды",
+            "заманауи киімдерді"
+          ],
           "correct_index": 0,
           "explain_ru": "Incredible — невероятный, weird — чудной, unique — уникальный.",
+          "explain_kk": "Incredible — сенгісіз, weird — оғаш, unique — бірегей.",
           "audio": "en/3-19/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Каким кафе казалось сначала?",
+          "prompt_kk": "Кафе басында қандай болып көрінді?",
           "transcript": "At first the cafe looked ordinary, but the menu was very unusual and surprising.",
           "options": [
             "обычным",
@@ -276,8 +362,15 @@
             "причудливым",
             "редким"
           ],
+          "options_kk": [
+            "қарапайым",
+            "жұмбақ",
+            "таңсық",
+            "сирек"
+          ],
           "correct_index": 0,
           "explain_ru": "Looked ordinary — казалось обычным.",
+          "explain_kk": "Looked ordinary — қарапайым болып көрінді.",
           "audio": "en/3-19/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "This is very strange.",
-          "accepted": ["This is very strange."],
+          "accepted": [
+            "This is very strange."
+          ],
           "explain_ru": "This is very strange — Это очень странно.",
+          "explain_kk": "This is very strange — Бұл өте біртүрлі.",
           "audio": "en/3-19/ls-08.mp3"
         }
       ]
@@ -299,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антонимы: напишите английское слово, противоположное «unusual»:",
+          "prompt_kk": "Антонимдер: «unusual» сөзіне қарама-қарсы ағылшын сөзін жазыңыз:",
           "source_text": "unusual ↔ ___",
-          "accepted": ["ordinary"],
+          "accepted": [
+            "ordinary"
+          ],
           "explain_ru": "Unusual (необычный) ↔ ordinary (обычный).",
+          "explain_kk": "Unusual (ерекше) ↔ ordinary (қарапайым, әдеттегі).",
           "audio": null
         },
         {
@@ -309,10 +410,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите фразу «Это очень странно»:",
+          "prompt_kk": "Текшелер: «Бұл өте біртүрлі» сөйлемін құрастырыңыз:",
           "source_text": "Это очень странно.",
-          "bank": ["strange", "is", "this", "very"],
-          "accepted": ["This is very strange"],
+          "source_text_kk": "Бұл өте біртүрлі.",
+          "bank": [
+            "strange",
+            "is",
+            "this",
+            "very"
+          ],
+          "accepted": [
+            "This is very strange"
+          ],
           "explain_ru": "Порядок слов: подлежащее (This) + глагол (is) + very strange.",
+          "explain_kk": "Сөз тәртібі: бастауыш (This) + етістік (is) + very strange.",
           "audio": null
         },
         {
@@ -320,9 +431,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: опишите удивительную историю правильно:",
+          "prompt_kk": "Қатені түзетіңіз: таңғаларлық оқиғаны дұрыс сипаттаңыз:",
           "buggy_text": "It is a surprised story.",
-          "accepted": ["It is a surprising story."],
+          "accepted": [
+            "It is a surprising story."
+          ],
           "explain_ru": "Surprised — «удивлённый» (о человеке), а surprising — «удивительный» (об истории или вещи).",
+          "explain_kk": "Surprised — «таңғалған» (адам туралы), ал surprising — «таңғаларлық» (оқиға немесе зат туралы).",
           "audio": null
         },
         {
@@ -330,13 +445,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините прилагательные с переводом:",
+          "prompt_kk": "Сын есімдерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "weird", "right": "чудной" },
-            { "left": "rare", "right": "редкий" },
-            { "left": "unique", "right": "уникальный" },
-            { "left": "bizarre", "right": "причудливый" }
+            {
+              "left": "weird",
+              "right": "чудной"
+            },
+            {
+              "left": "rare",
+              "right": "редкий"
+            },
+            {
+              "left": "unique",
+              "right": "уникальный"
+            },
+            {
+              "left": "bizarre",
+              "right": "причудливый"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "weird",
+              "right": "таңсық, оғаш"
+            },
+            {
+              "left": "rare",
+              "right": "сирек"
+            },
+            {
+              "left": "unique",
+              "right": "бірегей"
+            },
+            {
+              "left": "bizarre",
+              "right": "ғажайып, таңсық"
+            }
           ],
           "explain_ru": "Weird — чудной, rare — редкий, unique — уникальный, bizarre — причудливый.",
+          "explain_kk": "Weird — таңсық, оғаш, rare — сирек, unique — бірегей, bizarre — ғажайып, таңсық.",
           "audio": null
         },
         {
@@ -344,13 +491,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините ещё четыре слова с переводом:",
+          "prompt_kk": "Тағы төрт сөзді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "mysterious", "right": "загадочный" },
-            { "left": "amazing", "right": "потрясающий" },
-            { "left": "incredible", "right": "невероятный" },
-            { "left": "curious", "right": "любопытный" }
+            {
+              "left": "mysterious",
+              "right": "загадочный"
+            },
+            {
+              "left": "amazing",
+              "right": "потрясающий"
+            },
+            {
+              "left": "incredible",
+              "right": "невероятный"
+            },
+            {
+              "left": "curious",
+              "right": "любопытный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "mysterious",
+              "right": "жұмбақ"
+            },
+            {
+              "left": "amazing",
+              "right": "таңғажайып"
+            },
+            {
+              "left": "incredible",
+              "right": "сенгісіз"
+            },
+            {
+              "left": "curious",
+              "right": "білуге құмар"
+            }
           ],
           "explain_ru": "Mysterious — загадочный, amazing — потрясающий, incredible — невероятный, curious — любопытный.",
+          "explain_kk": "Mysterious — жұмбақ, amazing — таңғажайып, incredible — сенгісіз, curious — білуге құмар.",
           "audio": null
         },
         {
@@ -358,10 +537,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Это была необычная птица»:",
+          "prompt_kk": "«Бұл ерекше құс болды» сөйлемін құрастырыңыз:",
           "source_text": "Это была необычная птица.",
-          "bank": ["bird", "an", "unusual", "was", "it"],
-          "accepted": ["It was an unusual bird"],
+          "source_text_kk": "Бұл ерекше құс болды.",
+          "bank": [
+            "bird",
+            "an",
+            "unusual",
+            "was",
+            "it"
+          ],
+          "accepted": [
+            "It was an unusual bird"
+          ],
           "explain_ru": "Перед гласным звуком в слове unusual используется артикль an.",
+          "explain_kk": "unusual сөзі дауысты дыбыстан басталатындықтан, алдында an артиклі қолданылады.",
           "audio": null
         },
         {
@@ -369,9 +559,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с артиклем во множественном числе:",
+          "prompt_kk": "Көпше түрдегі артикль қатесін түзетіңіз:",
           "buggy_text": "The shop sells a weird things.",
-          "accepted": ["The shop sells weird things."],
+          "accepted": [
+            "The shop sells weird things."
+          ],
           "explain_ru": "Неопределённый артикль a не ставится перед множественным числом (weird things).",
+          "explain_kk": "a белгісіздік артиклі көпше түрдің алдында қойылмайды (weird things).",
           "audio": null
         },
         {
@@ -379,9 +573,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «невероятный» на английский:",
+          "prompt_kk": "«Сенгісіз» сөзін ағылшыншаға аударыңыз:",
           "source_text": "невероятный",
-          "accepted": ["incredible"],
+          "source_text_kk": "сенгісіз",
+          "accepted": [
+            "incredible"
+          ],
           "explain_ru": "Incredible — невероятный.",
+          "explain_kk": "Incredible — сенгісіз, керемет.",
           "audio": null
         }
       ]
@@ -393,32 +592,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Магазин в старом городе: прочитайте текст (hands — «стрелок») и ответьте на вопросы:",
+          "prompt_kk": "Ескі қаладағы дүкен: мәтінді оқып (hands — «тілдері»), сұрақтарға жауап беріңіз:",
           "passage": "In the old town there is a mysterious shop. It sells weird things: a clock without hands and a book without words. Curious tourists come every day.",
           "questions": [
             {
               "question_ru": "Что странного продаётся в магазине?",
+              "question_kk": "Дүкенде қандай біртүрлі заттар сатылады?",
               "options": [
                 "часы без стрелок и книга без слов",
                 "старые открытки и сувениры",
                 "редкие цветы и картины",
                 "необычная одежда и обувь"
               ],
+              "options_kk": [
+                "тілдері жоқ сағат пен сөзі жоқ кітап",
+                "ескі ашықхаттар мен кәдесыйлар",
+                "сирек гүлдер мен картиналар",
+                "ерекше киім мен аяқ киім"
+              ],
               "correct_index": 0,
-              "accepted": ["часы без стрелок и книга без слов", "a clock without hands and a book without words"]
+              "accepted": [
+                "часы без стрелок и книга без слов",
+                "a clock without hands and a book without words"
+              ],
+              "accepted_kk": [
+                "тілдері жоқ сағат пен сөзі жоқ кітап",
+                "a clock without hands and a book without words"
+              ]
             },
             {
               "question_ru": "Кто приходит туда каждый день?",
+              "question_kk": "Онда күн сайын кімдер келеді?",
               "options": [
                 "любопытные туристы",
                 "местные соседи",
                 "школьники и учителя",
                 "известные актёры"
               ],
+              "options_kk": [
+                "білуге құмар туристер",
+                "жергілікті көршілер",
+                "оқушылар мен мұғалімдер",
+                "атақты актёрлер"
+              ],
               "correct_index": 0,
-              "accepted": ["любопытные туристы", "curious tourists"]
+              "accepted": [
+                "любопытные туристы",
+                "curious tourists"
+              ],
+              "accepted_kk": [
+                "білуге құмар туристер",
+                "curious tourists"
+              ]
             }
           ],
           "explain_ru": "A clock without hands and a book without words — часы без стрелок и книга без слов; curious tourists — любопытные туристы.",
+          "explain_kk": "A clock without hands and a book without words — тілдері жоқ сағат және сөзі жоқ кітап; curious tourists — білуге құмар туристер.",
           "audio": null
         },
         {
@@ -426,10 +655,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bizarre»:",
+          "prompt_kk": "«bizarre» сөзінің аудармасын таңдаңыз:",
           "question_text": "bizarre",
-          "options": ["причудливый", "обычный", "уставший", "гордый"],
+          "options": [
+            "причудливый",
+            "обычный",
+            "уставший",
+            "гордый"
+          ],
+          "options_kk": [
+            "ғажайып, таңсық",
+            "қарапайым",
+            "шаршаған",
+            "мақтанатын"
+          ],
           "correct_index": 0,
           "explain_ru": "Bizarre — причудливый.",
+          "explain_kk": "Bizarre — ғажайып, таңсық.",
           "audio": null
         },
         {
@@ -437,10 +679,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «curious»:",
+          "prompt_kk": "«curious» сөзінің аудармасын таңдаңыз:",
           "question_text": "curious",
-          "options": ["любопытный", "загадочный", "редкий", "страшный"],
+          "options": [
+            "любопытный",
+            "загадочный",
+            "редкий",
+            "страшный"
+          ],
+          "options_kk": [
+            "білуге құмар",
+            "жұмбақ",
+            "сирек",
+            "қорқынышты"
+          ],
           "correct_index": 0,
           "explain_ru": "Curious — любопытный.",
+          "explain_kk": "Curious — білуге құмар, әуесқой.",
           "audio": null
         },
         {
@@ -448,10 +703,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «surprising»:",
+          "prompt_kk": "«surprising» сөзінің аудармасын таңдаңыз:",
           "question_text": "surprising",
-          "options": ["удивительный", "обычный", "уютный", "просторный"],
+          "options": [
+            "удивительный",
+            "обычный",
+            "уютный",
+            "просторный"
+          ],
+          "options_kk": [
+            "таңғаларлық",
+            "қарапайым",
+            "жайлы",
+            "кең"
+          ],
           "correct_index": 0,
           "explain_ru": "Surprising — удивительный.",
+          "explain_kk": "Surprising — таңғаларлық.",
           "audio": null
         },
         {
@@ -459,10 +727,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «ordinary»:",
+          "prompt_kk": "«ordinary» сөзінің аудармасын таңдаңыз:",
           "question_text": "ordinary",
-          "options": ["обычный", "уникальный", "потрясающий", "странный"],
+          "options": [
+            "обычный",
+            "уникальный",
+            "потрясающий",
+            "странный"
+          ],
+          "options_kk": [
+            "қарапайым, әдеттегі",
+            "бірегей",
+            "таңғажайып",
+            "біртүрлі"
+          ],
           "correct_index": 0,
           "explain_ru": "Ordinary — обычный.",
+          "explain_kk": "Ordinary — қарапайым, әдеттегі.",
           "audio": null
         },
         {
@@ -470,10 +751,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «rare»:",
+          "prompt_kk": "«rare» сөзінің аудармасын таңдаңыз:",
           "question_text": "rare",
-          "options": ["редкий", "смешной", "ленивый", "сладкий"],
+          "options": [
+            "редкий",
+            "смешной",
+            "ленивый",
+            "сладкий"
+          ],
+          "options_kk": [
+            "сирек",
+            "күлкілі",
+            "жалқау",
+            "тәтті"
+          ],
           "correct_index": 0,
           "explain_ru": "Rare — редкий.",
+          "explain_kk": "Rare — сирек.",
           "audio": null
         },
         {
@@ -481,9 +775,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово по смыслу:",
-          "items": ["strange", "unusual", "weird", "ordinary"],
+          "prompt_kk": "Мағынасы бойынша артық сөзді табыңыз:",
+          "items": [
+            "strange",
+            "unusual",
+            "weird",
+            "ordinary"
+          ],
           "odd_index": 3,
           "explain_ru": "Ordinary — «обычный», а остальные слова означают «странный / необычный».",
+          "explain_kk": "Ordinary — «қарапайым», ал қалған сөздер «біртүрлі / ерекше» деген мағынаны білдіреді.",
           "audio": null
         },
         {
@@ -491,21 +792,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог о подарке и ответьте на вопрос:",
+          "prompt_kk": "Сыйлық туралы қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "Ben: Look at this mysterious box! What is inside? Sara: It is an incredible gift from my uncle — a unique old lamp. It looks bizarre, but I think it is amazing.",
           "questions": [
             {
               "question_ru": "Что находится внутри загадочной коробки?",
+              "question_kk": "Жұмбақ қораптың ішінде не бар?",
               "options": [
                 "уникальная старая лампа",
                 "редкая книга без слов",
                 "обычные часы",
                 "игрушечная машина"
               ],
+              "options_kk": [
+                "бірегей ескі шам",
+                "сөзі жоқ сирек кітап",
+                "қарапайым сағат",
+                "ойыншық көлік"
+              ],
               "correct_index": 0,
-              "accepted": ["уникальная старая лампа", "a unique old lamp"]
+              "accepted": [
+                "уникальная старая лампа",
+                "a unique old lamp"
+              ],
+              "accepted_kk": [
+                "бірегей ескі шам",
+                "a unique old lamp"
+              ]
             }
           ],
           "explain_ru": "A unique old lamp — уникальная старая лампа.",
+          "explain_kk": "A unique old lamp — бірегей ескі шам.",
           "audio": null
         }
       ]

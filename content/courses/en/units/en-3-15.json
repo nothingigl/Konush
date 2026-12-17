@@ -5,6 +5,7 @@
   "order": 15,
   "slug": "3-15-go-to-the-theater",
   "title_ru": "Театр",
+  "title_kk": "Театр",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-15-w01",
       "text": "play",
       "ru": "спектакль",
+      "kk": "спектакль, қойылым",
       "audio": "en/3-15/w01.mp3"
     },
     {
       "id": "en-3-15-w02",
       "text": "stage",
       "ru": "сцена",
+      "kk": "сахна",
       "audio": "en/3-15/w02.mp3"
     },
     {
       "id": "en-3-15-w03",
       "text": "curtain",
       "ru": "занавес",
+      "kk": "шымылдық",
       "audio": "en/3-15/w03.mp3"
     },
     {
       "id": "en-3-15-w04",
       "text": "audience",
       "ru": "зрители",
+      "kk": "көрермендер",
       "audio": "en/3-15/w04.mp3"
     },
     {
       "id": "en-3-15-w05",
       "text": "applause",
       "ru": "аплодисменты",
+      "kk": "қошемет, қол шапалақтау",
       "audio": "en/3-15/w05.mp3"
     },
     {
       "id": "en-3-15-w06",
       "text": "ballet",
       "ru": "балет",
+      "kk": "балет",
       "audio": "en/3-15/w06.mp3"
     },
     {
       "id": "en-3-15-w07",
       "text": "opera",
       "ru": "опера",
+      "kk": "опера",
       "audio": "en/3-15/w07.mp3"
     },
     {
       "id": "en-3-15-w08",
       "text": "intermission",
       "ru": "антракт",
+      "kk": "антракт, үзіліс",
       "audio": "en/3-15/w08.mp3"
     },
     {
       "id": "en-3-15-w09",
       "text": "performance",
       "ru": "представление",
+      "kk": "қойылым, өнер көрсету",
       "audio": "en/3-15/w09.mp3"
     },
     {
       "id": "en-3-15-w10",
       "text": "costume",
       "ru": "костюм",
+      "kk": "костюм",
       "audio": "en/3-15/w10.mp3"
     },
     {
       "id": "en-3-15-w11",
       "text": "row",
       "ru": "ряд",
+      "kk": "қатар",
       "audio": "en/3-15/w11.mp3"
     },
     {
       "id": "en-3-15-w12",
       "text": "stand up",
       "ru": "вставать",
+      "kk": "орнынан тұру",
       "audio": "en/3-15/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Идём в театр: расскажите о планах на вечер:",
+          "prompt_kk": "Театрға барамыз: кешкі жоспарларыңыз туралы айтыңыз:",
           "target_text": "Tonight we go to the theater. Our seats are in the first row. I love ballet and opera.",
           "translation_ru": "Сегодня вечером мы идём в театр. Наши места в первом ряду. Я люблю балет и оперу.",
+          "translation_kk": "Бүгін кешке біз театрға барамыз. Біздің орындарымыз бірінші қатарда. Мен балет пен операны жақсы көремін.",
           "explain_ru": "In the first row — в первом ряду; ballet — балет, opera — опера.",
+          "explain_kk": "In the first row — бірінші қатарда; ballet — балет, opera — опера.",
           "audio": "en/3-15/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что спектакль начинается в семь часов:",
+          "prompt_kk": "Спектакль сағат жетіде басталатынын айтыңыз:",
           "target_text": "The play starts at seven o'clock.",
           "translation_ru": "Спектакль начинается в семь часов ровно.",
+          "translation_kk": "Спектакль дәл сағат жетіде басталады.",
           "explain_ru": "Play — спектакль, пьеса (в этом юните это существительное).",
+          "explain_kk": "Play — спектакль, пьеса (бұл бөлімде зат есім).",
           "audio": "en/3-15/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите актёра на сцене в красивом костюме:",
+          "prompt_kk": "Сахнадағы әдемі костюм киген актёрді сипаттаңыз:",
           "target_text": "The actor on the stage wears a beautiful costume.",
           "translation_ru": "Актёр на сцене носит красивый костюм.",
+          "translation_kk": "Сахнадағы актёр әдемі костюм киіп тұр.",
           "explain_ru": "On the stage — на сцене; costume — костюм.",
+          "explain_kk": "On the stage — сахнада; costume — костюм.",
           "audio": "en/3-15/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что красный занавес открывается:",
+          "prompt_kk": "Қызыл шымылдықтың ашылып жатқанын айтыңыз:",
           "target_text": "The red curtain opens slowly.",
           "translation_ru": "Красный занавес медленно открывается.",
+          "translation_kk": "Қызыл шымылдық баяу ашылып жатыр.",
           "explain_ru": "Curtain — занавес (в театре в единственном числе).",
+          "explain_kk": "Curtain — шымылдық (театрда жекеше түрде).",
           "audio": "en/3-15/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что зрителям нравится представление и слышны громкие аплодисменты:",
+          "prompt_kk": "Көрермендерге қойылым ұнап, қатты қошемет естіліп тұрғанын айтыңыз:",
           "target_text": "The audience loves the show, and the applause is loud.",
           "translation_ru": "Зрителям нравится шоу, и аплодисменты громкие.",
+          "translation_kk": "Көрермендерге шоу ұнап жатыр, және қошемет қатты естіледі.",
           "explain_ru": "Audience — зрители, публика; applause — аплодисменты.",
+          "explain_kk": "Audience — көрермендер; applause — қошемет, қол шапалақтау.",
           "audio": "en/3-15/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что во время антракта мы пьём кофе:",
+          "prompt_kk": "Антракт кезінде кофе ішетініңізді айтыңыз:",
           "target_text": "During the intermission, we drink coffee.",
           "translation_ru": "Во время антракта мы пьём кофе.",
+          "translation_kk": "Антракт кезінде біз кофе ішеміз.",
           "explain_ru": "Intermission — антракт (перерыв между актами).",
+          "explain_kk": "Intermission — антракт (актілер арасындағы үзіліс).",
           "audio": "en/3-15/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в конце представления люди встают:",
+          "prompt_kk": "Қойылым соңында адамдар орнынан тұратынын айтыңыз:",
           "target_text": "At the end of the performance, people stand up.",
           "translation_ru": "В конце представления люди встают.",
+          "translation_kk": "Қойылым соңында адамдар орнынан тұрады.",
           "explain_ru": "Performance — представление; stand up — вставать.",
+          "explain_kk": "Performance — қойылым; stand up — орнынан тұру.",
           "audio": "en/3-15/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что зрители встают ради актёров на сцене:",
+          "prompt_kk": "Көрермендер сахнадағы актёрлер үшін орнынан тұратынын айтыңыз:",
           "target_text": "We stand up for the actors on the stage.",
           "translation_ru": "Мы встаём ради актёров на сцене.",
+          "translation_kk": "Біз сахнадағы актёрлер үшін орнынан тұрамыз.",
           "explain_ru": "Stand up — вставать; stage — сцена.",
+          "explain_kk": "Stand up — орнынан тұру; stage — сахна.",
           "audio": "en/3-15/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Конец спектакля: прослушайте скрипт (applauds — «аплодирует») и ответьте, что делает публика в конце:",
+          "prompt_kk": "Спектакльдің соңы: аудионы тыңдап (applauds — «қол шапалақтайды»), көрермендер соңында не істейтінін таңдаңыз:",
           "transcript": "The curtain opens. The actors are on the stage. After the performance the audience stands up and applauds.",
           "options": [
             "встаёт и аплодирует",
@@ -180,8 +218,15 @@
             "фотографирует занавес",
             "сидит тихо в первом ряду"
           ],
+          "options_kk": [
+            "орнынан тұрып, қол шапалақтайды",
+            "антракт кезінде кетіп қалады",
+            "шымылдықты суретке түсіреді",
+            "бірінші қатарда тыныш отырады"
+          ],
           "correct_index": 0,
           "explain_ru": "The audience stands up and applauds — Зрители встают и аплодируют.",
+          "explain_kk": "The audience stands up and applauds — Көрермендер орнынан тұрып, қол шапалақтайды.",
           "audio": "en/3-15/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "В каком ряду места у Анны и Тома?",
+          "prompt_kk": "Анна мен Томның орындары нешінші қатарда?",
           "transcript": "Anna and Tom have tickets for the opera. Their seats are in the second row.",
           "options": [
             "во втором ряду",
@@ -196,8 +242,15 @@
             "в пятом ряду",
             "в десятом ряду"
           ],
+          "options_kk": [
+            "екінші қатарда",
+            "бірінші қатарда",
+            "бесінші қатарда",
+            "оныншы қатарда"
+          ],
           "correct_index": 0,
           "explain_ru": "In the second row — во втором ряду.",
+          "explain_kk": "In the second row — екінші қатарда.",
           "audio": "en/3-15/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что смотрят друзья в театре?",
+          "prompt_kk": "Достар театрда не көріп отыр?",
           "transcript": "Tonight we watch a funny play. The story is wonderful.",
           "options": [
             "смешной спектакль",
@@ -212,8 +266,15 @@
             "короткий балет",
             "страшный фильм"
           ],
+          "options_kk": [
+            "күлкілі спектакль",
+            "мұңды опера",
+            "қысқа балет",
+            "қорқынышты фильм"
+          ],
           "correct_index": 0,
           "explain_ru": "A funny play — смешной спектакль.",
+          "explain_kk": "A funny play — күлкілі спектакль.",
           "audio": "en/3-15/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что происходит после представления?",
+          "prompt_kk": "Қойылымнан кейін не болады?",
           "transcript": "After the play, we stand up and hear loud applause.",
           "options": [
             "зрители встают и слышны громкие аплодисменты",
@@ -228,8 +290,15 @@
             "актёры меняют костюмы",
             "открывается красный занавес"
           ],
+          "options_kk": [
+            "көрермендер орнынан тұрып, қатты қошемет естіледі",
+            "антракт басталып, жарық сөнеді",
+            "актёрлер костюмдерін ауыстырады",
+            "қызыл шымылдық ашылады"
+          ],
           "correct_index": 0,
           "explain_ru": "Stand up — вставать; loud applause — громкие аплодисменты.",
+          "explain_kk": "Stand up — орнынан тұру; loud applause — қатты қошемет.",
           "audio": "en/3-15/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любят родители говорящего?",
+          "prompt_kk": "Сөйлеушінің ата-анасы нені жақсы көреді?",
           "transcript": "My mother loves ballet, and my father loves opera.",
           "options": [
             "мама любит балет, а папа — оперу",
@@ -244,8 +314,15 @@
             "оба любят кино",
             "оба любят футбол"
           ],
+          "options_kk": [
+            "анасы балетті, ал әкесі операны жақсы көреді",
+            "анасы операны, ал әкесі балетті жақсы көреді",
+            "екеуі де киноны жақсы көреді",
+            "екеуі де футболды жақсы көреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Mother loves ballet, father loves opera — мама любит балет, папа любит оперу.",
+          "explain_kk": "Mother loves ballet, father loves opera — анасы балетті, әкесі операны жақсы көреді.",
           "audio": "en/3-15/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько длится антракт?",
+          "prompt_kk": "Антракт қанша уақытқа созылады?",
           "transcript": "There is a short intermission for fifteen minutes. We can buy tea.",
           "options": [
             "пятнадцать минут",
@@ -260,8 +338,15 @@
             "тридцать минут",
             "один час"
           ],
+          "options_kk": [
+            "он бес минут",
+            "бес минут",
+            "отыз минут",
+            "бір сағат"
+          ],
           "correct_index": 0,
           "explain_ru": "A short intermission for fifteen minutes — короткий антракт на пятнадцать минут.",
+          "explain_kk": "A short intermission for fifteen minutes — он бес минуттық қысқа антракт.",
           "audio": "en/3-15/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что особенно понравилось Кейт?",
+          "prompt_kk": "Кейтке әсіресе не ұнады?",
           "transcript": "Kate loved the actress. Her costume was blue and very bright.",
           "options": [
             "актриса и её синий костюм",
@@ -276,8 +362,15 @@
             "места в первом ряду",
             "кофе в антракте"
           ],
+          "options_kk": [
+            "актриса және оның көк костюмі",
+            "қатты қошемет",
+            "бірінші қатардағы орындар",
+            "антракттағы кофе"
+          ],
           "correct_index": 0,
           "explain_ru": "Her costume was blue — Её костюм был синим.",
+          "explain_kk": "Her costume was blue — Оның костюмі көк болды.",
           "audio": "en/3-15/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "The curtain opens.",
-          "accepted": ["The curtain opens."],
+          "accepted": [
+            "The curtain opens."
+          ],
           "explain_ru": "The curtain opens — Занавес открывается.",
+          "explain_kk": "The curtain opens — Шымылдық ашылады.",
           "audio": "en/3-15/ls-08.mp3"
         }
       ]
@@ -299,10 +396,23 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Наши места в первом ряду»:",
+          "prompt_kk": "Текшелер: «Біздің орындарымыз бірінші қатарда» сөйлемін құрастырыңыз:",
           "source_text": "Наши места в первом ряду.",
-          "bank": ["seats", "our", "row", "in", "are", "first", "the"],
-          "accepted": ["Our seats are in the first row"],
+          "source_text_kk": "Біздің орындарымыз бірінші қатарда.",
+          "bank": [
+            "seats",
+            "our",
+            "row",
+            "in",
+            "are",
+            "first",
+            "the"
+          ],
+          "accepted": [
+            "Our seats are in the first row"
+          ],
           "explain_ru": "Our seats (подлежащее) + are + in the first row (в первом ряду).",
+          "explain_kk": "Our seats (бастауыш) + are + in the first row (бірінші қатарда).",
           "audio": null
         },
         {
@@ -310,9 +420,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении в Present Simple:",
+          "prompt_kk": "Present Simple-дегі сөйлемнің қатесін түзетіңіз:",
           "buggy_text": "The play start at seven.",
-          "accepted": ["The play starts at seven."],
+          "accepted": [
+            "The play starts at seven."
+          ],
           "explain_ru": "С подлежащим в 3-м лице ед. числа (the play = it) к глаголу добавляется -s: starts.",
+          "explain_kk": "3-жақ жекеше түрдегі бастауышпен (the play = it) етістікке -s жалғанады: starts.",
           "audio": null
         },
         {
@@ -320,13 +434,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери перевод театральных слов:",
+          "prompt_kk": "Театр сөздерінің аудармасын сәйкестендіріңіз:",
           "pairs": [
-            { "left": "intermission", "right": "антракт" },
-            { "left": "performance", "right": "представление" },
-            { "left": "applause", "right": "аплодисменты" },
-            { "left": "row", "right": "ряд" }
+            {
+              "left": "intermission",
+              "right": "антракт"
+            },
+            {
+              "left": "performance",
+              "right": "представление"
+            },
+            {
+              "left": "applause",
+              "right": "аплодисменты"
+            },
+            {
+              "left": "row",
+              "right": "ряд"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "intermission",
+              "right": "антракт, үзіліс"
+            },
+            {
+              "left": "performance",
+              "right": "қойылым, өнер көрсету"
+            },
+            {
+              "left": "applause",
+              "right": "қошемет, қол шапалақтау"
+            },
+            {
+              "left": "row",
+              "right": "қатар"
+            }
           ],
           "explain_ru": "Intermission — антракт, performance — представление, applause — аплодисменты, row — ряд.",
+          "explain_kk": "Intermission — антракт, performance — қойылым, applause — қошемет, row — қатар.",
           "audio": null
         },
         {
@@ -334,13 +480,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о театре с переводом:",
+          "prompt_kk": "Театрға қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "stage", "right": "сцена" },
-            { "left": "curtain", "right": "занавес" },
-            { "left": "audience", "right": "зрители" },
-            { "left": "costume", "right": "костюм" }
+            {
+              "left": "stage",
+              "right": "сцена"
+            },
+            {
+              "left": "curtain",
+              "right": "занавес"
+            },
+            {
+              "left": "audience",
+              "right": "зрители"
+            },
+            {
+              "left": "costume",
+              "right": "костюм"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "stage",
+              "right": "сахна"
+            },
+            {
+              "left": "curtain",
+              "right": "шымылдық"
+            },
+            {
+              "left": "audience",
+              "right": "көрермендер"
+            },
+            {
+              "left": "costume",
+              "right": "костюм"
+            }
           ],
           "explain_ru": "Stage — сцена, curtain — занавес, audience — зрители, costume — костюм.",
+          "explain_kk": "Stage — сахна, curtain — шымылдық, audience — көрермендер, costume — костюм.",
           "audio": null
         },
         {
@@ -348,13 +526,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините жанры и действия с переводом:",
+          "prompt_kk": "Жанрлар мен әрекеттерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "ballet", "right": "балет" },
-            { "left": "opera", "right": "опера" },
-            { "left": "play", "right": "спектакль" },
-            { "left": "stand up", "right": "вставать" }
+            {
+              "left": "ballet",
+              "right": "балет"
+            },
+            {
+              "left": "opera",
+              "right": "опера"
+            },
+            {
+              "left": "play",
+              "right": "спектакль"
+            },
+            {
+              "left": "stand up",
+              "right": "вставать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "ballet",
+              "right": "балет"
+            },
+            {
+              "left": "opera",
+              "right": "опера"
+            },
+            {
+              "left": "play",
+              "right": "спектакль"
+            },
+            {
+              "left": "stand up",
+              "right": "орнынан тұру"
+            }
           ],
           "explain_ru": "Ballet — балет, opera — опера, play — спектакль, stand up — вставать.",
+          "explain_kk": "Ballet — балет, opera — опера, play — спектакль, stand up — орнынан тұру.",
           "audio": null
         },
         {
@@ -362,10 +572,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите фразу «Пожалуйста, встаньте сейчас»:",
+          "prompt_kk": "«Өтінемін, қазір орныңыздан тұрыңыз» сөйлемін құрастырыңыз:",
           "source_text": "Пожалуйста, встаньте сейчас.",
-          "bank": ["up", "please", "stand", "now"],
-          "accepted": ["Please stand up now", "Stand up now please"],
+          "source_text_kk": "Өтінемін, қазір орныңыздан тұрыңыз.",
+          "bank": [
+            "up",
+            "please",
+            "stand",
+            "now"
+          ],
+          "accepted": [
+            "Please stand up now",
+            "Stand up now please"
+          ],
           "explain_ru": "Stand up — вставать; вежливая просьба начинается или заканчивается словом please.",
+          "explain_kk": "Stand up — орнынан тұру; сыпайы өтініш please сөзімен басталады немесе аяқталады.",
           "audio": null
         },
         {
@@ -373,9 +594,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с глаголом во множественном числе:",
+          "prompt_kk": "Көпше түрдегі етістіктегі қатені түзетіңіз:",
           "buggy_text": "The costumes is beautiful.",
-          "accepted": ["The costumes are beautiful."],
+          "accepted": [
+            "The costumes are beautiful."
+          ],
           "explain_ru": "Со множественным числом (costumes) нужен глагол are.",
+          "explain_kk": "Көпше түрмен (costumes) are етістігі керек.",
           "audio": null
         },
         {
@@ -383,9 +608,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «сцена» (в театре):",
+          "prompt_kk": "«Сахна» сөзін (театрдағы) ағылшынша жазыңыз:",
           "source_text": "сцена",
-          "accepted": ["stage"],
+          "source_text_kk": "сахна",
+          "accepted": [
+            "stage"
+          ],
           "explain_ru": "Stage — сцена в театре.",
+          "explain_kk": "Stage — театрдағы сахна.",
           "audio": null
         }
       ]
@@ -397,22 +627,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Балет: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Балет: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "The ballet starts at seven. At nine there is a short intermission. The costumes are beautiful, and the audience loves it.",
           "questions": [
             {
               "question_ru": "Когда начинается антракт?",
-              "options": ["в девять", "в семь", "в восемь", "в десять"],
+              "question_kk": "Антракт қашан басталады?",
+              "options": [
+                "в девять",
+                "в семь",
+                "в восемь",
+                "в десять"
+              ],
+              "options_kk": [
+                "тоғызда",
+                "жетіде",
+                "сегізде",
+                "онда"
+              ],
               "correct_index": 0,
-              "accepted": ["в девять", "в 9", "at nine"]
+              "accepted": [
+                "в девять",
+                "в 9",
+                "at nine"
+              ],
+              "accepted_kk": [
+                "тоғызда",
+                "9-да",
+                "at nine"
+              ]
             },
             {
               "question_ru": "Что красиво в этом балете?",
-              "options": ["костюмы", "билеты", "занавес", "кресла"],
+              "question_kk": "Бұл балетте не әдемі?",
+              "options": [
+                "костюмы",
+                "билеты",
+                "занавес",
+                "кресла"
+              ],
+              "options_kk": [
+                "костюмдер",
+                "билеттер",
+                "шымылдық",
+                "орындықтар"
+              ],
               "correct_index": 0,
-              "accepted": ["костюмы", "the costumes", "costumes"]
+              "accepted": [
+                "костюмы",
+                "the costumes",
+                "costumes"
+              ],
+              "accepted_kk": [
+                "костюмдер",
+                "the costumes",
+                "costumes"
+              ]
             }
           ],
           "explain_ru": "At nine there is a short intermission — В девять короткий антракт; The costumes are beautiful — Костюмы красивые.",
+          "explain_kk": "At nine there is a short intermission — Тоғызда қысқа антракт бар; The costumes are beautiful — Костюмдер әдемі.",
           "audio": null
         },
         {
@@ -420,10 +694,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «play» в театральном значении:",
+          "prompt_kk": "«play» сөзінің театр мағынасындағы аудармасын таңдаңыз:",
           "question_text": "play",
-          "options": ["спектакль", "антракт", "занавес", "ряд"],
+          "options": [
+            "спектакль",
+            "антракт",
+            "занавес",
+            "ряд"
+          ],
+          "options_kk": [
+            "спектакль",
+            "антракт",
+            "шымылдық",
+            "қатар"
+          ],
           "correct_index": 0,
           "explain_ru": "Play — спектакль, пьеса.",
+          "explain_kk": "Play — спектакль, пьеса.",
           "audio": null
         },
         {
@@ -431,10 +718,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «stage»:",
+          "prompt_kk": "«stage» сөзінің аудармасын таңдаңыз:",
           "question_text": "stage",
-          "options": ["сцена", "зрители", "костюм", "балет"],
+          "options": [
+            "сцена",
+            "зрители",
+            "костюм",
+            "балет"
+          ],
+          "options_kk": [
+            "сахна",
+            "көрермендер",
+            "костюм",
+            "балет"
+          ],
           "correct_index": 0,
           "explain_ru": "Stage — сцена.",
+          "explain_kk": "Stage — сахна.",
           "audio": null
         },
         {
@@ -442,10 +742,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «curtain»:",
+          "prompt_kk": "«curtain» сөзінің аудармасын таңдаңыз:",
           "question_text": "curtain",
-          "options": ["занавес", "ряд", "опера", "аплодисменты"],
+          "options": [
+            "занавес",
+            "ряд",
+            "опера",
+            "аплодисменты"
+          ],
+          "options_kk": [
+            "шымылдық",
+            "қатар",
+            "опера",
+            "қошемет"
+          ],
           "correct_index": 0,
           "explain_ru": "Curtain — занавес.",
+          "explain_kk": "Curtain — шымылдық.",
           "audio": null
         },
         {
@@ -453,10 +766,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «applause»:",
+          "prompt_kk": "«applause» сөзінің аудармасын таңдаңыз:",
           "question_text": "applause",
-          "options": ["аплодисменты", "антракт", "представление", "костюм"],
+          "options": [
+            "аплодисменты",
+            "антракт",
+            "представление",
+            "костюм"
+          ],
+          "options_kk": [
+            "қошемет, қол шапалақтау",
+            "антракт",
+            "қойылым",
+            "костюм"
+          ],
           "correct_index": 0,
           "explain_ru": "Applause — аплодисменты.",
+          "explain_kk": "Applause — қошемет, қол шапалақтау.",
           "audio": null
         },
         {
@@ -464,10 +790,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «performance»:",
+          "prompt_kk": "«performance» сөзінің аудармасын таңдаңыз:",
           "question_text": "performance",
-          "options": ["представление", "зрители", "занавес", "ряд"],
+          "options": [
+            "представление",
+            "зрители",
+            "занавес",
+            "ряд"
+          ],
+          "options_kk": [
+            "қойылым, өнер көрсету",
+            "көрермендер",
+            "шымылдық",
+            "қатар"
+          ],
           "correct_index": 0,
           "explain_ru": "Performance — представление.",
+          "explain_kk": "Performance — қойылым, өнер көрсету.",
           "audio": null
         },
         {
@@ -475,9 +814,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не относится к театру):",
-          "items": ["ballet", "opera", "curtain", "luggage"],
+          "prompt_kk": "Артық сөзді табыңыз (театрға қатысы жоқ):",
+          "items": [
+            "ballet",
+            "opera",
+            "curtain",
+            "luggage"
+          ],
           "odd_index": 3,
           "explain_ru": "Luggage — «багаж» (для поездок), а ballet, opera и curtain относятся к театру.",
+          "explain_kk": "Luggage — «жүк» (саяхатқа арналған), ал ballet, opera және curtain театрға қатысты.",
           "audio": null
         },
         {
@@ -485,16 +831,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий отзыв об опере и ответьте на вопрос:",
+          "prompt_kk": "Опера туралы қысқа пікірді оқып, сұраққа жауап беріңіз:",
           "passage": "Last night we watched an opera from the third row. The performance was great. At the end, we had to stand up for the long applause.",
           "questions": [
             {
               "question_ru": "Из какого ряда смотрели оперу?",
-              "options": ["из третьего", "из первого", "из второго", "из пятого"],
+              "question_kk": "Операны нешінші қатардан көрді?",
+              "options": [
+                "из третьего",
+                "из первого",
+                "из второго",
+                "из пятого"
+              ],
+              "options_kk": [
+                "үшінші қатардан",
+                "бірінші қатардан",
+                "екінші қатардан",
+                "бесінші қатардан"
+              ],
               "correct_index": 0,
-              "accepted": ["из третьего", "third row"]
+              "accepted": [
+                "из третьего",
+                "third row"
+              ],
+              "accepted_kk": [
+                "үшінші қатардан",
+                "үшінші",
+                "third row"
+              ]
             }
           ],
           "explain_ru": "From the third row — из третьего ряда.",
+          "explain_kk": "From the third row — үшінші қатардан.",
           "audio": null
         }
       ]

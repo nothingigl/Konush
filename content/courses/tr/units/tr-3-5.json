@@ -5,6 +5,7 @@
   "order": 5,
   "slug": "3-5-lets-optative",
   "title_ru": "«Давайте!» (-elim/-alım)",
+  "title_kk": "«Келіңіздер!» (-elim/-alım)",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-5-w01",
       "text": "hadi",
       "ru": "давай",
+      "kk": "кәне / жүр",
       "audio": "tr/3-5/w01.mp3"
     },
     {
       "id": "tr-3-5-w02",
       "text": "gidelim",
       "ru": "пойдём",
+      "kk": "барайық",
       "audio": "tr/3-5/w02.mp3"
     },
     {
       "id": "tr-3-5-w03",
       "text": "yapalım",
       "ru": "сделаем",
+      "kk": "істейік",
       "audio": "tr/3-5/w03.mp3"
     },
     {
       "id": "tr-3-5-w04",
       "text": "oynayalım",
       "ru": "поиграем",
+      "kk": "ойнайық",
       "audio": "tr/3-5/w04.mp3"
     },
     {
       "id": "tr-3-5-w05",
       "text": "yiyelim",
       "ru": "поедим",
+      "kk": "жейік",
       "audio": "tr/3-5/w05.mp3"
     },
     {
       "id": "tr-3-5-w06",
       "text": "içelim",
       "ru": "выпьем",
+      "kk": "ішейік",
       "audio": "tr/3-5/w06.mp3"
     },
     {
       "id": "tr-3-5-w07",
       "text": "başlayalım",
       "ru": "начнём",
+      "kk": "бастайық",
       "audio": "tr/3-5/w07.mp3"
     },
     {
       "id": "tr-3-5-w08",
       "text": "buluşalım",
       "ru": "встретимся",
+      "kk": "кездесейік",
       "audio": "tr/3-5/w08.mp3"
     },
     {
       "id": "tr-3-5-w09",
       "text": "yürüyelim",
       "ru": "прогуляемся",
+      "kk": "серуендейік",
       "audio": "tr/3-5/w09.mp3"
     },
     {
       "id": "tr-3-5-w10",
       "text": "dinlenelim",
       "ru": "отдохнём",
+      "kk": "демалайық",
       "audio": "tr/3-5/w10.mp3"
     },
     {
       "id": "tr-3-5-w11",
       "text": "sinema",
       "ru": "кино",
+      "kk": "кино",
       "audio": "tr/3-5/w11.mp3"
     },
     {
       "id": "tr-3-5-w12",
       "text": "tiyatro",
       "ru": "театр",
+      "kk": "театр",
       "audio": "tr/3-5/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Организатор» (1/2): предложите пойти в кино и прогуляться, ответив согласием:",
+          "prompt_kk": "«Ұйымдастырушы» (1/2): киноға баруды және серуендеуді ұсынып, келісіммен жауап беріңіз:",
           "target_text": "Hadi sinemaya gidelim! Olur! Hadi yürüyelim! Olur!",
           "translation_ru": "Давай пойдём в кино! Ладно! Давай прогуляемся! Ладно!",
+          "translation_kk": "Жүр, киноға барайық! Жарайды! Жүр, серуендейік! Жарайды!",
           "explain_ru": "Форма совместного действия «давай(те) …» образуется аффиксом -(y)elim / -(y)alım: gitmek → gidelim (t → d), yürümek → yürüyelim.",
+          "explain_kk": "Бірлескен іс-әрекетке шақыру түрі (қалау рай) -(y)elim / -(y)alım жұрнағы арқылы жасалады (қазақша -айық/-ейік): gitmek → gidelim (t → d), yürümek → yürüyelim.",
           "audio": "tr/3-5/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Организатор» (2/2): предложите ещё три дела и ответьте отказом на последнее:",
+          "prompt_kk": "«Ұйымдастырушы» (2/2): тағы үш істі ұсыныңыз және соңғысынан бас тартып жауап беріңіз:",
           "target_text": "Hadi oynayalım! Çay içelim mi? Dinlenelim mi? Hayır, istemiyorum.",
           "translation_ru": "Давай поиграем! Выпьем чаю? Отдохнём? Нет, не хочу.",
+          "translation_kk": "Кәне, ойнайық! Шай ішейік пе? Демалайық па? Жоқ, қаламаймын.",
           "explain_ru": "Вопросительная частица mi после -elim/-alım делает предложение мягче: Çay içelim mi? (Выпьем чаю?), Dinlenelim mi? (Отдохнём?).",
+          "explain_kk": "-elim/-alım жұрнағынан кейінгі mi сұраулық шылауы ұсынысты жұмсартады: Çay içelim mi? (Шай ішейік пе?), Dinlenelim mi? (Демалайық па?).",
           "audio": "tr/3-5/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предложите встретиться в парке и что-нибудь поесть:",
+          "prompt_kk": "Саябақта кездесуді және дәмді тамақ жеуді ұсыныңыз:",
           "target_text": "Parkta buluşalım ve sonra güzel bir yemek yiyelim.",
           "translation_ru": "Давай встретимся в парке, а потом вкусно поедим.",
+          "translation_kk": "Саябақта кездесейік, сосын дәмді тамақ жейік.",
           "explain_ru": "Buluşmak → buluşalım (встретимся); yemek → yiyelim (поедим — гласная e сужается в i перед y).",
+          "explain_kk": "Buluşmak → buluşalım (кездесейік); yemek → yiyelim (жейік — y алдында e дауыстысы i-ге қысаңданады).",
           "audio": "tr/3-5/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предложите начать урок и сделать план:",
+          "prompt_kk": "Сабақты бастауды және жаңа жоспар құруды ұсыныңыз:",
           "target_text": "Hadi derse başlayalım ve yeni bir plan yapalım!",
           "translation_ru": "Давай начнём урок и составим новый план!",
+          "translation_kk": "Кәне, сабақты бастайық және жаңа жоспар құрайық!",
           "explain_ru": "Başlamak → başlayalım (после гласной добавляется y); yapmak → yapalım.",
+          "explain_kk": "Başlamak → başlayalım (дауыстыдан кейін дәнекер y қосылады); yapmak → yapalım.",
           "audio": "tr/3-5/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предложите вечером пойти в театр:",
+          "prompt_kk": "Бүгін кешке театрға баруды ұсыныңыз:",
           "target_text": "Bu akşam tiyatroya gidelim mi?",
           "translation_ru": "Пойдём сегодня вечером в театр?",
+          "translation_kk": "Бүгін кешке театрға барайық па?",
           "explain_ru": "Tiyatro — театр (в дательном падеже: tiyatroya — в театр).",
+          "explain_kk": "Tiyatro — театр (барыс септігінде: tiyatroya — театрға).",
           "audio": "tr/3-5/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы устали, и предложите отдохнуть дома:",
+          "prompt_kk": "Шаршағаныңызды айтып, үйде демалуды ұсыныңыз:",
           "target_text": "Çok yorgunuz, evde biraz dinlenelim ve çay içelim.",
           "translation_ru": "Мы очень устали, давай немного отдохнём дома и выпьем чаю.",
+          "translation_kk": "Біз қатты шаршадық, үйде аздап демалайық және шай ішейік.",
           "explain_ru": "Dinlenelim — отдохнём, içelim — выпьем.",
+          "explain_kk": "Dinlenelim — демалайық, içelim — ішейік.",
           "audio": "tr/3-5/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите: «Что сделаем завтра? Пойдём в кино или в театр?»",
+          "prompt_kk": "Сұраңыз: «Ертең не істейік? Киноға барайық па, әлде театрға ма?»",
           "target_text": "Yarın ne yapalım? Sinemaya mı gidelim, tiyatroya mı?",
           "translation_ru": "Что сделаем завтра? Пойдём в кино или в театр?",
+          "translation_kk": "Ертең не істейік? Киноға барайық па, әлде театрға ма?",
           "explain_ru": "Ne yapalım? — Что нам сделать? Sinema — кино, tiyatro — театр.",
+          "explain_kk": "Ne yapalım? — Не істейік? Sinema — кино, tiyatro — театр.",
           "audio": "tr/3-5/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предложите встретиться в шесть часов и прогуляться:",
+          "prompt_kk": "Сағат алтыда кездесіп, көшеде серуендеуді ұсыныңыз:",
           "target_text": "Saat altıda buluşalım ve sokakta yürüyelim.",
           "translation_ru": "Встретимся в шесть часов и прогуляемся по улице.",
+          "translation_kk": "Сағат алтыда кездесейік және көшеде серуендейік.",
           "explain_ru": "Buluşalım — встретимся, yürüyelim — прогуляемся.",
+          "explain_kk": "Buluşalım — кездесейік, yürüyelim — серуендейік.",
           "audio": "tr/3-5/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Планы на вечер: в каком порядке говорящий предлагает провести вечер?",
+          "prompt_kk": "Кешкі жоспарлар: сөйлеуші кешті қандай ретпен өткізуді ұсынады?",
           "transcript": "Hadi tiyatroya gidelim! Sonra bir şeyler yiyelim. Ondan sonra yürüyelim.",
           "options": [
             "Театр → еда → прогулка",
@@ -180,8 +218,15 @@
             "Еда → театр → отдых",
             "Прогулка → театр → чай"
           ],
+          "options_kk": [
+            "Театр → тамақ → серуен",
+            "Кино → серуен → тамақ",
+            "Тамақ → театр → демалыс",
+            "Серуен → театр → шай"
+          ],
           "correct_index": 0,
           "explain_ru": "Tiyatroya gidelim (в театр), sonra bir şeyler yiyelim (потом поедим), ondan sonra yürüyelim (затем прогуляемся).",
+          "explain_kk": "Tiyatroya gidelim (театрға барайық), sonra bir şeyler yiyelim (сосын бірдеңе жейік), ondan sonra yürüyelim (одан кейін серуендейік).",
           "audio": "tr/3-5/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «давай»:",
+          "prompt_kk": "Тыңдаңыз және «кәне / жүр» сөзін жазыңыз:",
           "transcript": "hadi",
-          "accepted": ["hadi"],
+          "accepted": [
+            "hadi"
+          ],
           "explain_ru": "Hadi — давай(те)!",
+          "explain_kk": "Hadi — кәне, жүр(іңіз)!",
           "audio": "tr/3-5/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «встретимся»:",
+          "prompt_kk": "Тыңдаңыз және «кездесейік» сөзін жазыңыз:",
           "transcript": "buluşalım",
-          "accepted": ["buluşalım"],
+          "accepted": [
+            "buluşalım"
+          ],
           "explain_ru": "Buluşalım — встретимся (от buluşmak).",
+          "explain_kk": "Buluşalım — кездесейік (buluşmak етістігінен).",
           "audio": "tr/3-5/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что предлагает говорящий сделать сейчас?",
+          "prompt_kk": "Сөйлеуші қазір не істеуді ұсынады?",
           "transcript": "Çok çalıştık. Şimdi biraz dinlenelim ve kahve içelim.",
           "options": [
             "Немного отдохнуть и выпить кофе",
@@ -216,8 +270,15 @@
             "Пойти в кино и поесть",
             "Поиграть в парке"
           ],
+          "options_kk": [
+            "Аздап демалып, кофе ішуді",
+            "Жаңа сабақты бастауды",
+            "Киноға барып, тамақ ішуді",
+            "Саябақта ойнауды"
+          ],
           "correct_index": 0,
           "explain_ru": "Dinlenelim (отдохнём), kahve içelim (выпьем кофе).",
+          "explain_kk": "Dinlenelim (демалайық), kahve içelim (кофе ішейік).",
           "audio": "tr/3-5/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «театр»:",
+          "prompt_kk": "Тыңдаңыз және «театр» сөзін жазыңыз:",
           "transcript": "tiyatro",
-          "accepted": ["tiyatro"],
+          "accepted": [
+            "tiyatro"
+          ],
           "explain_ru": "Tiyatro — театр (обратите внимание на y в середине).",
+          "explain_kk": "Tiyatro — театр (ортасындағы y әрпіне назар аударыңыз).",
           "audio": "tr/3-5/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «кино»:",
+          "prompt_kk": "Тыңдаңыз және «кино» сөзін жазыңыз:",
           "transcript": "sinema",
-          "accepted": ["sinema"],
+          "accepted": [
+            "sinema"
+          ],
           "explain_ru": "Sinema — кино, кинотеатр.",
+          "explain_kk": "Sinema — кино, кинотеатр.",
           "audio": "tr/3-5/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что предлагают дети сделать в парке?",
+          "prompt_kk": "Балалар саябақта не істеуді ұсынады?",
           "transcript": "Hava çok güzel! Hadi parka gidelim ve orada oynayalım.",
           "options": [
             "Пойти в парк и поиграть там",
@@ -252,8 +322,15 @@
             "Пойти в театр и выпить чаю",
             "Начать делать уроки"
           ],
+          "options_kk": [
+            "Саябаққа барып, онда ойнауды",
+            "Үйде қалып, фильм көруді",
+            "Театрға барып, шай ішуді",
+            "Сабақ оқуды бастауды"
+          ],
           "correct_index": 0,
           "explain_ru": "Parka gidelim (пойдём в парк) ve orada oynayalım (и там поиграем).",
+          "explain_kk": "Parka gidelim (саябаққа барайық) ve orada oynayalım (және онда ойнайық).",
           "audio": "tr/3-5/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «начнём»:",
+          "prompt_kk": "Тыңдаңыз және «бастайық» сөзін жазыңыз:",
           "transcript": "başlayalım",
-          "accepted": ["başlayalım"],
+          "accepted": [
+            "başlayalım"
+          ],
           "explain_ru": "Başlayalım — начнём (от başlamak + -yalım).",
+          "explain_kk": "Başlayalım — бастайық (başlamak + -yalım).",
           "audio": "tr/3-5/ls-08.mp3"
         }
       ]
@@ -275,9 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Образуй -elim/-alım (1/5): поставьте глагол «gitmek» в форму «пойдём»:",
+          "prompt_kk": "-elim/-alım жаса (1/5): «gitmek» етістігін «барайық» түріне қойыңыз:",
           "source_text": "gitmek → ?",
-          "accepted": ["gidelim"],
+          "accepted": [
+            "gidelim"
+          ],
           "explain_ru": "В глаголе gitmek перед гласной t озвончается в d: gidelim.",
+          "explain_kk": "Gitmek етістігінде дауысты дыбыс алдында t ұяңдап d-ға айналады: gidelim.",
           "audio": null
         },
         {
@@ -285,9 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Образуй -elim/-alım (2/5): поставьте глагол «yemek» в форму «поедим»:",
+          "prompt_kk": "-elim/-alım жаса (2/5): «yemek» етістігін «жейік» түріне қойыңыз:",
           "source_text": "yemek → ?",
-          "accepted": ["yiyelim"],
+          "accepted": [
+            "yiyelim"
+          ],
           "explain_ru": "В yemek основа ye сужается в yi перед соединительной y: yiyelim.",
+          "explain_kk": "Yemek етістігінде дәнекер y алдында ye түбірі yi болып қысаңданады: yiyelim.",
           "audio": null
         },
         {
@@ -295,9 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Образуй -elim/-alım (3/5): поставьте глагол «oynamak» в форму «поиграем»:",
+          "prompt_kk": "-elim/-alım жаса (3/5): «oynamak» етістігін «ойнайық» түріне қойыңыз:",
           "source_text": "oynamak → ?",
-          "accepted": ["oynayalım"],
+          "accepted": [
+            "oynayalım"
+          ],
           "explain_ru": "После гласной a добавляется соединительная y + -alım → oynayalım.",
+          "explain_kk": "a дауыстысынан кейін дәнекер y + -alım жалғанады → oynayalım.",
           "audio": null
         },
         {
@@ -305,9 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Образуй -elim/-alım (4/5): поставьте глагол «başlamak» в форму «начнём»:",
+          "prompt_kk": "-elim/-alım жаса (4/5): «başlamak» етістігін «бастайық» түріне қойыңыз:",
           "source_text": "başlamak → ?",
-          "accepted": ["başlayalım"],
+          "accepted": [
+            "başlayalım"
+          ],
           "explain_ru": "Başlamak → başla + -yalım = başlayalım.",
+          "explain_kk": "Başlamak → başla + -yalım = başlayalım.",
           "audio": null
         },
         {
@@ -315,9 +412,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Образуй -elim/-alım (5/5): поставьте глагол «içmek» в форму «выпьем»:",
+          "prompt_kk": "-elim/-alım жаса (5/5): «içmek» етістігін «ішейік» түріне қойыңыз:",
           "source_text": "içmek → ?",
-          "accepted": ["içelim"],
+          "accepted": [
+            "içelim"
+          ],
           "explain_ru": "İçmek → iç + -elim = içelim.",
+          "explain_kk": "İçmek → iç + -elim = içelim.",
           "audio": null
         },
         {
@@ -325,10 +426,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Давай пойдём в кино»:",
+          "prompt_kk": "Текшелер: «Жүр, киноға барайық» сөйлемін құрастырыңыз:",
           "source_text": "Давай пойдём в кино.",
-          "bank": ["gidelim", "hadi", "sinemaya"],
-          "accepted": ["Hadi sinemaya gidelim"],
+          "source_text_kk": "Жүр, киноға барайық.",
+          "bank": [
+            "gidelim",
+            "hadi",
+            "sinemaya"
+          ],
+          "accepted": [
+            "Hadi sinemaya gidelim"
+          ],
           "explain_ru": "Hadi sinemaya gidelim — Давай пойдём в кино.",
+          "explain_kk": "Hadi sinemaya gidelim — Жүр, киноға барайық.",
           "audio": null
         },
         {
@@ -336,15 +446,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините первые шесть слов юнита с переводом:",
+          "prompt_kk": "Бөлімнің алғашқы алты сөзін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hadi", "right": "давай" },
-            { "left": "gidelim", "right": "пойдём" },
-            { "left": "yapalım", "right": "сделаем" },
-            { "left": "oynayalım", "right": "поиграем" },
-            { "left": "yiyelim", "right": "поедим" },
-            { "left": "içelim", "right": "выпьем" }
+            {
+              "left": "hadi",
+              "right": "давай"
+            },
+            {
+              "left": "gidelim",
+              "right": "пойдём"
+            },
+            {
+              "left": "yapalım",
+              "right": "сделаем"
+            },
+            {
+              "left": "oynayalım",
+              "right": "поиграем"
+            },
+            {
+              "left": "yiyelim",
+              "right": "поедим"
+            },
+            {
+              "left": "içelim",
+              "right": "выпьем"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hadi",
+              "right": "кәне / жүр"
+            },
+            {
+              "left": "gidelim",
+              "right": "барайық"
+            },
+            {
+              "left": "yapalım",
+              "right": "істейік"
+            },
+            {
+              "left": "oynayalım",
+              "right": "ойнайық"
+            },
+            {
+              "left": "yiyelim",
+              "right": "жейік"
+            },
+            {
+              "left": "içelim",
+              "right": "ішейік"
+            }
           ],
           "explain_ru": "Hadi, gidelim, yapalım, oynayalım, yiyelim, içelim.",
+          "explain_kk": "Hadi, gidelim, yapalım, oynayalım, yiyelim, içelim.",
           "audio": null
         },
         {
@@ -352,15 +508,61 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные шесть слов юнита с переводом:",
+          "prompt_kk": "Бөлімнің қалған алты сөзін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "başlayalım", "right": "начнём" },
-            { "left": "buluşalım", "right": "встретимся" },
-            { "left": "yürüyelim", "right": "прогуляемся" },
-            { "left": "dinlenelim", "right": "отдохнём" },
-            { "left": "sinema", "right": "кино" },
-            { "left": "tiyatro", "right": "театр" }
+            {
+              "left": "başlayalım",
+              "right": "начнём"
+            },
+            {
+              "left": "buluşalım",
+              "right": "встретимся"
+            },
+            {
+              "left": "yürüyelim",
+              "right": "прогуляемся"
+            },
+            {
+              "left": "dinlenelim",
+              "right": "отдохнём"
+            },
+            {
+              "left": "sinema",
+              "right": "кино"
+            },
+            {
+              "left": "tiyatro",
+              "right": "театр"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "başlayalım",
+              "right": "бастайық"
+            },
+            {
+              "left": "buluşalım",
+              "right": "кездесейік"
+            },
+            {
+              "left": "yürüyelim",
+              "right": "серуендейік"
+            },
+            {
+              "left": "dinlenelim",
+              "right": "демалайық"
+            },
+            {
+              "left": "sinema",
+              "right": "кино"
+            },
+            {
+              "left": "tiyatro",
+              "right": "театр"
+            }
           ],
           "explain_ru": "Başlayalım, buluşalım, yürüyelim, dinlenelim, sinema, tiyatro.",
+          "explain_kk": "Başlayalım, buluşalım, yürüyelim, dinlenelim, sinema, tiyatro.",
           "audio": null
         }
       ]
@@ -372,21 +574,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Выходные. Прочитайте диалог и ответьте на вопрос:",
+          "prompt_kk": "Демалыс күндері. Диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Hafta sonu (на выходных) ne yapalım? — Sinemaya gidelim mi? — Hayır, film izlemeyelim. Parkta yürüyelim.",
+          "passage_kk": "— Hafta sonu (демалыс күндері) ne yapalım? — Sinemaya gidelim mi? — Hayır, film izlemeyelim. Parkta yürüyelim.",
           "questions": [
             {
               "question_ru": "Что предложили вместо кино?",
+              "question_kk": "Киноның орнына не ұсынды?",
               "options": [
                 "Прогулку в парке",
                 "Пойти в театр",
                 "Остаться дома и отдохнуть",
                 "Поесть в ресторане"
               ],
+              "options_kk": [
+                "Саябақта серуендеуді",
+                "Театрға баруды",
+                "Үйде қалып демалуды",
+                "Мейрамханада тамақтануды"
+              ],
               "correct_index": 0,
-              "accepted": ["прогулку в парке", "прогуляться в парке"]
+              "accepted": [
+                "прогулку в парке",
+                "прогуляться в парке"
+              ],
+              "accepted_kk": [
+                "саябақта серуендеуді",
+                "саябақта серуендеу"
+              ]
             }
           ],
           "explain_ru": "Parkta yürüyelim — Давай прогуляемся в парке. İzlemeyelim — давай не будем смотреть.",
+          "explain_kk": "Parkta yürüyelim — Саябақта серуендейік. İzlemeyelim — көрмейік.",
           "audio": null
         },
         {
@@ -394,11 +613,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните форму предложения «пойдём» с озвончением t → d:",
+          "prompt_kk": "t → d ұяңдауымен жасалатын «барайық» түрін есте сақтаңыз:",
           "target_text": "gidelim",
           "translation_ru": "пойдём",
+          "translation_kk": "барайық",
           "example_text": "Hadi yarın müzeye gidelim!",
           "example_ru": "Давай завтра пойдём в музей!",
+          "example_kk": "Жүр, ертең мұражайға барайық!",
           "explain_ru": "После передних гласных (e, i, ö, ü) используется -(y)elim, после задних (a, ı, o, u) — -(y)alım.",
+          "explain_kk": "Үндестік заңы бойынша жіңішке дауыстылардан (e, i, ö, ü) кейін -(y)elim, жуан дауыстылардан (a, ı, o, u) кейін -(y)alım жалғанады.",
           "audio": "tr/3-5/w02.mp3"
         },
         {
@@ -406,10 +629,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму «прогуляемся» от глагола yürümek:",
+          "prompt_kk": "Yürümek етістігінің дұрыс «серуендейік» түрін таңдаңыз:",
           "question_text": "Parkta ___ .",
-          "options": ["yürüyelim", "yürüelim", "yürüyalım", "yürümeyelim"],
+          "options": [
+            "yürüyelim",
+            "yürüelim",
+            "yürüyalım",
+            "yürümeyelim"
+          ],
           "correct_index": 0,
           "explain_ru": "Основа yürü оканчивается на переднюю гласную ü → соединительная y + -elim → yürüyelim.",
+          "explain_kk": "Yürü түбірі жіңішке ü дауыстысына аяқталады → дәнекер y + -elim → yürüyelim.",
           "audio": "tr/3-5/w09.mp3"
         },
         {
@@ -417,6 +647,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает фраза «Saat beşte buluşalım mı?»?",
+          "prompt_kk": "«Saat beşte buluşalım mı?» сөйлемі нені білдіреді?",
           "question_text": "Saat beşte buluşalım mı?",
           "options": [
             "Встретимся в пять часов?",
@@ -424,8 +655,15 @@
             "Отдохнём в пять часов?",
             "Начнём в пять часов?"
           ],
+          "options_kk": [
+            "Сағат бесте кездесейік пе?",
+            "Сағат бесте тамақ жейік пе?",
+            "Сағат бесте демалайық па?",
+            "Сағат бесте бастайық па?"
+          ],
           "correct_index": 0,
           "explain_ru": "Buluşalım — встретимся (от buluşmak).",
+          "explain_kk": "Buluşalım — кездесейік (buluşmak етістігінен).",
           "audio": null
         },
         {
@@ -433,10 +671,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Давай отдохнём!»?",
+          "prompt_kk": "«Кәне, демалайық!» деп қалай айтуға болады?",
           "question_text": "Hadi ___ !",
-          "options": ["dinlenelim", "dinlenalım", "dinlenyelim", "dinleniyoruz"],
+          "options": [
+            "dinlenelim",
+            "dinlenalım",
+            "dinlenyelim",
+            "dinleniyoruz"
+          ],
           "correct_index": 0,
           "explain_ru": "Dinlenmek (отдыхать) → dinlen + -elim = dinlenelim.",
+          "explain_kk": "Dinlenmek (демалу) → dinlen + -elim = dinlenelim.",
           "audio": "tr/3-5/w10.mp3"
         },
         {
@@ -444,10 +689,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая форма правильна для «Давай сделаем завтрак»?",
+          "prompt_kk": "«Кәне, таңғы ас дайындайық» сөйлемі үшін қай түр дұрыс?",
           "question_text": "Hadi kahvaltı ___ !",
-          "options": ["yapalım", "yapelim", "yapyalım", "yapıyoruz"],
+          "options": [
+            "yapalım",
+            "yapelim",
+            "yapyalım",
+            "yapıyoruz"
+          ],
           "correct_index": 0,
           "explain_ru": "Yapmak → после задней гласной a ставится -alım → yapalım.",
+          "explain_kk": "Yapmak → жуан a дауыстысынан кейін -alım жалғанады → yapalım.",
           "audio": "tr/3-5/w03.mp3"
         },
         {
@@ -455,10 +707,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму отрицания «давай не пойдём»:",
+          "prompt_kk": "«Бармайық» болымсыз түрін дұрыс таңдаңыз:",
           "question_text": "Bugün sinemaya ___ .",
-          "options": ["gitmeyelim", "gitmayalım", "gidmeyelim", "gitmiyelim"],
+          "options": [
+            "gitmeyelim",
+            "gitmayalım",
+            "gidmeyelim",
+            "gitmiyelim"
+          ],
           "correct_index": 0,
           "explain_ru": "Отрицание строится через -me/-ma + -yelim/-yalım: git + -me + -yelim = gitmeyelim (t не озвончается перед согласной m).",
+          "explain_kk": "Болымсыз түрі -me/-ma + -yelim/-yalım арқылы жасалады: git + -me + -yelim = gitmeyelim (m дауыссызының алдында t ұяңдамайды).",
           "audio": null
         },
         {
@@ -466,21 +725,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте переписку друзей и ответьте на вопрос:",
+          "prompt_kk": "Достардың хат алмасуын оқып, сұраққа жауап беріңіз:",
           "passage": "— Ali, akşam ne yapalım? — Önce kafede buluşalım ve çay içelim. Sonra tiyatroya gidelim mi? — Olur! Saat yedide başlayalım.",
           "questions": [
             {
               "question_ru": "Что друзья планируют сделать СНАЧАЛА?",
+              "question_kk": "Достар АЛДЫМЕН не істеуді жоспарлап отыр?",
               "options": [
                 "Встретиться в кафе и выпить чаю",
                 "Пойти сразу в театр",
                 "Погулять в парке",
                 "Посмотреть фильм в кино"
               ],
+              "options_kk": [
+                "Кафеде кездесіп, шай ішуді",
+                "Бірден театрға баруды",
+                "Саябақта серуендеуді",
+                "Кинотеатрда фильм көруді"
+              ],
               "correct_index": 0,
-              "accepted": ["встретиться в кафе и выпить чаю", "выпить чаю в кафе"]
+              "accepted": [
+                "встретиться в кафе и выпить чаю",
+                "выпить чаю в кафе"
+              ],
+              "accepted_kk": [
+                "кафеде кездесіп, шай ішуді",
+                "кафеде шай ішу"
+              ]
             }
           ],
           "explain_ru": "Önce kafede buluşalım ve çay içelim — Сначала встретимся в кафе и выпьем чаю.",
+          "explain_kk": "Önce kafede buluşalım ve çay içelim — Алдымен кафеде кездесіп, шай ішейік.",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 23,
   "slug": "2-23-travel",
   "title_ru": "Поездки",
+  "title_kk": "Сапарлар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-23-w01",
       "text": "seyahat",
       "ru": "путешествие",
+      "kk": "саяхат",
       "audio": "tr/2-23/w01.mp3"
     },
     {
       "id": "tr-2-23-w02",
       "text": "tatil",
       "ru": "отпуск",
+      "kk": "демалыс (еңбек демалысы)",
       "audio": "tr/2-23/w02.mp3"
     },
     {
       "id": "tr-2-23-w03",
       "text": "gezi",
       "ru": "поездка",
+      "kk": "сапар, экскурсия",
       "audio": "tr/2-23/w03.mp3"
     },
     {
       "id": "tr-2-23-w04",
       "text": "bilet",
       "ru": "билет",
+      "kk": "билет",
       "audio": "tr/2-23/w04.mp3"
     },
     {
       "id": "tr-2-23-w05",
       "text": "pasaport",
       "ru": "паспорт",
+      "kk": "төлқұжат (паспорт)",
       "audio": "tr/2-23/w05.mp3"
     },
     {
       "id": "tr-2-23-w06",
       "text": "bavul",
       "ru": "чемодан",
+      "kk": "шабадан (чемодан)",
       "audio": "tr/2-23/w06.mp3"
     },
     {
       "id": "tr-2-23-w07",
       "text": "rezervasyon",
       "ru": "бронь",
+      "kk": "брондау, бронь",
       "audio": "tr/2-23/w07.mp3"
     },
     {
       "id": "tr-2-23-w08",
       "text": "harita",
       "ru": "карта",
+      "kk": "карта",
       "audio": "tr/2-23/w08.mp3"
     },
     {
       "id": "tr-2-23-w09",
       "text": "rehber",
       "ru": "гид",
+      "kk": "гид, жолбасшы",
       "audio": "tr/2-23/w09.mp3"
     },
     {
       "id": "tr-2-23-w10",
       "text": "plaj",
       "ru": "пляж",
+      "kk": "жағажай",
       "audio": "tr/2-23/w10.mp3"
     },
     {
       "id": "tr-2-23-w11",
       "text": "yolculuk",
       "ru": "дорога",
+      "kk": "жол, жолсапар",
       "audio": "tr/2-23/w11.mp3"
     },
     {
       "id": "tr-2-23-w12",
       "text": "vize",
       "ru": "виза",
+      "kk": "виза",
       "audio": "tr/2-23/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Чек-лист чемодана (1/2): проверьте документы перед вылетом:",
+          "prompt_kk": "Шабадан чек-листі (1/2): ұшар алдында құжаттарды тексеріңіз:",
           "target_text": "Pasaport var. Bilet var. Vize yok!",
           "translation_ru": "Паспорт есть. Билет есть. Визы нет!",
+          "translation_kk": "Төлқұжат бар. Билет бар. Виза жоқ!",
           "explain_ru": "Pasaport — паспорт, bilet — билет, vize — виза.",
+          "explain_kk": "Pasaport — төлқұжат, bilet — билет, vize — виза.",
           "audio": "tr/2-23/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Чек-лист чемодана (2/2): спросите про бронь и скажите, что карты нет:",
+          "prompt_kk": "Шабадан чек-листі (2/2): бронь туралы сұрап, картаның жоқ екенін айтыңыз:",
           "target_text": "Rezervasyon var mı? Harita yok.",
           "translation_ru": "Бронь есть? Карты нет.",
+          "translation_kk": "Бронь бар ма? Карта жоқ.",
           "explain_ru": "Rezervasyon — бронь, harita — карта.",
+          "explain_kk": "Rezervasyon — бронь, harita — карта.",
           "audio": "tr/2-23/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мой чемодан тяжёлый, но путешествие прекрасное»:",
+          "prompt_kk": "«Менің шабаданым ауыр, бірақ саяхат өте керемет» деп айтыңыз:",
           "target_text": "Bavulum ağır ama seyahat çok güzel.",
           "translation_ru": "Мой чемодан тяжёлый, но путешествие очень красивое/прекрасное.",
+          "translation_kk": "Менің шабаданым ауыр, бірақ саяхат өте әдемі/керемет.",
           "explain_ru": "Bavul — чемодан (bavulum — мой чемодан), seyahat — путешествие.",
+          "explain_kk": "Bavul — шабадан (bavulum — менің шабаданым), seyahat — саяхат.",
           "audio": "tr/2-23/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в отпуске вы идёте на пляж:",
+          "prompt_kk": "Демалыста жағажайға баратыныңызды айтыңыз:",
           "target_text": "Tatilde plaja gidiyorum.",
           "translation_ru": "В отпуске я иду на пляж.",
+          "translation_kk": "Демалыста жағажайға барамын.",
           "explain_ru": "Tatil — отпуск, plaj — пляж (plaja — на пляж).",
+          "explain_kk": "Tatil — демалыс, plaj — жағажай (plaja — жағажайға).",
           "audio": "tr/2-23/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Гид рассказывает про город, поездка начинается»:",
+          "prompt_kk": "«Гид қала туралы айтып жатыр, сапар басталады» деп айтыңыз:",
           "target_text": "Rehber şehri anlatıyor, gezi başlıyor.",
           "translation_ru": "Гид рассказывает про город, поездка начинается.",
+          "translation_kk": "Гид қала туралы айтып жатыр, сапар басталады.",
           "explain_ru": "Rehber — гид, gezi — поездка/экскурсия.",
+          "explain_kk": "Rehber — гид/жолбасшы, gezi — сапар/экскурсия.",
           "audio": "tr/2-23/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пожелайте счастливого пути и скажите, что дорога длинная:",
+          "prompt_kk": "Ақ жол тілеп, жолдың ұзақ екенін айтыңыз:",
           "target_text": "İyi yolculuklar! Bu yolculuk uzun.",
           "translation_ru": "Счастливого пути! Эта дорога длинная.",
+          "translation_kk": "Ақ жол! Бұл жол ұзақ.",
           "explain_ru": "Yolculuk — дорога/путешествие; «İyi yolculuklar!» — стандартное пожелание хорошей дороги.",
+          "explain_kk": "Yolculuk — жол/жолсапар; «İyi yolculuklar!» — «Ақ жол! / Жолыңыз болсын!» деген стандартты тілек.",
           "audio": "tr/2-23/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Для Франции нужна виза и паспорт» (lazım — нужен):",
+          "prompt_kk": "«Франция үшін виза мен төлқұжат керек» (lazım — керек) деп айтыңыз:",
           "target_text": "Fransa için vize ve pasaport lazım.",
           "translation_ru": "Для Франции нужны виза и паспорт.",
+          "translation_kk": "Франция үшін виза және төлқұжат керек.",
           "explain_ru": "Vize — виза, pasaport — паспорт, için — для.",
+          "explain_kk": "Vize — виза, pasaport — төлқұжат, için — үшін.",
           "audio": "tr/2-23/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я беру карту, чемодан и билет на самолёт»:",
+          "prompt_kk": "«Мен картаны, шабаданды және ұшақ билетін аламын» деп айтыңыз:",
           "target_text": "Haritayı, bavulu ve uçak biletini alıyorum.",
           "translation_ru": "Я беру карту, чемодан и билет на самолёт.",
+          "translation_kk": "Мен картаны, шабаданды және ұшақ билетін аламын.",
           "explain_ru": "В винительном падеже: harita → haritayı, bavul → bavulu, bilet → bileti.",
+          "explain_kk": "Табыс септігінде: harita → haritayı, bavul → bavulu, bilet → bileti.",
           "audio": "tr/2-23/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Чего нет? Прослушайте аудио и выберите ответ:",
+          "prompt_kk": "Не жоқ? Аудионы тыңдап, жауапты таңдаңыз:",
           "transcript": "Otel rezervasyonu var. Uçak bileti var. Ama pasaportum yok!",
           "options": [
             "паспорта (pasaportum yok)",
@@ -180,8 +218,15 @@
             "билета на самолёт (uçak bileti)",
             "чемодана (bavul)"
           ],
+          "options_kk": [
+            "төлқұжат (pasaportum yok)",
+            "қонақүй броні (otel rezervasyonu)",
+            "ұшақ билеті (uçak bileti)",
+            "шабадан (bavul)"
+          ],
           "correct_index": 0,
           "explain_ru": "Ama pasaportum yok — Но моего паспорта нет!",
+          "explain_kk": "Ama pasaportum yok — Бірақ менің төлқұжатым жоқ!",
           "audio": "tr/2-23/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «путешествие» по-турецки:",
+          "prompt_kk": "«Саяхат» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "seyahat",
-          "accepted": ["seyahat"],
+          "accepted": [
+            "seyahat"
+          ],
           "explain_ru": "Seyahat — путешествие.",
+          "explain_kk": "Seyahat — саяхат.",
           "audio": "tr/2-23/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «гид» по-турецки:",
+          "prompt_kk": "«Гид» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "rehber",
-          "accepted": ["rehber"],
+          "accepted": [
+            "rehber"
+          ],
           "explain_ru": "Rehber — гид, экскурсовод.",
+          "explain_kk": "Rehber — гид, жолбасшы.",
           "audio": "tr/2-23/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что рассказывает говорящий о своей поездке?",
+          "prompt_kk": "Сөйлеуші сапары туралы не айтады?",
           "transcript": "Bu gezi çok güzel. Rehber bize harita veriyor.",
           "options": [
             "Поездка очень красивая, гид даёт нам карту",
@@ -216,8 +270,15 @@
             "Отпуск закончился, визы нет",
             "Чемодан потерялся в аэропорту"
           ],
+          "options_kk": [
+            "Сапар өте керемет, гид бізге карта береді",
+            "Сапар қызықсыз, гид билетті жоғалтып алды",
+            "Демалыс бітті, виза жоқ",
+            "Шабадан әуежайда жоғалып кетті"
+          ],
           "correct_index": 0,
           "explain_ru": "Gezi — поездка, rehber — гид, harita — карта.",
+          "explain_kk": "Gezi — сапар, rehber — гид, harita — карта.",
           "audio": "tr/2-23/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «дорога» (путь) по-турецки:",
+          "prompt_kk": "«Жол / жолсапар» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "yolculuk",
-          "accepted": ["yolculuk"],
+          "accepted": [
+            "yolculuk"
+          ],
           "explain_ru": "Yolculuk — дорога, путешествие (от yol — дорога).",
+          "explain_kk": "Yolculuk — жол, жолсапар (yol — жол сөзінен).",
           "audio": "tr/2-23/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «виза» по-турецки:",
+          "prompt_kk": "«Виза» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "vize",
-          "accepted": ["vize"],
+          "accepted": [
+            "vize"
+          ],
           "explain_ru": "Vize — виза.",
+          "explain_kk": "Vize — виза.",
           "audio": "tr/2-23/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда едет Али и что у него с собой?",
+          "prompt_kk": "Әли қайда барады және оның өзімен бірге не бар?",
           "transcript": "Ali tatile gidiyor. Büyük bir bavul ve tren bileti var.",
           "options": [
             "Али едет в отпуск; у него большой чемодан и билет на поезд",
@@ -252,8 +322,15 @@
             "Али едет в больницу; у него нет билета",
             "Али идёт на пляж без чемодана"
           ],
+          "options_kk": [
+            "Әли демалысқа барады; оның үлкен шабаданы мен пойыз билеті бар",
+            "Әли мектепке барады; оның кітабы мен дәптері бар",
+            "Әли ауруханаға барады; оның билеті жоқ",
+            "Әли шабадансыз жағажайға барады"
+          ],
           "correct_index": 0,
           "explain_ru": "Tatil — отпуск, bavul — чемодан, tren bileti — билет на поезд.",
+          "explain_kk": "Tatil — демалыс, bavul — шабадан, tren bileti — пойыз билеті.",
           "audio": "tr/2-23/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «пляж» по-турецки:",
+          "prompt_kk": "«Жағажай» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "plaj",
-          "accepted": ["plaj"],
+          "accepted": [
+            "plaj"
+          ],
           "explain_ru": "Plaj — пляж.",
+          "explain_kk": "Plaj — жағажай.",
           "audio": "tr/2-23/ls-08.mp3"
         }
       ]
@@ -275,9 +356,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь орфографию (1/3): напишите правильно слово «паспорт»:",
+          "prompt_kk": "Емлені түзетіңіз (1/3): «төлқұжат» сөзін дұрыс жазыңыз:",
           "buggy_text": "pasprot",
-          "accepted": ["pasaport"],
+          "accepted": [
+            "pasaport"
+          ],
           "explain_ru": "Правильное написание: pasaport.",
+          "explain_kk": "Дұрыс жазылуы: pasaport.",
           "audio": null
         },
         {
@@ -285,9 +370,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь орфографию (2/3): напишите правильно слово «чемодан»:",
+          "prompt_kk": "Емлені түзетіңіз (2/3): «шабадан» сөзін дұрыс жазыңыз:",
           "buggy_text": "bavl",
-          "accepted": ["bavul"],
+          "accepted": [
+            "bavul"
+          ],
           "explain_ru": "Правильное написание: bavul.",
+          "explain_kk": "Дұрыс жазылуы: bavul.",
           "audio": null
         },
         {
@@ -295,9 +384,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь орфографию (3/3): напишите правильно слово «бронь»:",
+          "prompt_kk": "Емлені түзетіңіз (3/3): «бронь» сөзін дұрыс жазыңыз:",
           "buggy_text": "resezvasyon",
-          "accepted": ["rezervasyon"],
+          "accepted": [
+            "rezervasyon"
+          ],
           "explain_ru": "Правильное написание: rezervasyon.",
+          "explain_kk": "Дұрыс жазылуы: rezervasyon.",
           "audio": null
         },
         {
@@ -305,9 +398,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Эмодзи → фраза 🏖: напишите по-турецки «В отпуске я иду на пляж.»:",
+          "prompt_kk": "Эмодзи → сөйлем 🏖: «Демалыста мен жағажайға барамын.» деп түрікше жазыңыз:",
           "source_text": "🏖 В отпуске я иду на пляж.",
-          "accepted": ["Tatilde plaja gidiyorum.", "Ben tatilde plaja gidiyorum."],
+          "source_text_kk": "🏖 Демалыста мен жағажайға барамын.",
+          "accepted": [
+            "Tatilde plaja gidiyorum.",
+            "Ben tatilde plaja gidiyorum."
+          ],
           "explain_ru": "Tatil + -de = tatilde (в отпуске); plaj + -a = plaja (на пляж).",
+          "explain_kk": "Tatil + -de = tatilde (демалыста); plaj + -a = plaja (жағажайға).",
           "audio": null
         },
         {
@@ -315,13 +414,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о поездках с переводом (часть 1):",
+          "prompt_kk": "Сапар сөздерін аудармасымен сәйкестендіріңіз (1-бөлім):",
           "pairs": [
-            { "left": "seyahat", "right": "путешествие" },
-            { "left": "tatil", "right": "отпуск" },
-            { "left": "gezi", "right": "поездка" },
-            { "left": "yolculuk", "right": "дорога" }
+            {
+              "left": "seyahat",
+              "right": "путешествие"
+            },
+            {
+              "left": "tatil",
+              "right": "отпуск"
+            },
+            {
+              "left": "gezi",
+              "right": "поездка"
+            },
+            {
+              "left": "yolculuk",
+              "right": "дорога"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "seyahat",
+              "right": "саяхат"
+            },
+            {
+              "left": "tatil",
+              "right": "демалыс (еңбек демалысы)"
+            },
+            {
+              "left": "gezi",
+              "right": "сапар, экскурсия"
+            },
+            {
+              "left": "yolculuk",
+              "right": "жол, жолсапар"
+            }
           ],
           "explain_ru": "Seyahat — путешествие, tatil — отпуск, gezi — поездка, yolculuk — дорога.",
+          "explain_kk": "Seyahat — саяхат, tatil — демалыс, gezi — сапар, yolculuk — жолсапар.",
           "audio": null
         },
         {
@@ -329,13 +460,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о поездках с переводом (часть 2):",
+          "prompt_kk": "Сапар сөздерін аудармасымен сәйкестендіріңіз (2-бөлім):",
           "pairs": [
-            { "left": "bilet", "right": "билет" },
-            { "left": "harita", "right": "карта" },
-            { "left": "rehber", "right": "гид" },
-            { "left": "vize", "right": "виза" }
+            {
+              "left": "bilet",
+              "right": "билет"
+            },
+            {
+              "left": "harita",
+              "right": "карта"
+            },
+            {
+              "left": "rehber",
+              "right": "гид"
+            },
+            {
+              "left": "vize",
+              "right": "виза"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bilet",
+              "right": "билет"
+            },
+            {
+              "left": "harita",
+              "right": "карта"
+            },
+            {
+              "left": "rehber",
+              "right": "гид, жолбасшы"
+            },
+            {
+              "left": "vize",
+              "right": "виза"
+            }
           ],
           "explain_ru": "Bilet — билет, harita — карта, rehber — гид, vize — виза.",
+          "explain_kk": "Bilet — билет, harita — карта, rehber — гид, vize — виза.",
           "audio": null
         },
         {
@@ -343,10 +506,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите вопрос: «Где моя бронь в отеле?»:",
+          "prompt_kk": "Сұрақ құрастырыңыз: «Менің қонақүй бронім қайда?»:",
           "source_text": "Где моя бронь в отеле?",
-          "bank": ["nerede", "rezervasyonum", "otel"],
-          "accepted": ["Otel rezervasyonum nerede"],
+          "source_text_kk": "Менің қонақүй бронім қайда?",
+          "bank": [
+            "nerede",
+            "rezervasyonum",
+            "otel"
+          ],
+          "accepted": [
+            "Otel rezervasyonum nerede"
+          ],
           "explain_ru": "Otel rezervasyonum — моя бронь отеля; nerede — где.",
+          "explain_kk": "Otel rezervasyonum — менің қонақүй бронім; nerede — қайда.",
           "audio": null
         },
         {
@@ -354,10 +526,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «У меня есть паспорт и билет»:",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Менде төлқұжат пен билет бар»:",
           "source_text": "У меня есть паспорт и билет.",
-          "bank": ["var", "ve", "pasaportum", "biletim"],
-          "accepted": ["Pasaportum ve biletim var", "Biletim ve pasaportum var"],
+          "source_text_kk": "Менде төлқұжат пен билет бар.",
+          "bank": [
+            "var",
+            "ve",
+            "pasaportum",
+            "biletim"
+          ],
+          "accepted": [
+            "Pasaportum ve biletim var",
+            "Biletim ve pasaportum var"
+          ],
           "explain_ru": "Pasaportum — мой паспорт, biletim — мой билет, var — есть.",
+          "explain_kk": "Pasaportum — менің төлқұжатым, biletim — менің билетім, var — бар.",
           "audio": null
         }
       ]
@@ -369,21 +552,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Отпуск: прочитайте текст и ответьте на вопрос (yazın — летом, hazır — готова, dinlenmek — отдыхать):",
+          "prompt_kk": "Демалыс: мәтінді оқып, сұраққа жауап беріңіз (yazın — жазда, hazır — дайын, dinlenmek — демалу):",
           "passage": "Yazın tatile gidiyorum. Otel rezervasyonum hazır. Pasaportum ve biletim çantamda. Plajda dinlenmek istiyorum.",
           "questions": [
             {
               "question_ru": "Что автор хочет делать в отпуске?",
+              "question_kk": "Автор демалыста не істегісі келеді?",
               "options": [
                 "отдыхать на пляже (plajda dinlenmek)",
                 "работать в офисе",
                 "искать визу",
                 "читать карту в поезде"
               ],
+              "options_kk": [
+                "жағажайда демалғысы келеді (plajda dinlenmek)",
+                "кеңседе жұмыс істегісі келеді",
+                "виза іздегісі келеді",
+                "пойызда карта оқығысы келеді"
+              ],
               "correct_index": 0,
-              "accepted": ["отдыхать на пляже", "plajda dinlenmek"]
+              "accepted": [
+                "отдыхать на пляже",
+                "plajda dinlenmek"
+              ],
+              "accepted_kk": [
+                "жағажайда демалу",
+                "жағажайда демалғысы келеді",
+                "plajda dinlenmek"
+              ]
             }
           ],
           "explain_ru": "Plajda dinlenmek istiyorum — Я хочу отдыхать на пляже.",
+          "explain_kk": "Plajda dinlenmek istiyorum — Мен жағажайда демалғым келеді.",
           "audio": null
         },
         {
@@ -391,10 +591,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «bavul»?",
+          "prompt_kk": "«bavul» сөзі нені білдіреді?",
           "question_text": "bavul",
-          "options": ["чемодан", "билет", "карта", "пляж"],
+          "options": [
+            "чемодан",
+            "билет",
+            "карта",
+            "пляж"
+          ],
+          "options_kk": [
+            "шабадан (чемодан)",
+            "билет",
+            "карта",
+            "жағажай"
+          ],
           "correct_index": 0,
           "explain_ru": "Bavul — чемодан.",
+          "explain_kk": "Bavul — шабадан.",
           "audio": "tr/2-23/w06.mp3"
         },
         {
@@ -402,10 +615,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Кто проводит экскурсию для туристов в поездке?",
+          "prompt_kk": "Сапарда туристерге экскурсияны кім өткізеді?",
           "question_text": "Şehri kim anlatıyor?",
-          "options": ["rehber", "bavul", "vize", "bilet"],
+          "options": [
+            "rehber",
+            "bavul",
+            "vize",
+            "bilet"
+          ],
           "correct_index": 0,
           "explain_ru": "Rehber — гид, экскурсовод.",
+          "explain_kk": "Rehber — гид, жолбасшы.",
           "audio": null
         },
         {
@@ -413,21 +633,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку перед дорогой и ответьте на вопрос:",
+          "prompt_kk": "Жолға шығар алдындағы жазбаны оқып, сұраққа жауап беріңіз:",
           "passage": "Yarın uzun bir yolculuk başlıyor. İtalya'ya seyahat için vize ve pasaport hazır. Haritayı da bavula koyuyorum (кладу).",
+          "passage_kk": "Yarın uzun bir yolculuk başlıyor. İtalya'ya seyahat için vize ve pasaport hazır. Haritayı da bavula koyuyorum (саламын).",
           "questions": [
             {
               "question_ru": "Куда автор кладёт карту (harita)?",
+              "question_kk": "Автор картаны (harita) қайда салады?",
               "options": [
                 "в чемодан (bavula)",
                 "в кошелёк",
                 "на стол",
                 "в карман"
               ],
+              "options_kk": [
+                "шабаданға (bavula)",
+                "әмиянға",
+                "үстелге",
+                "қалтаға"
+              ],
               "correct_index": 0,
-              "accepted": ["в чемодан", "bavula"]
+              "accepted": [
+                "в чемодан",
+                "bavula"
+              ],
+              "accepted_kk": [
+                "шабаданға",
+                "bavula"
+              ]
             }
           ],
           "explain_ru": "Haritayı da bavula koyuyorum — Карту я тоже кладу в чемодан.",
+          "explain_kk": "Haritayı da bavula koyuyorum — Картаны да шабаданға саламын.",
           "audio": null
         },
         {
@@ -435,11 +672,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «gezi» (поездка, экскурсия):",
+          "prompt_kk": "«gezi» (сапар, экскурсия) сөзін есте сақтаңыз:",
           "target_text": "gezi",
           "translation_ru": "поездка",
+          "translation_kk": "сапар, экскурсия",
           "example_text": "Bugün müzeye bir gezi var.",
           "example_ru": "Сегодня есть поездка (экскурсия) в музей.",
+          "example_kk": "Бүгін мұражайға экскурсия бар.",
           "explain_ru": "Gezi часто используется для короткой поездки или экскурсии; seyahat — более дальнее путешествие.",
+          "explain_kk": "Gezi көбіне қысқа сапар немесе экскурсия үшін, ал seyahat алысырақ саяхат үшін қолданылады.",
           "audio": "tr/2-23/w03.mp3"
         },
         {
@@ -447,9 +688,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не документ для поездки):",
-          "items": ["pasaport", "vize", "bilet", "plaj"],
+          "prompt_kk": "Артық сөзді табыңыз (сапар құжаты емес):",
+          "items": [
+            "pasaport",
+            "vize",
+            "bilet",
+            "plaj"
+          ],
           "odd_index": 3,
           "explain_ru": "Plaj — пляж (место отдыха), а pasaport, vize и bilet — документы для поездки.",
+          "explain_kk": "Plaj — жағажай (демалыс орны), ал pasaport, vize және bilet — сапар құжаттары.",
           "audio": null
         },
         {
@@ -457,6 +705,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что значит «Otelde rezervasyonumuz var»?",
+          "prompt_kk": "«Otelde rezervasyonumuz var» нені білдіреді?",
           "question_text": "Otelde rezervasyonumuz var.",
           "options": [
             "У нас есть бронь в отеле.",
@@ -464,8 +713,15 @@
             "В отеле нет пляжа.",
             "Наш чемодан в отеле."
           ],
+          "options_kk": [
+            "Қонақүйде броніміз бар.",
+            "Қонақүйге билетіміз жоқ.",
+            "Қонақүйде жағажай жоқ.",
+            "Біздің шабаданымыз қонақүйде."
+          ],
           "correct_index": 0,
           "explain_ru": "Rezervasyonumuz — наша бронь, otelde — в отеле.",
+          "explain_kk": "Rezervasyonumuz — біздің броніміз, otelde — қонақүйде.",
           "audio": null
         },
         {
@@ -473,9 +729,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте шаги поездки по порядку («бронь → дорога → пляж»):",
-          "items_shuffled": ["plaj", "rezervasyon", "yolculuk"],
-          "correct_order": ["rezervasyon", "yolculuk", "plaj"],
+          "prompt_kk": "Сапар қадамдарын ретімен қойыңыз («бронь → жол → жағажай»):",
+          "items_shuffled": [
+            "plaj",
+            "rezervasyon",
+            "yolculuk"
+          ],
+          "correct_order": [
+            "rezervasyon",
+            "yolculuk",
+            "plaj"
+          ],
           "explain_ru": "Сначала делаем бронь (rezervasyon), потом отправляемся в дорогу (yolculuk), и наконец отдыхаем на пляже (plaj).",
+          "explain_kk": "Алдымен бронь жасаймыз (rezervasyon), сосын жолға шығамыз (yolculuk), ақырында жағажайда демаламыз (plaj).",
           "audio": null
         }
       ]

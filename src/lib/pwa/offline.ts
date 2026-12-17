@@ -104,13 +104,19 @@ export async function isUnitCachedOffline(unit: Unit): Promise<boolean> {
  * for a single unit into dedicated browser caches. Never throws on missing MP3 (404)
  * or QuotaExceededError — returns a clear Russian status message.
  */
-export async function downloadUnitForOffline(unit: Unit): Promise<OfflineDownloadResult> {
+export async function downloadUnitForOffline(
+  unit: Unit,
+  lang: 'ru' | 'kk' = 'ru',
+): Promise<OfflineDownloadResult> {
   if (typeof window === 'undefined' || !('caches' in window)) {
     return {
       pagesCached: 0,
       audioCached: 0,
       quotaExceeded: false,
-      messageRu: 'Юнит сохранён в локальной базе (кэш страниц не поддерживается этим браузером).',
+      messageRu:
+        lang === 'kk'
+          ? 'Юнит жергілікті базаға сақталды (бұл браузер беттер кэшін қолдамайды).'
+          : 'Юнит сохранён в локальной базе (кэш страниц не поддерживается этим браузером).',
     };
   }
 
@@ -173,7 +179,9 @@ export async function downloadUnitForOffline(unit: Unit): Promise<OfflineDownloa
       audioCached,
       quotaExceeded: true,
       messageRu:
-        'Недостаточно места в памяти браузера для полного скачивания. Освободите офлайн-кэш в Настройках — уроки и прогресс продолжат работать.',
+        lang === 'kk'
+          ? 'Толық жүктеу үшін браузер жадында орын жеткіліксіз. Баптауларда офлайн-кэшті тазалаңыз — сабақтар мен прогресс сақталады.'
+          : 'Недостаточно места в памяти браузера для полного скачивания. Освободите офлайн-кэш в Настройках — уроки и прогресс продолжат работать.',
     };
   }
 
@@ -183,8 +191,12 @@ export async function downloadUnitForOffline(unit: Unit): Promise<OfflineDownloa
     quotaExceeded: false,
     messageRu:
       audioCached > 0
-        ? `Юнит готов к офлайну (страниц: ${pagesCached}, аудио: ${audioCached}).`
-        : `Юнит и все 4 навыка сохранены для офлайна (страниц: ${pagesCached}).`,
+        ? lang === 'kk'
+          ? `Юнит офлайнға дайын (беттер: ${pagesCached}, аудио: ${audioCached}).`
+          : `Юнит готов к офлайну (страниц: ${pagesCached}, аудио: ${audioCached}).`
+        : lang === 'kk'
+          ? `Юнит және барлық 4 дағды офлайнға сақталды (беттер: ${pagesCached}).`
+          : `Юнит и все 4 навыка сохранены для офлайна (страниц: ${pagesCached}).`,
   };
 }
 
@@ -197,14 +209,19 @@ export async function downloadSectionForOffline(params: {
   unitSlugs: string[];
   unitIds?: string[];
   sectionNum?: number;
+  lang?: 'ru' | 'kk';
   onProgress?: (completed: number, total: number) => void;
 }): Promise<OfflineDownloadResult> {
+  const lang = params.lang ?? 'ru';
   if (typeof window === 'undefined' || !('caches' in window)) {
     return {
       pagesCached: 0,
       audioCached: 0,
       quotaExceeded: false,
-      messageRu: 'Кэширование офлайн-секций не поддерживается этим браузером.',
+      messageRu:
+        lang === 'kk'
+          ? 'Бұл браузер офлайн-бөлімдерді кэштеуді қолдамайды.'
+          : 'Кэширование офлайн-секций не поддерживается этим браузером.',
     };
   }
 
@@ -273,7 +290,9 @@ export async function downloadSectionForOffline(params: {
       audioCached: 0,
       quotaExceeded: true,
       messageRu:
-        'Недостаточно свободного места на устройстве. Часть секции сохранена — очистите старый кэш в Настройках при необходимости.',
+        lang === 'kk'
+          ? 'Құрылғыда бос орын жеткіліксіз. Бөлімнің бір бөлігі сақталды — қажет болса, Баптауларда ескі кэшті тазалаңыз.'
+          : 'Недостаточно свободного места на устройстве. Часть секции сохранена — очистите старый кэш в Настройках при необходимости.',
     };
   }
 
@@ -285,7 +304,10 @@ export async function downloadSectionForOffline(params: {
     pagesCached,
     audioCached: 0,
     quotaExceeded: false,
-    messageRu: `Секция сохранена для офлайна (${total} юнитов, ${pagesCached} страниц).`,
+    messageRu:
+      lang === 'kk'
+        ? `Бөлім офлайнға сақталды (${total} юнит, ${pagesCached} бет).`
+        : `Секция сохранена для офлайна (${total} юнитов, ${pagesCached} страниц).`,
   };
 }
 

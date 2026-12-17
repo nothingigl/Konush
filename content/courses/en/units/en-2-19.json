@@ -5,6 +5,7 @@
   "order": 19,
   "slug": "2-19-plan-a-vacation",
   "title_ru": "Отпуск",
+  "title_kk": "Демалыс",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-19-w01",
       "text": "vacation",
       "ru": "отпуск",
+      "kk": "демалыс",
       "audio": "en/2-19/w01.mp3"
     },
     {
       "id": "en-2-19-w02",
       "text": "beach",
       "ru": "пляж",
+      "kk": "жағажай",
       "audio": "en/2-19/w02.mp3"
     },
     {
       "id": "en-2-19-w03",
       "text": "sea",
       "ru": "море",
+      "kk": "теңіз",
       "audio": "en/2-19/w03.mp3"
     },
     {
       "id": "en-2-19-w04",
       "text": "island",
       "ru": "остров",
+      "kk": "арал",
       "audio": "en/2-19/w04.mp3"
     },
     {
       "id": "en-2-19-w05",
       "text": "swimsuit",
       "ru": "купальник",
+      "kk": "шомылу киімі",
       "audio": "en/2-19/w05.mp3"
     },
     {
       "id": "en-2-19-w06",
       "text": "resort",
       "ru": "курорт",
+      "kk": "курорт",
       "audio": "en/2-19/w06.mp3"
     },
     {
       "id": "en-2-19-w07",
       "text": "suitcase",
       "ru": "чемодан",
+      "kk": "чемодан",
       "audio": "en/2-19/w07.mp3"
     },
     {
       "id": "en-2-19-w08",
       "text": "souvenir",
       "ru": "сувенир",
+      "kk": "кәдесый",
       "audio": "en/2-19/w08.mp3"
     },
     {
       "id": "en-2-19-w09",
       "text": "tour",
       "ru": "экскурсия",
+      "kk": "экскурсия",
       "audio": "en/2-19/w09.mp3"
     },
     {
       "id": "en-2-19-w10",
       "text": "relax",
       "ru": "отдыхать",
+      "kk": "демалу",
       "audio": "en/2-19/w10.mp3"
     },
     {
       "id": "en-2-19-w11",
       "text": "hot",
       "ru": "жаркий",
+      "kk": "ыстық",
       "audio": "en/2-19/w11.mp3"
     },
     {
       "id": "en-2-19-w12",
       "text": "ocean",
       "ru": "океан",
+      "kk": "мұхит",
       "audio": "en/2-19/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Хочу в отпуск (1/2): скажите о желании отдохнуть на пляже:",
+          "prompt_kk": "Демалысқа барғым келеді (1/2): жағажайда демалғыңыз келетінін айтыңыз:",
           "target_text": "I want to go on vacation. I would like to relax on the beach.",
           "translation_ru": "Я хочу поехать в отпуск. Я бы хотел отдохнуть на пляже.",
+          "translation_kk": "Мен демалысқа барғым келеді. Жағажайда демалғым келер еді.",
           "explain_ru": "Go on vacation — поехать в отпуск; relax on the beach — отдыхать на пляже.",
+          "explain_kk": "Go on vacation — демалысқа бару; relax on the beach — жағажайда демалу.",
           "audio": "en/2-19/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Хочу в отпуск (2/2): расскажите, что вы кладёте в багаж:",
+          "prompt_kk": "Демалысқа барғым келеді (2/2): жүгіңізге не салып жатқаныңызды айтыңыз:",
           "target_text": "I pack my swimsuit and sunscreen.",
           "translation_ru": "Я упаковываю купальник и крем от загара.",
+          "translation_kk": "Мен шомылу киімімді және күннен қорғайтын кремді саламын.",
           "explain_ru": "Swimsuit — купальник; sunscreen — крем от загара.",
+          "explain_kk": "Swimsuit — шомылу киімі; sunscreen — күннен қорғайтын крем.",
           "audio": "en/2-19/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы плаваете в море каждое утро:",
+          "prompt_kk": "Күн сайын таңертең теңізде жүзетініңізді айтыңыз:",
           "target_text": "We swim in the sea every morning.",
           "translation_ru": "Мы плаваем в море каждое утро.",
+          "translation_kk": "Біз күн сайын таңертең теңізде жүземіз.",
           "explain_ru": "In the sea — в море (с артиклем the).",
+          "explain_kk": "In the sea — теңізде (the артиклімен).",
           "audio": "en/2-19/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите океан:",
+          "prompt_kk": "Мұхитты сипаттаңыз:",
           "target_text": "The ocean is big and beautiful.",
           "translation_ru": "Океан большой и красивый.",
+          "translation_kk": "Мұхит үлкен әрі әдемі.",
           "explain_ru": "Ocean — океан (произносится [ˈoʊʃən]).",
+          "explain_kk": "Ocean — мұхит ([ˈoʊʃən] деп айтылады).",
           "audio": "en/2-19/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что на острове сегодня жарко:",
+          "prompt_kk": "Бүгін аралда ыстық екенін айтыңыз:",
           "target_text": "It is hot on the island today.",
           "translation_ru": "Сегодня на острове жарко.",
+          "translation_kk": "Бүгін аралда ыстық.",
           "explain_ru": "В слове island буква s не читается: [ˈaɪlənd].",
+          "explain_kk": "Island сөзінде s әрпі оқылмайды: [ˈaɪlənd].",
           "audio": "en/2-19/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, где находится курорт:",
+          "prompt_kk": "Курорттың қайда орналасқанын айтыңыз:",
           "target_text": "Our resort is near the beach.",
           "translation_ru": "Наш курорт рядом с пляжем.",
+          "translation_kk": "Біздің курорт жағажайдың жанында.",
           "explain_ru": "Resort — курорт; near the beach — рядом с пляжем.",
+          "explain_kk": "Resort — курорт; near the beach — жағажайдың жанында.",
           "audio": "en/2-19/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш чемодан большой и готов:",
+          "prompt_kk": "Чемоданыңыз үлкен әрі дайын екенін айтыңыз:",
           "target_text": "My suitcase is big and ready.",
           "translation_ru": "Мой чемодан большой и готов.",
+          "translation_kk": "Менің чемоданым үлкен әрі дайын.",
           "explain_ru": "Suitcase — чемодан; ready — готов.",
+          "explain_kk": "Suitcase — чемодан; ready — дайын.",
           "audio": "en/2-19/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что хотите сувенир с экскурсии:",
+          "prompt_kk": "Экскурсиядан кәдесый алғыңыз келетінін айтыңыз:",
           "target_text": "I want a souvenir from the tour.",
           "translation_ru": "Я хочу сувенир с экскурсии.",
+          "translation_kk": "Мен экскурсиядан кәдесый алғым келеді.",
           "explain_ru": "Souvenir — сувенир; tour — экскурсия.",
+          "explain_kk": "Souvenir — кәдесый; tour — экскурсия.",
           "audio": "en/2-19/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "На остров (1/2): прослушайте запись и ответьте, куда едут герои (weather — погода, stay — останавливаться):",
+          "prompt_kk": "Аралға (1/2): жазбаны тыңдап, кейіпкерлердің қайда бара жатқанына жауап беріңіз (weather — ауа райы, stay — тоқтау):",
           "transcript": "We go to an island. The weather is hot. We stay at a small resort for one week.",
-          "options": ["на остров", "в старый город", "в университет", "на озеро"],
+          "options": [
+            "на остров",
+            "в старый город",
+            "в университет",
+            "на озеро"
+          ],
+          "options_kk": [
+            "аралға",
+            "ескі қалаға",
+            "университетке",
+            "көлге"
+          ],
           "correct_index": 0,
           "explain_ru": "We go to an island — Мы едем на остров.",
+          "explain_kk": "We go to an island — Біз аралға барамыз.",
           "audio": "en/2-19/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "На остров (2/2): на какой срок они едут?",
+          "prompt_kk": "Аралға (2/2): олар қанша уақытқа барады?",
           "transcript": "We go to an island. The weather is hot. We stay at a small resort for one week.",
-          "options": ["на неделю", "на два дня", "на две недели", "на вечер"],
+          "options": [
+            "на неделю",
+            "на два дня",
+            "на две недели",
+            "на вечер"
+          ],
+          "options_kk": [
+            "бір аптаға",
+            "екі күнге",
+            "екі аптаға",
+            "бір кешке"
+          ],
           "correct_index": 0,
           "explain_ru": "For one week — на одну неделю.",
+          "explain_kk": "For one week — бір аптаға.",
           "audio": "en/2-19/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда говорящий едет в отпуск на следующей неделе?",
+          "prompt_kk": "Сөйлеуші келесі аптада демалысқа қайда барады?",
           "transcript": "Next week I go on vacation to the sea.",
-          "options": ["на море", "в музей", "в офис", "в парк"],
+          "options": [
+            "на море",
+            "в музей",
+            "в офис",
+            "в парк"
+          ],
+          "options_kk": [
+            "теңізге",
+            "мұражайға",
+            "кеңсеге",
+            "саябаққа"
+          ],
           "correct_index": 0,
           "explain_ru": "Go on vacation to the sea — поехать в отпуск на море.",
+          "explain_kk": "Go on vacation to the sea — теңізге демалысқа бару.",
           "audio": "en/2-19/ls-03.mp3"
         },
         {
@@ -206,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорящий описывает как очень большое?",
+          "prompt_kk": "Сөйлеуші нені өте үлкен деп сипаттайды?",
           "transcript": "The ocean is very big. The beach is quiet and nice.",
-          "options": ["океан", "чемодан", "отель", "курорт"],
+          "options": [
+            "океан",
+            "чемодан",
+            "отель",
+            "курорт"
+          ],
+          "options_kk": [
+            "мұхитты",
+            "чемоданды",
+            "қонақүйді",
+            "курортты"
+          ],
           "correct_index": 0,
           "explain_ru": "The ocean is very big — Океан очень большой.",
+          "explain_kk": "The ocean is very big — Мұхит өте үлкен.",
           "audio": "en/2-19/ls-04.mp3"
         },
         {
@@ -217,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна кладёт в чемодан?",
+          "prompt_kk": "Анна чемоданына не салады?",
           "transcript": "Anna packs her suitcase. She takes a swimsuit, a hat and sunscreen.",
           "options": [
             "купальник, шляпу и крем от загара",
@@ -224,8 +314,15 @@
             "книги, тетрадь и компьютер",
             "плед, мяч и бутерброд"
           ],
+          "options_kk": [
+            "шомылу киімін, қалпақ пен күннен қорғайтын крем",
+            "пальто, жемпір мен шұлық",
+            "кітаптар, дәптер мен компьютер",
+            "плед, доп пен бутерброд"
+          ],
           "correct_index": 0,
           "explain_ru": "Swimsuit (купальник), hat (шляпа), sunscreen (крем от загара).",
+          "explain_kk": "Swimsuit (шомылу киімі), hat (қалпақ), sunscreen (күннен қорғайтын крем).",
           "audio": "en/2-19/ls-05.mp3"
         },
         {
@@ -233,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где семья хочет отдохнуть?",
+          "prompt_kk": "Отбасы қайда демалғысы келеді?",
           "transcript": "Our family wants to relax at a small resort near the sea.",
           "options": [
             "на маленьком курорте у моря",
@@ -240,8 +338,15 @@
             "в центре у площади",
             "в парке у озера"
           ],
+          "options_kk": [
+            "теңіз жанындағы шағын курортта",
+            "үлкен қалада",
+            "орталықта, алаңның жанында",
+            "көл жанындағы саябақта"
+          ],
           "correct_index": 0,
           "explain_ru": "At a small resort near the sea — на маленьком курорте у моря.",
+          "explain_kk": "At a small resort near the sea — теңіз жанындағы шағын курортта.",
           "audio": "en/2-19/ls-06.mp3"
         },
         {
@@ -249,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть у Тома для мамы после экскурсии?",
+          "prompt_kk": "Экскурсиядан кейін Томда анасына арналған не бар?",
           "transcript": "After the tour, Tom has a nice souvenir for his mother.",
-          "options": ["сувенир", "билет", "карта", "паспорт"],
+          "options": [
+            "сувенир",
+            "билет",
+            "карта",
+            "паспорт"
+          ],
+          "options_kk": [
+            "кәдесый",
+            "билет",
+            "карта",
+            "төлқұжат"
+          ],
           "correct_index": 0,
           "explain_ru": "After the tour — после экскурсии; souvenir — сувенир.",
+          "explain_kk": "After the tour — экскурсиядан кейін; souvenir — кәдесый.",
           "audio": "en/2-19/ls-07.mp3"
         },
         {
@@ -260,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "It is hot on the beach.",
-          "accepted": ["It is hot on the beach."],
+          "accepted": [
+            "It is hot on the beach."
+          ],
           "explain_ru": "It is hot on the beach — На пляже жарко.",
+          "explain_kk": "It is hot on the beach — Жағажайда ыстық.",
           "audio": "en/2-19/ls-08.mp3"
         }
       ]
@@ -274,10 +396,23 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я хочу отдохнуть на пляже»:",
+          "prompt_kk": "Текшелер: «Мен жағажайда демалғым келеді» сөйлемін құрастырыңыз:",
           "source_text": "Я хочу отдохнуть на пляже.",
-          "bank": ["relax", "want", "to", "I", "beach", "on", "the"],
-          "accepted": ["I want to relax on the beach"],
+          "source_text_kk": "Мен жағажайда демалғым келеді.",
+          "bank": [
+            "relax",
+            "want",
+            "to",
+            "I",
+            "beach",
+            "on",
+            "the"
+          ],
+          "accepted": [
+            "I want to relax on the beach"
+          ],
           "explain_ru": "I want to relax (я хочу отдохнуть) + on the beach (на пляже).",
+          "explain_kk": "I want to relax (мен демалғым келеді) + on the beach (жағажайда).",
           "audio": null
         },
         {
@@ -285,9 +420,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее: выберите слово, которое не относится к природе и воде:",
-          "items": ["beach", "sea", "island", "suitcase"],
+          "prompt_kk": "Артығын тап: табиғат пен суға қатысы жоқ сөзді таңдаңыз:",
+          "items": [
+            "beach",
+            "sea",
+            "island",
+            "suitcase"
+          ],
           "odd_index": 3,
           "explain_ru": "Suitcase — чемодан (предмет багажа), а beach, sea и island — природные места.",
+          "explain_kk": "Suitcase — чемодан (жүк заты), ал beach, sea және island — табиғи орындар.",
           "audio": null
         },
         {
@@ -295,9 +437,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите ошибку в глаголе и напишите правильное предложение:",
+          "prompt_kk": "Қатені түзет: етістіктегі қатені тауып, дұрыс сөйлемді жазыңыз:",
           "buggy_text": "We goes to the sea.",
-          "accepted": ["We go to the sea."],
+          "accepted": [
+            "We go to the sea."
+          ],
           "explain_ru": "С местоимением we окончание -es не нужно: We go to the sea.",
+          "explain_kk": "We есімдігімен -es жалғауы қажет емес: We go to the sea.",
           "audio": null
         },
         {
@@ -305,13 +451,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова об отпуске с переводом:",
+          "prompt_kk": "Демалыс туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "vacation", "right": "отпуск" },
-            { "left": "resort", "right": "курорт" },
-            { "left": "island", "right": "остров" },
-            { "left": "ocean", "right": "океан" }
+            {
+              "left": "vacation",
+              "right": "отпуск"
+            },
+            {
+              "left": "resort",
+              "right": "курорт"
+            },
+            {
+              "left": "island",
+              "right": "остров"
+            },
+            {
+              "left": "ocean",
+              "right": "океан"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "vacation",
+              "right": "демалыс"
+            },
+            {
+              "left": "resort",
+              "right": "курорт"
+            },
+            {
+              "left": "island",
+              "right": "арал"
+            },
+            {
+              "left": "ocean",
+              "right": "мұхит"
+            }
           ],
           "explain_ru": "Vacation — отпуск, resort — курорт, island — остров, ocean — океан.",
+          "explain_kk": "Vacation — демалыс, resort — курорт, island — арал, ocean — мұхит.",
           "audio": null
         },
         {
@@ -319,13 +497,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вещи и занятия в отпуске с переводом:",
+          "prompt_kk": "Демалыстағы заттар мен іс-әрекеттерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "swimsuit", "right": "купальник" },
-            { "left": "suitcase", "right": "чемодан" },
-            { "left": "souvenir", "right": "сувенир" },
-            { "left": "tour", "right": "экскурсия" }
+            {
+              "left": "swimsuit",
+              "right": "купальник"
+            },
+            {
+              "left": "suitcase",
+              "right": "чемодан"
+            },
+            {
+              "left": "souvenir",
+              "right": "сувенир"
+            },
+            {
+              "left": "tour",
+              "right": "экскурсия"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "swimsuit",
+              "right": "шомылу киімі"
+            },
+            {
+              "left": "suitcase",
+              "right": "чемодан"
+            },
+            {
+              "left": "souvenir",
+              "right": "кәдесый"
+            },
+            {
+              "left": "tour",
+              "right": "экскурсия"
+            }
           ],
           "explain_ru": "Swimsuit — купальник, suitcase — чемодан, souvenir — сувенир, tour — экскурсия.",
+          "explain_kk": "Swimsuit — шомылу киімі, suitcase — чемодан, souvenir — кәдесый, tour — экскурсия.",
           "audio": null
         },
         {
@@ -333,10 +543,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Остров жаркий»:",
+          "prompt_kk": "«Арал ыстық» сөйлемін құрастырыңыз:",
           "source_text": "Остров жаркий.",
-          "bank": ["island", "hot", "is", "the"],
-          "accepted": ["The island is hot"],
+          "source_text_kk": "Арал ыстық.",
+          "bank": [
+            "island",
+            "hot",
+            "is",
+            "the"
+          ],
+          "accepted": [
+            "The island is hot"
+          ],
           "explain_ru": "The island is hot — Остров жаркий.",
+          "explain_kk": "The island is hot — Арал ыстық.",
           "audio": null
         },
         {
@@ -344,9 +564,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "He relax on vacation.",
-          "accepted": ["He relaxes on vacation."],
+          "accepted": [
+            "He relaxes on vacation."
+          ],
           "explain_ru": "После he к глаголу на -x добавляется -es: He relaxes on vacation.",
+          "explain_kk": "He есімдігінен кейін -x әрпіне аяқталатын етістікке -es жалғанады: He relaxes on vacation.",
           "audio": null
         },
         {
@@ -354,9 +578,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите пропущенное слово «океан» по-английски:",
+          "prompt_kk": "Қалып қойған «мұхит» сөзін ағылшынша толықтырыңыз:",
           "source_text": "We go to the ___ (океан).",
-          "accepted": ["ocean"],
+          "source_text_kk": "We go to the ___ (мұхит).",
+          "accepted": [
+            "ocean"
+          ],
           "explain_ru": "Ocean — океан.",
+          "explain_kk": "Ocean — мұхит.",
           "audio": null
         }
       ]
@@ -368,27 +597,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Чемодан Марии: прочитайте текст и ответьте на вопросы (buy — покупать, join — присоединиться):",
+          "prompt_kk": "Марияның чемоданы: мәтінді оқып, сұрақтарға жауап беріңіз (buy — сатып алу, join — қосылу):",
           "passage": "Maria packs her suitcase: a swimsuit, a hat and sunscreen. She wants to buy souvenirs and join a tour.",
           "questions": [
             {
               "question_ru": "Что Мария кладёт в чемодан?",
+              "question_kk": "Мария чемоданына не салады?",
               "options": [
                 "купальник, шляпу и крем от загара",
                 "куртку, джинсы и туфли",
                 "паспорт, карту и билет",
                 "книгу, тетрадь и полотенце"
               ],
+              "options_kk": [
+                "шомылу киімін, қалпақ пен күннен қорғайтын крем",
+                "күртеше, джинсы мен аяқ киім",
+                "төлқұжат, карта мен билет",
+                "кітап, дәптер мен сүлгі"
+              ],
               "correct_index": 0,
-              "accepted": ["купальник, шляпу и крем от загара", "купальник, шляпу, крем"]
+              "accepted": [
+                "купальник, шляпу и крем от загара",
+                "купальник, шляпу, крем"
+              ],
+              "accepted_kk": [
+                "шомылу киімін, қалпақ пен күннен қорғайтын крем",
+                "шомылу киімі, қалпақ, крем"
+              ]
             },
             {
               "question_ru": "Что Мария хочет купить?",
-              "options": ["сувениры", "цветы", "фрукты", "одежду"],
+              "question_kk": "Мария не сатып алғысы келеді?",
+              "options": [
+                "сувениры",
+                "цветы",
+                "фрукты",
+                "одежду"
+              ],
+              "options_kk": [
+                "кәдесыйлар",
+                "гүлдер",
+                "жемістер",
+                "киім"
+              ],
               "correct_index": 0,
-              "accepted": ["сувениры", "souvenirs"]
+              "accepted": [
+                "сувениры",
+                "souvenirs"
+              ],
+              "accepted_kk": [
+                "кәдесыйлар",
+                "souvenirs"
+              ]
             }
           ],
           "explain_ru": "A swimsuit, a hat and sunscreen — купальник, шляпа и крем от загара; buy souvenirs — купить сувениры.",
+          "explain_kk": "A swimsuit, a hat and sunscreen — шомылу киімі, қалпақ және күннен қорғайтын крем; buy souvenirs — кәдесыйлар сатып алу.",
           "audio": null
         },
         {
@@ -396,10 +660,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «vacation»:",
+          "prompt_kk": "«vacation» сөзінің аудармасын таңдаңыз:",
           "question_text": "vacation",
-          "options": ["отпуск", "экскурсия", "курорт", "чемодан"],
+          "options": [
+            "отпуск",
+            "экскурсия",
+            "курорт",
+            "чемодан"
+          ],
+          "options_kk": [
+            "демалыс",
+            "экскурсия",
+            "курорт",
+            "чемодан"
+          ],
           "correct_index": 0,
           "explain_ru": "Vacation — отпуск.",
+          "explain_kk": "Vacation — демалыс.",
           "audio": null
         },
         {
@@ -407,10 +684,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «resort»:",
+          "prompt_kk": "«resort» сөзінің аудармасын таңдаңыз:",
           "question_text": "resort",
-          "options": ["курорт", "пляж", "остров", "море"],
+          "options": [
+            "курорт",
+            "пляж",
+            "остров",
+            "море"
+          ],
+          "options_kk": [
+            "курорт",
+            "жағажай",
+            "арал",
+            "теңіз"
+          ],
           "correct_index": 0,
           "explain_ru": "Resort — курорт.",
+          "explain_kk": "Resort — курорт.",
           "audio": null
         },
         {
@@ -418,10 +708,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «souvenir»:",
+          "prompt_kk": "«souvenir» сөзінің аудармасын таңдаңыз:",
           "question_text": "souvenir",
-          "options": ["сувенир", "купальник", "чемодан", "отпуск"],
+          "options": [
+            "сувенир",
+            "купальник",
+            "чемодан",
+            "отпуск"
+          ],
+          "options_kk": [
+            "кәдесый",
+            "шомылу киімі",
+            "чемодан",
+            "демалыс"
+          ],
           "correct_index": 0,
           "explain_ru": "Souvenir — сувенир.",
+          "explain_kk": "Souvenir — кәдесый.",
           "audio": null
         },
         {
@@ -429,10 +732,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tour»:",
+          "prompt_kk": "«tour» сөзінің аудармасын таңдаңыз:",
           "question_text": "tour",
-          "options": ["экскурсия", "остров", "океан", "курорт"],
+          "options": [
+            "экскурсия",
+            "остров",
+            "океан",
+            "курорт"
+          ],
+          "options_kk": [
+            "экскурсия",
+            "арал",
+            "мұхит",
+            "курорт"
+          ],
           "correct_index": 0,
           "explain_ru": "Tour — экскурсия, тур.",
+          "explain_kk": "Tour — экскурсия, тур.",
           "audio": null
         },
         {
@@ -440,10 +756,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «relax»:",
+          "prompt_kk": "«relax» сөзінің аудармасын таңдаңыз:",
           "question_text": "relax",
-          "options": ["отдыхать", "упаковывать", "прибывать", "уезжать"],
+          "options": [
+            "отдыхать",
+            "упаковывать",
+            "прибывать",
+            "уезжать"
+          ],
+          "options_kk": [
+            "демалу",
+            "буып-түю",
+            "келу",
+            "кету"
+          ],
           "correct_index": 0,
           "explain_ru": "Relax — отдыхать, расслабляться.",
+          "explain_kk": "Relax — демалу, тынығу.",
           "audio": null
         },
         {
@@ -451,10 +780,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «ocean»:",
+          "prompt_kk": "«ocean» сөзінің аудармасын таңдаңыз:",
           "question_text": "ocean",
-          "options": ["океан", "озеро", "море", "пляж"],
+          "options": [
+            "океан",
+            "озеро",
+            "море",
+            "пляж"
+          ],
+          "options_kk": [
+            "мұхит",
+            "көл",
+            "теңіз",
+            "жағажай"
+          ],
           "correct_index": 0,
           "explain_ru": "Ocean — океан.",
+          "explain_kk": "Ocean — мұхит.",
           "audio": null
         },
         {
@@ -462,21 +804,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ об отпуске и ответьте на вопрос:",
+          "prompt_kk": "Демалыс туралы қысқа әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "My family has a vacation next week. We go to a small island in the sea. It is hot, so we relax on the beach and swim.",
           "questions": [
             {
               "question_ru": "Где семья будет отдыхать?",
+              "question_kk": "Отбасы қайда демалады?",
               "options": [
                 "на пляже маленького острова",
                 "в шумном центре города",
                 "на озере в парке",
                 "дома в квартире"
               ],
+              "options_kk": [
+                "кішкентай аралдың жағажайында",
+                "қаланың шулы орталығында",
+                "саябақтағы көл жағасында",
+                "үйде пәтерде"
+              ],
               "correct_index": 0,
-              "accepted": ["на пляже маленького острова", "на пляже", "на острове"]
+              "accepted": [
+                "на пляже маленького острова",
+                "на пляже",
+                "на острове"
+              ],
+              "accepted_kk": [
+                "кішкентай аралдың жағажайында",
+                "жағажайда",
+                "аралда"
+              ]
             }
           ],
           "explain_ru": "We go to a small island in the sea... we relax on the beach — Мы едем на маленький остров в море и отдыхаем на пляже.",
+          "explain_kk": "We go to a small island in the sea... we relax on the beach — Біз теңіздегі кішкентай аралға барамыз да, жағажайда демаламыз.",
           "audio": null
         }
       ]

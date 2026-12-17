@@ -16,17 +16,43 @@ import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { useAppState } from '@/components/providers/app-provider';
 import type { DailyGoalXp } from '@/lib/db/dexie';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { toLocalDayString } from '@/lib/sync/merge';
 
-const GOAL_TIERS: Array<{ xp: DailyGoalXp; name: string; desc: string }> = [
-  { xp: 10, name: 'Лёгкий темп', desc: '1 мини-урок · 3–5 минут в день' },
-  { xp: 20, name: 'Оптимально', desc: '2 мини-урока · 7–10 минут в день' },
-  { xp: 30, name: 'Интенсив', desc: '3 мини-урока · 15 минут в день' },
+const GOAL_TIERS: Array<{
+  xp: DailyGoalXp;
+  name_ru: string;
+  name_kk: string;
+  desc_ru: string;
+  desc_kk: string;
+}> = [
+  {
+    xp: 10,
+    name_ru: 'Лёгкий темп',
+    name_kk: 'Жеңіл қарқын',
+    desc_ru: '1 мини-урок · 3–5 минут в день',
+    desc_kk: '1 шағын сабақ · күніне 3–5 минут',
+  },
+  {
+    xp: 20,
+    name_ru: 'Оптимально',
+    name_kk: 'Оңтайлы',
+    desc_ru: '2 мини-урока · 7–10 минут в день',
+    desc_kk: '2 шағын сабақ · күніне 7–10 минут',
+  },
+  {
+    xp: 30,
+    name_ru: 'Интенсив',
+    name_kk: 'Қарқынды',
+    desc_ru: '3 мини-урока · 15 минут в день',
+    desc_kk: '3 шағын сабақ · күніне 15 минут',
+  },
 ];
 
 export default function GoalPage() {
   const { profile, dailyActivities, dueReviews, todayXp, streakDays, setDailyGoalXp } =
     useAppState();
+  const { lang, pick } = useI18n();
   const [savedNotice, setSavedNotice] = useState<string | null>(null);
 
   const todayStr = toLocalDayString();
@@ -40,6 +66,7 @@ export default function GoalPage() {
   const pct = goalXp > 0 ? Math.min(100, Math.round((todayXp / goalXp) * 100)) : 0;
   const remainingXp = Math.max(0, goalXp - todayXp);
   const goalReached = todayXp >= goalXp;
+  const dateLocale = lang === 'kk' ? 'kk-KZ' : 'ru-RU';
 
   // Build last 7 days bar chart data
   const [ty, tm, td] = todayStr.split('-').map((n) => Number.parseInt(n, 10));
@@ -51,12 +78,12 @@ export default function GoalPage() {
       const act = activityByDay.get(dayStr);
       return {
         dayStr,
-        label: dt.toLocaleDateString('ru-RU', { weekday: 'short' }),
+        label: dt.toLocaleDateString(dateLocale, { weekday: 'short' }),
         xp: act?.xp ?? 0,
         isToday: dayStr === todayStr,
       };
     });
-  }, [activityByDay, td, tm, todayStr, ty]);
+  }, [activityByDay, dateLocale, td, tm, todayStr, ty]);
 
   const chartMax = Math.max(goalXp, ...last7Days.map((d) => d.xp), 10);
 
@@ -68,33 +95,38 @@ export default function GoalPage() {
   const quests = [
     {
       id: 'lesson',
-      title: 'Пройти хотя бы 1 урок сегодня',
+      title: pick('Пройти хотя бы 1 урок сегодня', 'Бүгін кемінде 1 сабақ өту'),
       progressText: `${Math.min(1, todayLessons)} / 1`,
       done: todayLessons >= 1 || todayXp > 0,
       href: '/lesson',
-      cta: 'К уроку',
+      cta: pick('К уроку', 'Сабаққа'),
     },
     {
       id: 'xp-goal',
-      title: `Набрать дневную цель (${goalXp} XP)`,
+      title: pick(`Набрать дневную цель (${goalXp} XP)`, `Күндік мақсатты орындау (${goalXp} XP)`),
       progressText: `${todayXp} / ${goalXp} XP`,
       done: goalReached,
       href: '/lesson',
-      cta: 'Набрать XP',
+      cta: pick('Набрать XP', 'XP жинау'),
     },
     {
       id: 'reviews',
-      title: 'Закрыть срочные повторения на сегодня',
-      progressText: dueReviews.length === 0 ? 'Готово' : `Осталось: ${dueReviews.length}`,
+      title: pick('Закрыть срочные повторения на сегодня', 'Бүгінгі шұғыл қайталауларды аяқтау'),
+      progressText:
+        dueReviews.length === 0
+          ? pick('Готово', 'Дайын')
+          : pick(`Осталось: ${dueReviews.length}`, `Қалғаны: ${dueReviews.length}`),
       done: dueReviews.length === 0,
       href: '/review',
-      cta: 'Повторить',
+      cta: pick('Повторить', 'Қайталау'),
     },
   ];
 
   const handleSelectGoal = async (xp: DailyGoalXp) => {
     await setDailyGoalXp(xp);
-    setSavedNotice(`Дневная цель обновлена: ${xp} XP в день`);
+    setSavedNotice(
+      pick(`Дневная цель обновлена: ${xp} XP в день`, `Күндік мақсат жаңартылды: күніне ${xp} XP`),
+    );
     setTimeout(() => setSavedNotice(null), 2600);
   };
 
@@ -103,17 +135,17 @@ export default function GoalPage() {
       <div className="flex items-center justify-between gap-2 text-sm">
         <Link
           href="/"
-          className="inline-flex items-center gap-1.5 font-bold text-[#0D7C7B] hover:underline dark:text-[#4DD0CE]"
+          className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[#0D7C7B] hover:underline dark:text-[#4DD0CE]"
         >
           <ArrowLeft className="h-4 w-4" strokeWidth={2.3} />
-          <span>Назад к карте уроков</span>
+          <span>{pick('Назад к карте уроков', 'Сабақтар картасына оралу')}</span>
         </Link>
         <Link
           href="/streak"
-          className="inline-flex items-center gap-1 text-xs font-bold text-[#5C636B] hover:text-[#1E242B] dark:text-[#A8B0B8] dark:hover:text-[#F1ECE4]"
+          className="inline-flex min-h-11 items-center gap-1 text-xs font-bold text-[#5C636B] hover:text-[#1E242B] dark:text-[#A8B0B8] dark:hover:text-[#F1ECE4]"
         >
           <Flame className="h-3.5 w-3.5 text-[#E06D3B]" strokeWidth={2.3} />
-          <span>Серия: {streakDays} дн.</span>
+          <span>{pick(`Серия: ${streakDays} дн.`, `Серия: ${streakDays} күн`)}</span>
         </Link>
       </div>
 
@@ -149,7 +181,7 @@ export default function GoalPage() {
                   {todayXp}
                 </span>
                 <span className="text-[11px] font-bold text-[#5C636B] dark:text-[#A8B0B8]">
-                  из {goalXp} XP
+                  {pick(`из ${goalXp} XP`, `/ ${goalXp} XP`)}
                 </span>
               </div>
             </div>
@@ -159,12 +191,12 @@ export default function GoalPage() {
                 {goalReached ? (
                   <>
                     <Trophy className="h-3.5 w-3.5" strokeWidth={2.3} />
-                    <span>Цель дня выполнена!</span>
+                    <span>{pick('Цель дня выполнена!', 'Күндік мақсат орындалды!')}</span>
                   </>
                 ) : (
                   <>
                     <Zap className="h-3.5 w-3.5" strokeWidth={2.3} />
-                    <span>Цель на сегодня</span>
+                    <span>{pick('Цель на сегодня', 'Бүгінгі мақсат')}</span>
                   </>
                 )}
               </div>
@@ -172,24 +204,33 @@ export default function GoalPage() {
               <h1 className="mt-2 font-display text-2xl font-extrabold text-[#1E242B] sm:text-3xl dark:text-[#F1ECE4]">
                 {goalReached
                   ? todayXp > goalXp
-                    ? `Сверх плана: +${todayXp - goalXp} XP`
-                    : 'Отличный темп сегодня!'
-                  : `Осталось ${remainingXp} XP`}
+                    ? pick(
+                        `Сверх плана: +${todayXp - goalXp} XP`,
+                        `Жоспардан тыс: +${todayXp - goalXp} XP`,
+                      )
+                    : pick('Отличный темп сегодня!', 'Бүгінгі қарқыныңыз тамаша!')
+                  : pick(`Осталось ${remainingXp} XP`, `${remainingXp} XP қалды`)}
               </h1>
               <p className="mt-1 text-sm text-[#5C636B] dark:text-[#A8B0B8]">
                 {goalReached
-                  ? 'Вы уже выполнили дневную норму. Можно закрепить слова или отдохнуть до завтра.'
-                  : 'Каждый завершённый навык даёт +10 XP и укрепляет привычку.'}
+                  ? pick(
+                      'Вы уже выполнили дневную норму. Можно закрепить слова или отдохнуть до завтра.',
+                      'Сіз күндік межені орындадыңыз. Сөздерді бекітуге немесе ертеңге дейін демалуға болады.',
+                    )
+                  : pick(
+                      'Каждый завершённый навык даёт +10 XP и укрепляет привычку.',
+                      'Әр аяқталған дағды +10 XP береді және дағдыны нығайтады.',
+                    )}
               </p>
             </div>
           </div>
 
           <Link
             href="/lesson"
-            className="btn-3d inline-flex shrink-0 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
+            className="btn-3d inline-flex min-h-11 shrink-0 items-center gap-2 rounded-2xl border-b-4 border-[#085453] bg-[#0D7C7B] px-5 py-3 text-sm font-extrabold text-[#FFFDF9] hover:bg-[#0A6766] dark:border-[#1B7D7C] dark:bg-[#2BB3B1] dark:text-[#14191F]"
           >
             <Sparkles className="h-4 w-4" strokeWidth={2.3} />
-            <span>К уроку</span>
+            <span>{pick('К уроку', 'Сабаққа')}</span>
             <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
           </Link>
         </div>
@@ -202,7 +243,7 @@ export default function GoalPage() {
             <Target className="h-4 w-4" strokeWidth={2.2} />
           </span>
           <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-            Задачи на сегодня
+            {pick('Задачи на сегодня', 'Бүгінгі тапсырмалар')}
           </h2>
         </div>
 
@@ -239,7 +280,7 @@ export default function GoalPage() {
               {!q.done && (
                 <Link
                   href={q.href}
-                  className="btn-3d inline-flex items-center gap-1 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-extrabold text-[#0D7C7B] hover:border-[#0D7C7B]/50 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#4DD0CE]"
+                  className="btn-3d inline-flex min-h-10 items-center gap-1 rounded-xl border border-b-2 border-[#DDD2C3] bg-[#FFFDF9] px-3 py-1.5 text-xs font-extrabold text-[#0D7C7B] hover:border-[#0D7C7B]/50 dark:border-[#36414D] dark:bg-[#1C232B] dark:text-[#4DD0CE]"
                 >
                   <span>{q.cta}</span>
                   <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
@@ -258,11 +299,11 @@ export default function GoalPage() {
               <Zap className="h-4 w-4" strokeWidth={2.2} />
             </span>
             <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-              Опыт за последние 7 дней
+              {pick('Опыт за последние 7 дней', 'Соңғы 7 күндегі тәжірибе')}
             </h2>
           </div>
           <span className="text-xs font-bold text-[#5C636B] dark:text-[#A8B0B8]">
-            Цель: {goalXp} XP/день
+            {pick(`Цель: ${goalXp} XP/день`, `Мақсат: күніне ${goalXp} XP`)}
           </span>
         </div>
 
@@ -318,7 +359,7 @@ export default function GoalPage() {
               <RotateCw className="h-4 w-4" strokeWidth={2.2} />
             </span>
             <h2 className="font-display text-lg font-extrabold text-[#1E242B] dark:text-[#F1ECE4]">
-              Изменить цель дня
+              {pick('Изменить цель дня', 'Күндік мақсатты өзгерту')}
             </h2>
           </div>
           {savedNotice && (
@@ -357,10 +398,10 @@ export default function GoalPage() {
                   )}
                 </div>
                 <div className="mt-1 text-xs font-extrabold text-[#0D7C7B] dark:text-[#4DD0CE]">
-                  {tier.name}
+                  {pick(tier.name_ru, tier.name_kk)}
                 </div>
                 <div className="mt-0.5 text-[11px] text-[#5C636B] dark:text-[#A8B0B8]">
-                  {tier.desc}
+                  {pick(tier.desc_ru, tier.desc_kk)}
                 </div>
               </button>
             );

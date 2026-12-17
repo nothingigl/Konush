@@ -1,5 +1,5 @@
 const HAS_LATIN = /[A-Za-zÇçĞğİıÖöŞşÜü]/;
-const HAS_CYRILLIC = /[А-Яа-яЁё]/;
+const HAS_CYRILLIC = /[А-Яа-яЁёӘәҒғҚқҢңӨөҰұҮүҺһІі]/;
 
 /**
  * Removes cross-script parenthetical translation hints from exercise option labels.

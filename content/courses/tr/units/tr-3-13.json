@@ -5,6 +5,7 @@
   "order": 13,
   "slug": "3-13-past-habits",
   "title_ru": "Привычки в прошлом (-ardım/-erdim)",
+  "title_kk": "Өткен шақтағы әдеттер (-ardım/-erdim)",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-13-w01",
       "text": "çocukken",
       "ru": "в детстве",
+      "kk": "бала кезде",
       "audio": "tr/3-13/w01.mp3"
     },
     {
       "id": "tr-3-13-w02",
       "text": "gençken",
       "ru": "в молодости",
+      "kk": "жас кезде",
       "audio": "tr/3-13/w02.mp3"
     },
     {
       "id": "tr-3-13-w03",
       "text": "eskiden",
       "ru": "раньше",
+      "kk": "бұрын",
       "audio": "tr/3-13/w03.mp3"
     },
     {
       "id": "tr-3-13-w04",
       "text": "her yaz",
       "ru": "каждое лето",
+      "kk": "әр жазда",
       "audio": "tr/3-13/w04.mp3"
     },
     {
       "id": "tr-3-13-w05",
       "text": "hafta sonları",
       "ru": "по выходным",
+      "kk": "демалыс күндері",
       "audio": "tr/3-13/w05.mp3"
     },
     {
       "id": "tr-3-13-w06",
       "text": "bahçe",
       "ru": "сад",
+      "kk": "бақша (бақ)",
       "audio": "tr/3-13/w06.mp3"
     },
     {
       "id": "tr-3-13-w07",
       "text": "oyuncak",
       "ru": "игрушка",
+      "kk": "ойыншық",
       "audio": "tr/3-13/w07.mp3"
     },
     {
       "id": "tr-3-13-w08",
       "text": "top",
       "ru": "мяч",
+      "kk": "доп",
       "audio": "tr/3-13/w08.mp3"
     },
     {
       "id": "tr-3-13-w09",
       "text": "masal",
       "ru": "сказка",
+      "kk": "ертегі",
       "audio": "tr/3-13/w09.mp3"
     },
     {
       "id": "tr-3-13-w10",
       "text": "bisiklet",
       "ru": "велосипед",
+      "kk": "велосипед",
       "audio": "tr/3-13/w10.mp3"
     },
     {
       "id": "tr-3-13-w11",
       "text": "mahalle",
       "ru": "район, двор",
+      "kk": "аудан, аула (махалла)",
       "audio": "tr/3-13/w11.mp3"
     },
     {
       "id": "tr-3-13-w12",
       "text": "oyun",
       "ru": "игра",
+      "kk": "ойын",
       "audio": "tr/3-13/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Машина времени (1/2): расскажите вслух о детстве:",
+          "prompt_kk": "Уақыт машинасы (1/2): балалық шағыңыз туралы дауыстап айтып беріңіз:",
           "target_text": "Çocukken bahçede oynardım. Her yaz köye giderdim.",
           "translation_ru": "В детстве я играл в саду. Каждое лето я ездил в деревню.",
+          "translation_kk": "Бала кезде бақшада ойнайтынмын. Әр жазда ауылға баратынмын.",
           "explain_ru": "Форма аориста прошедшего времени (-ardım/-erdim) обозначает регулярные привычки в прошлом.",
+          "explain_kk": "Бұрынғы дағдылы өткен шақ (-ardım/-erdim) өткендегі тұрақты әдеттерді білдіреді (қазақша «-атынмын/-етінмін» сияқты).",
           "audio": "tr/3-13/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Машина времени (2/2): расскажите о выходных в детстве:",
+          "prompt_kk": "Уақыт машинасы (2/2): бала кездегі демалыс күндері туралы айтыңыз:",
           "target_text": "Hafta sonları bisiklete binerdim.",
           "translation_ru": "По выходным я катался на велосипеде.",
+          "translation_kk": "Демалыс күндері велосипед тебетінмін.",
           "explain_ru": "Hafta sonları — по выходным, bisiklete binmek — кататься на велосипеде.",
+          "explain_kk": "Hafta sonları — демалыс күндері, bisiklete binmek — велосипед тебу (велосипедке міну).",
           "audio": "tr/3-13/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что раньше вы каждый вечер слушали сказки:",
+          "prompt_kk": "Бұрын әр кеш сайын ертегі тыңдайтыныңызды айтыңыз:",
           "target_text": "Eskiden her akşam masal dinlerdim.",
           "translation_ru": "Раньше я каждый вечер слушал сказки.",
+          "translation_kk": "Бұрын әр кеш сайын ертегі тыңдайтынмын.",
           "explain_ru": "Eskiden — раньше, masal — сказка, dinlerdim — я слушал (обычно).",
+          "explain_kk": "Eskiden — бұрын, masal — ертегі, dinlerdim — тыңдайтынмын (әдетте).",
           "audio": "tr/3-13/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в детстве вы играли в игры во дворе:",
+          "prompt_kk": "Бала кезде аулада ойын ойнайтыныңызды айтыңыз:",
           "target_text": "Çocukken mahallede oyun oynardık.",
           "translation_ru": "В детстве мы играли в игры во дворе.",
+          "translation_kk": "Бала кезде аулада ойын ойнайтынбыз.",
           "explain_ru": "Mahalle — район, двор; oyun — игра; oynardık — мы играли.",
+          "explain_kk": "Mahalle — аудан, аула; oyun — ойын; oynardık — ойнайтынбыз.",
           "audio": "tr/3-13/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о дедушке в молодости:",
+          "prompt_kk": "Атаңыздың жас кезі туралы айтып беріңіз:",
           "target_text": "Dedem gençken her sabah erken kalkardı.",
           "translation_ru": "Мой дедушка в молодости каждое утро вставал рано.",
+          "translation_kk": "Атам жас кезінде әр таң сайын ерте тұратын.",
           "explain_ru": "Gençken — в молодости (genç + суффикс -ken «когда был...»).",
+          "explain_kk": "Gençken — жас кезде (genç + -ken «болған кезде» жұрнағы).",
           "audio": "tr/3-13/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что раньше у вас было много игрушек:",
+          "prompt_kk": "Бұрын ойыншық көп болғанын айтыңыз:",
           "target_text": "Eskiden çok oyuncak vardı.",
           "translation_ru": "Раньше было много игрушек.",
+          "translation_kk": "Бұрын ойыншық көп болатын.",
           "explain_ru": "Oyuncak — игрушка, vardı — было.",
+          "explain_kk": "Oyuncak — ойыншық, vardı — бар еді (болатын).",
           "audio": "tr/3-13/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что летом вы играли с мячом в саду:",
+          "prompt_kk": "Жазда бақшада доп ойнайтыныңызды айтыңыз:",
           "target_text": "Her yaz bahçede top oynardım.",
           "translation_ru": "Каждое лето я играл в мяч в саду.",
+          "translation_kk": "Әр жазда бақшада доп ойнайтынмын.",
           "explain_ru": "Top — мяч, bahçede — в саду.",
+          "explain_kk": "Top — доп, bahçede — бақшада.",
           "audio": "tr/3-13/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в молодости папа ездил на работу на велосипеде:",
+          "prompt_kk": "Әкеңіз жас кезінде жұмысқа велосипедпен баратынын айтыңыз:",
           "target_text": "Babam gençken işe bisiklet ile giderdi.",
           "translation_ru": "Мой папа в молодости ездил на работу на велосипеде.",
+          "translation_kk": "Әкем жас кезінде жұмысқа велосипедпен баратын.",
           "explain_ru": "Bisiklet — велосипед, giderdi — он ездил (обычно).",
+          "explain_kk": "Bisiklet — велосипед, giderdi — баратын (әдетте).",
           "audio": "tr/3-13/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Детство Али. Прослушайте рассказ и ответьте: что Али слушал вечером?",
+          "prompt_kk": "Әлидің балалық шағы. Әңгімені тыңдап, жауап беріңіз: Әли кешке не тыңдайтын?",
           "transcript": "Ali çocukken mahallede top oynardı. Akşam anneannesinden masal dinlerdi. Her yaz dedesine giderdi.",
           "options": [
             "Сказки (masal)",
@@ -180,8 +218,15 @@
             "Новости по радио",
             "Рассказы друзей"
           ],
+          "options_kk": [
+            "Ертегі (masal)",
+            "Музыка",
+            "Радиодан жаңалықтар",
+            "Достарының әңгімелерін"
+          ],
           "correct_index": 0,
           "explain_ru": "Akşam anneannesinden masal dinlerdi — Вечером он слушал сказки от бабушки.",
+          "explain_kk": "Akşam anneannesinden masal dinlerdi — Кешке нағашы әжесінен ертегі тыңдайтын.",
           "audio": "tr/3-13/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «в детстве»:",
+          "prompt_kk": "Тыңдап, «бала кезде» сөзін түрікше жазыңыз:",
           "transcript": "çocukken",
-          "accepted": ["çocukken"],
+          "accepted": [
+            "çocukken"
+          ],
           "explain_ru": "Çocukken — в детстве (çocuk + -ken, пишется с двойным k).",
+          "explain_kk": "Çocukken — бала кезде (çocuk + -ken, екі k әрпімен жазылады).",
           "audio": "tr/3-13/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «велосипед»:",
+          "prompt_kk": "Тыңдап, «велосипед» сөзін түрікше жазыңыз:",
           "transcript": "bisiklet",
-          "accepted": ["bisiklet"],
+          "accepted": [
+            "bisiklet"
+          ],
           "explain_ru": "Bisiklet — велосипед.",
+          "explain_kk": "Bisiklet — велосипед.",
           "audio": "tr/3-13/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делала Айше по выходным раньше?",
+          "prompt_kk": "Айше бұрын демалыс күндері не істейтін?",
           "transcript": "Ayşe eskiden hafta sonları bahçede kitap okurdu. Bazen oyun oynardı.",
           "options": [
             "Читала книги в саду и иногда играла",
@@ -216,8 +270,15 @@
             "Слушала сказки каждый вечер",
             "Каталась на велосипеде в школе"
           ],
+          "options_kk": [
+            "Бақшада кітап оқып, кейде ойын ойнайтын",
+            "Атасына ауылға баратын",
+            "Әр кеш сайын ертегі тыңдайтын",
+            "Мектепте велосипед тебетін"
+          ],
           "correct_index": 0,
           "explain_ru": "Hafta sonları bahçede kitap okurdu — по выходным читала книги в саду.",
+          "explain_kk": "Hafta sonları bahçede kitap okurdu — демалыс күндері бақшада кітап оқитын.",
           "audio": "tr/3-13/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «игрушка»:",
+          "prompt_kk": "Тыңдап, «ойыншық» сөзін түрікше жазыңыз:",
           "transcript": "oyuncak",
-          "accepted": ["oyuncak"],
+          "accepted": [
+            "oyuncak"
+          ],
           "explain_ru": "Oyuncak — игрушка.",
+          "explain_kk": "Oyuncak — ойыншық.",
           "audio": "tr/3-13/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «район, двор»:",
+          "prompt_kk": "Тыңдап, «аудан, аула (махалла)» сөзін түрікше жазыңыз:",
           "transcript": "mahalle",
-          "accepted": ["mahalle"],
+          "accepted": [
+            "mahalle"
+          ],
           "explain_ru": "Mahalle — район, квартал, двор (с двойным l).",
+          "explain_kk": "Mahalle — аудан, ықшамаудан, аула (екі l әрпімен).",
           "audio": "tr/3-13/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О ком и о каком времени говорится в записи?",
+          "prompt_kk": "Жазбада кім және қай уақыт туралы айтылған?",
           "transcript": "Annem gençken çok güzel masal anlatırdı ve bize küçük oyuncak alırdı.",
           "options": [
             "О маме в молодости: она рассказывала сказки и покупала игрушки",
@@ -252,8 +322,15 @@
             "О друге: он катался на велосипеде",
             "О бабушке: она работала в саду"
           ],
+          "options_kk": [
+            "Анасының жас кезі туралы: ол ертегі айтып, ойыншық сатып алып беретін",
+            "Атасының бала кезі туралы: ол доп ойнайтын",
+            "Досы туралы: ол велосипед тебетін",
+            "Әжесі туралы: ол бақшада жұмыс істейтін"
+          ],
           "correct_index": 0,
           "explain_ru": "Annem gençken — мама в молодости; masal anlatırdı — рассказывала сказки; oyuncak alırdı — покупала игрушки.",
+          "explain_kk": "Annem gençken — анам жас кезінде; masal anlatırdı — ертегі айтатын; oyuncak alırdı — ойыншық алып беретін.",
           "audio": "tr/3-13/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «раньше»:",
+          "prompt_kk": "Тыңдап, «бұрын» сөзін түрікше жазыңыз:",
           "transcript": "eskiden",
-          "accepted": ["eskiden"],
+          "accepted": [
+            "eskiden"
+          ],
           "explain_ru": "Eskiden — раньше, прежде (от eski — старый + -den).",
+          "explain_kk": "Eskiden — бұрын, ертеректе (eski — ескі + -den).",
           "audio": "tr/3-13/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Привычка в прошлом: поставьте глагол «oynamak» в форму «ben» («я играл»):",
+          "prompt_kk": "Өткен шақтағы әдет: «oynamak» етістігін «ben» жағына қойыңыз («мен ойнайтынмын»):",
           "source_text": "oynamak, ben → ?",
-          "accepted": ["oynardım", "Ben oynardım"],
+          "accepted": [
+            "oynardım",
+            "Ben oynardım"
+          ],
           "explain_ru": "Основа oyna- (на гласную) + -r + -dım → oynardım.",
+          "explain_kk": "oyna- түбірі (дауыстыға аяқталады) + -r + -dım → oynardım.",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Привычка в прошлом: поставьте глагол «gitmek» в форму «biz» («мы ходили»):",
+          "prompt_kk": "Өткен шақтағы әдет: «gitmek» етістігін «biz» жағына қойыңыз («біз баратынбыз»):",
           "source_text": "gitmek, biz → ?",
-          "accepted": ["giderdik", "Biz giderdik"],
+          "accepted": [
+            "giderdik",
+            "Biz giderdik"
+          ],
           "explain_ru": "В gitmek при присоединении гласной t озвончается в d: gid-er-dik → giderdik.",
+          "explain_kk": "gitmek етістігіне дауысты дыбыс жалғанғанда t дыбысы d болып ұяңдайды: gid-er-dik → giderdik.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Привычка в прошлом: поставьте глагол «binmek» в форму «sen» («ты садился / катался»):",
+          "prompt_kk": "Өткен шақтағы әдет: «binmek» етістігін «sen» жағына қойыңыз («сен мінетінсің / тебетінсің»):",
           "source_text": "binmek, sen → ?",
-          "accepted": ["binerdin", "Sen binerdin"],
+          "accepted": [
+            "binerdin",
+            "Sen binerdin"
+          ],
           "explain_ru": "Односложный глагол bin- принимает -er + -din → binerdin.",
+          "explain_kk": "Бір буынды bin- етістігі -er + -din қабылдайды → binerdin.",
           "audio": null
         },
         {
@@ -305,9 +401,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Привычка в прошлом: поставьте глагол «okumak» в форму «o» («он читал»):",
+          "prompt_kk": "Өткен шақтағы әдет: «okumak» етістігін «o» жағына қойыңыз («ол оқитын»):",
           "source_text": "okumak, o → ?",
-          "accepted": ["okurdu", "O okurdu"],
+          "accepted": [
+            "okurdu",
+            "O okurdu"
+          ],
           "explain_ru": "Основа oku- (на гласную) + -r + -du → okurdu.",
+          "explain_kk": "oku- түбірі (дауыстыға аяқталады) + -r + -du → okurdu.",
           "audio": null
         },
         {
@@ -315,9 +416,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Привычка в прошлом: поставьте глагол «dinlemek» в форму «onlar» («они слушали»):",
+          "prompt_kk": "Өткен шақтағы әдет: «dinlemek» етістігін «onlar» жағына қойыңыз («олар тыңдайтын»):",
           "source_text": "dinlemek, onlar → ?",
-          "accepted": ["dinlerlerdi", "Onlar dinlerlerdi"],
+          "accepted": [
+            "dinlerlerdi",
+            "Onlar dinlerlerdi"
+          ],
           "explain_ru": "Основа dinle- + -r + -ler + -di → dinlerlerdi.",
+          "explain_kk": "dinle- түбірі + -r + -ler + -di → dinlerlerdi.",
           "audio": null
         },
         {
@@ -325,9 +431,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: поставьте глагол в прошедшее привычное время («Раньше я пил много кофе»):",
+          "prompt_kk": "Қатені түзе: етістікті бұрынғы дағдылы өткен шаққа қойыңыз («Бұрын мен кофе көп ішетінмін»):",
           "buggy_text": "Eskiden çok kahve içerim.",
-          "accepted": ["Eskiden çok kahve içerdim."],
+          "accepted": [
+            "Eskiden çok kahve içerdim."
+          ],
           "explain_ru": "Со словом eskiden («раньше») нужен аорист прошедшего времени içerdim, а не настоящего içerim.",
+          "explain_kk": "eskiden («бұрын») сөзімен қазіргі кең шақ içerim емес, бұрынғы дағдылы өткен шақ içerdim керек.",
           "audio": null
         },
         {
@@ -335,13 +445,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о детстве с их переводом:",
+          "prompt_kk": "Балалық шаққа қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "oyuncak", "right": "игрушка" },
-            { "left": "top", "right": "мяч" },
-            { "left": "masal", "right": "сказка" },
-            { "left": "oyun", "right": "игра" }
+            {
+              "left": "oyuncak",
+              "right": "игрушка"
+            },
+            {
+              "left": "top",
+              "right": "мяч"
+            },
+            {
+              "left": "masal",
+              "right": "сказка"
+            },
+            {
+              "left": "oyun",
+              "right": "игра"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "oyuncak",
+              "right": "ойыншық"
+            },
+            {
+              "left": "top",
+              "right": "доп"
+            },
+            {
+              "left": "masal",
+              "right": "ертегі"
+            },
+            {
+              "left": "oyun",
+              "right": "ойын"
+            }
           ],
           "explain_ru": "Oyuncak — игрушка, top — мяч, masal — сказка, oyun — игра.",
+          "explain_kk": "Oyuncak — ойыншық, top — доп, masal — ертегі, oyun — ойын.",
           "audio": null
         },
         {
@@ -349,10 +491,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите предложение «По выходным мы играли в игры в саду»:",
+          "prompt_kk": "Текшелер: «Демалыс күндері бақшада ойын ойнайтынбыз» сөйлемін құрастырыңыз:",
           "source_text": "По выходным мы играли в игры в саду.",
-          "bank": ["oynardık", "bahçede", "hafta sonları", "oyun"],
-          "accepted": ["Hafta sonları bahçede oyun oynardık"],
+          "source_text_kk": "Демалыс күндері бақшада ойын ойнайтынбыз.",
+          "bank": [
+            "oynardık",
+            "bahçede",
+            "hafta sonları",
+            "oyun"
+          ],
+          "accepted": [
+            "Hafta sonları bahçede oyun oynardık"
+          ],
           "explain_ru": "Hafta sonları bahçede oyun oynardık.",
+          "explain_kk": "Hafta sonları bahçede oyun oynardık.",
           "audio": null
         }
       ]
@@ -364,32 +516,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Рассказ дедушки. Прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Атаның әңгімесі. Мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Dedem gençken köyde yaşardı. Her sabah erken kalkardı. Hafta sonları bahçede çalışırdı. Akşamları bize masal anlatırdı.",
           "questions": [
             {
               "question_ru": "Что дедушка делал каждое утро?",
+              "question_kk": "Атасы әр таң сайын не істейтін?",
               "options": [
                 "рано вставал (erken kalkardı)",
                 "играл в мяч (top oynardı)",
                 "катался на велосипеде",
                 "ходил на рынок"
               ],
+              "options_kk": [
+                "ерте тұратын (erken kalkardı)",
+                "доп ойнайтын (top oynardı)",
+                "велосипед тебетін",
+                "базарға баратын"
+              ],
               "correct_index": 0,
-              "accepted": ["рано вставал", "вставал рано", "erken kalkardı"]
+              "accepted": [
+                "рано вставал",
+                "вставал рано",
+                "erken kalkardı"
+              ],
+              "accepted_kk": [
+                "ерте тұратын",
+                "erken kalkardı"
+              ]
             },
             {
               "question_ru": "Что дедушка рассказывал вечером?",
+              "question_kk": "Атасы кешке не айтып беретін?",
               "options": [
                 "сказки (masal)",
                 "новости",
                 "рецепты",
                 "песни"
               ],
+              "options_kk": [
+                "ертегі (masal)",
+                "жаңалықтар",
+                "рецепттер",
+                "әндер"
+              ],
               "correct_index": 0,
-              "accepted": ["сказки", "сказку", "masal"]
+              "accepted": [
+                "сказки",
+                "сказку",
+                "masal"
+              ],
+              "accepted_kk": [
+                "ертегі",
+                "ертегілер",
+                "masal"
+              ]
             }
           ],
           "explain_ru": "Her sabah erken kalkardı (каждое утро рано вставал); akşamları bize masal anlatırdı (вечерами рассказывал нам сказки).",
+          "explain_kk": "Her sabah erken kalkardı (әр таң сайын ерте тұратын); akşamları bize masal anlatırdı (кешке бізге ертегі айтып беретін).",
           "audio": null
         },
         {
@@ -397,11 +582,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните конструкцию со словом «çocukken»:",
+          "prompt_kk": "«çocukken» сөзі бар құрылымды есте сақтаңыз:",
           "target_text": "çocukken",
           "translation_ru": "в детстве",
+          "translation_kk": "бала кезде",
           "example_text": "Çocukken her yaz köye giderdim.",
           "example_ru": "В детстве я каждое лето ездил в деревню.",
+          "example_kk": "Бала кезде әр жазда ауылға баратынмын.",
           "explain_ru": "Неизменяемый суффикс -ken означает «будучи кем-то / когда был...»: çocukken (в детстве), gençken (в молодости).",
+          "explain_kk": "Өзгермейтін -ken жұрнағы «...кезде / ...болғанда» мағынасын береді: çocukken (бала кезде), gençken (жас кезде).",
           "audio": "tr/3-13/w01.mp3"
         },
         {
@@ -409,6 +598,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «her yaz»:",
+          "prompt_kk": "«her yaz» тіркесінің аудармасын таңдаңыз:",
           "question_text": "her yaz",
           "options": [
             "каждое лето",
@@ -416,8 +606,15 @@
             "в молодости",
             "каждое утро"
           ],
+          "options_kk": [
+            "әр жазда",
+            "демалыс күндері",
+            "жас кезде",
+            "әр таңда"
+          ],
           "correct_index": 0,
           "explain_ru": "Her — каждый, yaz — лето.",
+          "explain_kk": "Her — әр, yaz — жаз.",
           "audio": "tr/3-13/w04.mp3"
         },
         {
@@ -425,10 +622,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «mahalle»:",
+          "prompt_kk": "«mahalle» сөзінің аудармасын таңдаңыз:",
           "question_text": "mahalle",
-          "options": ["район, двор", "сад", "велосипед", "сказка"],
+          "options": [
+            "район, двор",
+            "сад",
+            "велосипед",
+            "сказка"
+          ],
+          "options_kk": [
+            "аудан, аула (махалла)",
+            "бақша",
+            "велосипед",
+            "ертегі"
+          ],
           "correct_index": 0,
           "explain_ru": "Mahalle — район, квартал, двор.",
+          "explain_kk": "Mahalle — аудан, ықшамаудан, аула.",
           "audio": "tr/3-13/w11.mp3"
         },
         {
@@ -436,10 +646,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Мы раньше пили чай» (привычка в прошлом)?",
+          "prompt_kk": "«Біз бұрын шай ішетінбіз» (өткендегі әдет) деп қалай айтады?",
           "question_text": "Eskiden biz çay ___.",
-          "options": ["içerdik", "içeriz", "içiyorum", "içeceğiz"],
+          "options": [
+            "içerdik",
+            "içeriz",
+            "içiyorum",
+            "içeceğiz"
+          ],
           "correct_index": 0,
           "explain_ru": "Для регулярного действия в прошлом (eskiden) используется форма на -erdik: içerdik.",
+          "explain_kk": "Өткен шақтағы тұрақты әрекет (eskiden) үшін -erdik тұлғасы қолданылады: içerdik.",
           "audio": null
         },
         {
@@ -447,21 +664,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте воспоминание Мехмета и ответьте на вопрос:",
+          "prompt_kk": "Мехметтің естелігін оқып, сұраққа жауап беріңіз:",
           "passage": "Eskiden küçük bir mahallede yaşardık. Çocukken kırmızı bir bisikletim vardı. Hafta sonları arkadaşlarımla top oynardık.",
           "questions": [
             {
               "question_ru": "Что Мехмет делал с друзьями по выходным?",
+              "question_kk": "Мехмет достарымен демалыс күндері не істейтін?",
               "options": [
                 "играл в мяч (top oynardık)",
                 "слушал сказки",
                 "работал в саду",
                 "ходил в аптеку"
               ],
+              "options_kk": [
+                "доп ойнайтын (top oynardık)",
+                "ертегі тыңдайтын",
+                "бақшада жұмыс істейтін",
+                "дәріханаға баратын"
+              ],
               "correct_index": 0,
-              "accepted": ["играл в мяч", "играли в мяч", "top oynardık"]
+              "accepted": [
+                "играл в мяч",
+                "играли в мяч",
+                "top oynardık"
+              ],
+              "accepted_kk": [
+                "доп ойнайтын",
+                "доп ойнайтынбыз",
+                "top oynardık"
+              ]
             }
           ],
           "explain_ru": "Hafta sonları arkadaşlarımla top oynardık — По выходным мы с друзьями играли в мяч.",
+          "explain_kk": "Hafta sonları arkadaşlarımla top oynardık — Демалыс күндері достарыммен доп ойнайтынбыз.",
           "audio": null
         },
         {
@@ -469,10 +704,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bahçe»:",
+          "prompt_kk": "«bahçe» сөзінің аудармасын таңдаңыз:",
           "question_text": "bahçe",
-          "options": ["сад", "игрушка", "игра", "мяч"],
+          "options": [
+            "сад",
+            "игрушка",
+            "игра",
+            "мяч"
+          ],
+          "options_kk": [
+            "бақша (бақ)",
+            "ойыншық",
+            "ойын",
+            "доп"
+          ],
           "correct_index": 0,
           "explain_ru": "Bahçe — сад.",
+          "explain_kk": "Bahçe — бақша, бақ.",
           "audio": "tr/3-13/w06.mp3"
         },
         {
@@ -480,10 +728,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод «gençken»:",
+          "prompt_kk": "«gençken» сөзінің дұрыс аудармасын таңдаңыз:",
           "question_text": "gençken",
-          "options": ["в молодости", "в детстве", "раньше", "по выходным"],
+          "options": [
+            "в молодости",
+            "в детстве",
+            "раньше",
+            "по выходным"
+          ],
+          "options_kk": [
+            "жас кезде",
+            "бала кезде",
+            "бұрын",
+            "демалыс күндері"
+          ],
           "correct_index": 0,
           "explain_ru": "Genç — молодой, gençken — в молодости.",
+          "explain_kk": "Genç — жас, gençken — жас кезде.",
           "audio": "tr/3-13/w02.mp3"
         }
       ]

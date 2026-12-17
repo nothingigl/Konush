@@ -5,6 +5,7 @@
   "order": 10,
   "slug": "2-10-colors",
   "title_ru": "Цвета",
+  "title_kk": "Түстер",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-10-w01",
       "text": "siyah",
       "ru": "чёрный",
+      "kk": "қара",
       "audio": "tr/2-10/w01.mp3"
     },
     {
       "id": "tr-2-10-w02",
       "text": "beyaz",
       "ru": "белый",
+      "kk": "ақ",
       "audio": "tr/2-10/w02.mp3"
     },
     {
       "id": "tr-2-10-w03",
       "text": "turuncu",
       "ru": "оранжевый",
+      "kk": "қызғылт сары",
       "audio": "tr/2-10/w03.mp3"
     },
     {
       "id": "tr-2-10-w04",
       "text": "mor",
       "ru": "фиолетовый",
+      "kk": "күлгін",
       "audio": "tr/2-10/w04.mp3"
     },
     {
       "id": "tr-2-10-w05",
       "text": "pembe",
       "ru": "розовый",
+      "kk": "қызғылт",
       "audio": "tr/2-10/w05.mp3"
     },
     {
       "id": "tr-2-10-w06",
       "text": "kahverengi",
       "ru": "коричневый",
+      "kk": "қоңыр",
       "audio": "tr/2-10/w06.mp3"
     },
     {
       "id": "tr-2-10-w07",
       "text": "gri",
       "ru": "серый",
+      "kk": "сұр",
       "audio": "tr/2-10/w07.mp3"
     },
     {
       "id": "tr-2-10-w08",
       "text": "lacivert",
       "ru": "тёмно-синий",
+      "kk": "қою көк",
       "audio": "tr/2-10/w08.mp3"
     },
     {
       "id": "tr-2-10-w09",
       "text": "renk",
       "ru": "цвет",
+      "kk": "түс / реңк",
       "audio": "tr/2-10/w09.mp3"
     },
     {
       "id": "tr-2-10-w10",
       "text": "koyu",
       "ru": "тёмный",
+      "kk": "қою / күңгірт",
       "audio": "tr/2-10/w10.mp3"
     },
     {
       "id": "tr-2-10-w11",
       "text": "parlak",
       "ru": "яркий",
+      "kk": "ашық / жарқын",
       "audio": "tr/2-10/w11.mp3"
     },
     {
       "id": "tr-2-10-w12",
       "text": "gökkuşağı",
       "ru": "радуга",
+      "kk": "кемпірқосақ",
       "audio": "tr/2-10/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Радуга вслух: назовите цвета предметов вокруг и задайте вопрос «Какого это цвета?»:",
+          "prompt_kk": "Кемпірқосақ: айналадағы заттардың түсін атап, «Бұл қандай түс?» сұрағын қойыңыз:",
           "target_text": "Telefon siyah. Çanta gri. Masa kahverengi. Bu ne renk?",
           "translation_ru": "Телефон чёрный. Сумка серая. Стол коричневый. Какого это цвета?",
+          "translation_kk": "Телефон қара. Сөмке сұр. Үстел қоңыр. Бұл қандай түс?",
           "explain_ru": "Bu ne renk? — Какого это цвета? Kahverengi буквально значит «цвет кофе» (kahve + rengi).",
+          "explain_kk": "Bu ne renk? — Бұл қандай түс? Kahverengi сөзбе-сөз «кофе түсі» (kahve + rengi) дегенді білдіреді.",
           "audio": "tr/2-10/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите вслух восемь цветов юнита:",
+          "prompt_kk": "Юниттегі сегіз түсті дауыстап атаңыз:",
           "target_text": "siyah, beyaz, turuncu, mor, pembe, kahverengi, gri, lacivert",
           "translation_ru": "чёрный, белый, оранжевый, фиолетовый, розовый, коричневый, серый, тёмно-синий",
+          "translation_kk": "қара, ақ, қызғылт сары, күлгін, қызғылт, қоңыр, сұр, қою көк",
           "explain_ru": "Обратите внимание на мягкое произношение lacivert (тёмно-синий).",
+          "explain_kk": "lacivert (қою көк) сөзінің жіңішке айтылуына назар аударыңыз.",
           "audio": "tr/2-10/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите оттенки словами «koyu» (тёмный) и «parlak» (яркий):",
+          "prompt_kk": "«koyu» (қою) және «parlak» (жарқын) сөздерімен реңктерді сипаттаңыз:",
           "target_text": "Bu ceket koyu gri. Bu elbise parlak turuncu.",
           "translation_ru": "Эта куртка тёмно-серая. Это платье ярко-оранжевое.",
+          "translation_kk": "Бұл күртеше қою сұр. Бұл көйлек жарқын қызғылт сары.",
           "explain_ru": "Koyu ставится перед цветом для тёмного оттенка, parlak — для яркого.",
+          "explain_kk": "Koyu түс алдында қою реңкті, parlak — жарқын реңкті білдіреді (қазақша «қою» сөзімен дәл сәйкес!).",
           "audio": "tr/2-10/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про белую рубашку и тёмно-синий пиджак:",
+          "prompt_kk": "Ақ жейде мен қою көк пиджак туралы айтыңыз:",
           "target_text": "Gömlek beyaz. Ceket lacivert. Kravat mor.",
           "translation_ru": "Рубашка белая. Пиджак тёмно-синий. Галстук фиолетовый.",
+          "translation_kk": "Жейде ақ. Пиджак қою көк. Галстук күлгін.",
           "explain_ru": "Beyaz — белый, lacivert — тёмно-синий, mor — фиолетовый.",
+          "explain_kk": "Beyaz — ақ, lacivert — қою көк, mor — күлгін.",
           "audio": "tr/2-10/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про радугу и её яркие цвета:",
+          "prompt_kk": "Кемпірқосақ және оның жарқын түстері туралы айтыңыз:",
           "target_text": "Gökkuşağı çok parlak ve güzel. Gökkuşağında yedi renk var.",
           "translation_ru": "Радуга очень яркая и красивая. В радуге семь цветов.",
+          "translation_kk": "Кемпірқосақ өте жарқын және әдемі. Кемпірқосақта жеті түс бар.",
           "explain_ru": "Gökkuşağı — радуга (gök — небо + kuşak — пояс).",
+          "explain_kk": "Gökkuşağı — кемпірқосақ (gök — көк/аспан + kuşak — белбеу).",
           "audio": "tr/2-10/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Апельсин оранжевый, а этот цветок розовый»:",
+          "prompt_kk": "Айтыңыз: «Апельсин қызғылт сары, ал бұл гүл қызғылт»:",
           "target_text": "Portakal turuncu. Bu çiçek pembe.",
           "translation_ru": "Апельсин оранжевый. Этот цветок розовый.",
+          "translation_kk": "Апельсин қызғылт сары. Бұл гүл қызғылт.",
           "explain_ru": "Turuncu — оранжевый, pembe — розовый.",
+          "explain_kk": "Turuncu — қызғылт сары, pembe — қызғылт.",
           "audio": "tr/2-10/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Моя машина чёрная, а твоя машина белая»:",
+          "prompt_kk": "Айтыңыз: «Менің көлігім қара, ал сенің көлігің ақ»:",
           "target_text": "Benim arabam siyah ama senin araban beyaz.",
           "translation_ru": "Моя машина чёрная, но твоя машина белая.",
+          "translation_kk": "Менің көлігім қара, бірақ сенің көлігің ақ.",
           "explain_ru": "Siyah (чёрный) ↔ beyaz (белый).",
+          "explain_kk": "Siyah (қара) ↔ beyaz (ақ).",
           "audio": "tr/2-10/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите и ответьте про тёмно-фиолетовый свитер:",
+          "prompt_kk": "Қою күлгін жемпір туралы сұрап, жауап беріңіз:",
           "target_text": "Bu kazak ne renk? Koyu mor.",
           "translation_ru": "Какого цвета этот свитер? Тёмно-фиолетовый.",
+          "translation_kk": "Бұл жемпір қандай түсті? Қою күлгін.",
           "explain_ru": "Ne renk — какого цвета; koyu mor — тёмно-фиолетовый.",
+          "explain_kk": "Ne renk — қандай түс; koyu mor — қою күлгін.",
           "audio": "tr/2-10/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Цвет платья: прослушайте скрипт и ответьте, какого цвета платье:",
+          "prompt_kk": "Көйлектің түсі: аудионы тыңдап, көйлек қандай түсті екенін айтыңыз:",
           "transcript": "Elbise pembe. Ceket lacivert. Ayakkabı kahverengi.",
           "options": [
             "розовое (pembe)",
@@ -180,8 +218,15 @@
             "коричневое (kahverengi)",
             "белое (beyaz)"
           ],
+          "options_kk": [
+            "қызғылт (pembe)",
+            "қою көк (lacivert)",
+            "қоңыр (kahverengi)",
+            "ақ (beyaz)"
+          ],
           "correct_index": 0,
           "explain_ru": "Elbise pembe — Платье розовое (ceket lacivert — пиджак тёмно-синий, ayakkabı kahverengi — обувь коричневая).",
+          "explain_kk": "Elbise pembe — Көйлек қызғылт (ceket lacivert — пиджак қою көк, ayakkabı kahverengi — аяқкиім қоңыр).",
           "audio": "tr/2-10/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «оранжевый»:",
+          "prompt_kk": "Тыңдап, «қызғылт сары» сөзін түрікше жазыңыз:",
           "transcript": "turuncu",
           "accepted": [
             "turuncu"
           ],
           "explain_ru": "Turuncu — оранжевый.",
+          "explain_kk": "Turuncu — қызғылт сары.",
           "audio": "tr/2-10/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «тёмно-синий»:",
+          "prompt_kk": "Тыңдап, «қою көк» сөзін түрікше жазыңыз:",
           "transcript": "lacivert",
           "accepted": [
             "lacivert"
           ],
           "explain_ru": "Lacivert — тёмно-синий.",
+          "explain_kk": "Lacivert — қою көк.",
           "audio": "tr/2-10/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие цвета у кошки и собаки в записи?",
+          "prompt_kk": "Жазбадағы мысық пен иттің түстері қандай?",
           "transcript": "Kedi beyaz ama köpek koyu kahverengi.",
           "options": [
             "Кошка белая, а собака тёмно-коричневая",
@@ -220,8 +270,15 @@
             "Кошка оранжевая, а собака белая",
             "Обе белые"
           ],
+          "options_kk": [
+            "Мысық ақ, ал ит қою қоңыр",
+            "Мысық қара, ал ит сұр",
+            "Мысық қызғылт сары, ал ит ақ",
+            "Екеуі де ақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Beyaz (белая), koyu kahverengi (тёмно-коричневая).",
+          "explain_kk": "Beyaz (ақ), koyu kahverengi (қою қоңыр).",
           "audio": "tr/2-10/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «радуга»:",
+          "prompt_kk": "Тыңдап, «кемпірқосақ» сөзін түрікше жазыңыз:",
           "transcript": "gökkuşağı",
           "accepted": [
             "gökkuşağı"
           ],
           "explain_ru": "Gökkuşağı — радуга (удвоенная k, ş, ğ и ı без точки).",
+          "explain_kk": "Gökkuşağı — кемпірқосақ (қос k, ş, ğ және нүктесіз ı).",
           "audio": "tr/2-10/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «яркий»:",
+          "prompt_kk": "Тыңдап, «жарқын» сөзін түрікше жазыңыз:",
           "transcript": "parlak",
           "accepted": [
             "parlak"
           ],
           "explain_ru": "Parlak — яркий.",
+          "explain_kk": "Parlak — жарқын.",
           "audio": "tr/2-10/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какого цвета яркая звезда и тёмная ночь в записи?",
+          "prompt_kk": "Жазбадағы жұлдыз бен түн қандай?",
           "transcript": "Gece siyah ama yıldız çok parlak.",
           "options": [
             "Ночь чёрная, но звезда очень яркая",
@@ -260,8 +322,15 @@
             "Ночь серая, а радуга яркая",
             "Звезда тёмная"
           ],
+          "options_kk": [
+            "Түн қара, бірақ жұлдыз өте жарқын",
+            "Түн қызғылт, ал жұлдыз күлгін",
+            "Түн сұр, ал кемпірқосақ жарқын",
+            "Жұлдыз күңгірт"
+          ],
           "correct_index": 0,
           "explain_ru": "Gece siyah (ночь чёрная), yıldız çok parlak (звезда очень яркая).",
+          "explain_kk": "Gece siyah (түн қара), yıldız çok parlak (жұлдыз өте жарқын).",
           "audio": "tr/2-10/ls-07.mp3"
         },
         {
@@ -269,11 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «цвет»:",
+          "prompt_kk": "Тыңдап, «түс» сөзін түрікше жазыңыз:",
           "transcript": "renk",
           "accepted": [
             "renk"
           ],
           "explain_ru": "Renk — цвет.",
+          "explain_kk": "Renk — түс / реңк.",
           "audio": "tr/2-10/ls-08.mp3"
         }
       ]
@@ -285,11 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Смешай краски (1/4): kırmızı (красный) + sarı (жёлтый) → напишите цвет по-турецки:",
+          "prompt_kk": "Бояуларды араластыр (1/4): kırmızı (қызыл) + sarı (сары) → түсті түрікше жазыңыз:",
           "source_text": "kırmızı + sarı = ?",
           "accepted": [
             "turuncu"
           ],
           "explain_ru": "Красный + жёлтый = оранжевый (turuncu).",
+          "explain_kk": "Қызыл + сары = қызғылт сары (turuncu).",
           "audio": null
         },
         {
@@ -297,11 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Смешай краски (2/4): siyah + beyaz → напишите цвет по-турецки:",
+          "prompt_kk": "Бояуларды араластыр (2/4): siyah + beyaz → түсті түрікше жазыңыз:",
           "source_text": "siyah + beyaz = ?",
           "accepted": [
             "gri"
           ],
           "explain_ru": "Чёрный (siyah) + белый (beyaz) = серый (gri).",
+          "explain_kk": "Қара (siyah) + ақ (beyaz) = сұр (gri).",
           "audio": null
         },
         {
@@ -309,11 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Смешай краски (3/4): kırmızı (красный) + mavi (синий) → напишите цвет по-турецки:",
+          "prompt_kk": "Бояуларды араластыр (3/4): kırmızı (қызыл) + mavi (көк) → түсті түрікше жазыңыз:",
           "source_text": "kırmızı + mavi = ?",
           "accepted": [
             "mor"
           ],
           "explain_ru": "Красный + синий = фиолетовый (mor).",
+          "explain_kk": "Қызыл + көк = күлгін (mor).",
           "audio": null
         },
         {
@@ -321,11 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Смешай краски (4/4): kırmızı (красный) + beyaz → напишите цвет по-турецки:",
+          "prompt_kk": "Бояуларды араластыр (4/4): kırmızı (қызыл) + beyaz → түсті түрікше жазыңыз:",
           "source_text": "kırmızı + beyaz = ?",
           "accepted": [
             "pembe"
           ],
           "explain_ru": "Красный + белый = розовый (pembe).",
+          "explain_kk": "Қызыл + ақ = қызғылт (pembe).",
           "audio": null
         },
         {
@@ -333,6 +412,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините цвета с их русским переводом (1/2):",
+          "prompt_kk": "Түстерді аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
             {
               "left": "siyah",
@@ -351,7 +431,26 @@
               "right": "тёмно-синий"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "siyah",
+              "right": "қара"
+            },
+            {
+              "left": "beyaz",
+              "right": "ақ"
+            },
+            {
+              "left": "kahverengi",
+              "right": "қоңыр"
+            },
+            {
+              "left": "lacivert",
+              "right": "қою көк"
+            }
+          ],
           "explain_ru": "Siyah, beyaz, kahverengi, lacivert.",
+          "explain_kk": "Siyah, beyaz, kahverengi, lacivert.",
           "audio": null
         },
         {
@@ -359,6 +458,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом (2/2):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
             {
               "left": "renk",
@@ -377,7 +477,26 @@
               "right": "радуга"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "renk",
+              "right": "түс"
+            },
+            {
+              "left": "koyu",
+              "right": "қою / күңгірт"
+            },
+            {
+              "left": "parlak",
+              "right": "жарқын"
+            },
+            {
+              "left": "gökkuşağı",
+              "right": "кемпірқосақ"
+            }
+          ],
           "explain_ru": "Renk, koyu, parlak, gökkuşağı.",
+          "explain_kk": "Renk, koyu, parlak, gökkuşağı.",
           "audio": null
         },
         {
@@ -385,7 +504,9 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите вопрос: «Какого цвета эта куртка?»:",
+          "prompt_kk": "Сұрақты құрастырыңыз: «Бұл күртеше қандай түсті?»:",
           "source_text": "Какого цвета эта куртка?",
+          "source_text_kk": "Бұл күртеше қандай түсті?",
           "bank": [
             "renk",
             "ne",
@@ -396,6 +517,7 @@
             "Bu ceket ne renk"
           ],
           "explain_ru": "Bu ceket ne renk? — Какого цвета эта куртка?",
+          "explain_kk": "Bu ceket ne renk? — Бұл күртеше қандай түсті?",
           "audio": null
         },
         {
@@ -403,6 +525,7 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не цвет):",
+          "prompt_kk": "Артығын табыңыз (түс емес):",
           "items": [
             "turuncu",
             "mor",
@@ -411,6 +534,7 @@
           ],
           "odd_index": 3,
           "explain_ru": "Sokak — улица, а turuncu, mor и pembe — цвета.",
+          "explain_kk": "Sokak — көше, ал turuncu, mor және pembe — түстер.",
           "audio": null
         }
       ]
@@ -422,39 +546,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Радуга. Прочитайте текст и ответьте на оба вопроса:",
+          "prompt_kk": "Кемпірқосақ. Мәтінді оқып, екі сұраққа да жауап беріңіз:",
           "passage": "Gökkuşağında yedi (семь) renk var: kırmızı (красный), turuncu, sarı (жёлтый), yeşil (зелёный), mavi (синий), lacivert ve mor.",
+          "passage_kk": "Gökkuşağında yedi (жеті) renk var: kırmızı (қызыл), turuncu, sarı (сары), yeşil (жасыл), mavi (көк), lacivert ve mor.",
           "questions": [
             {
               "question_ru": "Есть ли в радуге чёрный цвет (siyah)?",
+              "question_kk": "Кемпірқосақта қара түс (siyah) бар ма?",
               "options": [
                 "Нет, чёрного цвета нет",
                 "Да, чёрный цвет первый",
                 "Да, вместо тёмно-синего",
                 "В тексте не сказано"
               ],
+              "options_kk": [
+                "Жоқ, қара түс жоқ",
+                "Иә, қара түс бірінші",
+                "Иә, қою көктің орнында",
+                "Мәтінде айтылмаған"
+              ],
               "correct_index": 0,
               "accepted": [
                 "нет",
+                "hayır"
+              ],
+              "accepted_kk": [
+                "жоқ",
                 "hayır"
               ]
             },
             {
               "question_ru": "Сколько цветов в радуге?",
+              "question_kk": "Кемпірқосақта неше түс бар?",
               "options": [
                 "семь (yedi)",
                 "пять (beş)",
                 "десять (on)",
                 "три (üç)"
               ],
+              "options_kk": [
+                "жеті (yedi)",
+                "бес (beş)",
+                "он (on)",
+                "үш (üç)"
+              ],
               "correct_index": 0,
               "accepted": [
                 "семь",
+                "7",
+                "yedi"
+              ],
+              "accepted_kk": [
+                "жеті",
                 "7",
                 "yedi"
               ]
             }
           ],
           "explain_ru": "Gökkuşağında yedi renk var — В радуге семь цветов, чёрного среди них нет.",
+          "explain_kk": "Gökkuşağında yedi renk var — Кемпірқосақта жеті түс бар, олардың ішінде қара түс жоқ.",
           "audio": null
         },
         {
@@ -462,6 +612,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "От какого слова происходит название коричневого цвета «kahverengi»?",
+          "prompt_kk": "Қоңыр түсті білдіретін «kahverengi» сөзі қай сөзден шыққан?",
           "question_text": "kahve + rengi → kahverengi",
           "options": [
             "от слова kahve (кофе) — буквально «цвет кофе»",
@@ -469,8 +620,15 @@
             "от слова köy (деревня)",
             "от слова kazak (свитер)"
           ],
+          "options_kk": [
+            "kahve (кофе) сөзінен — сөзбе-сөз «кофе түсі»",
+            "kitap (кітап) сөзінен",
+            "köy (ауыл) сөзінен",
+            "kazak (жемпір) сөзінен"
+          ],
           "correct_index": 0,
           "explain_ru": "Kahve (кофе) + renk (цвет) → kahverengi (цвет кофе, коричневый). Перед гласной k переходит в g: rengi.",
+          "explain_kk": "Kahve (кофе) + renk (түс) → kahverengi (кофе түсі, қоңыр). Дауысты алдында k дыбысы g-ге айналады: rengi.",
           "audio": null
         },
         {
@@ -478,6 +636,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «gri»:",
+          "prompt_kk": "«gri» сөзінің аудармасын таңдаңыз:",
           "question_text": "gri",
           "options": [
             "серый",
@@ -485,8 +644,15 @@
             "фиолетовый",
             "яркий"
           ],
+          "options_kk": [
+            "сұр",
+            "қызғылт",
+            "күлгін",
+            "жарқын"
+          ],
           "correct_index": 0,
           "explain_ru": "Gri — серый.",
+          "explain_kk": "Gri — сұр.",
           "audio": "tr/2-10/w07.mp3"
         },
         {
@@ -494,15 +660,23 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание одежды и ответьте на вопрос:",
+          "prompt_kk": "Киім сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Ayşe bugün parlak pembe bir kazak ve koyu gri bir pantolon giyiyor. Ayakkabısı siyah.",
           "questions": [
             {
               "question_ru": "Какого цвета брюки (pantolon) у Айше?",
+              "question_kk": "Айшенің шалбары (pantolon) қандай түсті?",
               "options": [
                 "тёмно-серые (koyu gri)",
                 "ярко-розовые (parlak pembe)",
                 "чёрные (siyah)",
                 "белые (beyaz)"
+              ],
+              "options_kk": [
+                "қою сұр (koyu gri)",
+                "жарқын қызғылт (parlak pembe)",
+                "қара (siyah)",
+                "ақ (beyaz)"
               ],
               "correct_index": 0,
               "accepted": [
@@ -510,10 +684,17 @@
                 "серые",
                 "koyu gri",
                 "gri"
+              ],
+              "accepted_kk": [
+                "қою сұр",
+                "сұр",
+                "koyu gri",
+                "gri"
               ]
             }
           ],
           "explain_ru": "Koyu gri bir pantolon — тёмно-серые брюки.",
+          "explain_kk": "Koyu gri bir pantolon — қою сұр шалбар.",
           "audio": null
         },
         {
@@ -521,11 +702,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «тёмно-синий»:",
+          "prompt_kk": "«Қою көк» сөзін есте сақтаңыз:",
           "target_text": "lacivert",
           "translation_ru": "тёмно-синий",
+          "translation_kk": "қою көк",
           "example_text": "Bu ceket lacivert.",
           "example_ru": "Этот пиджак тёмно-синий.",
+          "example_kk": "Бұл пиджак қою көк.",
           "explain_ru": "Lacivert — тёмно-синий (цвет индиго, лазурит).",
+          "explain_kk": "Lacivert — қою көк (индиго, лазурит түсі).",
           "audio": "tr/2-10/w08.mp3"
         },
         {
@@ -533,6 +718,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «koyu» перед названием цвета (например, koyu mor)?",
+          "prompt_kk": "Түс атауының алдындағы «koyu» сөзі нені білдіреді (мысалы, koyu mor)?",
           "question_text": "koyu mor",
           "options": [
             "тёмный оттенок («тёмно-фиолетовый»)",
@@ -540,8 +726,15 @@
             "прозрачный цвет",
             "разноцветный"
           ],
+          "options_kk": [
+            "қою реңк («қою күлгін»)",
+            "ашық реңк",
+            "мөлдір түс",
+            "түрлі-түсті"
+          ],
           "correct_index": 0,
           "explain_ru": "Koyu — тёмный (и густой), koyu mor — тёмно-фиолетовый.",
+          "explain_kk": "Koyu — қою/күңгірт, koyu mor — қою күлгін.",
           "audio": null
         },
         {
@@ -549,7 +742,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое сочетание переводится как «яркая радуга»?",
+          "prompt_kk": "Қай тіркес «жарқын кемпірқосақ» деп аударылады?",
           "question_text": "яркая радуга",
+          "question_text_kk": "жарқын кемпірқосақ",
           "options": [
             "parlak gökkuşağı",
             "koyu gökkuşağı",
@@ -558,6 +753,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Parlak — яркий, gökkuşağı — радуга.",
+          "explain_kk": "Parlak — жарқын, gökkuşağı — кемпірқосақ.",
           "audio": null
         },
         {
@@ -565,6 +761,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой цвет получается, если смешать «siyah» и «beyaz»?",
+          "prompt_kk": "«siyah» пен «beyaz» түстерін араластырса қандай түс шығады?",
           "question_text": "siyah + beyaz = ?",
           "options": [
             "gri (серый)",
@@ -572,8 +769,15 @@
             "turuncu (оранжевый)",
             "pembe (розовый)"
           ],
+          "options_kk": [
+            "gri (сұр)",
+            "mor (күлгін)",
+            "turuncu (қызғылт сары)",
+            "pembe (қызғылт)"
+          ],
           "correct_index": 0,
           "explain_ru": "Siyah (чёрный) + beyaz (белый) = gri (серый).",
+          "explain_kk": "Siyah (қара) + beyaz (ақ) = gri (сұр).",
           "audio": null
         }
       ]

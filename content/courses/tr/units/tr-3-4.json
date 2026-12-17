@@ -5,6 +5,7 @@
   "order": 4,
   "slug": "3-4-prohibitions",
   "title_ru": "Запреты: «не делай!»",
+  "title_kk": "Тыйым салу: «істеме!»",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-4-w01",
       "text": "dikkat",
       "ru": "осторожно",
+      "kk": "абай бол / сақ бол",
       "audio": "tr/3-4/w01.mp3"
     },
     {
       "id": "tr-3-4-w02",
       "text": "dur",
       "ru": "стой",
+      "kk": "тоқта",
       "audio": "tr/3-4/w02.mp3"
     },
     {
       "id": "tr-3-4-w03",
       "text": "acele etmek",
       "ru": "спешить",
+      "kk": "асығу",
       "audio": "tr/3-4/w03.mp3"
     },
     {
       "id": "tr-3-4-w04",
       "text": "ağlamak",
       "ru": "плакать",
+      "kk": "жылау",
       "audio": "tr/3-4/w04.mp3"
     },
     {
       "id": "tr-3-4-w05",
       "text": "bağırmak",
       "ru": "кричать",
+      "kk": "айқайлау",
       "audio": "tr/3-4/w05.mp3"
     },
     {
       "id": "tr-3-4-w06",
       "text": "dokunmak",
       "ru": "трогать",
+      "kk": "тиісу / ұстау",
       "audio": "tr/3-4/w06.mp3"
     },
     {
       "id": "tr-3-4-w07",
       "text": "yalan",
       "ru": "ложь",
+      "kk": "өтірік",
       "audio": "tr/3-4/w07.mp3"
     },
     {
       "id": "tr-3-4-w08",
       "text": "şaka",
       "ru": "шутка",
+      "kk": "әзіл",
       "audio": "tr/3-4/w08.mp3"
     },
     {
       "id": "tr-3-4-w09",
       "text": "telaş",
       "ru": "паника",
+      "kk": "үрей / абыржу",
       "audio": "tr/3-4/w09.mp3"
     },
     {
       "id": "tr-3-4-w10",
       "text": "merak etmek",
       "ru": "волноваться",
+      "kk": "уайымдау",
       "audio": "tr/3-4/w10.mp3"
     },
     {
       "id": "tr-3-4-w11",
       "text": "endişelenmek",
       "ru": "переживать",
+      "kk": "алаңдау",
       "audio": "tr/3-4/w11.mp3"
     },
     {
       "id": "tr-3-4-w12",
       "text": "vazgeçmek",
       "ru": "отказаться",
+      "kk": "бас тарту",
       "audio": "tr/3-4/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Строгий воспитатель» (1/2): произнесите строгим голосом первые четыре запрета:",
+          "prompt_kk": "«Қатал тәрбиеші» (1/2): алғашқы төрт тыйымды қатал дауыспен айтыңыз:",
           "target_text": "Dokunma! Bağırma! Ağlama! Acele etme!",
           "translation_ru": "Не трогай! Не кричи! Не плачь! Не спеши!",
+          "translation_kk": "Тиіспе! Айқайлама! Жылама! Асықпа!",
           "explain_ru": "Запрет на «ты» образуется просто: уберите -k от инфинитива (-mak → -ma, -mek → -me): dokunmak → dokunma, bağırmak → bağırma, ağlamak → ağlama, acele etmek → acele etme.",
+          "explain_kk": "«Сен» жағындағы бұйрық райдың болымсыз түрі өте оңай жасалады: инфинитивтен -k әрпін алып тастаңыз (-mak → -ma, -mek → -me): dokunmak → dokunma, bağırmak → bağırma, ağlamak → ağlama, acele etmek → acele etme.",
           "audio": "tr/3-4/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Строгий воспитатель» (2/2): скажите строго, а затем мягко успокойте:",
+          "prompt_kk": "«Қатал тәрбиеші» (2/2): алдымен қатал айтыңыз, сосын жұмсақ жұбатыңыз:",
           "target_text": "Yalan söyleme! Vazgeçme! Merak etme. Endişelenme.",
           "translation_ru": "Не ври! Не сдавайся (не отказывайся)! Не волнуйся. Не переживай.",
+          "translation_kk": "Өтірік айтпа! Бас тартпа (берілме)! Уайымдама. Алаңдама.",
           "explain_ru": "Yalan söyleme (не говори ложь), vazgeçmek → vazgeçme (не отказывайся), merak etmek → merak etme (не волнуйся), endişelenmek → endişelenme (не переживай).",
+          "explain_kk": "Yalan söyleme (өтірік айтпа), vazgeçmek → vazgeçme (бас тартпа), merak etmek → merak etme (уайымдама), endişelenmek → endişelenme (алаңдама).",
           "audio": "tr/3-4/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предупредите человека на улице (dur и dikkat):",
+          "prompt_kk": "Көшедегі адамды ескертіңіз (dur және dikkat):",
           "target_text": "Dur! Dikkat et, araba geliyor!",
           "translation_ru": "Стой! Осторожно (будь внимателен), едет машина!",
+          "translation_kk": "Тоқта! Абай бол, көлік келе жатыр!",
           "explain_ru": "Dur! — Стой! Dikkat et! — Осторожно! (букв. «обрати внимание»).",
+          "explain_kk": "Dur! — Тоқта! Dikkat et! — Абай бол / назар аудар!",
           "audio": "tr/3-4/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Успокойте друга: «Не паникуй, это просто шутка!»",
+          "prompt_kk": "Досыңызды жұбатыңыз: «Абыржыма, бұл жай ғана әзіл!»",
           "target_text": "Telaş etme! Bu sadece bir şaka.",
           "translation_ru": "Не паникуй! Это просто шутка.",
+          "translation_kk": "Абыржыма! Бұл жай ғана әзіл.",
           "explain_ru": "Telaş — паника (telaş etme — не паникуй), şaka — шутка.",
+          "explain_kk": "Telaş — үрей / абыржу (telaş etme — абыржыма, үрейленбе), şaka — әзіл.",
           "audio": "tr/3-4/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предупредите о горячем стакане:",
+          "prompt_kk": "Ыстық стақан туралы ескертіңіз:",
           "target_text": "Dikkat! Bu bardak çok sıcak, dokunma!",
           "translation_ru": "Осторожно! Этот стакан очень горячий, не трогай!",
+          "translation_kk": "Абай бол! Бұл стақан өте ыстық, тиіспе!",
           "explain_ru": "Dikkat — осторожно; dokunma — не трогай (от dokunmak).",
+          "explain_kk": "Dikkat — абай бол; dokunma — тиіспе / ұстама (dokunmak етістігінен).",
           "audio": "tr/3-4/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите ребёнка не кричать и не плакать:",
+          "prompt_kk": "Баладан айқайламауын және жыламауын сұраңыз:",
           "target_text": "Lütfen bağırma ve ağlama. Her şey yolunda.",
           "translation_ru": "Пожалуйста, не кричи и не плачь. Всё в порядке.",
+          "translation_kk": "Өтінемін, айқайлама және жылама. Бәрі жақсы.",
           "explain_ru": "Bağırmak → bağırma (не кричи), ağlamak → ağlama (не плачь).",
+          "explain_kk": "Bağırmak → bağırma (айқайлама), ağlamak → ağlama (жылама).",
           "audio": "tr/3-4/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поддержите друга перед экзаменом:",
+          "prompt_kk": "Емтихан алдында досыңызға қолдау көрсетіңіз:",
           "target_text": "Acele etme ve hedeflerinden vazgeçme!",
           "translation_ru": "Не спеши и не отказывайся от своих целей!",
+          "translation_kk": "Асықпа және мақсаттарыңнан бас тартпа!",
           "explain_ru": "Acele etme (не спеши) и vazgeçme (не сдавайся, не отказывайся; с исходным падежом -den).",
+          "explain_kk": "Acele etme (асықпа) және vazgeçme (бас тартпа, берілме; шығыс септігі -den-мен қолданылады).",
           "audio": "tr/3-4/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите вежливо на «вы» не волноваться и не переживать:",
+          "prompt_kk": "«Сіз» деп сыпайы түрде уайымдамауын және алаңдамауын сұраңыз:",
           "target_text": "Merak etmeyin, endişelenmeyin. Vaktimiz var.",
           "translation_ru": "Не волнуйтесь, не переживайте. У нас есть время.",
+          "translation_kk": "Уайымдамаңыз, алаңдамаңыз. Уақытымыз бар.",
           "explain_ru": "Вежливый запрет на «вы» образуется добавлением -yın/-yin: merak etmeyin, endişelenmeyin.",
+          "explain_kk": "«Сіз» жағындағы сыпайы тыйым -yın/-yin қосу арқылы жасалады: merak etmeyin, endişelenmeyin.",
           "audio": "tr/3-4/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Тревога или утешение? Какие фразы в записи успокаивают собеседника?",
+          "prompt_kk": "Дабыл ма, әлде жұбату ма? Жазбадағы қай сөздер сұхбаттасты жұбатады?",
           "transcript": "Dur! Dikkat et! Ağlama, merak etme. Her şey yolunda.",
           "options": [
             "Ağlama, merak etme (Не плачь, не волнуйся)",
@@ -180,8 +218,15 @@
             "Только слово Dur!",
             "Все фразы выражают тревогу"
           ],
+          "options_kk": [
+            "Ağlama, merak etme (Жылама, уайымдама)",
+            "Dur! Dikkat et! (Тоқта! Абай бол!)",
+            "Тек Dur! сөзі",
+            "Барлық сөздер дабылды білдіреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Dur! Dikkat et! — предупреждение об опасности, а Ağlama, merak etme (и Her şey yolunda — всё в порядке) — утешение.",
+          "explain_kk": "Dur! Dikkat et! — қауіп туралы ескерту, ал Ağlama, merak etme (және Her şey yolunda — бәрі жақсы) — жұбату.",
           "audio": "tr/3-4/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «осторожно»:",
+          "prompt_kk": "Тыңдаңыз және «абай бол / сақ бол» сөзін жазыңыз:",
           "transcript": "dikkat",
           "accepted": [
             "dikkat"
           ],
           "explain_ru": "Dikkat — осторожно, внимание (пишется с двумя k).",
+          "explain_kk": "Dikkat — абай бол, назар (екі k әрпімен жазылады).",
           "audio": "tr/3-4/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «ложь»:",
+          "prompt_kk": "Тыңдаңыз және «өтірік» сөзін жазыңыз:",
           "transcript": "yalan",
           "accepted": [
             "yalan"
           ],
           "explain_ru": "Yalan — ложь (yalan söyleme — не ври).",
+          "explain_kk": "Yalan — өтірік (yalan söyleme — өтірік айтпа).",
           "audio": "tr/3-4/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что запрещают делать в музее?",
+          "prompt_kk": "Мұражайда не істеуге тыйым салынады?",
           "transcript": "Müzede yüksek sesle bağırma ve eski eşyalara dokunma!",
           "options": [
             "Кричать и трогать старые вещи",
@@ -220,8 +270,15 @@
             "Шутить и говорить ложь",
             "Входить внутрь и смотреть"
           ],
+          "options_kk": [
+            "Айқайлауға және ескі заттарға тиісуге",
+            "Жылауға және асығуға",
+            "Әзілдеуге және өтірік айтуға",
+            "Ішке кіруге және қарауға"
+          ],
           "correct_index": 0,
           "explain_ru": "Bağırma (не кричи, от bağırmak), dokunma (не трогай, от dokunmak).",
+          "explain_kk": "Bağırma (айқайлама, bağırmak етістігінен), dokunma (тиіспе, dokunmak етістігінен).",
           "audio": "tr/3-4/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «шутка»:",
+          "prompt_kk": "Тыңдаңыз және «әзіл» сөзін жазыңыз:",
           "transcript": "şaka",
           "accepted": [
             "şaka"
           ],
           "explain_ru": "Şaka — шутка.",
+          "explain_kk": "Şaka — әзіл.",
           "audio": "tr/3-4/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «паника»:",
+          "prompt_kk": "Тыңдаңыз және «үрей / абыржу» сөзін жазыңыз:",
           "transcript": "telaş",
           "accepted": [
             "telaş"
           ],
           "explain_ru": "Telaş — паника, суета (telaş etme — не паникуй).",
+          "explain_kk": "Telaş — үрей, абыржу (telaş etme — абыржыма).",
           "audio": "tr/3-4/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что советует друг в этой записи?",
+          "prompt_kk": "Бұл жазбада досы қандай кеңес береді?",
           "transcript": "Türkçe zor değil, sakın vazgeçme! Acele etme, her gün biraz çalış.",
           "options": [
             "Не сдаваться, не спешить и заниматься понемногу каждый день",
@@ -260,8 +322,15 @@
             "Спешить и выучить всё за один день",
             "Не разговаривать по-турецки"
           ],
+          "options_kk": [
+            "Бас тартпау, асықпау және күн сайын аздап дайындалу",
+            "Түрік тілі өте қиын болғандықтан одан бас тарту",
+            "Асығып, бәрін бір күнде жаттап алу",
+            "Түрікше сөйлемеу"
+          ],
           "correct_index": 0,
           "explain_ru": "Vazgeçme — не отказывайся/не сдавайся (от vazgeçmek); acele etme — не спеши (от acele etmek).",
+          "explain_kk": "Vazgeçme — бас тартпа / берілме (vazgeçmek етістігінен); acele etme — асықпа (acele etmek етістігінен).",
           "audio": "tr/3-4/ls-07.mp3"
         },
         {
@@ -269,11 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите команду «Стой!»:",
+          "prompt_kk": "Тыңдаңыз және «Тоқта!» бұйрығын жазыңыз:",
           "transcript": "Dur!",
           "accepted": [
             "Dur"
           ],
           "explain_ru": "Dur — стой! (от глагола durmak — стоять, останавливаться).",
+          "explain_kk": "Dur — тоқта! (durmak — тұру, тоқтау етістігінен).",
           "audio": "tr/3-4/ls-08.mp3"
         }
       ]
@@ -285,11 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Запрет (1/5): образуйте форму «не делай!» от глагола «yapmak»:",
+          "prompt_kk": "Тыйым (1/5): «yapmak» етістігінен «істеме!» түрін жасаңыз:",
           "source_text": "yapmak → ?",
           "accepted": [
             "yapma"
           ],
           "explain_ru": "Yapmak → уберите -k → yapma (не делай).",
+          "explain_kk": "Yapmak → -k әрпін алып тастаңыз → yapma (істеме).",
           "audio": null
         },
         {
@@ -297,11 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Запрет (2/5): образуйте форму «не уходи / не иди!» от глагола «gitmek»:",
+          "prompt_kk": "Тыйым (2/5): «gitmek» етістігінен «кетпе / барма!» түрін жасаңыз:",
           "source_text": "gitmek → ?",
           "accepted": [
             "gitme"
           ],
           "explain_ru": "Gitmek → gitme (не иди).",
+          "explain_kk": "Gitmek → gitme (барма / кетпе).",
           "audio": null
         },
         {
@@ -309,11 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Запрет (3/5): образуйте форму «не плачь!» от глагола «ağlamak»:",
+          "prompt_kk": "Тыйым (3/5): «ağlamak» етістігінен «жылама!» түрін жасаңыз:",
           "source_text": "ağlamak → ?",
           "accepted": [
             "ağlama"
           ],
           "explain_ru": "Ağlamak → ağlama (не плачь).",
+          "explain_kk": "Ağlamak → ağlama (жылама).",
           "audio": null
         },
         {
@@ -321,11 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Запрет (4/5): образуйте форму «не трогай!» от глагола «dokunmak»:",
+          "prompt_kk": "Тыйым (4/5): «dokunmak» етістігінен «тиіспе!» түрін жасаңыз:",
           "source_text": "dokunmak → ?",
           "accepted": [
             "dokunma"
           ],
           "explain_ru": "Dokunmak → dokunma (не трогай).",
+          "explain_kk": "Dokunmak → dokunma (тиіспе).",
           "audio": null
         },
         {
@@ -333,11 +412,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Запрет (5/5): образуйте форму «не спеши!» от глагола «acele etmek»:",
+          "prompt_kk": "Тыйым (5/5): «acele etmek» етістігінен «асықпа!» түрін жасаңыз:",
           "source_text": "acele etmek → ?",
           "accepted": [
             "acele etme"
           ],
           "explain_ru": "Acele etmek → acele etme (не спеши).",
+          "explain_kk": "Acele etmek → acele etme (асықпа).",
           "audio": null
         },
         {
@@ -345,6 +426,7 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Эмодзи → запрет: соедините каждый эмодзи с подходящим запретом:",
+          "prompt_kk": "Эмодзи → тыйым: әр эмодзиді сәйкес тыйыммен жұптастырыңыз:",
           "pairs": [
             {
               "left": "✋",
@@ -360,6 +442,7 @@
             }
           ],
           "explain_ru": "✋ Dokunma! (Не трогай!), 😢 Ağlama! (Не плачь!), 📢 Bağırma! (Не кричи!).",
+          "explain_kk": "✋ Dokunma! (Тиіспе!), 😢 Ağlama! (Жылама!), 📢 Bağırma! (Айқайлама!).",
           "audio": null
         },
         {
@@ -367,6 +450,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы юнита с их русским переводом:",
+          "prompt_kk": "Бөлім етістіктерін қазақша аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "acele etmek",
@@ -393,7 +477,34 @@
               "right": "переживать"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "acele etmek",
+              "right": "асығу"
+            },
+            {
+              "left": "ağlamak",
+              "right": "жылау"
+            },
+            {
+              "left": "bağırmak",
+              "right": "айқайлау"
+            },
+            {
+              "left": "dokunmak",
+              "right": "тиісу / ұстау"
+            },
+            {
+              "left": "merak etmek",
+              "right": "уайымдау"
+            },
+            {
+              "left": "endişelenmek",
+              "right": "алаңдау"
+            }
+          ],
           "explain_ru": "Запомните инфинитивы: чтобы сделать запрет на «ты», просто уберите -k.",
+          "explain_kk": "Инфинитивтерді есте сақтаңыз: «сен» жағында тыйым жасау үшін жай ғана -k әрпін алып тастаңыз.",
           "audio": null
         },
         {
@@ -401,6 +512,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините остальные слова юнита с переводом:",
+          "prompt_kk": "Бөлімнің қалған сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "dikkat",
@@ -427,7 +539,34 @@
               "right": "отказаться"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "dikkat",
+              "right": "абай бол / сақ бол"
+            },
+            {
+              "left": "dur",
+              "right": "тоқта"
+            },
+            {
+              "left": "yalan",
+              "right": "өтірік"
+            },
+            {
+              "left": "şaka",
+              "right": "әзіл"
+            },
+            {
+              "left": "telaş",
+              "right": "үрей / абыржу"
+            },
+            {
+              "left": "vazgeçmek",
+              "right": "бас тарту"
+            }
+          ],
           "explain_ru": "Dikkat, dur, yalan, şaka, telaş, vazgeçmek.",
+          "explain_kk": "Dikkat, dur, yalan, şaka, telaş, vazgeçmek.",
           "audio": null
         }
       ]
@@ -439,24 +578,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Первый день на работе. Прочитайте слова директора и ответьте на вопрос:",
+          "prompt_kk": "Жұмыстағы алғашқы күн. Директордың сөзін оқып, сұраққа жауап беріңіз:",
           "passage": "Müdür diyor ki: «Telaş etme. Acele etme. Dikkat et! Ama endişelenme, herkes yardım edecek.»",
           "questions": [
             {
               "question_ru": "Что директор запрещает делать?",
+              "question_kk": "Директор не істемеуді бұйырады?",
               "options": [
                 "Паниковать и спешить (и переживать)",
                 "Помогать коллегам и быть внимательным",
                 "Говорить правду и спрашивать",
                 "Приходить на работу вовремя"
               ],
+              "options_kk": [
+                "Абыржымауды және асықпауды (және алаңдамауды)",
+                "Әріптестерге көмектесуді және мұқият болуды",
+                "Шындықты айтуды және сұрауды",
+                "Жұмысқа уақытында келуді"
+              ],
               "correct_index": 0,
               "accepted": [
                 "паниковать и спешить",
                 "не паниковать, не спешить"
+              ],
+              "accepted_kk": [
+                "абыржымау және асықпау",
+                "абыржыма, асықпа"
               ]
             }
           ],
           "explain_ru": "Telaş etme (не паникуй), acele etme (не спеши), endişelenme (не переживай). Herkes yardım edecek — все помогут.",
+          "explain_kk": "Telaş etme (абыржыма), acele etme (асықпа), endişelenme (алаңдама). Herkes yardım edecek — бәрі көмектеседі.",
           "audio": null
         },
         {
@@ -464,11 +616,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните полезную фразу утешения с глаголом «merak etmek»:",
+          "prompt_kk": "«merak etmek» етістігімен жасалатын пайдалы жұбату тіркесін есте сақтаңыз:",
           "target_text": "merak etmek",
           "translation_ru": "волноваться",
+          "translation_kk": "уайымдау",
           "example_text": "Merak etme, yarın erken geleceğim.",
           "example_ru": "Не волнуйся, завтра я приду рано.",
+          "example_kk": "Уайымдама, ертең ерте келемін.",
           "explain_ru": "Merak etme (на «ты») и Merak etmeyin (на «вы») — одна из самых частых фраз в турецком.",
+          "explain_kk": "Merak etme («сен» жағында) және Merak etmeyin («сіз» жағында) — түрік тіліндегі ең жиі қолданылатын тіркестердің бірі.",
           "audio": "tr/3-4/w10.mp3"
         },
         {
@@ -476,6 +632,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Не отказывайся / не сдавайся!» от глагола vazgeçmek?",
+          "prompt_kk": "Vazgeçmek етістігінен «Бас тартпа / берілме!» деп қалай айтуға болады?",
           "question_text": "vazgeçmek → ?",
           "options": [
             "Vazgeçme!",
@@ -485,6 +642,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Убираем -k от vazgeçmek → vazgeçme!",
+          "explain_kk": "Vazgeçmek сөзінен -k әрпін алып тастаймыз → vazgeçme!",
           "audio": null
         },
         {
@@ -492,6 +650,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «şaka»?",
+          "prompt_kk": "«şaka» сөзі нені білдіреді?",
           "question_text": "şaka",
           "options": [
             "шутка",
@@ -499,8 +658,15 @@
             "паника",
             "осторожно"
           ],
+          "options_kk": [
+            "әзіл",
+            "өтірік",
+            "үрей / абыржу",
+            "абай бол"
+          ],
           "correct_index": 0,
           "explain_ru": "Şaka — шутка (yalan — ложь, telaş — паника).",
+          "explain_kk": "Şaka — әзіл (yalan — өтірік, telaş — үрей / абыржу).",
           "audio": "tr/3-4/w08.mp3"
         },
         {
@@ -508,6 +674,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как перевести «Yalan söyleme!»?",
+          "prompt_kk": "«Yalan söyleme!» тіркесін қалай аударуға болады?",
           "question_text": "Yalan söyleme!",
           "options": [
             "Не ври!",
@@ -515,8 +682,15 @@
             "Не кричи!",
             "Не плачь!"
           ],
+          "options_kk": [
+            "Өтірік айтпа!",
+            "Әзілдеме!",
+            "Айқайлама!",
+            "Жылама!"
+          ],
           "correct_index": 0,
           "explain_ru": "Yalan — ложь, söylemek — говорить → yalan söyleme — не говори ложь (не ври).",
+          "explain_kk": "Yalan — өтірік, söylemek — айту → yalan söyleme — өтірік айтпа.",
           "audio": null
         },
         {
@@ -524,6 +698,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод глагола «endişelenmek»:",
+          "prompt_kk": "«endişelenmek» етістігінің дұрыс аудармасын таңдаңыз:",
           "question_text": "endişelenmek",
           "options": [
             "переживать",
@@ -531,8 +706,15 @@
             "трогать",
             "спешить"
           ],
+          "options_kk": [
+            "алаңдау",
+            "айқайлау",
+            "тиісу",
+            "асығу"
+          ],
           "correct_index": 0,
           "explain_ru": "Endişelenmek — переживать, тревожиться (endişelenme — не переживай).",
+          "explain_kk": "Endişelenmek — алаңдау, мазасыздану (endişelenme — алаңдама).",
           "audio": "tr/3-4/w11.mp3"
         },
         {
@@ -540,6 +722,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой запрет образован от глагола «bağırmak»?",
+          "prompt_kk": "«bağırmak» етістігінен қай тыйым жасалған?",
           "question_text": "bağırmak → ?",
           "options": [
             "Bağırma!",
@@ -549,6 +732,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "От bağırmak (кричать) убираем -k → Bağırma! (Не кричи!).",
+          "explain_kk": "Bağırmak (айқайлау) сөзінен -k әрпін алып тастаймыз → Bağırma! (Айқайлама!).",
           "audio": null
         },
         {
@@ -556,24 +740,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог и ответьте на вопрос:",
+          "prompt_kk": "Қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Dur! Masadaki sıcak çorbaya dokunma! — Tamam (ладно), dikkat ediyorum. Şaka yapıyorum, merak etme.",
+          "passage_kk": "— Dur! Masadaki sıcak çorbaya dokunma! — Tamam (жарайды), dikkat ediyorum. Şaka yapıyorum, merak etme.",
           "questions": [
             {
               "question_ru": "Чего нельзя трогать на столе?",
+              "question_kk": "Үстелдегі неге тиісуге болмайды?",
               "options": [
                 "Горячий суп",
                 "Холодный чай",
                 "Новую книгу",
                 "Ключи"
               ],
+              "options_kk": [
+                "Ыстық сорпаға",
+                "Суық шайға",
+                "Жаңа кітапқа",
+                "Кілттерге"
+              ],
               "correct_index": 0,
               "accepted": [
                 "горячий суп",
                 "суп"
+              ],
+              "accepted_kk": [
+                "ыстық сорпаға",
+                "ыстық сорпа",
+                "сорпа"
               ]
             }
           ],
           "explain_ru": "Sıcak çorbaya dokunma — не трогай горячий суп.",
+          "explain_kk": "Sıcak çorbaya dokunma — ыстық сорпаға тиіспе.",
           "audio": null
         }
       ]

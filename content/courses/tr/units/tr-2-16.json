@@ -5,6 +5,7 @@
   "order": 16,
   "slug": "2-16-questions-opinions",
   "title_ru": "Вопросы (2): мнения и уверенность",
+  "title_kk": "Сұрақтар (2): пікір мен сенімділік",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-16-w01",
       "text": "acaba",
       "ru": "интересно, ли",
+      "kk": "қызық, екен",
       "audio": "tr/2-16/w01.mp3"
     },
     {
       "id": "tr-2-16-w02",
       "text": "tabii",
       "ru": "конечно",
+      "kk": "әрине",
       "audio": "tr/2-16/w02.mp3"
     },
     {
       "id": "tr-2-16-w03",
       "text": "galiba",
       "ru": "кажется",
+      "kk": "шамасы, сияқты",
       "audio": "tr/2-16/w03.mp3"
     },
     {
       "id": "tr-2-16-w04",
       "text": "sence",
       "ru": "по-твоему",
+      "kk": "сеніңше",
       "audio": "tr/2-16/w04.mp3"
     },
     {
       "id": "tr-2-16-w05",
       "text": "bence",
       "ru": "по-моему",
+      "kk": "меніңше",
       "audio": "tr/2-16/w05.mp3"
     },
     {
       "id": "tr-2-16-w06",
       "text": "doğru",
       "ru": "правильно",
+      "kk": "дұрыс",
       "audio": "tr/2-16/w06.mp3"
     },
     {
       "id": "tr-2-16-w07",
       "text": "yanlış",
       "ru": "неправильно",
+      "kk": "қате, бұрыс",
       "audio": "tr/2-16/w07.mp3"
     },
     {
       "id": "tr-2-16-w08",
       "text": "emin",
       "ru": "уверенный",
+      "kk": "сенімді",
       "audio": "tr/2-16/w08.mp3"
     },
     {
       "id": "tr-2-16-w09",
       "text": "gerçekten",
       "ru": "правда",
+      "kk": "шынымен, расында",
       "audio": "tr/2-16/w09.mp3"
     },
     {
       "id": "tr-2-16-w10",
       "text": "tekrar",
       "ru": "снова",
+      "kk": "қайтадан, тағы",
       "audio": "tr/2-16/w10.mp3"
     },
     {
       "id": "tr-2-16-w11",
       "text": "anlamak",
       "ru": "понимать",
+      "kk": "түсіну",
       "audio": "tr/2-16/w11.mp3"
     },
     {
       "id": "tr-2-16-w12",
       "text": "bilmek",
       "ru": "знать",
+      "kk": "білу",
       "audio": "tr/2-16/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мини-спор (1/2): разыграйте реплики двумя голосами:",
+          "prompt_kk": "Шағын пікірталас (1/2): репликаларды екі дауыспен ойнап айтыңыз:",
           "target_text": "Bence bu doğru. Sence? Emin misin? Tabii!",
           "translation_ru": "По-моему, это правильно. А по-твоему? Ты уверен? Конечно!",
+          "translation_kk": "Меніңше, бұл дұрыс. Сеніңше? Сенімдісің бе? Әрине!",
           "explain_ru": "Bence — по-моему, sence — по-твоему, emin misin? — ты уверен?, tabii — конечно.",
+          "explain_kk": "Bence — меніңше, sence — сеніңше, emin misin? — сенімдісің бе?, tabii — әрине.",
           "audio": "tr/2-16/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мини-спор (2/2): скажите удивлённо «Правда?» и «Кажется, это неправильно»:",
+          "prompt_kk": "Шағын пікірталас (2/2): таңданып «Шынымен бе?» және «Шамасы, бұл қате» деп айтыңыз:",
           "target_text": "Gerçekten mi? Galiba bu yanlış.",
           "translation_ru": "Правда? Кажется, это неправильно.",
+          "translation_kk": "Шынымен бе? Шамасы, бұл қате.",
           "explain_ru": "Gerçekten mi? — «Правда? / Неужели?»; galiba — кажется.",
+          "explain_kk": "Gerçekten mi? — «Шынымен бе? / Расында ма?»; galiba — шамасы, сияқты.",
           "audio": "tr/2-16/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я не понимаю, пожалуйста, снова (повторите)»:",
+          "prompt_kk": "«Мен түсінбеймін, өтінемін, қайтадан (қайталаңыз)» деп айтыңыз:",
           "target_text": "Anlamıyorum, tekrar lütfen.",
           "translation_ru": "Я не понимаю, снова, пожалуйста.",
+          "translation_kk": "Мен түсінбеймін, қайтадан, өтінемін.",
           "explain_ru": "От глагола anlamak (понимать): anlıyorum (понимаю), anlamıyorum (не понимаю).",
+          "explain_kk": "anlamak (түсіну) етістігінен: anlıyorum (түсінемін), anlamıyorum (түсінбеймін).",
           "audio": "tr/2-16/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я не знаю. Интересно, этот поезд идёт на вокзал?»:",
+          "prompt_kk": "«Мен білмеймін. Қызық, бұл пойыз вокзалға бара ма екен?» деп айтыңыз:",
           "target_text": "Bilmiyorum. Acaba bu tren istasyona gidiyor mu?",
           "translation_ru": "Я не знаю. Интересно, этот поезд идёт на вокзал?",
+          "translation_kk": "Мен білмеймін. Қызық, бұл пойыз вокзалға бара ма екен?",
           "explain_ru": "От глагола bilmek (знать): biliyorum (знаю), bilmiyorum (не знаю). Acaba смягчает вопрос («интересно, ... ли»).",
+          "explain_kk": "bilmek (білу) етістігінен: biliyorum (білемін), bilmiyorum (білмеймін). Acaba сұрақты жұмсартады («қызық, ... ма екен»).",
           "audio": "tr/2-16/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «По-моему, это легко; я уверен»:",
+          "prompt_kk": "«Меніңше, бұл оңай; мен сенімдімін» деп айтыңыз:",
           "target_text": "Bence bu kolay. Eminim.",
           "translation_ru": "По-моему, это легко. Я уверен.",
+          "translation_kk": "Меніңше, бұл оңай. Сенімдімін.",
           "explain_ru": "Emin + im → eminim (я уверен); emin değilim (я не уверен).",
+          "explain_kk": "Emin + im → eminim (мен сенімдімін); emin değilim (мен сенімді емеспін).",
           "audio": "tr/2-16/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите: «По-твоему, этот ответ правильный или неправильный?»:",
+          "prompt_kk": "«Сеніңше, бұл жауап дұрыс па, әлде қате ме?» деп сұраңыз:",
           "target_text": "Sence bu cevap doğru mu, yanlış mı?",
           "translation_ru": "По-твоему, этот ответ правильный или неправильный?",
+          "translation_kk": "Сеніңше, бұл жауап дұрыс па, қате ме?",
           "explain_ru": "Doğru mu, yanlış mı? — правильный или неправильный?",
+          "explain_kk": "Doğru mu, yanlış mı? — дұрыс па, қате ме?",
           "audio": "tr/2-16/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Конечно, я тебя понимаю и знаю ответ»:",
+          "prompt_kk": "«Әрине, мен сені түсінемін және жауапты білемін» деп айтыңыз:",
           "target_text": "Tabii, seni anlıyorum ve cevabı biliyorum.",
           "translation_ru": "Конечно, я тебя понимаю и знаю ответ.",
+          "translation_kk": "Әрине, мен сені түсінемін және жауапты білемін.",
           "explain_ru": "Anlıyorum (от anlamak — понимать), biliyorum (от bilmek — знать).",
+          "explain_kk": "Anlıyorum (anlamak — түсіну), biliyorum (bilmek — білу).",
           "audio": "tr/2-16/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Интересно, магазин сегодня открыт? Кажется, да»:",
+          "prompt_kk": "«Қызық, дүкен бүгін ашық па екен? Шамасы, иә» деп айтыңыз:",
           "target_text": "Acaba market bugün açık mı? Galiba evet.",
           "translation_ru": "Интересно, магазин сегодня открыт? Кажется, да.",
+          "translation_kk": "Қызық, дүкен бүгін ашық па екен? Шамасы, иә.",
           "explain_ru": "Acaba в начале вопроса переводится как «интересно, ... ли».",
+          "explain_kk": "Сұрақтың басында тұрған acaba «қызық, ... ма екен» деп аударылады.",
           "audio": "tr/2-16/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Уверен? Прослушайте диалог и ответьте: уверен ли собеседник?",
+          "prompt_kk": "Сенімді ме? Диалогты тыңдап, сұхбаттасушының сенімді екенін не емес екенін табыңыз:",
           "transcript": "Bu doğru mu? Galiba doğru. Emin misin? Evet, eminim.",
           "options": [
             "да, он уверен (Evet, eminim)",
@@ -180,8 +218,15 @@
             "он говорит, что ответ неправильный",
             "он не понял вопрос"
           ],
+          "options_kk": [
+            "иә, ол сенімді (Evet, eminim)",
+            "жоқ, ол сенімді емес",
+            "ол жауаптың қате екенін айтады",
+            "ол сұрақты түсінбеді"
+          ],
           "correct_index": 0,
           "explain_ru": "В конце звучит «Evet, eminim» — «Да, я уверен».",
+          "explain_kk": "Соңында «Evet, eminim» — «Иә, мен сенімдімін» деп естіледі.",
           "audio": "tr/2-16/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «конечно»:",
+          "prompt_kk": "«Әрине» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "tabii",
-          "accepted": ["tabii"],
+          "accepted": [
+            "tabii"
+          ],
           "explain_ru": "Tabii пишется с двумя i — «конечно».",
+          "explain_kk": "Tabii екі i әрпімен жазылады — «әрине».",
           "audio": "tr/2-16/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «кажется»:",
+          "prompt_kk": "«Шамасы» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "galiba",
-          "accepted": ["galiba"],
+          "accepted": [
+            "galiba"
+          ],
           "explain_ru": "Galiba — кажется, по-видимому.",
+          "explain_kk": "Galiba — шамасы, сияқты.",
           "audio": "tr/2-16/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что просит говорящий?",
+          "prompt_kk": "Сөйлеуші не өтінеді?",
           "transcript": "Özür dilerim, anlamıyorum. Tekrar söyler misin lütfen?",
           "options": [
             "не понимает и просит повторить снова",
@@ -216,8 +270,15 @@
             "знает дорогу к музею",
             "спрашивает, сколько стоит книга"
           ],
+          "options_kk": [
+            "түсінбейді және қайтадан айтуды өтінеді",
+            "жауапқа сенімді және алғыс айтады",
+            "мұражайға баратын жолды біледі",
+            "кітаптың қанша тұратынын сұрайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Anlamıyorum (не понимаю, от anlamak), tekrar (снова).",
+          "explain_kk": "Anlamıyorum (түсінбеймін, anlamak етістігінен), tekrar (қайтадан).",
           "audio": "tr/2-16/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «правда / действительно»:",
+          "prompt_kk": "«Шынымен / расында» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "gerçekten",
-          "accepted": ["gerçekten"],
+          "accepted": [
+            "gerçekten"
+          ],
           "explain_ru": "Gerçekten — правда, действительно.",
+          "explain_kk": "Gerçekten — шынымен, расында.",
           "audio": "tr/2-16/ls-05.mp3"
         },
         {
@@ -235,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое мнение высказывает говорящий?",
+          "prompt_kk": "Сөйлеуші қандай пікір айтады?",
           "transcript": "Bence bu film çok güzel ama sence nasıl? Gerçekten komik!",
           "options": [
             "по его мнению фильм очень хороший и правда смешной",
@@ -242,8 +308,15 @@
             "он не знает, когда начинается фильм",
             "он просит посмотреть фильм снова"
           ],
+          "options_kk": [
+            "оның пікірінше, фильм өте жақсы және шынымен күлкілі",
+            "оның пікірінше, фильм қате және қызықсыз",
+            "ол фильмнің қашан басталатынын білмейді",
+            "ол фильмді қайта көруді сұрайды"
+          ],
           "correct_index": 0,
           "explain_ru": "Bence bu film çok güzel (по-моему, фильм очень хороший), gerçekten komik (правда смешной).",
+          "explain_kk": "Bence bu film çok güzel (меніңше, бұл фильм өте жақсы), gerçekten komik (шынымен күлкілі).",
           "audio": "tr/2-16/ls-06.mp3"
         },
         {
@@ -251,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «понимать»:",
+          "prompt_kk": "«Түсіну» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "anlamak",
-          "accepted": ["anlamak"],
+          "accepted": [
+            "anlamak"
+          ],
           "explain_ru": "Anlamak — понимать.",
+          "explain_kk": "Anlamak — түсіну.",
           "audio": "tr/2-16/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «знать»:",
+          "prompt_kk": "«Білу» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "bilmek",
-          "accepted": ["bilmek"],
+          "accepted": [
+            "bilmek"
+          ],
           "explain_ru": "Bilmek — знать.",
+          "explain_kk": "Bilmek — білу.",
           "audio": "tr/2-16/ls-08.mp3"
         }
       ]
@@ -275,9 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Правда или ложь: ответьте по-турецки Doğru или Yanlış — «Moskova Rusya'da.»",
+          "prompt_kk": "Шындық па, жалған ба: түрікше Doğru немесе Yanlış деп жауап беріңіз — «Moskova Rusya'da.»",
           "source_text": "Moskova Rusya'da.",
-          "accepted": ["Doğru"],
+          "accepted": [
+            "Doğru"
+          ],
           "explain_ru": "Москва находится в России — Doğru (правильно).",
+          "explain_kk": "Мәскеу Ресейде орналасқан — Doğru (дұрыс).",
           "audio": null
         },
         {
@@ -285,9 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Правда или ложь: ответьте по-турецки Doğru или Yanlış — «İstanbul bir ülke.»",
+          "prompt_kk": "Шындық па, жалған ба: түрікше Doğru немесе Yanlış деп жауап беріңіз — «İstanbul bir ülke.»",
           "source_text": "İstanbul bir ülke.",
-          "accepted": ["Yanlış"],
+          "accepted": [
+            "Yanlış"
+          ],
           "explain_ru": "Стамбул — город, а не страна — Yanlış (неправильно).",
+          "explain_kk": "Ыстамбұл — мемлекет емес, қала — Yanlış (қате).",
           "audio": null
         },
         {
@@ -295,10 +384,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите фразу «Я не понял, снова, пожалуйста»",
+          "prompt_kk": "Текшелер: «Мен түсінбедім, қайтадан, өтінемін» тіркесін құрастырыңыз",
           "source_text": "Я не понял, повторите, пожалуйста.",
-          "bank": ["anlamadım", "tekrar", "lütfen"],
-          "accepted": ["Anlamadım tekrar lütfen"],
+          "source_text_kk": "Мен түсінбедім, қайталаңызшы, өтінемін.",
+          "bank": [
+            "anlamadım",
+            "tekrar",
+            "lütfen"
+          ],
+          "accepted": [
+            "Anlamadım tekrar lütfen"
+          ],
           "explain_ru": "Anlamadım (я не понял, прошедшее время от anlamak), tekrar lütfen (снова, пожалуйста).",
+          "explain_kk": "Anlamadım (мен түсінбедім, anlamak етістігінің өткен шағы), tekrar lütfen (қайтадан, өтінемін).",
           "audio": null
         },
         {
@@ -306,13 +404,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова мнения и предположения с переводом:",
+          "prompt_kk": "Пікір мен болжам сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "acaba", "right": "интересно, ли" },
-            { "left": "tabii", "right": "конечно" },
-            { "left": "galiba", "right": "кажется" },
-            { "left": "gerçekten", "right": "правда" }
+            {
+              "left": "acaba",
+              "right": "интересно, ли"
+            },
+            {
+              "left": "tabii",
+              "right": "конечно"
+            },
+            {
+              "left": "galiba",
+              "right": "кажется"
+            },
+            {
+              "left": "gerçekten",
+              "right": "правда"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "acaba",
+              "right": "қызық, екен"
+            },
+            {
+              "left": "tabii",
+              "right": "әрине"
+            },
+            {
+              "left": "galiba",
+              "right": "шамасы, сияқты"
+            },
+            {
+              "left": "gerçekten",
+              "right": "шынымен, расында"
+            }
           ],
           "explain_ru": "Acaba, tabii, galiba, gerçekten.",
+          "explain_kk": "Acaba, tabii, galiba, gerçekten.",
           "audio": null
         },
         {
@@ -320,13 +450,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "bence", "right": "по-моему" },
-            { "left": "sence", "right": "по-твоему" },
-            { "left": "doğru", "right": "правильно" },
-            { "left": "yanlış", "right": "неправильно" }
+            {
+              "left": "bence",
+              "right": "по-моему"
+            },
+            {
+              "left": "sence",
+              "right": "по-твоему"
+            },
+            {
+              "left": "doğru",
+              "right": "правильно"
+            },
+            {
+              "left": "yanlış",
+              "right": "неправильно"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bence",
+              "right": "меніңше"
+            },
+            {
+              "left": "sence",
+              "right": "сеніңше"
+            },
+            {
+              "left": "doğru",
+              "right": "дұрыс"
+            },
+            {
+              "left": "yanlış",
+              "right": "қате, бұрыс"
+            }
           ],
           "explain_ru": "Bence ↔ sence, doğru ↔ yanlış.",
+          "explain_kk": "Bence ↔ sence, doğru ↔ yanlış.",
           "audio": null
         },
         {
@@ -334,13 +496,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова и глаголы с переводом:",
+          "prompt_kk": "Сөздер мен етістіктерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "emin", "right": "уверенный" },
-            { "left": "tekrar", "right": "снова" },
-            { "left": "anlamak", "right": "понимать" },
-            { "left": "bilmek", "right": "знать" }
+            {
+              "left": "emin",
+              "right": "уверенный"
+            },
+            {
+              "left": "tekrar",
+              "right": "снова"
+            },
+            {
+              "left": "anlamak",
+              "right": "понимать"
+            },
+            {
+              "left": "bilmek",
+              "right": "знать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "emin",
+              "right": "сенімді"
+            },
+            {
+              "left": "tekrar",
+              "right": "қайтадан, тағы"
+            },
+            {
+              "left": "anlamak",
+              "right": "түсіну"
+            },
+            {
+              "left": "bilmek",
+              "right": "білу"
+            }
           ],
           "explain_ru": "Emin — уверенный, tekrar — снова, anlamak — понимать, bilmek — знать.",
+          "explain_kk": "Emin — сенімді, tekrar — қайтадан, anlamak — түсіну, bilmek — білу.",
           "audio": null
         },
         {
@@ -348,10 +542,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите фразу: «По-моему, это правильно»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Меніңше, бұл дұрыс»",
           "source_text": "По-моему, это правильно.",
-          "bank": ["doğru", "bence", "bu"],
-          "accepted": ["Bence bu doğru"],
+          "source_text_kk": "Меніңше, бұл дұрыс.",
+          "bank": [
+            "doğru",
+            "bence",
+            "bu"
+          ],
+          "accepted": [
+            "Bence bu doğru"
+          ],
           "explain_ru": "Bence bu doğru — По-моему, это правильно.",
+          "explain_kk": "Bence bu doğru — Меніңше, бұл дұрыс.",
           "audio": null
         },
         {
@@ -359,9 +562,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: поставьте правильную гласную гармонии в вопросительной частице («Ты уверен?»):",
+          "prompt_kk": "Қатені түзетіңіз: сұраулық шылауға үндестік заңы бойынша дұрыс дауысты қойыңыз («Сенімдісің бе?»):",
           "buggy_text": "Emin mısın?",
-          "accepted": ["Emin misin?"],
+          "accepted": [
+            "Emin misin?"
+          ],
           "explain_ru": "В слове emin последняя гласная — передняя i, поэтому частица принимает форму misin: Emin misin?",
+          "explain_kk": "emin сөзіндегі соңғы дауысты — жіңішке i, сондықтан шылау misin түрінде келеді: Emin misin?",
           "audio": null
         }
       ]
@@ -373,21 +580,41 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "На остановке: прочитайте диалог и ответьте на вопрос:",
+          "prompt_kk": "Аялдамада: диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Acaba bu otobüs müzeye gidiyor mu? — Galiba gidiyor. — Emin misin? — Hayır, emin değilim.",
           "questions": [
             {
               "question_ru": "Уверен ли собеседник, что автобус идёт к музею?",
+              "question_kk": "Сұхбаттасушы автобустың мұражайға баратынына сенімді ме?",
               "options": [
                 "нет, он не уверен (emin değilim)",
                 "да, он полностью уверен",
                 "он говорит, что автобус идёт на вокзал",
                 "он говорит, что музей закрыт"
               ],
+              "options_kk": [
+                "жоқ, ол сенімді емес (emin değilim)",
+                "иә, ол толық сенімді",
+                "ол автобустың вокзалға баратынын айтады",
+                "ол мұражайдың жабық екенін айтады"
+              ],
               "correct_index": 0,
-              "accepted": ["нет", "не уверен", "hayır", "emin değilim"]
+              "accepted": [
+                "нет",
+                "не уверен",
+                "hayır",
+                "emin değilim"
+              ],
+              "accepted_kk": [
+                "жоқ",
+                "сенімді емес",
+                "hayır",
+                "emin değilim"
+              ]
             }
           ],
           "explain_ru": "Hayır, emin değilim — Нет, я не уверен.",
+          "explain_kk": "Hayır, emin değilim — Жоқ, мен сенімді емеспін.",
           "audio": null
         },
         {
@@ -395,6 +622,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Sence bu doğru mu?»?",
+          "prompt_kk": "«Sence bu doğru mu?» нені білдіреді?",
           "question_text": "Sence bu doğru mu?",
           "options": [
             "По-твоему, это правильно?",
@@ -402,8 +630,15 @@
             "Ты уверен?",
             "Правда ли это?"
           ],
+          "options_kk": [
+            "Сеніңше, бұл дұрыс па?",
+            "Меніңше, бұл қате.",
+            "Сенімдісің бе?",
+            "Бұл шынымен солай ма?"
+          ],
           "correct_index": 0,
           "explain_ru": "Sence — по-твоему, doğru mu — правильно ли.",
+          "explain_kk": "Sence — сеніңше, doğru mu — дұрыс па.",
           "audio": null
         },
         {
@@ -411,11 +646,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните вопросительное слово «интересно, ... ли»:",
+          "prompt_kk": "«Қызық, ... ма екен» сұраулы сөзін есте сақтаңыз:",
           "target_text": "acaba",
           "translation_ru": "интересно, ... ли",
+          "translation_kk": "қызық, ... ма екен",
           "example_text": "Acaba saat kaç?",
           "example_ru": "Интересно, который час?",
+          "example_kk": "Қызық, сағат неше екен?",
           "explain_ru": "Acaba делает вопрос более мягким, задумчивым или вежливым.",
+          "explain_kk": "Acaba сұрақты жұмсақ, ойлы әрі сыпайы етеді.",
           "audio": "tr/2-16/w01.mp3"
         },
         {
@@ -423,10 +662,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «bilmek»:",
+          "prompt_kk": "«bilmek» етістігінің аудармасын таңдаңыз:",
           "question_text": "bilmek",
-          "options": ["знать", "понимать", "верить", "искать"],
+          "options": [
+            "знать",
+            "понимать",
+            "верить",
+            "искать"
+          ],
+          "options_kk": [
+            "білу",
+            "түсіну",
+            "сену",
+            "іздеу"
+          ],
           "correct_index": 0,
           "explain_ru": "Bilmek — знать (biliyorum — я знаю, bilmiyorum — я не знаю).",
+          "explain_kk": "Bilmek — білу (biliyorum — білемін, bilmiyorum — білмеймін).",
           "audio": "tr/2-16/w12.mp3"
         },
         {
@@ -434,10 +686,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «anlamak»:",
+          "prompt_kk": "«anlamak» етістігінің аудармасын таңдаңыз:",
           "question_text": "anlamak",
-          "options": ["понимать", "знать", "начинать", "привыкать"],
+          "options": [
+            "понимать",
+            "знать",
+            "начинать",
+            "привыкать"
+          ],
+          "options_kk": [
+            "түсіну",
+            "білу",
+            "бастау",
+            "үйрену"
+          ],
           "correct_index": 0,
           "explain_ru": "Anlamak — понимать (anlıyorum — я понимаю).",
+          "explain_kk": "Anlamak — түсіну (anlıyorum — түсінемін).",
           "audio": "tr/2-16/w11.mp3"
         },
         {
@@ -445,16 +710,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог на уроке:",
+          "prompt_kk": "Сабақтағы қысқа диалогты оқыңыз:",
           "passage": "— Ali, bu soruyu biliyor musun? — Galiba biliyorum, bence cevap kırk. — Hayır, yanlış. Tekrar bak lütfen. — Şimdi anlıyorum, cevap elli!",
           "questions": [
             {
               "question_ru": "Какой ответ Али дал во второй раз, когда понял?",
-              "options": ["пятьдесят (elli)", "сорок (kırk)", "тридцать (otuz)", "шестьдесят (altmış)"],
+              "question_kk": "Әли түсінгеннен кейін екінші рет қандай жауап берді?",
+              "options": [
+                "пятьдесят (elli)",
+                "сорок (kırk)",
+                "тридцать (otuz)",
+                "шестьдесят (altmış)"
+              ],
+              "options_kk": [
+                "елу (elli)",
+                "қырық (kırk)",
+                "отыз (otuz)",
+                "алпыс (altmış)"
+              ],
               "correct_index": 0,
-              "accepted": ["пятьдесят", "50", "elli"]
+              "accepted": [
+                "пятьдесят",
+                "50",
+                "elli"
+              ],
+              "accepted_kk": [
+                "елу",
+                "50",
+                "elli"
+              ]
             }
           ],
           "explain_ru": "Şimdi anlıyorum, cevap elli! — Теперь понимаю, ответ пятьдесят!",
+          "explain_kk": "Şimdi anlıyorum, cevap elli! — Енді түсіндім, жауабы елу!",
           "audio": null
         },
         {
@@ -462,9 +750,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не выражает мнение или степень уверенности):",
-          "items": ["bence", "galiba", "tabii", "otobüs"],
+          "prompt_kk": "Артық сөзді табыңыз (пікірді немесе сенімділік дәрежесін білдірмейді):",
+          "items": [
+            "bence",
+            "galiba",
+            "tabii",
+            "otobüs"
+          ],
           "odd_index": 3,
           "explain_ru": "Otobüs — существительное («автобус»), остальные слова выражают мнение или уверенность.",
+          "explain_kk": "Otobüs — зат есім («автобус»), қалған сөздер пікір немесе сенімділікті білдіреді.",
           "audio": null
         },
         {
@@ -472,10 +767,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «Правда? / Неужели?» по-турецки?",
+          "prompt_kk": "«Шынымен бе? / Расында ма?» деп түрікше қалай айтады?",
           "question_text": "Правда?",
-          "options": ["Gerçekten mi?", "Tekrar mı?", "Yanlış mı?", "Sence mi?"],
+          "question_text_kk": "Шынымен бе?",
+          "options": [
+            "Gerçekten mi?",
+            "Tekrar mı?",
+            "Yanlış mı?",
+            "Sence mi?"
+          ],
           "correct_index": 0,
           "explain_ru": "Gerçekten mi? — естественная разговорная реакция «Правда?».",
+          "explain_kk": "Gerçekten mi? — «Шынымен бе?» деген табиғи ауызекі реакция.",
           "audio": null
         }
       ]

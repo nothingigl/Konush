@@ -5,6 +5,7 @@
   "order": 7,
   "slug": "1-7-plural-nouns",
   "title_ru": "Множественное число",
+  "title_kk": "Көпше түр",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-7-w01",
       "text": "çocuk",
       "ru": "ребёнок",
+      "kk": "бала",
       "audio": "tr/1-7/w01.mp3"
     },
     {
       "id": "tr-1-7-w02",
       "text": "adam",
       "ru": "мужчина",
+      "kk": "ер адам",
       "audio": "tr/1-7/w02.mp3"
     },
     {
       "id": "tr-1-7-w03",
       "text": "kadın",
       "ru": "женщина",
+      "kk": "әйел",
       "audio": "tr/1-7/w03.mp3"
     },
     {
       "id": "tr-1-7-w04",
       "text": "kız",
       "ru": "девочка",
+      "kk": "қыз бала",
       "audio": "tr/1-7/w04.mp3"
     },
     {
       "id": "tr-1-7-w05",
       "text": "ağaç",
       "ru": "дерево",
+      "kk": "ағаш",
       "audio": "tr/1-7/w05.mp3"
     },
     {
       "id": "tr-1-7-w06",
       "text": "çiçek",
       "ru": "цветок",
+      "kk": "гүл",
       "audio": "tr/1-7/w06.mp3"
     },
     {
       "id": "tr-1-7-w07",
       "text": "araba",
       "ru": "машина",
+      "kk": "көлік / машина",
       "audio": "tr/1-7/w07.mp3"
     },
     {
       "id": "tr-1-7-w08",
       "text": "sandalye",
       "ru": "стул",
+      "kk": "орындық",
       "audio": "tr/1-7/w08.mp3"
     },
     {
       "id": "tr-1-7-w09",
       "text": "bardak",
       "ru": "стакан",
+      "kk": "стақан",
       "audio": "tr/1-7/w09.mp3"
     },
     {
       "id": "tr-1-7-w10",
       "text": "tabak",
       "ru": "тарелка",
+      "kk": "тәрелке",
       "audio": "tr/1-7/w10.mp3"
     },
     {
       "id": "tr-1-7-w11",
       "text": "şehir",
       "ru": "город",
+      "kk": "қала",
       "audio": "tr/1-7/w11.mp3"
     },
     {
       "id": "tr-1-7-w12",
       "text": "yıldız",
       "ru": "звезда",
+      "kk": "жұлдыз",
       "audio": "tr/1-7/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Один — много (1/2): произнесите пары единственного и множественного числа с -lar:",
+          "prompt_kk": "Біреу — көп (1/2): -lar жалғаулы жекеше және көпше жұптарды дауыстап айтыңыз:",
           "target_text": "çocuk — çocuklar, adam — adamlar, kadın — kadınlar, kız — kızlar",
           "translation_ru": "ребёнок — дети, мужчина — мужчины, женщина — женщины, девочка — девочки",
+          "translation_kk": "бала — балалар, ер адам — ер адамдар, әйел — әйелдер, қыз — қыздар",
           "explain_ru": "После твёрдых гласных (a, ı, o, u) множественное число образуется аффиксом -lar.",
+          "explain_kk": "Жуан дауыстылардан (a, ı, o, u) кейін көпше түр -lar жалғауы арқылы жасалады.",
           "audio": "tr/1-7/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Один — много (2/2): произнесите пары с мягким окончанием -ler:",
+          "prompt_kk": "Біреу — көп (2/2): жіңішке -ler жалғаулы жұптарды айтыңыз:",
           "target_text": "çiçek — çiçekler, şehir — şehirler, sandalye — sandalyeler",
           "translation_ru": "цветок — цветы, город — города, стул — стулья",
+          "translation_kk": "гүл — гүлдер, қала — қалалар, орындық — орындықтар",
           "explain_ru": "После мягких гласных (e, i, ö, ü) добавляется аффикс -ler.",
+          "explain_kk": "Жіңішке дауыстылардан (e, i, ö, ü) кейін үндестік заңы бойынша -ler жалғауы қосылады.",
           "audio": "tr/1-7/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите во множественном числе: деревья, машины, звёзды:",
+          "prompt_kk": "Көпше түрде айтыңыз: ағаштар, көліктер, жұлдыздар:",
           "target_text": "ağaçlar, arabalar, yıldızlar",
           "translation_ru": "деревья, машины, звёзды",
+          "translation_kk": "ағаштар, көліктер, жұлдыздар",
           "explain_ru": "Ağaç → ağaçlar, araba → arabalar, yıldız → yıldızlar.",
+          "explain_kk": "Ağaç → ağaçlar, araba → arabalar, yıldız → yıldızlar.",
           "audio": "tr/1-7/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите во множественном числе: стаканы и тарелки:",
+          "prompt_kk": "Көпше түрде айтыңыз: стақандар мен тәрелкелер:",
           "target_text": "bardaklar ve tabaklar",
           "translation_ru": "стаканы и тарелки",
+          "translation_kk": "стақандар мен тәрелкелер",
           "explain_ru": "Bardak — стакан, tabak — тарелка.",
+          "explain_kk": "Bardak — стақан, tabak — тәрелке.",
           "audio": "tr/1-7/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Деревья большие, а цветы очень красивые»:",
+          "prompt_kk": "Айтыңыз: «Ағаштар үлкен, ал гүлдер өте әдемі»:",
           "target_text": "Ağaçlar büyük, çiçekler çok güzel.",
           "translation_ru": "Деревья большие, цветы очень красивые.",
+          "translation_kk": "Ағаштар үлкен, гүлдер өте әдемі.",
           "explain_ru": "Прилагательные в турецком не принимают окончание множественного числа.",
+          "explain_kk": "Түрік тілінде де, қазақ тіліндегідей, сын есімдер көптік жалғауын қабылдамайды.",
           "audio": "tr/1-7/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Новые машины дорогие»:",
+          "prompt_kk": "Айтыңыз: «Жаңа көліктер қымбат»:",
           "target_text": "Yeni arabalar pahalı.",
           "translation_ru": "Новые машины дорогие.",
+          "translation_kk": "Жаңа көліктер қымбат.",
           "explain_ru": "Yeni — новые, arabalar — машины, pahalı — дорогие.",
+          "explain_kk": "Yeni — жаңа, arabalar — көліктер, pahalı — қымбат.",
           "audio": "tr/1-7/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мужчина, женщина, ребёнок и девочка»:",
+          "prompt_kk": "Айтыңыз: «Ер адам, әйел, бала және қыз»:",
           "target_text": "Adam, kadın, çocuk ve kız.",
           "translation_ru": "Мужчина, женщина, ребёнок и девочка.",
+          "translation_kk": "Ер адам, әйел, бала және қыз.",
           "explain_ru": "Четыре слова, обозначающих людей в этом юните.",
+          "explain_kk": "Осы юниттегі адамдарды білдіретін төрт сөз.",
           "audio": "tr/1-7/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Города большие, звёзды красивые, стулья лёгкие»:",
+          "prompt_kk": "Айтыңыз: «Қалалар үлкен, жұлдыздар әдемі, орындықтар жеңіл»:",
           "target_text": "Şehirler büyük, yıldızlar güzel, sandalyeler hafif.",
           "translation_ru": "Города большие, звёзды красивые, стулья лёгкие.",
+          "translation_kk": "Қалалар үлкен, жұлдыздар әдемі, орындықтар жеңіл.",
           "explain_ru": "Şehir → şehirler, yıldız → yıldızlar, sandalye → sandalyeler.",
+          "explain_kk": "Şehir → şehirler, yıldız → yıldızlar, sandalye → sandalyeler.",
           "audio": "tr/1-7/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Один или много? Прослушайте аудио и отметьте порядок («1» или «много»):",
+          "prompt_kk": "Біреу ме, көп пе? Аудионы тыңдап, ретін белгілеңіз («1» немесе «көп»):",
           "transcript": "tabaklar, yıldız, ağaçlar, bardak",
           "options": [
             "много, 1, много, 1",
@@ -180,8 +218,15 @@
             "много, много, 1, 1",
             "1, 1, много, много"
           ],
+          "options_kk": [
+            "көп, 1, көп, 1",
+            "1, көп, 1, көп",
+            "көп, көп, 1, 1",
+            "1, 1, көп, көп"
+          ],
           "correct_index": 0,
           "explain_ru": "Tabaklar (тарелки — много), yıldız (звезда — 1), ağaçlar (деревья — много), bardak (стакан — 1).",
+          "explain_kk": "Tabaklar (тәрелкелер — көп), yıldız (жұлдыз — 1), ağaçlar (ағаштар — көп), bardak (стақан — 1).",
           "audio": "tr/1-7/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «город»:",
+          "prompt_kk": "Тыңдап, «қала» сөзін түрікше жазыңыз:",
           "transcript": "şehir",
-          "accepted": ["şehir"],
+          "accepted": [
+            "şehir"
+          ],
           "explain_ru": "Şehir — город.",
+          "explain_kk": "Şehir — қала.",
           "audio": "tr/1-7/w11.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «цветок»:",
+          "prompt_kk": "Тыңдап, «гүл» сөзін түрікше жазыңыз:",
           "transcript": "çiçek",
-          "accepted": ["çiçek"],
+          "accepted": [
+            "çiçek"
+          ],
           "explain_ru": "Çiçek — цветок.",
+          "explain_kk": "Çiçek — гүл.",
           "audio": "tr/1-7/w06.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано про деревья и цветы?",
+          "prompt_kk": "Ағаштар мен гүлдер туралы не айтылды?",
           "transcript": "Ağaçlar büyük, çiçekler çok güzel.",
           "options": [
             "Деревья большие, цветы очень красивые",
@@ -216,8 +270,15 @@
             "Стаканы и тарелки маленькие",
             "Города старые"
           ],
+          "options_kk": [
+            "Ағаштар үлкен, гүлдер өте әдемі",
+            "Көліктер жаңа, орындықтар жеңіл",
+            "Стақандар мен тәрелкелер кішкентай",
+            "Қалалар ескі"
+          ],
           "correct_index": 0,
           "explain_ru": "Ağaçlar — деревья, çiçekler — цветы.",
+          "explain_kk": "Ağaçlar — ағаштар, çiçekler — гүлдер.",
           "audio": "tr/1-7/sp-05.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «ребёнок»:",
+          "prompt_kk": "Тыңдап, «бала» сөзін түрікше жазыңыз:",
           "transcript": "çocuk",
-          "accepted": ["çocuk"],
+          "accepted": [
+            "çocuk"
+          ],
           "explain_ru": "Çocuk — ребёнок.",
+          "explain_kk": "Çocuk — бала.",
           "audio": "tr/1-7/w01.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «стул»:",
+          "prompt_kk": "Тыңдап, «орындық» сөзін түрікше жазыңыз:",
           "transcript": "sandalye",
-          "accepted": ["sandalye"],
+          "accepted": [
+            "sandalye"
+          ],
           "explain_ru": "Sandalye — стул.",
+          "explain_kk": "Sandalye — орындық.",
           "audio": "tr/1-7/w08.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто перечислен в аудиозаписи?",
+          "prompt_kk": "Аудиожазбада кімдер аталды?",
           "transcript": "Adam, kadın, çocuk ve kız.",
           "options": [
             "мужчина, женщина, ребёнок и девочка",
@@ -252,8 +322,15 @@
             "книга, ручка, тетрадь и ключ",
             "стакан, тарелка, стул и машина"
           ],
+          "options_kk": [
+            "ер адам, әйел, бала және қыз",
+            "мысық, ит, ат және құс",
+            "кітап, қалам, дәптер және кілт",
+            "стақан, тәрелке, орындық және көлік"
+          ],
           "correct_index": 0,
           "explain_ru": "Adam — мужчина, kadın — женщина, çocuk — ребёнок, kız — девочка.",
+          "explain_kk": "Adam — ер адам, kadın — әйел, çocuk — бала, kız — қыз.",
           "audio": "tr/1-7/sp-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите во множественном числе «машины»:",
+          "prompt_kk": "Тыңдап, «көліктер» сөзін көпше түрде түрікше жазыңыз:",
           "transcript": "arabalar",
-          "accepted": ["arabalar"],
+          "accepted": [
+            "arabalar"
+          ],
           "explain_ru": "Araba → arabalar.",
+          "explain_kk": "Araba → arabalar.",
           "audio": "tr/1-7/w07.mp3"
         }
       ]
@@ -275,13 +356,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Образуйте множественное число: соедините слово и его форму с -lar/-ler:",
+          "prompt_kk": "Көпше түр жасаңыз: сөзді -lar/-ler тұлғасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "sandalye (стул)", "right": "sandalyeler" },
-            { "left": "yıldız (звезда)", "right": "yıldızlar" },
-            { "left": "ağaç (дерево)", "right": "ağaçlar" },
-            { "left": "araba (машина)", "right": "arabalar" }
+            {
+              "left": "sandalye (стул)",
+              "right": "sandalyeler"
+            },
+            {
+              "left": "yıldız (звезда)",
+              "right": "yıldızlar"
+            },
+            {
+              "left": "ağaç (дерево)",
+              "right": "ağaçlar"
+            },
+            {
+              "left": "araba (машина)",
+              "right": "arabalar"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "sandalye (орындық)",
+              "right": "sandalyeler"
+            },
+            {
+              "left": "yıldız (жұлдыз)",
+              "right": "yıldızlar"
+            },
+            {
+              "left": "ağaç (ағаш)",
+              "right": "ağaçlar"
+            },
+            {
+              "left": "araba (көлік)",
+              "right": "arabalar"
+            }
           ],
           "explain_ru": "Sandalye оканчивается на мягкую e → sandalyeler; остальные три слова имеют твёрдую гласную (ı, a) → -lar.",
+          "explain_kk": "Sandalye жіңішке e дауыстысына бітеді → sandalyeler; қалған үш сөзде жуан дауысты (ı, a) бар → -lar.",
           "audio": null
         },
         {
@@ -289,9 +402,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: после числительного существительное в турецком всегда стоит в единственном числе (üç — три):",
+          "prompt_kk": "Қатені түзет: сан есімнен кейін түрік тілінде зат есім әрдайым жекеше түрде тұрады (üç — үш):",
           "buggy_text": "Üç kitaplar",
-          "accepted": ["Üç kitap"],
+          "accepted": [
+            "Üç kitap"
+          ],
           "explain_ru": "Важное правило турецкой грамматики: после любого числа (iki, üç и т. д.) аффикс -lar/-ler НЕ ставится: Üç kitap («три книги»).",
+          "explain_kk": "Түрік грамматикасының маңызды ережесі (қазақ тіліндегідей!): кез келген саннан кейін (iki, üç т.б.) -lar/-ler жалғауы ҚОЙЫЛМАЙДЫ: Üç kitap («үш кітап»).",
           "audio": null
         },
         {
@@ -299,9 +416,13 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Образуйте множественное число от слова «çiçek» (цветы):",
+          "prompt_kk": "«çiçek» сөзінің көпше түрін жасаңыз (гүлдер):",
           "source_text": "çiçek → ?",
-          "accepted": ["çiçekler"],
+          "accepted": [
+            "çiçekler"
+          ],
           "explain_ru": "Последняя гласная мягкая «e» → çiçekler.",
+          "explain_kk": "Соңғы дауысты жіңішке «e» → çiçekler.",
           "audio": null
         },
         {
@@ -309,9 +430,13 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Образуйте множественное число от слова «şehir» (города):",
+          "prompt_kk": "«şehir» сөзінің көпше түрін жасаңыз (қалалар):",
           "source_text": "şehir → ?",
-          "accepted": ["şehirler"],
+          "accepted": [
+            "şehirler"
+          ],
           "explain_ru": "Последняя гласная мягкая «i» → şehirler.",
+          "explain_kk": "Соңғы дауысты жіңішке «i» → şehirler.",
           "audio": null
         },
         {
@@ -319,13 +444,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "çocuk", "right": "ребёнок" },
-            { "left": "adam", "right": "мужчина" },
-            { "left": "kadın", "right": "женщина" },
-            { "left": "kız", "right": "девочка" }
+            {
+              "left": "çocuk",
+              "right": "ребёнок"
+            },
+            {
+              "left": "adam",
+              "right": "мужчина"
+            },
+            {
+              "left": "kadın",
+              "right": "женщина"
+            },
+            {
+              "left": "kız",
+              "right": "девочка"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "çocuk",
+              "right": "бала"
+            },
+            {
+              "left": "adam",
+              "right": "ер адам"
+            },
+            {
+              "left": "kadın",
+              "right": "әйел"
+            },
+            {
+              "left": "kız",
+              "right": "қыз бала"
+            }
           ],
           "explain_ru": "Çocuk, adam, kadın, kız — все имеют твёрдые гласные и во мн. числе принимают -lar.",
+          "explain_kk": "Çocuk, adam, kadın, kız — барлығында жуан дауыстылар бар, сондықтан көпше түрде -lar алады.",
           "audio": null
         },
         {
@@ -333,13 +490,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы с переводом:",
+          "prompt_kk": "Заттарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "bardak", "right": "стакан" },
-            { "left": "tabak", "right": "тарелка" },
-            { "left": "ağaç", "right": "дерево" },
-            { "left": "yıldız", "right": "звезда" }
+            {
+              "left": "bardak",
+              "right": "стакан"
+            },
+            {
+              "left": "tabak",
+              "right": "тарелка"
+            },
+            {
+              "left": "ağaç",
+              "right": "дерево"
+            },
+            {
+              "left": "yıldız",
+              "right": "звезда"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bardak",
+              "right": "стақан"
+            },
+            {
+              "left": "tabak",
+              "right": "тәрелке"
+            },
+            {
+              "left": "ağaç",
+              "right": "ағаш"
+            },
+            {
+              "left": "yıldız",
+              "right": "жұлдыз"
+            }
           ],
           "explain_ru": "Bardak — стакан, tabak — тарелка, ağaç — дерево, yıldız — звезда.",
+          "explain_kk": "Bardak — стақан, tabak — тәрелке, ağaç — ағаш, yıldız — жұлдыз.",
           "audio": null
         },
         {
@@ -347,10 +536,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Эти стаканы и тарелки новые»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Бұл стақандар мен тәрелкелер жаңа»",
           "source_text": "Эти стаканы и тарелки новые.",
-          "bank": ["yeni", "bu", "bardaklar", "ve", "tabaklar"],
-          "accepted": ["Bu bardaklar ve tabaklar yeni", "Bu tabaklar ve bardaklar yeni"],
+          "source_text_kk": "Бұл стақандар мен тәрелкелер жаңа.",
+          "bank": [
+            "yeni",
+            "bu",
+            "bardaklar",
+            "ve",
+            "tabaklar"
+          ],
+          "accepted": [
+            "Bu bardaklar ve tabaklar yeni",
+            "Bu tabaklar ve bardaklar yeni"
+          ],
           "explain_ru": "Bu bardaklar ve tabaklar yeni.",
+          "explain_kk": "Bu bardaklar ve tabaklar yeni.",
           "audio": null
         },
         {
@@ -358,9 +559,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите слово, которое во множественном числе принимает мягкий аффикс -ler (а не -lar):",
-          "items": ["adam", "kadın", "bardak", "şehir"],
+          "prompt_kk": "Көпше түрде -lar емес, жіңішке -ler жалғауын қабылдайтын сөзді табыңыз:",
+          "items": [
+            "adam",
+            "kadın",
+            "bardak",
+            "şehir"
+          ],
           "odd_index": 3,
           "explain_ru": "В слове şehir мягкие гласные (e, i) → şehirler. Остальные три слова принимают -lar.",
+          "explain_kk": "şehir сөзінде жіңішке дауыстылар (e, i) бар → şehirler. Қалған үш сөз -lar қабылдайды.",
           "audio": null
         }
       ]
@@ -372,21 +580,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В парке. Прочитайте текст и ответьте на вопрос (parkta — в парке):",
+          "prompt_kk": "Саябақта. Мәтінді оқып, сұраққа жауап беріңіз (parkta — саябақта):",
           "passage": "Parkta çocuklar var. Ağaçlar büyük. Çiçekler çok güzel.",
           "questions": [
             {
               "question_ru": "Что в парке большое (büyük)?",
+              "question_kk": "Саябақта не үлкен (büyük)?",
               "options": [
                 "деревья (ağaçlar)",
                 "цветы (çiçekler)",
                 "дети (çocuklar)",
                 "машины (arabalar)"
               ],
+              "options_kk": [
+                "ағаштар (ağaçlar)",
+                "гүлдер (çiçekler)",
+                "балалар (çocuklar)",
+                "көліктер (arabalar)"
+              ],
               "correct_index": 0,
-              "accepted": ["деревья", "ağaçlar"]
+              "accepted": [
+                "деревья",
+                "ağaçlar"
+              ],
+              "accepted_kk": [
+                "ағаштар",
+                "ağaçlar"
+              ]
             }
           ],
           "explain_ru": "Ağaçlar büyük — Деревья большие.",
+          "explain_kk": "Ağaçlar büyük — Ағаштар үлкен.",
           "audio": null
         },
         {
@@ -394,10 +618,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «yıldızlar»?",
+          "prompt_kk": "«yıldızlar» сөзі нені білдіреді?",
           "question_text": "yıldızlar",
-          "options": ["звёзды", "города", "стулья", "девочки"],
+          "options": [
+            "звёзды",
+            "города",
+            "стулья",
+            "девочки"
+          ],
+          "options_kk": [
+            "жұлдыздар",
+            "қалалар",
+            "орындықтар",
+            "қыздар"
+          ],
           "correct_index": 0,
           "explain_ru": "Yıldız — звезда, yıldızlar — звёзды.",
+          "explain_kk": "Yıldız — жұлдыз, yıldızlar — жұлдыздар.",
           "audio": null
         },
         {
@@ -405,10 +642,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «sandalye»:",
+          "prompt_kk": "«sandalye» сөзінің аудармасын таңдаңыз:",
           "question_text": "sandalye",
-          "options": ["стул", "стакан", "тарелка", "машина"],
+          "options": [
+            "стул",
+            "стакан",
+            "тарелка",
+            "машина"
+          ],
+          "options_kk": [
+            "орындық",
+            "стақан",
+            "тәрелке",
+            "көлік"
+          ],
           "correct_index": 0,
           "explain_ru": "Sandalye — стул.",
+          "explain_kk": "Sandalye — орындық.",
           "audio": "tr/1-7/w08.mp3"
         },
         {
@@ -416,21 +666,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание и ответьте на вопрос:",
+          "prompt_kk": "Сипаттаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Adamlar ve kadınlar çay istiyor. Kızlar süt ve elma istiyor. Tabaklar ve bardaklar yeni.",
           "questions": [
             {
               "question_ru": "Кто хочет молоко и яблоки?",
+              "question_kk": "Сүт пен алманы кімдер қалайды?",
               "options": [
                 "девочки (kızlar)",
                 "мужчины (adamlar)",
                 "женщины (kadınlar)",
                 "кошки"
               ],
+              "options_kk": [
+                "қыздар (kızlar)",
+                "ер адамдар (adamlar)",
+                "әйелдер (kadınlar)",
+                "мысықтар"
+              ],
               "correct_index": 0,
-              "accepted": ["девочки", "kızlar"]
+              "accepted": [
+                "девочки",
+                "kızlar"
+              ],
+              "accepted_kk": [
+                "қыздар",
+                "kızlar"
+              ]
             }
           ],
           "explain_ru": "Kızlar süt ve elma istiyor — Девочки хотят молоко и яблоки.",
+          "explain_kk": "Kızlar süt ve elma istiyor — Қыздар сүт пен алма қалайды.",
           "audio": null
         },
         {
@@ -438,11 +704,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «город» и его множественное число:",
+          "prompt_kk": "«Қала» сөзін және оның көпше түрін есте сақтаңыз:",
           "target_text": "şehir — şehirler",
           "translation_ru": "город — города",
+          "translation_kk": "қала — қалалар",
           "example_text": "Bu şehirler çok büyük.",
           "example_ru": "Эти города очень большие.",
+          "example_kk": "Бұл қалалар өте үлкен.",
           "explain_ru": "Şehir → şehirler.",
+          "explain_kk": "Şehir → şehirler.",
           "audio": "tr/1-7/w11.mp3"
         },
         {
@@ -450,10 +720,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как правильно сказать «три машины» (üç — три)?",
+          "prompt_kk": "«Үш көлік» деп қалай дұрыс айтады (üç — үш)?",
           "question_text": "три машины",
-          "options": ["üç araba", "üç arabalar", "bir arabalar", "araba üçler"],
+          "question_text_kk": "үш көлік",
+          "options": [
+            "üç araba",
+            "üç arabalar",
+            "bir arabalar",
+            "araba üçler"
+          ],
           "correct_index": 0,
           "explain_ru": "После числительного üç слово araba остаётся в единственном числе: üç araba.",
+          "explain_kk": "üç сан есімінен кейін araba сөзі жекеше түрде қалады: üç araba.",
           "audio": null
         },
         {
@@ -461,6 +739,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод пары «bardak — tabak»:",
+          "prompt_kk": "«bardak — tabak» жұбының аудармасын таңдаңыз:",
           "question_text": "bardak — tabak",
           "options": [
             "стакан — тарелка",
@@ -468,8 +747,15 @@
             "дерево — цветок",
             "мужчина — женщина"
           ],
+          "options_kk": [
+            "стақан — тәрелке",
+            "орындық — есік",
+            "ағаш — гүл",
+            "ер адам — әйел"
+          ],
           "correct_index": 0,
           "explain_ru": "Bardak — стакан, tabak — тарелка.",
+          "explain_kk": "Bardak — стақан, tabak — тәрелке.",
           "audio": null
         },
         {
@@ -477,9 +763,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте слова в порядке «дети, девочки, женщины»:",
-          "items_shuffled": ["kadınlar", "çocuklar", "kızlar"],
-          "correct_order": ["çocuklar", "kızlar", "kadınlar"],
+          "prompt_kk": "Сөздерді «балалар, қыздар, әйелдер» ретімен орналастырыңыз:",
+          "items_shuffled": [
+            "kadınlar",
+            "çocuklar",
+            "kızlar"
+          ],
+          "correct_order": [
+            "çocuklar",
+            "kızlar",
+            "kadınlar"
+          ],
           "explain_ru": "Çocuklar (дети) → kızlar (девочки) → kadınlar (женщины).",
+          "explain_kk": "Çocuklar (балалар) → kızlar (қыздар) → kadınlar (әйелдер).",
           "audio": null
         }
       ]

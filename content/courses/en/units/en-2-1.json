@@ -5,6 +5,7 @@
   "order": 1,
   "slug": "2-1-talk-about-food",
   "title_ru": "Еда",
+  "title_kk": "Тамақ",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-1-w01",
       "text": "breakfast",
       "ru": "завтрак",
+      "kk": "таңғы ас",
       "audio": "en/2-1/w01.mp3"
     },
     {
       "id": "en-2-1-w02",
       "text": "lunch",
       "ru": "обед",
+      "kk": "түскі ас",
       "audio": "en/2-1/w02.mp3"
     },
     {
       "id": "en-2-1-w03",
       "text": "dinner",
       "ru": "ужин",
+      "kk": "кешкі ас",
       "audio": "en/2-1/w03.mp3"
     },
     {
       "id": "en-2-1-w04",
       "text": "apple",
       "ru": "яблоко",
+      "kk": "алма",
       "audio": "en/2-1/w04.mp3"
     },
     {
       "id": "en-2-1-w05",
       "text": "banana",
       "ru": "банан",
+      "kk": "банан",
       "audio": "en/2-1/w05.mp3"
     },
     {
       "id": "en-2-1-w06",
       "text": "cheese",
       "ru": "сыр",
+      "kk": "ірімшік",
       "audio": "en/2-1/w06.mp3"
     },
     {
       "id": "en-2-1-w07",
       "text": "egg",
       "ru": "яйцо",
+      "kk": "жұмыртқа",
       "audio": "en/2-1/w07.mp3"
     },
     {
       "id": "en-2-1-w08",
       "text": "rice",
       "ru": "рис",
+      "kk": "күріш",
       "audio": "en/2-1/w08.mp3"
     },
     {
       "id": "en-2-1-w09",
       "text": "meat",
       "ru": "мясо",
+      "kk": "ет",
       "audio": "en/2-1/w09.mp3"
     },
     {
       "id": "en-2-1-w10",
       "text": "vegetables",
       "ru": "овощи",
+      "kk": "көкөністер",
       "audio": "en/2-1/w10.mp3"
     },
     {
       "id": "en-2-1-w11",
       "text": "hungry",
       "ru": "голодный",
+      "kk": "аш",
       "audio": "en/2-1/w11.mp3"
     },
     {
       "id": "en-2-1-w12",
       "text": "delicious",
       "ru": "вкусный",
+      "kk": "дәмді",
       "audio": "en/2-1/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Что я ем? (1/2): расскажите о завтраке и обеде:",
+          "prompt_kk": "Мен не жеймін? (1/2): таңғы ас пен түскі ас туралы айтыңыз:",
           "target_text": "For breakfast I eat eggs and bread. For lunch I eat rice and meat. I do not eat cheese.",
           "translation_ru": "На завтрак я ем яйца и хлеб. На обед я ем рис и мясо. Я не ем сыр.",
+          "translation_kk": "Таңғы асқа мен жұмыртқа мен нан жеймін. Түскі асқа мен күріш пен ет жеймін. Мен ірімшік жемеймін.",
           "explain_ru": "Для приёмов пищи используется предлог for: for breakfast — на завтрак, for lunch — на обед.",
+          "explain_kk": "Тамақтану уақыттары үшін for предлогы қолданылады: for breakfast — таңғы асқа, for lunch — түскі асқа.",
           "audio": "en/2-1/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Что я ем? (2/2): добавьте ужин и любимый фрукт:",
+          "prompt_kk": "Мен не жеймін? (2/2): кешкі ас пен сүйікті жемісіңізді қосыңыз:",
           "target_text": "For dinner I eat vegetables and soup. I like an apple.",
           "translation_ru": "На ужин я ем овощи и суп. Мне нравится яблоко.",
+          "translation_kk": "Кешкі асқа мен көкөністер мен сорпа жеймін. Маған алма ұнайды.",
           "explain_ru": "Перед гласным звуком ставится артикль an: an apple.",
+          "explain_kk": "Дауысты дыбыстың алдында an артиклі қойылады: an apple.",
           "audio": "en/2-1/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы голодны и хотите банан:",
+          "prompt_kk": "Қарныңыз ашқанын және банан жегіңіз келетінін айтыңыз:",
           "target_text": "I am hungry. I want a banana.",
           "translation_ru": "Я голоден. Я хочу банан.",
+          "translation_kk": "Менің қарным ашты. Мен банан жегім келеді.",
           "explain_ru": "Hungry — голодный, want — хотеть, banana — банан.",
+          "explain_kk": "Hungry — аш, want — қалау, banana — банан.",
           "audio": "en/2-1/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Похвалите вкусный обед:",
+          "prompt_kk": "Дәмді түскі асты мақтаңыз:",
           "target_text": "The lunch is delicious.",
           "translation_ru": "Обед вкусный.",
+          "translation_kk": "Түскі ас дәмді.",
           "explain_ru": "Delicious — очень вкусный.",
+          "explain_kk": "Delicious — өте дәмді.",
           "audio": "en/2-1/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про одно яйцо и сыр:",
+          "prompt_kk": "Бір жұмыртқа мен ірімшік туралы айтыңыз:",
           "target_text": "I eat an egg and cheese for breakfast.",
           "translation_ru": "Я ем яйцо и сыр на завтрак.",
+          "translation_kk": "Мен таңғы асқа жұмыртқа мен ірімшік жеймін.",
           "explain_ru": "Слово egg начинается с гласного звука, поэтому an egg.",
+          "explain_kk": "egg сөзі дауысты дыбыстан басталады, сондықтан an egg.",
           "audio": "en/2-1/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша мама готовит рис и овощи:",
+          "prompt_kk": "Анаңыздың күріш пен көкөніс пісіретінін айтыңыз:",
           "target_text": "My mother cooks rice and vegetables for dinner.",
           "translation_ru": "Моя мама готовит рис и овощи на ужин.",
+          "translation_kk": "Менің анам кешкі асқа күріш пен көкөністер пісіреді.",
           "explain_ru": "Rice — рис, vegetables — овощи, dinner — ужин.",
+          "explain_kk": "Rice — күріш, vegetables — көкөністер, dinner — кешкі ас.",
           "audio": "en/2-1/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите друга, любит ли он мясо:",
+          "prompt_kk": "Досыңыздан етті жақсы көре ме, жоқ па сұраңыз:",
           "target_text": "Do you like meat and salad?",
           "translation_ru": "Ты любишь мясо и салат?",
+          "translation_kk": "Сен ет пен салатты жақсы көресің бе?",
           "explain_ru": "Вопрос с you в Present Simple начинается со вспомогательного Do.",
+          "explain_kk": "Present Simple шағында you-мен сұрақ Do көмекші етістігінен басталады.",
           "audio": "en/2-1/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что яблоко и банан вкусные:",
+          "prompt_kk": "Алма мен бананның дәмді екенін айтыңыз:",
           "target_text": "The apple and the banana are delicious.",
           "translation_ru": "Яблоко и банан вкусные.",
+          "translation_kk": "Алма мен банан дәмді.",
           "explain_ru": "С двумя предметами используется глагол are.",
+          "explain_kk": "Екі затпен are етістігі қолданылады.",
           "audio": "en/2-1/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Голодный (1/2): прослушайте скрипт и ответьте, что хочет говорящий:",
+          "prompt_kk": "Қарны ашқан (1/2): жазбаны тыңдап, сөйлеуші не қалайтынын айтыңыз:",
           "transcript": "I am hungry. I want an apple and a banana. I do not like cheese.",
           "options": [
             "яблоко и банан",
@@ -180,8 +218,15 @@
             "рис и мясо",
             "суп и салат"
           ],
+          "options_kk": [
+            "алма мен банан",
+            "ірімшік пен нан",
+            "күріш пен ет",
+            "сорпа мен салат"
+          ],
           "correct_index": 0,
           "explain_ru": "I want an apple and a banana — Я хочу яблоко и банан.",
+          "explain_kk": "I want an apple and a banana — Мен алма мен банан қалаймын.",
           "audio": "en/2-1/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Голодный (2/2): что говорящий не любит?",
+          "prompt_kk": "Қарны ашқан (2/2): сөйлеуші нені жақсы көрмейді?",
           "transcript": "I am hungry. I want an apple and a banana. I do not like cheese.",
-          "options": ["сыр", "яблоки", "бананы", "яйца"],
+          "options": [
+            "сыр",
+            "яблоки",
+            "бананы",
+            "яйца"
+          ],
+          "options_kk": [
+            "ірімшікті",
+            "алмаларды",
+            "банандарды",
+            "жұмыртқаны"
+          ],
           "correct_index": 0,
           "explain_ru": "I do not like cheese — Я не люблю сыр.",
+          "explain_kk": "I do not like cheese — Мен ірімшікті жақсы көрмеймін.",
           "audio": "en/2-1/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна ест на завтрак?",
+          "prompt_kk": "Анна таңғы асқа не жейді?",
           "transcript": "Anna eats one egg and bread for breakfast.",
           "options": [
             "одно яйцо и хлеб",
@@ -207,8 +266,15 @@
             "мясо и салат",
             "банан и молоко"
           ],
+          "options_kk": [
+            "бір жұмыртқа мен нан",
+            "күріш пен көкөністер",
+            "ет пен салат",
+            "банан мен сүт"
+          ],
           "correct_index": 0,
           "explain_ru": "One egg and bread for breakfast — одно яйцо и хлеб на завтрак.",
+          "explain_kk": "One egg and bread for breakfast — таңғы асқа бір жұмыртқа мен нан.",
           "audio": "en/2-1/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой ужин приготовил отец?",
+          "prompt_kk": "Әкесі қандай кешкі ас дайындады?",
           "transcript": "My father cooks meat and vegetables for dinner. It is delicious.",
           "options": [
             "мясо и овощи — очень вкусно",
@@ -223,8 +290,15 @@
             "рыбу и рис — очень вкусно",
             "торт и чай — очень вкусно"
           ],
+          "options_kk": [
+            "ет пен көкөністер — өте дәмді",
+            "сорпа мен ірімшік — дәмсіз",
+            "балық пен күріш — өте дәмді",
+            "торт пен шай — өте дәмді"
+          ],
           "correct_index": 0,
           "explain_ru": "Meat and vegetables — мясо и овощи; delicious — вкусный.",
+          "explain_kk": "Meat and vegetables — ет пен көкөністер; delicious — дәмді.",
           "audio": "en/2-1/ls-04.mp3"
         },
         {
@@ -232,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что ест брат на обед?",
+          "prompt_kk": "Ағасы түскі асқа не жейді?",
           "transcript": "For lunch my brother eats rice and soup.",
           "options": [
             "рис и суп",
@@ -239,8 +314,15 @@
             "яблоко и банан",
             "хлеб и мясо"
           ],
+          "options_kk": [
+            "күріш пен сорпа",
+            "жұмыртқа мен ірімшік",
+            "алма мен банан",
+            "нан мен ет"
+          ],
           "correct_index": 0,
           "explain_ru": "For lunch — на обед; rice and soup — рис и суп.",
+          "explain_kk": "For lunch — түскі асқа; rice and soup — күріш пен сорпа.",
           "audio": "en/2-1/ls-05.mp3"
         },
         {
@@ -248,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Том идёт на кухню?",
+          "prompt_kk": "Том неге асүйге бара жатыр?",
           "transcript": "Tom is very hungry. He goes to the kitchen for cheese and bread.",
           "options": [
             "он очень голоден",
@@ -255,8 +338,15 @@
             "он кормит собаку",
             "он читает меню"
           ],
+          "options_kk": [
+            "оның қарны қатты ашты",
+            "ол серуендегісі келеді",
+            "ол итті тамақтандырады",
+            "ол мәзір оқып отыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Tom is very hungry — Том очень голоден.",
+          "explain_kk": "Tom is very hungry — Томның қарны қатты аш.",
           "audio": "en/2-1/ls-06.mp3"
         },
         {
@@ -264,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Кейт НЕ ест?",
+          "prompt_kk": "Кейт не ЖЕМЕЙДІ?",
           "transcript": "Kate likes vegetables and rice, but she does not eat meat.",
-          "options": ["мясо", "овощи", "рис", "сыр"],
+          "options": [
+            "мясо",
+            "овощи",
+            "рис",
+            "сыр"
+          ],
+          "options_kk": [
+            "ет",
+            "көкөністер",
+            "күріш",
+            "ірімшік"
+          ],
           "correct_index": 0,
           "explain_ru": "She does not eat meat — Она не ест мясо.",
+          "explain_kk": "She does not eat meat — Ол ет жемейді.",
           "audio": "en/2-1/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I am hungry.",
-          "accepted": ["I am hungry."],
+          "accepted": [
+            "I am hungry."
+          ],
           "explain_ru": "I am hungry — Я голоден / голодна.",
+          "explain_kk": "I am hungry — Менің қарным ашты.",
           "audio": "en/2-1/ls-08.mp3"
         }
       ]
@@ -289,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Do или does? (1/2): впишите нужное слово в вопрос:",
+          "prompt_kk": "Do әлде does? (1/2): сұраққа дұрыс сөзді жазыңыз:",
           "source_text": "___ you like rice?",
-          "accepted": ["Do"],
+          "accepted": [
+            "Do"
+          ],
           "explain_ru": "С местоимениями I, you, we, they в вопросе используется Do.",
+          "explain_kk": "I, you, we, they есімдіктерімен сұрақта Do қолданылады.",
           "audio": null
         },
         {
@@ -299,9 +410,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Do или does? (2/2): впишите нужное слово в вопрос:",
+          "prompt_kk": "Do әлде does? (2/2): сұраққа дұрыс сөзді жазыңыз:",
           "source_text": "___ she eat meat?",
-          "accepted": ["Does"],
+          "accepted": [
+            "Does"
+          ],
           "explain_ru": "С местоимениями he, she, it в вопросе используется Does.",
+          "explain_kk": "he, she, it есімдіктерімен сұрақта Does қолданылады.",
           "audio": null
         },
         {
@@ -309,9 +424,14 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в отрицательном предложении:",
+          "prompt_kk": "Болымсыз сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "He don't like eggs.",
-          "accepted": ["He doesn't like eggs.", "He does not like eggs."],
+          "accepted": [
+            "He doesn't like eggs.",
+            "He does not like eggs."
+          ],
           "explain_ru": "С he / she / it отрицание строится через doesn't (does not), а не don't.",
+          "explain_kk": "he / she / it есімдіктерімен болымсыз түр don't емес, doesn't (does not) арқылы жасалады.",
           "audio": null
         },
         {
@@ -319,13 +439,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините приёмы пищи и прилагательные с переводом:",
+          "prompt_kk": "Тамақтану уақыттары мен сын есімдерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "breakfast", "right": "завтрак" },
-            { "left": "lunch", "right": "обед" },
-            { "left": "dinner", "right": "ужин" },
-            { "left": "delicious", "right": "вкусный" }
+            {
+              "left": "breakfast",
+              "right": "завтрак"
+            },
+            {
+              "left": "lunch",
+              "right": "обед"
+            },
+            {
+              "left": "dinner",
+              "right": "ужин"
+            },
+            {
+              "left": "delicious",
+              "right": "вкусный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "breakfast",
+              "right": "таңғы ас"
+            },
+            {
+              "left": "lunch",
+              "right": "түскі ас"
+            },
+            {
+              "left": "dinner",
+              "right": "кешкі ас"
+            },
+            {
+              "left": "delicious",
+              "right": "дәмді"
+            }
           ],
           "explain_ru": "Breakfast — завтрак, lunch — обед, dinner — ужин, delicious — вкусный.",
+          "explain_kk": "Breakfast — таңғы ас, lunch — түскі ас, dinner — кешкі ас, delicious — дәмді.",
           "audio": null
         },
         {
@@ -333,13 +485,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините продукты с переводом:",
+          "prompt_kk": "Өнімдерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "apple", "right": "яблоко" },
-            { "left": "banana", "right": "банан" },
-            { "left": "cheese", "right": "сыр" },
-            { "left": "egg", "right": "яйцо" }
+            {
+              "left": "apple",
+              "right": "яблоко"
+            },
+            {
+              "left": "banana",
+              "right": "банан"
+            },
+            {
+              "left": "cheese",
+              "right": "сыр"
+            },
+            {
+              "left": "egg",
+              "right": "яйцо"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "apple",
+              "right": "алма"
+            },
+            {
+              "left": "banana",
+              "right": "банан"
+            },
+            {
+              "left": "cheese",
+              "right": "ірімшік"
+            },
+            {
+              "left": "egg",
+              "right": "жұмыртқа"
+            }
           ],
           "explain_ru": "Apple — яблоко, banana — банан, cheese — сыр, egg — яйцо.",
+          "explain_kk": "Apple — алма, banana — банан, cheese — ірімшік, egg — жұмыртқа.",
           "audio": null
         },
         {
@@ -347,10 +531,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я ем рис и овощи»:",
+          "prompt_kk": "«Мен күріш пен көкөністер жеймін» сөйлемін құрастырыңыз:",
           "source_text": "Я ем рис и овощи.",
-          "bank": ["rice", "eat", "vegetables", "and", "I"],
-          "accepted": ["I eat rice and vegetables", "I eat vegetables and rice"],
+          "source_text_kk": "Мен күріш пен көкөністер жеймін.",
+          "bank": [
+            "rice",
+            "eat",
+            "vegetables",
+            "and",
+            "I"
+          ],
+          "accepted": [
+            "I eat rice and vegetables",
+            "I eat vegetables and rice"
+          ],
           "explain_ru": "Порядок слов в английском: подлежащее (I) + глагол (eat) + дополнение (rice and vegetables).",
+          "explain_kk": "Ағылшын тіліндегі сөз тәртібі: бастауыш (I) + етістік (eat) + толықтауыш (rice and vegetables).",
           "audio": null
         },
         {
@@ -358,9 +554,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с артиклем:",
+          "prompt_kk": "Артикльдегі қатені түзетіңіз:",
           "buggy_text": "I want a apple.",
-          "accepted": ["I want an apple."],
+          "accepted": [
+            "I want an apple."
+          ],
           "explain_ru": "Перед словом на гласный звук нужен артикль an: an apple.",
+          "explain_kk": "Дауысты дыбыстан басталатын сөздің алдында an артиклі керек: an apple.",
           "audio": null
         },
         {
@@ -368,9 +568,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «голодный» на английский:",
+          "prompt_kk": "«аш» сөзін ағылшыншаға аударыңыз:",
           "source_text": "голодный",
-          "accepted": ["hungry"],
+          "source_text_kk": "аш",
+          "accepted": [
+            "hungry"
+          ],
           "explain_ru": "Hungry — голодный.",
+          "explain_kk": "Hungry — аш.",
           "audio": null
         }
       ]
@@ -382,22 +587,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Рацион Тома: прочитайте текст (always — «всегда») и ответьте на вопросы:",
+          "prompt_kk": "Томның тамақтануы: мәтінді оқып (always — «әрқашан»), сұрақтарға жауап беріңіз:",
           "passage": "Tom eats eggs for breakfast. For lunch he eats rice and vegetables. His dinner is always delicious.",
           "questions": [
             {
               "question_ru": "Что Том ест на завтрак?",
-              "options": ["яйца", "рис и овощи", "сыр и хлеб", "яблоко и банан"],
+              "question_kk": "Том таңғы асқа не жейді?",
+              "options": [
+                "яйца",
+                "рис и овощи",
+                "сыр и хлеб",
+                "яблоко и банан"
+              ],
+              "options_kk": [
+                "жұмыртқа",
+                "күріш пен көкөністер",
+                "ірімшік пен нан",
+                "алма мен банан"
+              ],
               "correct_index": 0,
-              "accepted": ["яйца", "eggs"]
+              "accepted": [
+                "яйца",
+                "eggs"
+              ],
+              "accepted_kk": [
+                "жұмыртқа",
+                "eggs"
+              ]
             },
             {
               "question_ru": "Что Том ест на обед?",
-              "options": ["рис и овощи", "яйца", "мясо и суп", "торт и чай"],
+              "question_kk": "Том түскі асқа не жейді?",
+              "options": [
+                "рис и овощи",
+                "яйца",
+                "мясо и суп",
+                "торт и чай"
+              ],
+              "options_kk": [
+                "күріш пен көкөністер",
+                "жұмыртқа",
+                "ет пен сорпа",
+                "торт пен шай"
+              ],
               "correct_index": 0,
-              "accepted": ["рис и овощи", "rice and vegetables"]
+              "accepted": [
+                "рис и овощи",
+                "rice and vegetables"
+              ],
+              "accepted_kk": [
+                "күріш пен көкөністер",
+                "rice and vegetables"
+              ]
             }
           ],
           "explain_ru": "Tom eats eggs for breakfast — Том ест яйца на завтрак; For lunch he eats rice and vegetables — На обед он ест рис и овощи.",
+          "explain_kk": "Tom eats eggs for breakfast — Том таңғы асқа жұмыртқа жейді; For lunch he eats rice and vegetables — Түскі асқа ол күріш пен көкөністер жейді.",
           "audio": null
         },
         {
@@ -405,10 +650,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «vegetables»:",
+          "prompt_kk": "«vegetables» сөзінің аудармасын таңдаңыз:",
           "question_text": "vegetables",
-          "options": ["овощи", "мясо", "сыр", "рис"],
+          "options": [
+            "овощи",
+            "мясо",
+            "сыр",
+            "рис"
+          ],
+          "options_kk": [
+            "көкөністер",
+            "ет",
+            "ірімшік",
+            "күріш"
+          ],
           "correct_index": 0,
           "explain_ru": "Vegetables — овощи.",
+          "explain_kk": "Vegetables — көкөністер.",
           "audio": null
         },
         {
@@ -416,10 +674,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «delicious»:",
+          "prompt_kk": "«delicious» сөзінің аудармасын таңдаңыз:",
           "question_text": "delicious",
-          "options": ["вкусный", "голодный", "большой", "маленький"],
+          "options": [
+            "вкусный",
+            "голодный",
+            "большой",
+            "маленький"
+          ],
+          "options_kk": [
+            "дәмді",
+            "аш",
+            "үлкен",
+            "кішкентай"
+          ],
           "correct_index": 0,
           "explain_ru": "Delicious — вкусный.",
+          "explain_kk": "Delicious — дәмді.",
           "audio": null
         },
         {
@@ -427,10 +698,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «meat»:",
+          "prompt_kk": "«meat» сөзінің аудармасын таңдаңыз:",
           "question_text": "meat",
-          "options": ["мясо", "рыба", "хлеб", "яйцо"],
+          "options": [
+            "мясо",
+            "рыба",
+            "хлеб",
+            "яйцо"
+          ],
+          "options_kk": [
+            "ет",
+            "балық",
+            "нан",
+            "жұмыртқа"
+          ],
           "correct_index": 0,
           "explain_ru": "Meat — мясо.",
+          "explain_kk": "Meat — ет.",
           "audio": null
         },
         {
@@ -438,10 +722,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «breakfast»:",
+          "prompt_kk": "«breakfast» сөзінің аудармасын таңдаңыз:",
           "question_text": "breakfast",
-          "options": ["завтрак", "обед", "ужин", "меню"],
+          "options": [
+            "завтрак",
+            "обед",
+            "ужин",
+            "меню"
+          ],
+          "options_kk": [
+            "таңғы ас",
+            "түскі ас",
+            "кешкі ас",
+            "мәзір"
+          ],
           "correct_index": 0,
           "explain_ru": "Breakfast — завтрак.",
+          "explain_kk": "Breakfast — таңғы ас.",
           "audio": null
         },
         {
@@ -449,10 +746,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «dinner»:",
+          "prompt_kk": "«dinner» сөзінің аудармасын таңдаңыз:",
           "question_text": "dinner",
-          "options": ["ужин", "завтрак", "обед", "счёт"],
+          "options": [
+            "ужин",
+            "завтрак",
+            "обед",
+            "счёт"
+          ],
+          "options_kk": [
+            "кешкі ас",
+            "таңғы ас",
+            "түскі ас",
+            "есепшот"
+          ],
           "correct_index": 0,
           "explain_ru": "Dinner — ужин.",
+          "explain_kk": "Dinner — кешкі ас.",
           "audio": null
         },
         {
@@ -460,9 +770,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не еда):",
-          "items": ["apple", "banana", "cheese", "hungry"],
+          "prompt_kk": "Артық сөзді табыңыз (тамақ емес):",
+          "items": [
+            "apple",
+            "banana",
+            "cheese",
+            "hungry"
+          ],
           "odd_index": 3,
           "explain_ru": "Hungry — это прилагательное («голодный»), а остальные слова — продукты.",
+          "explain_kk": "Hungry — бұл сын есім («аш»), ал қалған сөздер — азық-түлік.",
           "audio": null
         },
         {
@@ -470,21 +787,35 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог на кухне и ответьте на вопрос:",
+          "prompt_kk": "Асүйдегі қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "Anna: Are you hungry, Max? Max: Yes! I would like an egg, cheese and a banana, please.",
           "questions": [
             {
               "question_ru": "Что попросил Макс?",
+              "question_kk": "Макс не сұрады?",
               "options": [
                 "яйцо, сыр и банан",
                 "рис, мясо и суп",
                 "яблоко и чай",
                 "овощи и хлеб"
               ],
+              "options_kk": [
+                "жұмыртқа, ірімшік және банан",
+                "күріш, ет және сорпа",
+                "алма мен шай",
+                "көкөністер мен нан"
+              ],
               "correct_index": 0,
-              "accepted": ["яйцо, сыр и банан"]
+              "accepted": [
+                "яйцо, сыр и банан"
+              ],
+              "accepted_kk": [
+                "жұмыртқа, ірімшік және банан"
+              ]
             }
           ],
           "explain_ru": "An egg, cheese and a banana — яйцо, сыр и банан.",
+          "explain_kk": "An egg, cheese and a banana — жұмыртқа, ірімшік және банан.",
           "audio": null
         }
       ]

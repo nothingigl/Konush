@@ -5,6 +5,7 @@
   "order": 10,
   "slug": "2-10-talk-about-studying",
   "title_ru": "Учёба",
+  "title_kk": "Оқу",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-10-w01",
       "text": "study",
       "ru": "учиться",
+      "kk": "оқу (білім алу)",
       "audio": "en/2-10/w01.mp3"
     },
     {
       "id": "en-2-10-w02",
       "text": "university",
       "ru": "университет",
+      "kk": "университет",
       "audio": "en/2-10/w02.mp3"
     },
     {
       "id": "en-2-10-w03",
       "text": "lesson",
       "ru": "урок",
+      "kk": "сабақ",
       "audio": "en/2-10/w03.mp3"
     },
     {
       "id": "en-2-10-w04",
       "text": "exam",
       "ru": "экзамен",
+      "kk": "емтихан",
       "audio": "en/2-10/w04.mp3"
     },
     {
       "id": "en-2-10-w05",
       "text": "homework",
       "ru": "домашнее задание",
+      "kk": "үй тапсырмасы",
       "audio": "en/2-10/w05.mp3"
     },
     {
       "id": "en-2-10-w06",
       "text": "subject",
       "ru": "предмет",
+      "kk": "пән",
       "audio": "en/2-10/w06.mp3"
     },
     {
       "id": "en-2-10-w07",
       "text": "math",
       "ru": "математика",
+      "kk": "математика",
       "audio": "en/2-10/w07.mp3"
     },
     {
       "id": "en-2-10-w08",
       "text": "biology",
       "ru": "биология",
+      "kk": "биология",
       "audio": "en/2-10/w08.mp3"
     },
     {
       "id": "en-2-10-w09",
       "text": "notebook",
       "ru": "тетрадь",
+      "kk": "дәптер",
       "audio": "en/2-10/w09.mp3"
     },
     {
       "id": "en-2-10-w10",
       "text": "library",
       "ru": "библиотека",
+      "kk": "кітапхана",
       "audio": "en/2-10/w10.mp3"
     },
     {
       "id": "en-2-10-w11",
       "text": "pass",
       "ru": "сдать",
+      "kk": "тапсыру (өту)",
       "audio": "en/2-10/w11.mp3"
     },
     {
       "id": "en-2-10-w12",
       "text": "fail",
       "ru": "не сдать",
+      "kk": "тапсыра алмау (құлау)",
       "audio": "en/2-10/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Я учусь: расскажите о своей учёбе в университете:",
+          "prompt_kk": "Мен оқимын: университеттегі оқуыңыз туралы айтыңыз:",
           "target_text": "I study at the university. My favorite subject is math. I do my homework in the library.",
           "translation_ru": "Я учусь в университете. Мой любимый предмет — математика. Я делаю домашнее задание в библиотеке.",
+          "translation_kk": "Мен университетте оқимын. Менің сүйікті пәнім — математика. Мен үй тапсырмасын кітапханада орындаймын.",
           "explain_ru": "Study at the university — учиться в университете; do homework — делать домашнее задание.",
+          "explain_kk": "Study at the university — университетте оқу; do homework — үй тапсырмасын орындау.",
           "audio": "en/2-10/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас есть урок биологии утром:",
+          "prompt_kk": "Таңертең биология сабағы барын айтыңыз:",
           "target_text": "I have a biology lesson in the morning.",
           "translation_ru": "У меня урок биологии утром.",
+          "translation_kk": "Менде таңертең биология сабағы бар.",
           "explain_ru": "Biology lesson — урок биологии; in the morning — утром.",
+          "explain_kk": "Biology lesson — биология сабағы; in the morning — таңертең.",
           "audio": "en/2-10/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы хотите сдать экзамен:",
+          "prompt_kk": "Емтихан тапсырғыңыз келетінін айтыңыз:",
           "target_text": "I study every day. I want to pass the exam.",
           "translation_ru": "Я учусь каждый день. Я хочу сдать экзамен.",
+          "translation_kk": "Мен күн сайын оқимын. Мен емтиханды сәтті тапсырғым келеді.",
           "explain_ru": "Pass the exam — сдать экзамен.",
+          "explain_kk": "Pass the exam — емтиханды тапсыру (өту).",
           "audio": "en/2-10/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы не хотите провалить экзамен:",
+          "prompt_kk": "Емтиханнан құлағыңыз келмейтінін айтыңыз:",
           "target_text": "I do not want to fail the math exam.",
           "translation_ru": "Я не хочу не сдать экзамен по математике.",
+          "translation_kk": "Мен математика емтиханынан құлағым келмейді.",
           "explain_ru": "Fail an exam — не сдать (провалить) экзамен.",
+          "explain_kk": "Fail an exam — емтиханды тапсыра алмау (құлау).",
           "audio": "en/2-10/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про новую тетрадь:",
+          "prompt_kk": "Жаңа дәптер туралы айтыңыз:",
           "target_text": "I need a new notebook for my lesson.",
           "translation_ru": "Мне нужна новая тетрадь для моего урока.",
+          "translation_kk": "Маған сабағыма жаңа дәптер керек.",
           "explain_ru": "Notebook — тетрадь (не путать с русским словом «ноутбук»).",
+          "explain_kk": "Notebook — дәптер (ноутбук компьютерімен шатастырмаңыз).",
           "audio": "en/2-10/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про любимый предмет:",
+          "prompt_kk": "Сүйікті пәніңіз туралы айтыңыз:",
           "target_text": "My favorite subject is biology.",
           "translation_ru": "Мой любимый предмет — биология.",
+          "translation_kk": "Менің сүйікті пәнім — биология.",
           "explain_ru": "Subject — учебный предмет.",
+          "explain_kk": "Subject — оқу пәні.",
           "audio": "en/2-10/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что библиотека тихая и большая:",
+          "prompt_kk": "Кітапхананың тыныш әрі үлкен екенін айтыңыз:",
           "target_text": "The university library is big and quiet.",
           "translation_ru": "Университетская библиотека большая и тихая.",
+          "translation_kk": "Университет кітапханасы үлкен әрі тыныш.",
           "explain_ru": "University library — университетская библиотека; quiet — тихий.",
+          "explain_kk": "University library — университет кітапханасы; quiet — тыныш.",
           "audio": "en/2-10/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы делаете домашнее задание вечером:",
+          "prompt_kk": "Кешке үй тапсырмасын орындайтыныңызды айтыңыз:",
           "target_text": "I do my homework in the evening.",
           "translation_ru": "Я делаю домашнее задание вечером.",
+          "translation_kk": "Мен кешке үй тапсырмасын орындаймын.",
           "explain_ru": "Слово homework неисчисляемое, артикль a с ним не ставится.",
+          "explain_kk": "homework сөзі саналмайтын зат есім, оның алдында a артиклі қойылмайды.",
           "audio": "en/2-10/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Завтра экзамен (1/2): прослушайте скрипт («hope» — надеюсь) и ответьте, что завтра:",
+          "prompt_kk": "Ертең емтихан (1/2): жазбаны тыңдап («hope» — үміттенемін), ертең не болатынын айтыңыз:",
           "transcript": "Tomorrow I have an exam. I study in the library. I hope I pass.",
-          "options": ["экзамен", "урок музыки", "поездка", "встреча с другом"],
+          "options": [
+            "экзамен",
+            "урок музыки",
+            "поездка",
+            "встреча с другом"
+          ],
+          "options_kk": [
+            "емтихан",
+            "музыка сабағы",
+            "сапар",
+            "доспен кездесу"
+          ],
           "correct_index": 0,
           "explain_ru": "Tomorrow I have an exam — Завтра у меня экзамен.",
+          "explain_kk": "Tomorrow I have an exam — Ертең менде емтихан бар.",
           "audio": "en/2-10/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Завтра экзамен (2/2): где учится говорящий?",
+          "prompt_kk": "Ертең емтихан (2/2): сөйлеуші қайда дайындалып (оқып) жүр?",
           "transcript": "Tomorrow I have an exam. I study in the library. I hope I pass.",
-          "options": ["в библиотеке", "в парке", "в кафе", "дома на кухне"],
+          "options": [
+            "в библиотеке",
+            "в парке",
+            "в кафе",
+            "дома на кухне"
+          ],
+          "options_kk": [
+            "кітапханада",
+            "саябақта",
+            "кафеде",
+            "үйде асүйде"
+          ],
           "correct_index": 0,
           "explain_ru": "I study in the library — Я учусь в библиотеке.",
+          "explain_kk": "I study in the library — Мен кітапханада оқимын.",
           "audio": "en/2-10/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой любимый предмет у Тома?",
+          "prompt_kk": "Томның сүйікті пәні қандай?",
           "transcript": "Tom is a student at the university. His favorite subject is math.",
-          "options": ["математика", "биология", "история", "искусство"],
+          "options": [
+            "математика",
+            "биология",
+            "история",
+            "искусство"
+          ],
+          "options_kk": [
+            "математика",
+            "биология",
+            "тарих",
+            "өнер"
+          ],
           "correct_index": 0,
           "explain_ru": "His favorite subject is math — Его любимый предмет — математика.",
+          "explain_kk": "His favorite subject is math — Оның сүйікті пәні — математика.",
           "audio": "en/2-10/ls-03.mp3"
         },
         {
@@ -206,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что нужно Саре для урока?",
+          "prompt_kk": "Сараға сабаққа не керек?",
           "transcript": "Sara has a biology lesson at nine. She needs her notebook.",
-          "options": ["тетрадь", "билет", "паспорт", "карта"],
+          "options": [
+            "тетрадь",
+            "билет",
+            "паспорт",
+            "карта"
+          ],
+          "options_kk": [
+            "дәптер",
+            "билет",
+            "төлқұжат",
+            "карта"
+          ],
           "correct_index": 0,
           "explain_ru": "Notebook — тетрадь.",
+          "explain_kk": "Notebook — дәптер.",
           "audio": "en/2-10/ls-04.mp3"
         },
         {
@@ -217,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что произошло с экзаменом Макса?",
+          "prompt_kk": "Макстың емтиханы не болды?",
           "transcript": "Max is busy every day. He does not study, so he fails the exam.",
           "options": [
             "он не сдал экзамен",
@@ -224,8 +314,15 @@
             "экзамен завтра",
             "он потерял тетрадь"
           ],
+          "options_kk": [
+            "ол емтиханнан құлады",
+            "ол емтиханды тапсырды",
+            "емтихан ертең",
+            "ол дәптерін жоғалтып алды"
+          ],
           "correct_index": 0,
           "explain_ru": "He fails the exam — Он не сдаёт экзамен.",
+          "explain_kk": "He fails the exam — Ол емтиханды тапсыра алмайды.",
           "audio": "en/2-10/ls-05.mp3"
         },
         {
@@ -233,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где Кейт делает домашнее задание?",
+          "prompt_kk": "Кейт үй тапсырмасын қайда орындайды?",
           "transcript": "After class Kate goes to the library. She does her homework there.",
-          "options": ["в библиотеке", "в ресторане", "в магазине", "в автобусе"],
+          "options": [
+            "в библиотеке",
+            "в ресторане",
+            "в магазине",
+            "в автобусе"
+          ],
+          "options_kk": [
+            "кітапханада",
+            "мейрамханада",
+            "дүкенде",
+            "автобуста"
+          ],
           "correct_index": 0,
           "explain_ru": "Kate goes to the library. She does her homework there — Кейт идёт в библиотеку и делает там домашнее задание.",
+          "explain_kk": "Kate goes to the library. She does her homework there — Кейт кітапханаға барып, сол жерде үй тапсырмасын орындайды.",
           "audio": "en/2-10/ls-06.mp3"
         },
         {
@@ -244,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сдал ли Али экзамен по биологии?",
+          "prompt_kk": "Әли биология емтиханын тапсырды ма?",
           "transcript": "Ali is very happy today. He passes his biology exam.",
-          "options": ["да, сдал", "нет, не сдал", "экзамен в пятницу", "у него нет экзамена"],
+          "options": [
+            "да, сдал",
+            "нет, не сдал",
+            "экзамен в пятницу",
+            "у него нет экзамена"
+          ],
+          "options_kk": [
+            "иә, тапсырды",
+            "жоқ, тапсыра алмады",
+            "емтихан жұмада",
+            "онда емтихан жоқ"
+          ],
           "correct_index": 0,
           "explain_ru": "He passes his biology exam — Он сдаёт экзамен по биологии.",
+          "explain_kk": "He passes his biology exam — Ол биология емтиханын тапсырады.",
           "audio": "en/2-10/ls-07.mp3"
         },
         {
@@ -255,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I study at the university.",
-          "accepted": ["I study at the university."],
+          "accepted": [
+            "I study at the university."
+          ],
           "explain_ru": "I study at the university — Я учусь в университете.",
+          "explain_kk": "I study at the university — Мен университетте оқимын.",
           "audio": "en/2-10/ls-08.mp3"
         }
       ]
@@ -269,10 +396,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я делаю домашнее задание»:",
+          "prompt_kk": "Текшелер: «Мен үй тапсырмасын орындаймын» сөйлемін құрастырыңыз:",
           "source_text": "Я делаю домашнее задание.",
-          "bank": ["homework", "do", "I", "my"],
-          "accepted": ["I do my homework"],
+          "source_text_kk": "Мен үй тапсырмасын орындаймын.",
+          "bank": [
+            "homework",
+            "do",
+            "I",
+            "my"
+          ],
+          "accepted": [
+            "I do my homework"
+          ],
           "explain_ru": "I do my homework — Я делаю своё домашнее задание.",
+          "explain_kk": "I do my homework — Мен өз үй тапсырмамды орындаймын.",
           "audio": null
         },
         {
@@ -280,9 +417,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в глаголе:",
+          "prompt_kk": "Қатені түзетіңіз: етістіктегі қатені тауып түзетіңіз:",
           "buggy_text": "She study biology.",
-          "accepted": ["She studies biology."],
+          "accepted": [
+            "She studies biology."
+          ],
           "explain_ru": "После he/she/it глагол на согласную + y меняет y на -ies: study → studies.",
+          "explain_kk": "he/she/it-тен кейін дауыссыз + y әрпіне бітетін етістікте y орнына -ies жазылады: study → studies.",
           "audio": null
         },
         {
@@ -290,9 +431,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Антоним: напишите противоположное по смыслу слово для pass (сдать):",
+          "prompt_kk": "Антоним: pass (тапсыру) сөзіне мағынасы қарама-қарсы сөзді жазыңыз:",
           "source_text": "pass ↔ ___",
-          "accepted": ["fail"],
+          "accepted": [
+            "fail"
+          ],
           "explain_ru": "Pass (сдать) ↔ fail (не сдать).",
+          "explain_kk": "Pass (тапсыру) ↔ fail (тапсыра алмау).",
           "audio": null
         },
         {
@@ -300,13 +445,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова темы «Учёба» с переводом:",
+          "prompt_kk": "«Оқу» тақырыбының сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "university", "right": "университет" },
-            { "left": "library", "right": "библиотека" },
-            { "left": "notebook", "right": "тетрадь" },
-            { "left": "subject", "right": "предмет" }
+            {
+              "left": "university",
+              "right": "университет"
+            },
+            {
+              "left": "library",
+              "right": "библиотека"
+            },
+            {
+              "left": "notebook",
+              "right": "тетрадь"
+            },
+            {
+              "left": "subject",
+              "right": "предмет"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "university",
+              "right": "университет"
+            },
+            {
+              "left": "library",
+              "right": "кітапхана"
+            },
+            {
+              "left": "notebook",
+              "right": "дәптер"
+            },
+            {
+              "left": "subject",
+              "right": "пән"
+            }
           ],
           "explain_ru": "University — университет, library — библиотека, notebook — тетрадь, subject — предмет.",
+          "explain_kk": "University — университет, library — кітапхана, notebook — дәптер, subject — пән.",
           "audio": null
         },
         {
@@ -314,13 +491,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "lesson", "right": "урок" },
-            { "left": "exam", "right": "экзамен" },
-            { "left": "math", "right": "математика" },
-            { "left": "biology", "right": "биология" }
+            {
+              "left": "lesson",
+              "right": "урок"
+            },
+            {
+              "left": "exam",
+              "right": "экзамен"
+            },
+            {
+              "left": "math",
+              "right": "математика"
+            },
+            {
+              "left": "biology",
+              "right": "биология"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "lesson",
+              "right": "сабақ"
+            },
+            {
+              "left": "exam",
+              "right": "емтихан"
+            },
+            {
+              "left": "math",
+              "right": "математика"
+            },
+            {
+              "left": "biology",
+              "right": "биология"
+            }
           ],
           "explain_ru": "Lesson — урок, exam — экзамен, math — математика, biology — биология.",
+          "explain_kk": "Lesson — сабақ, exam — емтихан, math — математика, biology — биология.",
           "audio": null
         },
         {
@@ -328,9 +537,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с глаголом:",
+          "prompt_kk": "Етістіктегі қатені түзетіңіз:",
           "buggy_text": "He do his homework in the library.",
-          "accepted": ["He does his homework in the library."],
+          "accepted": [
+            "He does his homework in the library."
+          ],
           "explain_ru": "С he/she используется does: He does his homework.",
+          "explain_kk": "he/she-мен does қолданылады: He does his homework.",
           "audio": null
         },
         {
@@ -338,10 +551,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Я учусь в библиотеке»:",
+          "prompt_kk": "«Мен кітапханада оқимын» сөйлемін құрастырыңыз:",
           "source_text": "Я учусь в библиотеке.",
-          "bank": ["library", "in", "study", "I", "the"],
-          "accepted": ["I study in the library"],
+          "source_text_kk": "Мен кітапханада оқимын.",
+          "bank": [
+            "library",
+            "in",
+            "study",
+            "I",
+            "the"
+          ],
+          "accepted": [
+            "I study in the library"
+          ],
           "explain_ru": "In the library — в библиотеке.",
+          "explain_kk": "In the library — кітапханада.",
           "audio": null
         },
         {
@@ -349,9 +573,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «экзамен» по-английски:",
+          "prompt_kk": "«емтихан» сөзін ағылшыншаға аударыңыз:",
           "source_text": "экзамен",
-          "accepted": ["exam"],
+          "source_text_kk": "емтихан",
+          "accepted": [
+            "exam"
+          ],
           "explain_ru": "Exam — экзамен.",
+          "explain_kk": "Exam — емтихан.",
           "audio": null
         }
       ]
@@ -363,22 +592,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Неделя Анны: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Аннаның аптасы: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Anna is a student. She has a math lesson on Monday and a biology exam on Friday. She has a new notebook for the lesson.",
           "questions": [
             {
               "question_ru": "Когда экзамен?",
-              "options": ["в пятницу", "в понедельник", "во вторник", "в среду"],
+              "question_kk": "Емтихан қашан?",
+              "options": [
+                "в пятницу",
+                "в понедельник",
+                "во вторник",
+                "в среду"
+              ],
+              "options_kk": [
+                "жұмада",
+                "дүйсенбіде",
+                "сейсенбіде",
+                "сәрсенбіде"
+              ],
               "correct_index": 0,
-              "accepted": ["в пятницу", "on Friday", "Friday"]
+              "accepted": [
+                "в пятницу",
+                "on Friday",
+                "Friday"
+              ],
+              "accepted_kk": [
+                "жұмада",
+                "жұма",
+                "on Friday",
+                "Friday"
+              ]
             },
             {
               "question_ru": "Какой предмет в понедельник?",
-              "options": ["математика", "биология", "история", "музыка"],
+              "question_kk": "Дүйсенбіде қай пән бар?",
+              "options": [
+                "математика",
+                "биология",
+                "история",
+                "музыка"
+              ],
+              "options_kk": [
+                "математика",
+                "биология",
+                "тарих",
+                "музыка"
+              ],
               "correct_index": 0,
-              "accepted": ["математика", "math"]
+              "accepted": [
+                "математика",
+                "math"
+              ],
+              "accepted_kk": [
+                "математика",
+                "math"
+              ]
             }
           ],
           "explain_ru": "Math lesson on Monday — урок математики в понедельник; biology exam on Friday — экзамен по биологии в пятницу.",
+          "explain_kk": "Math lesson on Monday — дүйсенбіде математика сабағы; biology exam on Friday — жұмада биология емтиханы.",
           "audio": null
         },
         {
@@ -386,10 +658,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «subject»:",
+          "prompt_kk": "«subject» сөзінің аудармасын таңдаңыз:",
           "question_text": "subject",
-          "options": ["предмет", "тетрадь", "библиотека", "университет"],
+          "options": [
+            "предмет",
+            "тетрадь",
+            "библиотека",
+            "университет"
+          ],
+          "options_kk": [
+            "пән",
+            "дәптер",
+            "кітапхана",
+            "университет"
+          ],
           "correct_index": 0,
           "explain_ru": "Subject — учебный предмет.",
+          "explain_kk": "Subject — оқу пәні.",
           "audio": null
         },
         {
@@ -397,10 +682,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «notebook»:",
+          "prompt_kk": "«notebook» сөзінің аудармасын таңдаңыз:",
           "question_text": "notebook",
-          "options": ["тетрадь", "книга", "урок", "экзамен"],
+          "options": [
+            "тетрадь",
+            "книга",
+            "урок",
+            "экзамен"
+          ],
+          "options_kk": [
+            "дәптер",
+            "кітап",
+            "сабақ",
+            "емтихан"
+          ],
           "correct_index": 0,
           "explain_ru": "Notebook — тетрадь.",
+          "explain_kk": "Notebook — дәптер.",
           "audio": null
         },
         {
@@ -408,10 +706,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «pass»:",
+          "prompt_kk": "«pass» сөзінің аудармасын таңдаңыз:",
           "question_text": "pass",
-          "options": ["сдать", "не сдать", "учиться", "повторять"],
+          "options": [
+            "сдать",
+            "не сдать",
+            "учиться",
+            "повторять"
+          ],
+          "options_kk": [
+            "тапсыру (өту)",
+            "тапсыра алмау",
+            "оқу",
+            "қайталау"
+          ],
           "correct_index": 0,
           "explain_ru": "Pass — сдать (экзамен).",
+          "explain_kk": "Pass — тапсыру (емтиханнан өту).",
           "audio": null
         },
         {
@@ -419,10 +730,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fail»:",
+          "prompt_kk": "«fail» сөзінің аудармасын таңдаңыз:",
           "question_text": "fail",
-          "options": ["не сдать", "сдать", "начать", "закончить"],
+          "options": [
+            "не сдать",
+            "сдать",
+            "начать",
+            "закончить"
+          ],
+          "options_kk": [
+            "тапсыра алмау (құлау)",
+            "тапсыру",
+            "бастау",
+            "аяқтау"
+          ],
           "correct_index": 0,
           "explain_ru": "Fail — не сдать (провалить экзамен).",
+          "explain_kk": "Fail — тапсыра алмау (емтиханнан құлау).",
           "audio": null
         },
         {
@@ -430,10 +754,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «homework»:",
+          "prompt_kk": "«homework» сөзінің аудармасын таңдаңыз:",
           "question_text": "homework",
-          "options": ["домашнее задание", "урок", "библиотека", "университет"],
+          "options": [
+            "домашнее задание",
+            "урок",
+            "библиотека",
+            "университет"
+          ],
+          "options_kk": [
+            "үй тапсырмасы",
+            "сабақ",
+            "кітапхана",
+            "университет"
+          ],
           "correct_index": 0,
           "explain_ru": "Homework — домашнее задание.",
+          "explain_kk": "Homework — үй тапсырмасы.",
           "audio": null
         },
         {
@@ -441,10 +778,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «library»:",
+          "prompt_kk": "«library» сөзінің аудармасын таңдаңыз:",
           "question_text": "library",
-          "options": ["библиотека", "университет", "офис", "школа"],
+          "options": [
+            "библиотека",
+            "университет",
+            "офис",
+            "школа"
+          ],
+          "options_kk": [
+            "кітапхана",
+            "университет",
+            "кеңсе",
+            "мектеп"
+          ],
           "correct_index": 0,
           "explain_ru": "Library — библиотека.",
+          "explain_kk": "Library — кітапхана.",
           "audio": null
         },
         {
@@ -452,21 +802,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий текст и ответьте на вопрос:",
+          "prompt_kk": "Қысқа мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Paul is a student at a big university. His favorite subject is math. Every evening he does his homework in the library. He wants to pass his exam.",
           "questions": [
             {
               "question_ru": "Что Пол делает каждый вечер?",
+              "question_kk": "Пол күн сайын кешке не істейді?",
               "options": [
                 "делает домашнее задание в библиотеке",
                 "играет в футбол в парке",
                 "готовит ужин дома",
                 "едет на поезде"
               ],
+              "options_kk": [
+                "кітапханада үй тапсырмасын орындайды",
+                "саябақта футбол ойнайды",
+                "үйде кешкі ас пісіреді",
+                "пойызбен жүреді"
+              ],
               "correct_index": 0,
-              "accepted": ["делает домашнее задание в библиотеке", "делает домашнее задание"]
+              "accepted": [
+                "делает домашнее задание в библиотеке",
+                "делает домашнее задание"
+              ],
+              "accepted_kk": [
+                "кітапханада үй тапсырмасын орындайды",
+                "үй тапсырмасын орындайды"
+              ]
             }
           ],
           "explain_ru": "Every evening he does his homework in the library — Каждый вечер он делает домашнее задание в библиотеке.",
+          "explain_kk": "Every evening he does his homework in the library — Күн сайын кешке ол кітапханада үй тапсырмасын орындайды.",
           "audio": null
         }
       ]

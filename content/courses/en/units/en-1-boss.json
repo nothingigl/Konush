@@ -5,6 +5,7 @@
   "order": 10,
   "slug": "1-boss-first-day-in-english",
   "title_ru": "Босс: «Первый день на английском»",
+  "title_kk": "Босс: «Ағылшынша алғашқы күн»",
   "character": "kemal",
   "boss": true,
   "words": [],
@@ -16,9 +17,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "За 30 секунд представьтесь по шаблону (Hello! My name is ___. I am from ___. I have a ___. I like ___.) — повторите пример и подставьте своё:",
+          "prompt_kk": "30 секунд ішінде үлгі бойынша өзіңізді таныстырыңыз (Hello! My name is ___. I am from ___. I have a ___. I like ___.) — мысалды қайталап, өзіңіздікін қойыңыз:",
           "target_text": "Hello! My name is Ali. I am from Turkey. I have a dog. I like music.",
           "translation_ru": "Привет! Меня зовут Али. Я из Турции. У меня есть собака. Я люблю музыку.",
+          "translation_kk": "Сәлем! Менің атым Әли. Мен Түркияданмын. Менің итім бар. Мен музыканы жақсы көремін.",
           "explain_ru": "Соединяет юниты 1.1–1.3, 1.7 и 1.9 в единый рассказ о себе.",
+          "explain_kk": "1.1–1.3, 1.7 және 1.9 бөлімдерін өзіңіз туралы біртұтас әңгімеге біріктіреді.",
           "audio": "en/1-boss/sp-01.mp3"
         },
         {
@@ -26,9 +30,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Сделайте вежливый заказ в кафе:",
+          "prompt_kk": "Кафеде сыпайы тапсырыс беріңіз:",
           "target_text": "Excuse me! I would like a coffee and a cake, please. Thank you!",
           "translation_ru": "Простите! Я бы хотел кофе и торт, пожалуйста. Спасибо!",
+          "translation_kk": "Кешіріңіз! Мен кофе мен торт алғым келеді, өтінемін. Рахмет!",
           "explain_ru": "Повторяем вежливые фразы (1.1) и заказ в кафе (1.8).",
+          "explain_kk": "Сыпайы тіркестерді (1.1) және кафедегі тапсырысты (1.8) қайталаймыз.",
           "audio": "en/1-boss/sp-02.mp3"
         },
         {
@@ -36,9 +43,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о семье и доме:",
+          "prompt_kk": "Отбасы мен үй туралы айтыңыз:",
           "target_text": "This is my family. We live in a big house. My street is small.",
           "translation_ru": "Это моя семья. Мы живём в большом доме. Моя улица маленькая.",
+          "translation_kk": "Бұл менің отбасым. Біз үлкен үйде тұрамыз. Менің көшем кішкентай.",
           "explain_ru": "Повторяем семью (1.4), места (1.5) и местоимение we (1.6).",
+          "explain_kk": "Отбасы (1.4), орындар (1.5) және we есімдігін (1.6) қайталаймыз.",
           "audio": "en/1-boss/sp-03.mp3"
         },
         {
@@ -46,9 +56,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о подруге, её хобби и питомце:",
+          "prompt_kk": "Досыңыз, оның хоббиі және үй жануары туралы айтыңыз:",
           "target_text": "This is my friend Anna. She likes to swim and read. She has a rabbit.",
           "translation_ru": "Это моя подруга Анна. Она любит плавать и читать. У неё есть кролик.",
+          "translation_kk": "Бұл менің досым Анна. Ол жүзуді және оқуды жақсы көреді. Оның қояны бар.",
           "explain_ru": "Повторяем юниты 1.6 (друзья), 1.7 (увлечения) и 1.9 (питомцы).",
+          "explain_kk": "1.6 (достар), 1.7 (қызығушылықтар) және 1.9 (үй жануарлары) бөлімдерін қайталаймыз.",
           "audio": "en/1-boss/sp-04.mp3"
         }
       ]
@@ -60,6 +73,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Прослушайте рассказ Сэма (1/2): откуда он и кто у него есть?",
+          "prompt_kk": "Сэмнің әңгімесін тыңдаңыз (1/2): ол қайдан және оның кімі бар?",
           "transcript": "Hello, I am Sam. I am from England. I have a dog and a sister. I like music.",
           "options": [
             "из Англии; у него есть собака и сестра",
@@ -67,8 +81,15 @@
             "из Турции; у него есть кролик и мама",
             "из России; у него есть птица и друг"
           ],
+          "options_kk": [
+            "Англиядан; оның иті мен әпкесі бар",
+            "Германиядан; оның мысығы мен ағасы бар",
+            "Түркиядан; оның қояны мен анасы бар",
+            "Ресейден; оның құсы мен досы бар"
+          ],
           "correct_index": 0,
           "explain_ru": "I am from England. I have a dog and a sister — Я из Англии. У меня есть собака и сестра.",
+          "explain_kk": "I am from England. I have a dog and a sister — Мен Англияданмын. Менің итім мен әпкем бар.",
           "audio": "en/1-boss/ls-01.mp3"
         },
         {
@@ -76,10 +97,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Прослушайте рассказ Сэма (2/2): что он любит?",
+          "prompt_kk": "Сэмнің әңгімесін тыңдаңыз (2/2): ол нені жақсы көреді?",
           "transcript": "Hello, I am Sam. I am from England. I have a dog and a sister. I like music.",
-          "options": ["музыку", "футбол", "готовку", "рисование"],
+          "options": [
+            "музыку",
+            "футбол",
+            "готовку",
+            "рисование"
+          ],
+          "options_kk": [
+            "музыканы",
+            "футболды",
+            "тамақ пісіруді",
+            "сурет салуды"
+          ],
           "correct_index": 0,
           "explain_ru": "I like music — Я люблю музыку.",
+          "explain_kk": "I like music — Мен музыканы жақсы көремін.",
           "audio": "en/1-boss/ls-02.mp3"
         },
         {
@@ -87,9 +121,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I would like tea, please.",
-          "accepted": ["I would like tea, please."],
+          "accepted": [
+            "I would like tea, please."
+          ],
           "explain_ru": "I would like tea, please — Я бы хотел чай, пожалуйста.",
+          "explain_kk": "I would like tea, please — Мен шай алғым келеді, өтінемін.",
           "audio": "en/1-boss/ls-03.mp3"
         },
         {
@@ -97,6 +135,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что мы узнали о соседе Томе?",
+          "prompt_kk": "Көрші Том туралы не білдік?",
           "transcript": "My neighbor Tom is a teacher. He likes football and has a big dog.",
           "options": [
             "он учитель, любит футбол и у него большая собака",
@@ -104,8 +143,15 @@
             "он коллега, любит музыку и у него хомяк",
             "он из США и любит готовить суп"
           ],
+          "options_kk": [
+            "ол мұғалім, футболды жақсы көреді және оның үлкен иті бар",
+            "ол студент, сурет салуды жақсы көреді және оның марғауы бар",
+            "ол әріптес, музыканы жақсы көреді және оның аламаны бар",
+            "ол АҚШ-тан және сорпа пісіруді жақсы көреді"
+          ],
           "correct_index": 0,
           "explain_ru": "Teacher (учитель), likes football (любит футбол), has a big dog (есть большая собака).",
+          "explain_kk": "Teacher (мұғалім), likes football (футболды жақсы көреді), has a big dog (үлкен иті бар).",
           "audio": "en/1-boss/ls-04.mp3"
         }
       ]
@@ -117,9 +163,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (1/3): «Меня зовут Али. Я из Турции.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз (1/3): «Менің атым Әли. Мен Түркияданмын.»",
           "source_text": "Меня зовут Али. Я из Турции.",
-          "accepted": ["My name is Ali. I am from Turkey."],
+          "source_text_kk": "Менің атым Әли. Мен Түркияданмын.",
+          "accepted": [
+            "My name is Ali. I am from Turkey."
+          ],
           "explain_ru": "My name is Ali (1.3) + I am from Turkey (1.2).",
+          "explain_kk": "My name is Ali (1.3) + I am from Turkey (1.2).",
           "audio": null
         },
         {
@@ -127,9 +178,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (2/3): «У меня есть сестра.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз (2/3): «Менің әпкем (қарындасым) бар.»",
           "source_text": "У меня есть сестра.",
-          "accepted": ["I have a sister."],
+          "source_text_kk": "Менің әпкем бар.",
+          "accepted": [
+            "I have a sister."
+          ],
           "explain_ru": "I have + a sister (артикль a перед существительным в ед. ч.).",
+          "explain_kk": "I have + a sister (жекеше түрдегі зат есімнің алдында a артиклі).",
           "audio": null
         },
         {
@@ -137,9 +193,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (3/3): «Она любит кошек.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз (3/3): «Ол мысықтарды жақсы көреді.»",
           "source_text": "Она любит кошек.",
-          "accepted": ["She likes cats."],
+          "source_text_kk": "Ол мысықтарды жақсы көреді.",
+          "accepted": [
+            "She likes cats."
+          ],
           "explain_ru": "She likes (с окончанием -s) + cats (мн. ч.).",
+          "explain_kk": "She likes (-s жалғауымен) + cats (көпше түр).",
           "audio": null
         },
         {
@@ -147,9 +208,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "She have a small kitten.",
-          "accepted": ["She has a small kitten."],
+          "accepted": [
+            "She has a small kitten."
+          ],
           "explain_ru": "После he/she/it используется форма has: She has a small kitten.",
+          "explain_kk": "he/she/it есімдіктерінен кейін has формасы қолданылады: She has a small kitten.",
           "audio": null
         }
       ]
@@ -161,22 +226,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Прочитайте рассказ о семье и ответьте на вопросы (driver — водитель):",
+          "prompt_kk": "Отбасы туралы әңгімені оқып, сұрақтарға жауап беріңіз (driver — жүргізуші):",
           "passage": "This is my family. My mother is a teacher. My father is a driver. We have a dog. Its name is Max.",
           "questions": [
             {
               "question_ru": "Кто водитель?",
-              "options": ["папа", "мама", "брат", "дедушка"],
+              "question_kk": "Жүргізуші кім?",
+              "options": [
+                "папа",
+                "мама",
+                "брат",
+                "дедушка"
+              ],
+              "options_kk": [
+                "әкесі",
+                "анасы",
+                "ағасы",
+                "атасы"
+              ],
               "correct_index": 0,
-              "accepted": ["папа", "отец", "father"]
+              "accepted": [
+                "папа",
+                "отец",
+                "father"
+              ],
+              "accepted_kk": [
+                "әке",
+                "әкесі",
+                "папа",
+                "father"
+              ]
             },
             {
               "question_ru": "Как зовут собаку?",
-              "options": ["Макс", "Сэм", "Том", "Али"],
+              "question_kk": "Иттің аты кім?",
+              "options": [
+                "Макс",
+                "Сэм",
+                "Том",
+                "Али"
+              ],
+              "options_kk": [
+                "Макс",
+                "Сэм",
+                "Том",
+                "Әли"
+              ],
               "correct_index": 0,
-              "accepted": ["Макс", "Max"]
+              "accepted": [
+                "Макс",
+                "Max"
+              ],
+              "accepted_kk": [
+                "Макс",
+                "Max"
+              ]
             }
           ],
           "explain_ru": "My father is a driver — Мой папа водитель; Its name is Max — Его зовут Макс.",
+          "explain_kk": "My father is a driver — Менің әкем жүргізуші; Its name is Max — Оның аты Макс.",
           "audio": null
         },
         {
@@ -184,21 +292,35 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сцену в ресторане и ответьте на вопрос:",
+          "prompt_kk": "Мейрамханадағы көріністі оқып, сұраққа жауап беріңіз:",
           "passage": "Kate and her friend Jack are in a small restaurant. Kate would like soup and tea. Jack would like a salad and juice. They like to travel.",
           "questions": [
             {
               "question_ru": "Что заказала Кейт?",
+              "question_kk": "Кейт неге тапсырыс берді?",
               "options": [
                 "суп и чай",
                 "салат и сок",
                 "кофе и торт",
                 "хлеб и молоко"
               ],
+              "options_kk": [
+                "сорпа мен шай",
+                "салат пен шырын",
+                "кофе мен торт",
+                "нан мен сүт"
+              ],
               "correct_index": 0,
-              "accepted": ["суп и чай"]
+              "accepted": [
+                "суп и чай"
+              ],
+              "accepted_kk": [
+                "сорпа мен шай"
+              ]
             }
           ],
           "explain_ru": "Kate would like soup and tea — Кейт хотела бы суп и чай.",
+          "explain_kk": "Kate would like soup and tea — Кейт сорпа мен шай алғысы келеді.",
           "audio": null
         },
         {
@@ -206,6 +328,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Финальный вопрос босса Модуля 1: выберите вежливый ответ на «Thank you!»:",
+          "prompt_kk": "1-модуль боссының соңғы сұрағы: «Thank you!» сөзіне сыпайы жауапты таңдаңыз:",
           "question_text": "Thank you!",
           "options": [
             "You're welcome!",
@@ -215,6 +338,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "На «Thank you!» (Спасибо!) вежливо отвечают «You're welcome!» (Пожалуйста!).",
+          "explain_kk": "«Thank you!» (Рахмет!) сөзіне сыпайы түрде «You're welcome!» (Оқасы жоқ!) деп жауап береді.",
           "audio": null
         }
       ]

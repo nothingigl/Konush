@@ -58,6 +58,7 @@ export const WordSchema = z.object({
     ),
   text: z.string().min(1, 'Word text must not be empty'),
   ru: z.string().min(1, 'Russian translation must not be empty'),
+  kk: z.string().min(1, 'Kazakh translation must not be empty').optional(),
   audio: z
     .string()
     .regex(
@@ -79,7 +80,9 @@ const BaseExerciseFields = {
     ),
   origin: ExerciseOriginSchema,
   prompt_ru: z.string().min(1),
+  prompt_kk: z.string().min(1).optional(),
   explain_ru: z.string().min(1).nullable(),
+  explain_kk: z.string().min(1).nullable().optional(),
   audio: z.string().min(1).nullable(),
 };
 
@@ -91,12 +94,15 @@ export const WordCardExerciseSchema = z.object({
   type: z.literal('word_card'),
   target_text: z.string().min(1),
   translation_ru: z.string().min(1),
+  translation_kk: z.string().min(1).optional(),
   example_text: z.string().min(1).nullable().optional(),
+  example_text_kk: z.string().min(1).nullable().optional(),
   example_ru: z.string().min(1).nullable().optional(),
+  example_kk: z.string().min(1).nullable().optional(),
 });
 
 /**
- * 2. match_pairs: Match target language items with Russian translations or reply pairs.
+ * 2. match_pairs: Match target language items with Russian/Kazakh translations or reply pairs.
  */
 export const MatchPairsExerciseSchema = z.object({
   ...BaseExerciseFields,
@@ -110,6 +116,16 @@ export const MatchPairsExerciseSchema = z.object({
     )
     .min(2)
     .max(8),
+  pairs_kk: z
+    .array(
+      z.object({
+        left: z.string().min(1),
+        right: z.string().min(1),
+      }),
+    )
+    .min(2)
+    .max(8)
+    .optional(),
 });
 
 /**
@@ -119,7 +135,9 @@ export const MultipleChoiceExerciseSchema = z.object({
   ...BaseExerciseFields,
   type: z.literal('multiple_choice'),
   question_text: z.string().min(1).nullable().optional(),
+  question_text_kk: z.string().min(1).nullable().optional(),
   options: z.array(z.string().min(1)).min(2).max(6),
+  options_kk: z.array(z.string().min(1)).min(2).max(6).optional(),
   correct_index: z.number().int().min(0),
 });
 
@@ -130,6 +148,7 @@ export const BuildSentenceExerciseSchema = z.object({
   ...BaseExerciseFields,
   type: z.literal('build_sentence'),
   source_text: z.string().min(1).nullable().optional(),
+  source_text_kk: z.string().min(1).nullable().optional(),
   bank: z.array(z.string().min(1)).min(2),
   accepted: z.array(z.string().min(1)).min(1),
 });
@@ -141,7 +160,9 @@ export const TypeAnswerExerciseSchema = z.object({
   ...BaseExerciseFields,
   type: z.literal('type_answer'),
   source_text: z.string().min(1).nullable().optional(),
+  source_text_kk: z.string().min(1).nullable().optional(),
   accepted: z.array(z.string().min(1)).min(1),
+  accepted_kk: z.array(z.string().min(1)).min(1).optional(),
 });
 
 /**
@@ -161,6 +182,7 @@ export const OddOneOutExerciseSchema = z.object({
   ...BaseExerciseFields,
   type: z.literal('odd_one_out'),
   items: z.array(z.string().min(1)).min(3).max(6),
+  items_kk: z.array(z.string().min(1)).min(3).max(6).optional(),
   odd_index: z.number().int().min(0),
 });
 
@@ -182,6 +204,7 @@ export const ListenChooseExerciseSchema = z.object({
   type: z.literal('listen_choose'),
   transcript: z.string().min(1),
   options: z.array(z.string().min(1)).min(2).max(6),
+  options_kk: z.array(z.string().min(1)).min(2).max(6).optional(),
   correct_index: z.number().int().min(0),
 });
 
@@ -203,6 +226,7 @@ export const SpeakRepeatExerciseSchema = z.object({
   type: z.literal('speak_repeat'),
   target_text: z.string().min(1),
   translation_ru: z.string().min(1).nullable().optional(),
+  translation_kk: z.string().min(1).nullable().optional(),
 });
 
 /**
@@ -210,15 +234,19 @@ export const SpeakRepeatExerciseSchema = z.object({
  */
 export const ReadComprehensionQuestionSchema = z.object({
   question_ru: z.string().min(1),
+  question_kk: z.string().min(1).optional(),
   options: z.array(z.string().min(1)).min(2).max(5).optional(),
+  options_kk: z.array(z.string().min(1)).min(2).max(5).optional(),
   correct_index: z.number().int().min(0).optional(),
   accepted: z.array(z.string().min(1)).min(1),
+  accepted_kk: z.array(z.string().min(1)).min(1).optional(),
 });
 
 export const ReadComprehensionExerciseSchema = z.object({
   ...BaseExerciseFields,
   type: z.literal('read_comprehension'),
   passage: z.string().min(1),
+  passage_kk: z.string().min(1).optional(),
   questions: z.array(ReadComprehensionQuestionSchema).min(1).max(5),
 });
 
@@ -258,6 +286,7 @@ export const UnitSchema = z
     order: z.number().int().min(1).max(100),
     slug: UnitSlugSchema,
     title_ru: z.string().min(1),
+    title_kk: z.string().min(1).optional(),
     character: z.string().min(1),
     boss: z.boolean(),
     words: z.array(WordSchema),
@@ -313,6 +342,7 @@ export type Unit = z.infer<typeof UnitSchema>;
 export const PlannedTopicSchema = z.object({
   unit_number: z.string().regex(/^[1-8]\.[1-9][0-9]*$/),
   title_ru: z.string().min(1),
+  title_kk: z.string().min(1).optional(),
   title_en: z.string().min(1),
   implemented_unit_id: UnitIdSchema.nullable(),
 });
@@ -321,8 +351,10 @@ export type PlannedTopic = z.infer<typeof PlannedTopicSchema>;
 export const CourseSectionSchema = z.object({
   section: z.number().int().min(1).max(8),
   title_ru: z.string().min(1),
+  title_kk: z.string().min(1).optional(),
   cefr: z.enum(['Intro', 'A1', 'A2', 'B1', 'B2']),
   description_ru: z.string().min(1),
+  description_kk: z.string().min(1).optional(),
   unit_ids: z.array(UnitIdSchema),
   planned_topics: z.array(PlannedTopicSchema).optional(),
 });
@@ -334,7 +366,9 @@ export type CourseSection = z.infer<typeof CourseSectionSchema>;
 export const CourseSchema = z.object({
   id: CourseIdSchema,
   title_ru: z.string().min(1),
+  title_kk: z.string().min(1).optional(),
   description_ru: z.string().min(1),
+  description_kk: z.string().min(1).optional(),
   sections: z.array(CourseSectionSchema).min(1),
 });
 export type Course = z.infer<typeof CourseSchema>;

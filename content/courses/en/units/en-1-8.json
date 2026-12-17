@@ -5,6 +5,7 @@
   "order": 8,
   "slug": "1-8-order-food-and-drinks",
   "title_ru": "Еда и напитки",
+  "title_kk": "Тамақ пен сусындар",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-8-w01",
       "text": "water",
       "ru": "вода",
+      "kk": "су",
       "audio": "en/1-8/w01.mp3"
     },
     {
       "id": "en-1-8-w02",
       "text": "tea",
       "ru": "чай",
+      "kk": "шай",
       "audio": "en/1-8/w02.mp3"
     },
     {
       "id": "en-1-8-w03",
       "text": "coffee",
       "ru": "кофе",
+      "kk": "кофе",
       "audio": "en/1-8/w03.mp3"
     },
     {
       "id": "en-1-8-w04",
       "text": "juice",
       "ru": "сок",
+      "kk": "шырын",
       "audio": "en/1-8/w04.mp3"
     },
     {
       "id": "en-1-8-w05",
       "text": "milk",
       "ru": "молоко",
+      "kk": "сүт",
       "audio": "en/1-8/w05.mp3"
     },
     {
       "id": "en-1-8-w06",
       "text": "bread",
       "ru": "хлеб",
+      "kk": "нан",
       "audio": "en/1-8/w06.mp3"
     },
     {
       "id": "en-1-8-w07",
       "text": "soup",
       "ru": "суп",
+      "kk": "сорпа",
       "audio": "en/1-8/w07.mp3"
     },
     {
       "id": "en-1-8-w08",
       "text": "salad",
       "ru": "салат",
+      "kk": "салат",
       "audio": "en/1-8/w08.mp3"
     },
     {
       "id": "en-1-8-w09",
       "text": "cake",
       "ru": "торт",
+      "kk": "торт",
       "audio": "en/1-8/w09.mp3"
     },
     {
       "id": "en-1-8-w10",
       "text": "menu",
       "ru": "меню",
+      "kk": "мәзір",
       "audio": "en/1-8/w10.mp3"
     },
     {
       "id": "en-1-8-w11",
       "text": "bill",
       "ru": "счёт",
+      "kk": "есепшот",
       "audio": "en/1-8/w11.mp3"
     },
     {
       "id": "en-1-8-w12",
       "text": "I would like",
       "ru": "я бы хотел",
+      "kk": "мен ... қалаймын (сыпайы)",
       "audio": "en/1-8/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В кафе (1/2): вежливо закажите чай и торт:",
+          "prompt_kk": "Кафеде (1/2): сыпайы түрде шай мен тортқа тапсырыс беріңіз:",
           "target_text": "I would like a tea and a cake, please.",
           "translation_ru": "Я бы хотел чай и торт, пожалуйста.",
+          "translation_kk": "Мен шай мен торт алғым келеді, өтінемін.",
           "explain_ru": "I would like... — вежливый способ сделать заказ в кафе или ресторане.",
+          "explain_kk": "I would like... — кафеде немесе мейрамханада сыпайы тапсырыс беру тәсілі.",
           "audio": "en/1-8/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В кафе (2/2): закажите ещё две комбинации напитков и блюд:",
+          "prompt_kk": "Кафеде (2/2): тағы екі түрлі сусын мен тағамға тапсырыс беріңіз:",
           "target_text": "I would like coffee and bread, please. I would like water and soup.",
           "translation_ru": "Я бы хотел кофе и хлеб, пожалуйста. Я бы хотел воду и суп.",
+          "translation_kk": "Мен кофе мен нан алғым келеді, өтінемін. Мен су мен сорпа алғым келеді.",
           "explain_ru": "Water (вода), coffee (кофе), bread (хлеб), soup (суп).",
+          "explain_kk": "Water (су), coffee (кофе), bread (нан), soup (сорпа).",
           "audio": "en/1-8/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Закажите сок:",
+          "prompt_kk": "Шырынға тапсырыс беріңіз:",
           "target_text": "I would like juice, please.",
           "translation_ru": "Я бы хотел сок, пожалуйста.",
+          "translation_kk": "Мен шырын алғым келеді, өтінемін.",
           "explain_ru": "Juice — сок (произносится [dʒuːs]).",
+          "explain_kk": "Juice — шырын ([dʒuːs] болып айтылады).",
           "audio": "en/1-8/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите молоко и торт:",
+          "prompt_kk": "Сүт пен торт сұраңыз:",
           "target_text": "I would like milk and a cake, please.",
           "translation_ru": "Я бы хотел молоко и торт, пожалуйста.",
+          "translation_kk": "Мен сүт пен торт алғым келеді, өтінемін.",
           "explain_ru": "Milk — молоко, cake — торт.",
+          "explain_kk": "Milk — сүт, cake — торт.",
           "audio": "en/1-8/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что любите хлеб и суп:",
+          "prompt_kk": "Нан мен сорпаны жақсы көретініңізді айтыңыз:",
           "target_text": "I like soup and bread.",
           "translation_ru": "Я люблю суп и хлеб.",
+          "translation_kk": "Мен сорпа мен нанды жақсы көремін.",
           "explain_ru": "Bread — хлеб (ea здесь читается как краткое [e]).",
+          "explain_kk": "Bread — нан (мұндағы ea қысқа [e] болып оқылады).",
           "audio": "en/1-8/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Закажите суп и салат:",
+          "prompt_kk": "Сорпа мен салатқа тапсырыс беріңіз:",
           "target_text": "One soup and one salad, please.",
           "translation_ru": "Один суп и один салат, пожалуйста.",
+          "translation_kk": "Бір сорпа және бір салат, өтінемін.",
           "explain_ru": "В кафе часто заказывают коротко: One soup..., please.",
+          "explain_kk": "Кафеде көбіне қысқаша тапсырыс береді: One soup..., please.",
           "audio": "en/1-8/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите меню у официанта:",
+          "prompt_kk": "Даяшыдан мәзір сұраңыз:",
           "target_text": "Excuse me, the menu, please.",
           "translation_ru": "Простите, меню, пожалуйста.",
+          "translation_kk": "Кешіріңіз, мәзірді беріңізші, өтінемін.",
           "explain_ru": "Excuse me помогает вежливо привлечь внимание официанта; menu — меню.",
+          "explain_kk": "Excuse me даяшының назарын сыпайы аударуға көмектеседі; menu — мәзір.",
           "audio": "en/1-8/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите счёт в конце ужина:",
+          "prompt_kk": "Кешкі астың соңында есепшот сұраңыз:",
           "target_text": "Excuse me, the bill, please. Thank you!",
           "translation_ru": "Простите, счёт, пожалуйста. Спасибо!",
+          "translation_kk": "Кешіріңіз, есепшотты әкеліңізші, өтінемін. Рахмет!",
           "explain_ru": "The bill, please — Счёт, пожалуйста.",
+          "explain_kk": "The bill, please — Есепшот, өтінемін.",
           "audio": "en/1-8/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Что заказали? (1/2): прослушайте скрипт и выберите заказ:",
+          "prompt_kk": "Неге тапсырыс берді? (1/2): жазбаны тыңдап, тапсырысты таңдаңыз:",
           "transcript": "One coffee, one soup and a salad, please. And the bill.",
           "options": [
             "кофе, суп и салат",
@@ -180,8 +218,15 @@
             "воду, сок и молоко",
             "кофе и торт"
           ],
+          "options_kk": [
+            "кофе, сорпа және салат",
+            "шай, нан және торт",
+            "су, шырын және сүт",
+            "кофе және торт"
+          ],
           "correct_index": 0,
           "explain_ru": "One coffee, one soup and a salad — один кофе, один суп и салат.",
+          "explain_kk": "One coffee, one soup and a salad — бір кофе, бір сорпа және салат.",
           "audio": "en/1-8/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Что заказали? (2/2): что попросили в конце?",
+          "prompt_kk": "Неге тапсырыс берді? (2/2): соңында не сұрады?",
           "transcript": "One coffee, one soup and a salad, please. And the bill.",
-          "options": ["счёт", "меню", "воду", "торт"],
+          "options": [
+            "счёт",
+            "меню",
+            "воду",
+            "торт"
+          ],
+          "options_kk": [
+            "есепшот",
+            "мәзір",
+            "су",
+            "торт"
+          ],
           "correct_index": 0,
           "explain_ru": "And the bill — И счёт.",
+          "explain_kk": "And the bill — Және есепшот.",
           "audio": "en/1-8/ls-02.mp3"
         },
         {
@@ -200,9 +258,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I would like water.",
-          "accepted": ["I would like water."],
+          "accepted": [
+            "I would like water."
+          ],
           "explain_ru": "I would like water — Я бы хотел воды.",
+          "explain_kk": "I would like water — Мен су алғым келеді.",
           "audio": "en/1-8/ls-03.mp3"
         },
         {
@@ -210,10 +272,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой напиток любит мама?",
+          "prompt_kk": "Анасы қай сусынды жақсы көреді?",
           "transcript": "My mother likes tea, and my father likes coffee.",
-          "options": ["чай", "кофе", "сок", "молоко"],
+          "options": [
+            "чай",
+            "кофе",
+            "сок",
+            "молоко"
+          ],
+          "options_kk": [
+            "шай",
+            "кофе",
+            "шырын",
+            "сүт"
+          ],
           "correct_index": 0,
           "explain_ru": "My mother likes tea — Моя мама любит чай.",
+          "explain_kk": "My mother likes tea — Менің анам шайды жақсы көреді.",
           "audio": "en/1-8/ls-04.mp3"
         },
         {
@@ -221,10 +296,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что заказали для детей?",
+          "prompt_kk": "Балаларға неге тапсырыс берді?",
           "transcript": "I would like juice and milk, please.",
-          "options": ["сок и молоко", "чай и кофе", "суп и хлеб", "салат и воду"],
+          "options": [
+            "сок и молоко",
+            "чай и кофе",
+            "суп и хлеб",
+            "салат и воду"
+          ],
+          "options_kk": [
+            "шырын мен сүт",
+            "шай мен кофе",
+            "сорпа мен нан",
+            "салат пен су"
+          ],
           "correct_index": 0,
           "explain_ru": "Juice — сок, milk — молоко.",
+          "explain_kk": "Juice — шырын, milk — сүт.",
           "audio": "en/1-8/ls-05.mp3"
         },
         {
@@ -232,10 +320,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть на кухне?",
+          "prompt_kk": "Асүйде не бар?",
           "transcript": "There is bread and soup in the kitchen.",
-          "options": ["хлеб и суп", "торт и сок", "чай и молоко", "салат и кофе"],
+          "options": [
+            "хлеб и суп",
+            "торт и сок",
+            "чай и молоко",
+            "салат и кофе"
+          ],
+          "options_kk": [
+            "нан мен сорпа",
+            "торт пен шырын",
+            "шай мен сүт",
+            "салат пен кофе"
+          ],
           "correct_index": 0,
           "explain_ru": "Bread (хлеб) and soup (суп) in the kitchen.",
+          "explain_kk": "Bread (нан) and soup (сорпа) in the kitchen.",
           "audio": "en/1-8/ls-06.mp3"
         },
         {
@@ -243,9 +344,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "A tea and a cake, please.",
-          "accepted": ["A tea and a cake, please."],
+          "accepted": [
+            "A tea and a cake, please."
+          ],
           "explain_ru": "A tea and a cake, please — Чай и торт, пожалуйста.",
+          "explain_kk": "A tea and a cake, please — Бір шай және бір торт, өтінемін.",
           "audio": "en/1-8/ls-07.mp3"
         },
         {
@@ -253,10 +358,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что просит гость в ресторане?",
+          "prompt_kk": "Мейрамханадағы қонақ не сұрап тұр?",
           "transcript": "Hello! I would like the menu, please.",
-          "options": ["меню", "счёт", "воду", "хлеб"],
+          "options": [
+            "меню",
+            "счёт",
+            "воду",
+            "хлеб"
+          ],
+          "options_kk": [
+            "мәзір",
+            "есепшот",
+            "су",
+            "нан"
+          ],
           "correct_index": 0,
           "explain_ru": "The menu, please — Меню, пожалуйста.",
+          "explain_kk": "The menu, please — Мәзір, өтінемін.",
           "audio": "en/1-8/ls-08.mp3"
         }
       ]
@@ -268,10 +386,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я бы хотел воды»:",
+          "prompt_kk": "Текшелер: «Мен су алғым келеді» сөйлемін құрастырыңыз:",
           "source_text": "Я бы хотел воды.",
-          "bank": ["like", "I", "would", "water"],
-          "accepted": ["I would like water"],
+          "source_text_kk": "Мен су алғым келеді.",
+          "bank": [
+            "like",
+            "I",
+            "would",
+            "water"
+          ],
+          "accepted": [
+            "I would like water"
+          ],
           "explain_ru": "Устойчивая формула заказа: I would like + что вы хотите.",
+          "explain_kk": "Тапсырыс берудің тұрақты үлгісі: I would like + не қалайтыныңыз.",
           "audio": null
         },
         {
@@ -279,9 +407,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в предложении:",
+          "prompt_kk": "Қатені түзетіңіз: сөйлемдегі қатені тауып түзетіңіз:",
           "buggy_text": "I would like a soups",
-          "accepted": ["I would like a soup."],
+          "accepted": [
+            "I would like a soup."
+          ],
           "explain_ru": "Артикль a используется только с единственным числом, без -s: a soup.",
+          "explain_kk": "a артиклі тек жекеше түрдегі сөзбен, -s жалғауынсыз қолданылады: a soup.",
           "audio": null
         },
         {
@@ -289,6 +421,7 @@
           "type": "multiple_choice",
           "origin": "source",
           "prompt_ru": "Найди лишнее слово в ряду: tea – coffee – juice – bread",
+          "prompt_kk": "Қатардағы артық сөзді табыңыз: tea – coffee – juice – bread",
           "question_text": "tea – coffee – juice – bread",
           "options": [
             "bread (не напиток)",
@@ -296,8 +429,15 @@
             "coffee",
             "juice"
           ],
+          "options_kk": [
+            "bread (сусын емес)",
+            "tea",
+            "coffee",
+            "juice"
+          ],
           "correct_index": 0,
           "explain_ru": "Tea, coffee и juice — напитки, а bread (хлеб) — еда.",
+          "explain_kk": "Tea, coffee және juice — сусындар, ал bread (нан) — тағам.",
           "audio": null
         },
         {
@@ -305,13 +445,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините напитки с переводом:",
+          "prompt_kk": "Сусындарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "water", "right": "вода" },
-            { "left": "tea", "right": "чай" },
-            { "left": "juice", "right": "сок" },
-            { "left": "milk", "right": "молоко" }
+            {
+              "left": "water",
+              "right": "вода"
+            },
+            {
+              "left": "tea",
+              "right": "чай"
+            },
+            {
+              "left": "juice",
+              "right": "сок"
+            },
+            {
+              "left": "milk",
+              "right": "молоко"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "water",
+              "right": "су"
+            },
+            {
+              "left": "tea",
+              "right": "шай"
+            },
+            {
+              "left": "juice",
+              "right": "шырын"
+            },
+            {
+              "left": "milk",
+              "right": "сүт"
+            }
           ],
           "explain_ru": "Water — вода, tea — чай, juice — сок, milk — молоко.",
+          "explain_kk": "Water — су, tea — шай, juice — шырын, milk — сүт.",
           "audio": null
         },
         {
@@ -319,13 +491,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините блюда с переводом:",
+          "prompt_kk": "Тағамдарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "bread", "right": "хлеб" },
-            { "left": "soup", "right": "суп" },
-            { "left": "salad", "right": "салат" },
-            { "left": "cake", "right": "торт" }
+            {
+              "left": "bread",
+              "right": "хлеб"
+            },
+            {
+              "left": "soup",
+              "right": "суп"
+            },
+            {
+              "left": "salad",
+              "right": "салат"
+            },
+            {
+              "left": "cake",
+              "right": "торт"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bread",
+              "right": "нан"
+            },
+            {
+              "left": "soup",
+              "right": "сорпа"
+            },
+            {
+              "left": "salad",
+              "right": "салат"
+            },
+            {
+              "left": "cake",
+              "right": "торт"
+            }
           ],
           "explain_ru": "Bread — хлеб, soup — суп, salad — салат, cake — торт.",
+          "explain_kk": "Bread — нан, soup — сорпа, salad — салат, cake — торт.",
           "audio": null
         },
         {
@@ -333,13 +537,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова и фразы для кафе с переводом:",
+          "prompt_kk": "Кафеге арналған сөздер мен тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "menu", "right": "меню" },
-            { "left": "bill", "right": "счёт" },
-            { "left": "coffee", "right": "кофе" },
-            { "left": "I would like", "right": "я бы хотел" }
+            {
+              "left": "menu",
+              "right": "меню"
+            },
+            {
+              "left": "bill",
+              "right": "счёт"
+            },
+            {
+              "left": "coffee",
+              "right": "кофе"
+            },
+            {
+              "left": "I would like",
+              "right": "я бы хотел"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "menu",
+              "right": "мәзір"
+            },
+            {
+              "left": "bill",
+              "right": "есепшот"
+            },
+            {
+              "left": "coffee",
+              "right": "кофе"
+            },
+            {
+              "left": "I would like",
+              "right": "мен ... қалаймын"
+            }
           ],
           "explain_ru": "Menu — меню, bill — счёт, coffee — кофе, I would like — я бы хотел.",
+          "explain_kk": "Menu — мәзір, bill — есепшот, coffee — кофе, I would like — мен ... қалаймын.",
           "audio": null
         },
         {
@@ -347,10 +583,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите фразу: «Я бы хотел салат»:",
+          "prompt_kk": "Тіркесті құрастырыңыз: «Мен салат алғым келеді»:",
           "source_text": "Я бы хотел салат.",
-          "bank": ["salad", "a", "like", "would", "I"],
-          "accepted": ["I would like a salad"],
+          "source_text_kk": "Мен салат алғым келеді.",
+          "bank": [
+            "salad",
+            "a",
+            "like",
+            "would",
+            "I"
+          ],
+          "accepted": [
+            "I would like a salad"
+          ],
           "explain_ru": "I would like a salad — Я бы хотел салат.",
+          "explain_kk": "I would like a salad — Мен салат алғым келеді.",
           "audio": null
         },
         {
@@ -358,9 +605,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на английский: «Счёт, пожалуйста.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз: «Есепшот, өтінемін.»",
           "source_text": "Счёт, пожалуйста.",
-          "accepted": ["The bill, please.", "Bill, please."],
+          "source_text_kk": "Есепшот, өтінемін.",
+          "accepted": [
+            "The bill, please.",
+            "Bill, please."
+          ],
           "explain_ru": "The bill, please — Счёт, пожалуйста.",
+          "explain_kk": "The bill, please — Есепшот, өтінемін.",
           "audio": null
         }
       ]
@@ -372,16 +625,31 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Меню: прочитайте цены и ответьте на вопрос:",
+          "prompt_kk": "Мәзір: бағаларды оқып, сұраққа жауап беріңіз:",
           "passage": "Menu: soup 5, salad 4, cake 3, tea 2, coffee 2.",
           "questions": [
             {
               "question_ru": "Сколько стоят суп и чай вместе?",
-              "options": ["7", "6", "8", "9"],
+              "question_kk": "Сорпа мен шай бірге қанша тұрады?",
+              "options": [
+                "7",
+                "6",
+                "8",
+                "9"
+              ],
               "correct_index": 0,
-              "accepted": ["7", "семь"]
+              "accepted": [
+                "7",
+                "семь"
+              ],
+              "accepted_kk": [
+                "7",
+                "жеті"
+              ]
             }
           ],
           "explain_ru": "Soup (5) + tea (2) = 7.",
+          "explain_kk": "Soup (5) + tea (2) = 7.",
           "audio": null
         },
         {
@@ -389,10 +657,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «water»:",
+          "prompt_kk": "«water» сөзінің аудармасын таңдаңыз:",
           "question_text": "water",
-          "options": ["вода", "молоко", "сок", "чай"],
+          "options": [
+            "вода",
+            "молоко",
+            "сок",
+            "чай"
+          ],
+          "options_kk": [
+            "су",
+            "сүт",
+            "шырын",
+            "шай"
+          ],
           "correct_index": 0,
           "explain_ru": "Water — вода.",
+          "explain_kk": "Water — су.",
           "audio": null
         },
         {
@@ -400,10 +681,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «juice»:",
+          "prompt_kk": "«juice» сөзінің аудармасын таңдаңыз:",
           "question_text": "juice",
-          "options": ["сок", "суп", "кофе", "вода"],
+          "options": [
+            "сок",
+            "суп",
+            "кофе",
+            "вода"
+          ],
+          "options_kk": [
+            "шырын",
+            "сорпа",
+            "кофе",
+            "су"
+          ],
           "correct_index": 0,
           "explain_ru": "Juice — сок.",
+          "explain_kk": "Juice — шырын.",
           "audio": null
         },
         {
@@ -411,10 +705,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «milk»:",
+          "prompt_kk": "«milk» сөзінің аудармасын таңдаңыз:",
           "question_text": "milk",
-          "options": ["молоко", "хлеб", "торт", "салат"],
+          "options": [
+            "молоко",
+            "хлеб",
+            "торт",
+            "салат"
+          ],
+          "options_kk": [
+            "сүт",
+            "нан",
+            "торт",
+            "салат"
+          ],
           "correct_index": 0,
           "explain_ru": "Milk — молоко.",
+          "explain_kk": "Milk — сүт.",
           "audio": null
         },
         {
@@ -422,10 +729,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bread»:",
+          "prompt_kk": "«bread» сөзінің аудармасын таңдаңыз:",
           "question_text": "bread",
-          "options": ["хлеб", "торт", "суп", "меню"],
+          "options": [
+            "хлеб",
+            "торт",
+            "суп",
+            "меню"
+          ],
+          "options_kk": [
+            "нан",
+            "торт",
+            "сорпа",
+            "мәзір"
+          ],
           "correct_index": 0,
           "explain_ru": "Bread — хлеб.",
+          "explain_kk": "Bread — нан.",
           "audio": null
         },
         {
@@ -433,10 +753,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «bill» в ресторане?",
+          "prompt_kk": "Мейрамханадағы «bill» сөзі нені білдіреді?",
           "question_text": "bill",
-          "options": ["счёт", "меню", "салат", "напиток"],
+          "options": [
+            "счёт",
+            "меню",
+            "салат",
+            "напиток"
+          ],
+          "options_kk": [
+            "есепшот",
+            "мәзір",
+            "салат",
+            "сусын"
+          ],
           "correct_index": 0,
           "explain_ru": "Bill — счёт.",
+          "explain_kk": "Bill — есепшот.",
           "audio": null
         },
         {
@@ -444,7 +777,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как вежливо сказать «Я бы хотел кофе»?",
+          "prompt_kk": "«Мен кофе алғым келеді» деп сыпайы қалай айтады?",
           "question_text": "Я бы хотел кофе.",
+          "question_text_kk": "Мен кофе алғым келеді.",
           "options": [
             "I would like coffee.",
             "I am coffee.",
@@ -453,6 +788,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "I would like — вежливое «я бы хотел».",
+          "explain_kk": "I would like — сыпайы «мен ... қалаймын / алғым келеді».",
           "audio": null
         },
         {
@@ -460,21 +796,35 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий диалог в кафе и ответьте на вопрос:",
+          "prompt_kk": "Кафедегі қысқа диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "Anna: I would like a salad and juice, please. Tom: I would like soup, bread and coffee. Anna: And a cake for both, please!",
           "questions": [
             {
               "question_ru": "Что заказал Том?",
+              "question_kk": "Том неге тапсырыс берді?",
               "options": [
                 "суп, хлеб и кофе",
                 "салат и сок",
                 "чай и молоко",
                 "только воду"
               ],
+              "options_kk": [
+                "сорпа, нан және кофе",
+                "салат пен шырын",
+                "шай мен сүт",
+                "тек су"
+              ],
               "correct_index": 0,
-              "accepted": ["суп, хлеб и кофе"]
+              "accepted": [
+                "суп, хлеб и кофе"
+              ],
+              "accepted_kk": [
+                "сорпа, нан және кофе"
+              ]
             }
           ],
           "explain_ru": "Tom: I would like soup, bread and coffee — Том заказал суп, хлеб и кофе.",
+          "explain_kk": "Tom: I would like soup, bread and coffee — Том сорпа, нан және кофеге тапсырыс берді.",
           "audio": null
         }
       ]

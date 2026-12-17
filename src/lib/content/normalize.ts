@@ -1,4 +1,5 @@
 import type { CourseId } from './schema';
+import type { UiLang } from '../i18n/types';
 
 /**
  * Turkish diacritic folding map required by Section 6 of the master prompt:
@@ -18,12 +19,13 @@ const TURKISH_ASCII_MAP: Record<string, string> = {
 
 /**
  * Normalizes a learner's answer or accepted reference string:
- * - Uses Turkish-aware `toLocaleLowerCase('tr-TR')` for Turkish (`I -> ı`, `İ -> i`)
- *   and standard `toLocaleLowerCase('en-US')` for English/Russian;
+ * - Uses Turkish-aware `toLocaleLowerCase('tr-TR')` for Turkish (`I -> ı`, `İ -> i`),
+ *   `en-US` for English, `kk-KZ` for Kazakh, and `ru-RU` for Russian;
  * - Strips punctuation and collapses whitespace.
  */
-export function normalizeText(input: string, lang: CourseId | 'ru' = 'tr'): string {
-  const locale = lang === 'tr' ? 'tr-TR' : lang === 'en' ? 'en-US' : 'ru-RU';
+export function normalizeText(input: string, lang: CourseId | UiLang = 'tr'): string {
+  const locale =
+    lang === 'tr' ? 'tr-TR' : lang === 'en' ? 'en-US' : lang === 'kk' ? 'kk-KZ' : 'ru-RU';
   return input
     .toLocaleLowerCase(locale)
     .replace(/[.,!?;:«»"“”'’()[\]{}—–-]+/g, ' ')
@@ -58,7 +60,8 @@ export interface AnswerCheckResult {
 export function checkTypedAnswer(
   userInput: string,
   acceptedList: readonly string[],
-  lang: CourseId | 'ru' = 'tr',
+  lang: CourseId | UiLang = 'tr',
+  uiLang: UiLang = 'ru',
 ): AnswerCheckResult {
   const normalizedUser = normalizeText(userInput, lang);
   if (!normalizedUser) {
@@ -85,7 +88,10 @@ export function checkTypedAnswer(
         return {
           status: 'almost_correct',
           matchedAccepted: candidate,
-          hint_ru: `Почти верно! Обратите внимание на турецкие буквы: «${candidate}»`,
+          hint_ru:
+            uiLang === 'kk'
+              ? `Сәл ғана қалды! Түрік әріптеріне назар аударыңыз: «${candidate}»`
+              : `Почти верно! Обратите внимание на турецкие буквы: «${candidate}»`,
         };
       }
     }

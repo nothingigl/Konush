@@ -5,6 +5,7 @@
   "order": 7,
   "slug": "3-7-accepting-and-declining",
   "title_ru": "Согласиться и отказаться",
+  "title_kk": "Келісу және бас тарту",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-7-w01",
       "text": "olur",
       "ru": "ладно",
+      "kk": "жарайды",
       "audio": "tr/3-7/w01.mp3"
     },
     {
       "id": "tr-3-7-w02",
       "text": "memnuniyetle",
       "ru": "с удовольствием",
+      "kk": "қуана-қуана",
       "audio": "tr/3-7/w02.mp3"
     },
     {
       "id": "tr-3-7-w03",
       "text": "maalesef",
       "ru": "к сожалению",
+      "kk": "өкінішке орай",
       "audio": "tr/3-7/w03.mp3"
     },
     {
       "id": "tr-3-7-w04",
       "text": "müsait",
       "ru": "свободен",
+      "kk": "қолы бос",
       "audio": "tr/3-7/w04.mp3"
     },
     {
       "id": "tr-3-7-w05",
       "text": "başka zaman",
       "ru": "в другой раз",
+      "kk": "басқа уақытта",
       "audio": "tr/3-7/w05.mp3"
     },
     {
       "id": "tr-3-7-w06",
       "text": "kabul etmek",
       "ru": "принимать",
+      "kk": "қабылдау",
       "audio": "tr/3-7/w06.mp3"
     },
     {
       "id": "tr-3-7-w07",
       "text": "reddetmek",
       "ru": "отклонять",
+      "kk": "бас тарту / қабылдамау",
       "audio": "tr/3-7/w07.mp3"
     },
     {
       "id": "tr-3-7-w08",
       "text": "ertelemek",
       "ru": "отложить",
+      "kk": "кейінге қалдыру",
       "audio": "tr/3-7/w08.mp3"
     },
     {
       "id": "tr-3-7-w09",
       "text": "çok isterdim",
       "ru": "очень хотел бы",
+      "kk": "қатты қалар едім",
       "audio": "tr/3-7/w09.mp3"
     },
     {
       "id": "tr-3-7-w10",
       "text": "sağ ol",
       "ru": "спасибо (неформ.)",
+      "kk": "рақмет (бейресми)",
       "audio": "tr/3-7/w10.mp3"
     },
     {
       "id": "tr-3-7-w11",
       "text": "yazık",
       "ru": "жаль",
+      "kk": "өкінішті",
       "audio": "tr/3-7/w11.mp3"
     },
     {
       "id": "tr-3-7-w12",
       "text": "bir dahaki sefer",
       "ru": "в следующий раз",
+      "kk": "келесі жолы",
       "audio": "tr/3-7/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "«Да, нет, потом»: ответьте на приглашение тремя способами вслух:",
+          "prompt_kk": "«Иә, жоқ, кейін»: шақыруға үш түрлі жолмен дауыстап жауап беріңіз:",
           "target_text": "Olur, memnuniyetle! Maalesef gelemem. Bir dahaki sefer olur mu?",
           "translation_ru": "Ладно, с удовольствием! К сожалению, не смогу прийти. В следующий раз получится?",
+          "translation_kk": "Жарайды, қуана-қуана! Өкінішке орай, келе алмаймын. Келесі жолы бола ма?",
           "explain_ru": "Olur — ладно; memnuniyetle — с удовольствием; maalesef — к сожалению; bir dahaki sefer — в следующий раз.",
+          "explain_kk": "Olur — жарайды; memnuniyetle — қуана-қуана; maalesef — өкінішке орай; bir dahaki sefer — келесі жолы.",
           "audio": "tr/3-7/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Вежливо откажитесь, объяснив, что вы заняты (çok isterdim и müsait):",
+          "prompt_kk": "Қолыңыз бос емес екенін түсіндіріп, сыпайы бас тартыңыз (çok isterdim және müsait):",
           "target_text": "Çok isterdim ama bu akşam müsait değilim.",
           "translation_ru": "Я бы очень хотел, но сегодня вечером я не свободен.",
+          "translation_kk": "Мен қатты қалар едім, бірақ бүгін кешке қолым бос емес.",
           "explain_ru": "Çok isterdim — очень хотел бы; müsait değilim — я не свободен.",
+          "explain_kk": "Çok isterdim — қатты қалар едім; müsait değilim — қолым бос емес.",
           "audio": "tr/3-7/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поблагодарите друга неформально и предложите другой раз (sağ ol и başka zaman):",
+          "prompt_kk": "Досыңызға бейресми рақмет айтып, басқа уақытты ұсыныңыз (sağ ol және başka zaman):",
           "target_text": "Davet için sağ ol! Başka zaman buluşalım.",
           "translation_ru": "Спасибо за приглашение! Давай встретимся в другой раз.",
+          "translation_kk": "Шақырғаныңа рақмет! Басқа уақытта кездесейік.",
           "explain_ru": "Sağ ol — неформальное «спасибо» (на «вы»: sağ olun). Başka zaman — в другой раз.",
+          "explain_kk": "Sağ ol — бейресми «рақмет» (сыпайы «сіз» түрі: sağ olun). Başka zaman — басқа уақытта.",
           "audio": "tr/3-7/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы принимаете приглашение (kabul etmek):",
+          "prompt_kk": "Шақыруды қабылдайтыныңызды айтыңыз (kabul etmek):",
           "target_text": "Bu güzel daveti memnuniyetle kabul ediyorum.",
           "translation_ru": "Я с удовольствием принимаю это прекрасное приглашение.",
+          "translation_kk": "Бұл тамаша шақыруды қуана-қуана қабылдаймын.",
           "explain_ru": "Kabul etmek (принимать) → kabul ediyorum.",
+          "explain_kk": "Kabul etmek (қабылдау) → kabul ediyorum.",
           "audio": "tr/3-7/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Выразите сожаление и предложите перенести встречу (yazık и ertelemek):",
+          "prompt_kk": "Өкініш білдіріп, кездесуді кейінге қалдыруды ұсыныңыз (yazık және ertelemek):",
           "target_text": "Ne yazık! Toplantıyı yarın akşama erteleyelim mi?",
           "translation_ru": "Как жаль! Отложим собрание на завтрашний вечер?",
+          "translation_kk": "Қандай өкінішті! Жиналысты ертең кешке қалдырайық па?",
           "explain_ru": "Ne yazık! — Как жаль! Ertelemek (отложить) → erteleyelim (давай отложим).",
+          "explain_kk": "Ne yazık! — Қандай өкінішті! Ertelemek (кейінге қалдыру) → erteleyelim (кейінге қалдырайық).",
           "audio": "tr/3-7/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы не хотите отклонять приглашение (reddetmek):",
+          "prompt_kk": "Шақырудан бас тартқыңыз келмейтінін айтыңыз (reddetmek):",
           "target_text": "Seni reddetmek istemiyorum ama bugün hiç vaktim yok.",
           "translation_ru": "Я не хочу тебе отказывать, но сегодня у меня совсем нет времени.",
+          "translation_kk": "Саған бас тартқым келмейді, бірақ бүгін мүлде уақытым жоқ.",
           "explain_ru": "Reddetmek — отклонять, отказывать (обратите внимание на двойную d!).",
+          "explain_kk": "Reddetmek — бас тарту, қабылдамау (екі d әрпіне назар аударыңыз!).",
           "audio": "tr/3-7/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите: «Ты завтра свободен? Пойдём в кино?»",
+          "prompt_kk": "Сұраңыз: «Ертең қолың бос па? Киноға барайық па?»",
           "target_text": "Yarın müsait misin? Sinemaya gidelim mi? Olur, çok isterdim!",
           "translation_ru": "Ты завтра свободен? Пойдём в кино? Ладно, я бы очень хотел!",
+          "translation_kk": "Ертең қолың бос па? Киноға барайық па? Жарайды, қатты қалар едім!",
           "explain_ru": "Müsait misin? — Ты свободен? (müsait — свободен, доступен).",
+          "explain_kk": "Müsait misin? — Қолың бос па? (müsait — қолы бос).",
           "audio": "tr/3-7/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Пообещайте прийти в следующий раз:",
+          "prompt_kk": "Келесі жолы келемін деп уәде беріңіз:",
           "target_text": "Çok yazık, bugün gelemiyorum. Bir dahaki sefer mutlaka geleceğim!",
           "translation_ru": "Очень жаль, сегодня не могу прийти. В следующий раз обязательно приду!",
+          "translation_kk": "Өте өкінішті, бүгін келе алмаймын. Келесі жолы міндетті түрде келемін!",
           "explain_ru": "Bir dahaki sefer — в следующий раз; yazık — жаль.",
+          "explain_kk": "Bir dahaki sefer — келесі жолы; yazık — өкінішті.",
           "audio": "tr/3-7/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Принял или отказал? (1/3): прослушайте реплику и определите ответ («да», «нет» или «перенос»):",
+          "prompt_kk": "Қабылдады ма, әлде бас тартты ма? (1/3): сөзді тыңдап, жауапты анықтаңыз («иә», «жоқ» немесе «кейінге қалдыру»):",
           "transcript": "Olur, memnuniyetle geliyorum!",
           "options": [
             "Да (согласился)",
@@ -180,8 +218,15 @@
             "Перенос на другой раз",
             "Он не расслышал вопрос"
           ],
+          "options_kk": [
+            "Иә (келісті)",
+            "Жоқ (бас тартты)",
+            "Басқа уақытқа ауыстыру",
+            "Ол сұрақты ести алмады"
+          ],
           "correct_index": 0,
           "explain_ru": "Olur, memnuniyetle geliyorum! — Ладно, с удовольствием приду! (согласие).",
+          "explain_kk": "Olur, memnuniyetle geliyorum! — Жарайды, қуана-қуана келемін! (келісім).",
           "audio": "tr/3-7/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Принял или отказал? (2/3): прослушайте реплику и определите ответ («да», «нет» или «перенос»):",
+          "prompt_kk": "Қабылдады ма, әлде бас тартты ма? (2/3): сөзді тыңдап, жауапты анықтаңыз («иә», «жоқ» немесе «кейінге қалдыру»):",
           "transcript": "Maalesef bu akşam müsait değilim.",
           "options": [
             "Нет (отказался)",
@@ -196,8 +242,15 @@
             "Перенос на другой раз",
             "Он приглашает к себе"
           ],
+          "options_kk": [
+            "Жоқ (бас тартты)",
+            "Иә (келісті)",
+            "Басқа уақытқа ауыстыру",
+            "Ол өзіне шақырып жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Maalesef bu akşam müsait değilim — К сожалению, сегодня вечером я не свободен (отказ).",
+          "explain_kk": "Maalesef bu akşam müsait değilim — Өкінішке орай, бүгін кешке қолым бос емес (бас тарту).",
           "audio": "tr/3-7/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Принял или отказал? (3/3): прослушайте реплику и определите ответ («да», «нет» или «перенос»):",
+          "prompt_kk": "Қабылдады ма, әлде бас тартты ма? (3/3): сөзді тыңдап, жауапты анықтаңыз («иә», «жоқ» немесе «кейінге қалдыру»):",
           "transcript": "Çok isterdim ama bir dahaki sefer olur mu?",
           "options": [
             "Перенос на следующий раз",
@@ -212,8 +266,15 @@
             "Грубый отказ",
             "Просьба об адресе"
           ],
+          "options_kk": [
+            "Келесі жолға ауыстыру",
+            "Иә (бүгінге келісті)",
+            "Дөрекі бас тарту",
+            "Мекенжайды сұрау"
+          ],
           "correct_index": 0,
           "explain_ru": "Çok isterdim ama bir dahaki sefer olur mu? — Очень хотел бы, но получится в следующий раз? (перенос).",
+          "explain_kk": "Çok isterdim ama bir dahaki sefer olur mu? — Қатты қалар едім, бірақ келесі жолы бола ма? (ауыстыру).",
           "audio": "tr/3-7/ls-03.mp3"
         },
         {
@@ -221,11 +282,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «к сожалению»:",
+          "prompt_kk": "Тыңдаңыз және «өкінішке орай» сөзін жазыңыз:",
           "transcript": "maalesef",
           "accepted": [
             "maalesef"
           ],
           "explain_ru": "Maalesef — к сожалению (пишется с двумя a).",
+          "explain_kk": "Maalesef — өкінішке орай (екі a әрпімен жазылады).",
           "audio": "tr/3-7/ls-04.mp3"
         },
         {
@@ -233,11 +296,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите неформальное «спасибо»:",
+          "prompt_kk": "Тыңдаңыз және бейресми «рақмет» тіркесін жазыңыз:",
           "transcript": "sağ ol",
           "accepted": [
             "sağ ol"
           ],
           "explain_ru": "Sağ ol — спасибо (пишется раздельно, с ğ).",
+          "explain_kk": "Sağ ol — рақмет (бөлек және ğ әрпімен жазылады).",
           "audio": "tr/3-7/ls-05.mp3"
         },
         {
@@ -245,6 +310,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сделал Али с предложением о встрече?",
+          "prompt_kk": "Әли кездесу туралы ұсынысқа не істеді?",
           "transcript": "Ali daveti reddetmedi ama toplantıyı haftaya erteledi.",
           "options": [
             "Не отклонил приглашение, а отложил встречу на следующую неделю",
@@ -252,8 +318,15 @@
             "Пришёл на встречу сегодня утром",
             "Забыл о встрече"
           ],
+          "options_kk": [
+            "Шақырудан бас тартпады, бірақ кездесуді келесі аптаға қалдырды",
+            "Шақырудан бірден мүлдем бас тартты",
+            "Бүгін таңертең кездесуге келді",
+            "Кездесу туралы ұмытып кетті"
+          ],
           "correct_index": 0,
           "explain_ru": "Reddetmedi (не отклонил, от reddetmek), erteledi (отложил, от ertelemek).",
+          "explain_kk": "Reddetmedi (бас тартпады, reddetmek етістігінен), erteledi (кейінге қалдырды, ertelemek етістігінен).",
           "audio": "tr/3-7/ls-06.mp3"
         },
         {
@@ -261,11 +334,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «жаль»:",
+          "prompt_kk": "Тыңдаңыз және «өкінішті» сөзін жазыңыз:",
           "transcript": "yazık",
           "accepted": [
             "yazık"
           ],
           "explain_ru": "Yazık — жаль (с ı без точки).",
+          "explain_kk": "Yazık — өкінішті (нүктесіз ı әрпімен жазылады).",
           "audio": "tr/3-7/ls-07.mp3"
         },
         {
@@ -273,11 +348,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «в другой раз»:",
+          "prompt_kk": "Тыңдаңыз және «басқа уақытта» тіркесін жазыңыз:",
           "transcript": "başka zaman",
           "accepted": [
             "başka zaman"
           ],
           "explain_ru": "Başka zaman — в другой раз.",
+          "explain_kk": "Başka zaman — басқа уақытта.",
           "audio": "tr/3-7/ls-08.mp3"
         }
       ]
@@ -289,6 +366,7 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери реплику: соедините речевую задачу с подходящим турецким ответом:",
+          "prompt_kk": "Жауапты таңда: сөйлеу міндетін сәйкес түрікше жауаппен жұптастырыңыз:",
           "pairs": [
             {
               "left": "Согласиться",
@@ -303,7 +381,22 @@
               "right": "Başka zaman olur mu?"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "Келісу",
+              "right": "Olur, memnuniyetle."
+            },
+            {
+              "left": "Сыпайы бас тарту",
+              "right": "Maalesef gelemem."
+            },
+            {
+              "left": "Басқа уақыт ұсыну",
+              "right": "Başka zaman olur mu?"
+            }
+          ],
           "explain_ru": "Запомните три базовые реплики: согласие, вежливый отказ и предложение другого времени.",
+          "explain_kk": "Үш негізгі жауапты есте сақтаңыз: келісім, сыпайы бас тарту және басқа уақыт ұсыну.",
           "audio": null
         },
         {
@@ -311,11 +404,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: личное окончание в именном отрицании ставится на слово değil:",
+          "prompt_kk": "Қатені түзет: есім баяндауыштың болымсыз түрінде жіктік жалғау değil сөзіне жалғанады:",
           "buggy_text": "Maalesef müsaitim değil.",
           "accepted": [
             "Maalesef müsait değilim."
           ],
           "explain_ru": "Правильно: Maalesef müsait değilim (личное окончание -im переносится на değil).",
+          "explain_kk": "Дұрысы: Maalesef müsait değilim (-im жіктік жалғауы değil сөзіне көшеді).",
           "audio": null
         },
         {
@@ -323,6 +418,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова согласия и отказа с переводом:",
+          "prompt_kk": "Келісу және бас тарту сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "olur",
@@ -349,7 +445,34 @@
               "right": "очень хотел бы"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "olur",
+              "right": "жарайды"
+            },
+            {
+              "left": "memnuniyetle",
+              "right": "қуана-қуана"
+            },
+            {
+              "left": "maalesef",
+              "right": "өкінішке орай"
+            },
+            {
+              "left": "müsait",
+              "right": "қолы бос"
+            },
+            {
+              "left": "başka zaman",
+              "right": "басқа уақытта"
+            },
+            {
+              "left": "çok isterdim",
+              "right": "қатты қалар едім"
+            }
+          ],
           "explain_ru": "Olur, memnuniyetle, maalesef, müsait, başka zaman, çok isterdim.",
+          "explain_kk": "Olur, memnuniyetle, maalesef, müsait, başka zaman, çok isterdim.",
           "audio": null
         },
         {
@@ -357,6 +480,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы и выражения юнита с переводом:",
+          "prompt_kk": "Бөлім етістіктері мен тіркестерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
             {
               "left": "kabul etmek",
@@ -383,7 +507,34 @@
               "right": "в следующий раз"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "kabul etmek",
+              "right": "қабылдау"
+            },
+            {
+              "left": "reddetmek",
+              "right": "бас тарту / қабылдамау"
+            },
+            {
+              "left": "ertelemek",
+              "right": "кейінге қалдыру"
+            },
+            {
+              "left": "sağ ol",
+              "right": "рақмет (бейресми)"
+            },
+            {
+              "left": "yazık",
+              "right": "өкінішті"
+            },
+            {
+              "left": "bir dahaki sefer",
+              "right": "келесі жолы"
+            }
+          ],
           "explain_ru": "Kabul etmek, reddetmek, ertelemek, sağ ol, yazık, bir dahaki sefer.",
+          "explain_kk": "Kabul etmek, reddetmek, ertelemek, sağ ol, yazık, bir dahaki sefer.",
           "audio": null
         },
         {
@@ -391,7 +542,9 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите вопрос «В следующий раз получится?»:",
+          "prompt_kk": "Текшелер: «Келесі жолы бола ма?» сұрағын құрастырыңыз:",
           "source_text": "В следующий раз получится?",
+          "source_text_kk": "Келесі жолы бола ма?",
           "bank": [
             "sefer",
             "olur",
@@ -403,6 +556,7 @@
             "Bir dahaki sefer olur mu"
           ],
           "explain_ru": "Bir dahaki sefer olur mu? — В следующий раз получится?",
+          "explain_kk": "Bir dahaki sefer olur mu? — Келесі жолы бола ма?",
           "audio": null
         },
         {
@@ -410,12 +564,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «К сожалению, я сегодня не свободен»:",
+          "prompt_kk": "Түрікше жазыңыз: «Өкінішке орай, бүгін менің қолым бос емес»:",
           "source_text": "К сожалению, я сегодня не свободен.",
+          "source_text_kk": "Өкінішке орай, бүгін менің қолым бос емес.",
           "accepted": [
             "Maalesef bugün müsait değilim",
             "Bugün maalesef müsait değilim"
           ],
           "explain_ru": "Maalesef bugün müsait değilim.",
+          "explain_kk": "Maalesef bugün müsait değilim.",
           "audio": null
         },
         {
@@ -423,11 +580,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите неформальное «спасибо» по-турецки (два слова):",
+          "prompt_kk": "Бейресми «рақмет» сөзін түрікше жазыңыз (екі сөз):",
           "source_text": "Спасибо (неформ.)",
+          "source_text_kk": "Рақмет (бейресми)",
           "accepted": [
             "Sağ ol"
           ],
           "explain_ru": "Sağ ol — спасибо (в дружеском общении).",
+          "explain_kk": "Sağ ol — рақмет (достық қарым-қатынаста).",
           "audio": null
         },
         {
@@ -435,11 +595,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: для «принимать (приглашение)» нужен глагол kabul etmek, а не kabul yapmak:",
+          "prompt_kk": "Қатені түзет: «қабылдау (шақыруды)» үшін kabul yapmak емес, kabul etmek етістігі керек:",
           "buggy_text": "Daveti kabul yapıyorum.",
           "accepted": [
             "Daveti kabul ediyorum."
           ],
           "explain_ru": "Правильно: kabul etmek → kabul ediyorum (Я принимаю).",
+          "explain_kk": "Дұрысы: kabul etmek → kabul ediyorum (Мен қабылдаймын).",
           "audio": null
         }
       ]
@@ -451,25 +613,40 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Переписка. Прочитайте диалог и ответьте на вопрос:",
+          "prompt_kk": "Хат алмасу. Диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Cumartesi (в субботу) sinemaya gidelim mi? — Maalesef cumartesi müsait değilim. — Pazar (в воскресенье)? — Pazar olur, memnuniyetle!",
+          "passage_kk": "— Cumartesi (сенбі күні) sinemaya gidelim mi? — Maalesef cumartesi müsait değilim. — Pazar (жексенбі күні)? — Pazar olur, memnuniyetle!",
           "questions": [
             {
               "question_ru": "На какой день друзья договорились пойти в кино?",
+              "question_kk": "Достар киноға қай күні баруға келісті?",
               "options": [
                 "На воскресенье (Pazar)",
                 "На субботу (Cumartesi)",
                 "Они совсем отменили встречу",
                 "На завтра утром"
               ],
+              "options_kk": [
+                "Жексенбіге (Pazar)",
+                "Сенбіге (Cumartesi)",
+                "Олар кездесуден мүлдем бас тартты",
+                "Ертең таңертеңге"
+              ],
               "correct_index": 0,
               "accepted": [
                 "в воскресенье",
                 "на воскресенье",
                 "pazar"
+              ],
+              "accepted_kk": [
+                "жексенбіге",
+                "жексенбіде",
+                "pazar"
               ]
             }
           ],
           "explain_ru": "Pazar — воскресенье (также может означать «рынок»). Pazar olur, memnuniyetle! — В воскресенье подойдёт, с удовольствием!",
+          "explain_kk": "Pazar — жексенбі (сонымен қатар «базар» деген мағынасы бар). Pazar olur, memnuniyetle! — Жексенбі болады, қуана-қуана!",
           "audio": null
         },
         {
@@ -477,11 +654,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните вежливую фразу смягчения отказа «очень хотел бы»:",
+          "prompt_kk": "Бас тартуды жұмсартатын «қатты қалар едім» сыпайы тіркесін есте сақтаңыз:",
           "target_text": "çok isterdim",
           "translation_ru": "очень хотел бы",
+          "translation_kk": "қатты қалар едім",
           "example_text": "Çok isterdim ama yarın çalışıyorum.",
           "example_ru": "Я бы очень хотел, но завтра я работаю.",
+          "example_kk": "Мен қатты қалар едім, бірақ ертең жұмыс істеймін.",
           "explain_ru": "Çok isterdim показывает, что вы цените приглашение, даже если вынуждены отказаться.",
+          "explain_kk": "Çok isterdim тіркесі бас тартуға мәжбүр болсаңыз да, шақыруды бағалайтыныңызды көрсетеді.",
           "audio": "tr/3-7/w09.mp3"
         },
         {
@@ -489,6 +670,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним к глаголу «kabul etmek» («принимать»):",
+          "prompt_kk": "«kabul etmek» («қабылдау») етістігінің антонимін таңдаңыз:",
           "question_text": "kabul etmek ↔ ?",
           "options": [
             "reddetmek",
@@ -498,6 +680,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Kabul etmek (принимать) ↔ reddetmek (отклонять).",
+          "explain_kk": "Kabul etmek (қабылдау) ↔ reddetmek (бас тарту / қабылдамау).",
           "audio": null
         },
         {
@@ -505,6 +688,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «ertelemek»?",
+          "prompt_kk": "«ertelemek» етістігі нені білдіреді?",
           "question_text": "ertelemek",
           "options": [
             "отложить",
@@ -512,8 +696,15 @@
             "поблагодарить",
             "отпраздновать"
           ],
+          "options_kk": [
+            "кейінге қалдыру",
+            "қабылдау",
+            "алғыс айту",
+            "тойлау"
+          ],
           "correct_index": 0,
           "explain_ru": "Ertelemek — отложить, перенести на другое время.",
+          "explain_kk": "Ertelemek — кейінге қалдыру, басқа уақытқа ауыстыру.",
           "audio": "tr/3-7/w08.mp3"
         },
         {
@@ -521,7 +712,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая фраза лучше всего подходит, если вы хотите выразить сожаление («Как жаль!»)?",
+          "prompt_kk": "Өкініш білдіргіңіз келсе («Қандай өкінішті!»), қай тіркес ең жақсы сәйкес келеді?",
           "question_text": "Выберите правильный вариант:",
+          "question_text_kk": "Дұрыс нұсқаны таңдаңыз:",
           "options": [
             "Ne yazık!",
             "Memnuniyetle!",
@@ -530,6 +723,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yazık — жаль; Ne yazık! — Как жаль!",
+          "explain_kk": "Yazık — өкінішті; Ne yazık! — Қандай өкінішті!",
           "audio": null
         },
         {
@@ -537,6 +731,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что значит слово «memnuniyetle»?",
+          "prompt_kk": "«memnuniyetle» сөзі нені білдіреді?",
           "question_text": "memnuniyetle",
           "options": [
             "с удовольствием",
@@ -544,8 +739,15 @@
             "в другой раз",
             "в следующий раз"
           ],
+          "options_kk": [
+            "қуана-қуана",
+            "өкінішке орай",
+            "басқа уақытта",
+            "келесі жолы"
+          ],
           "correct_index": 0,
           "explain_ru": "Memnuniyetle — с удовольствием.",
+          "explain_kk": "Memnuniyetle — қуана-қуана, ризашылықпен.",
           "audio": "tr/3-7/w02.mp3"
         },
         {
@@ -553,7 +755,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать другу «Спасибо, в другой раз»?",
+          "prompt_kk": "Досыңызға «Рақмет, басқа уақытта» деп қалай айтуға болады?",
           "question_text": "Выберите правильную реплику:",
+          "question_text_kk": "Дұрыс жауапты таңдаңыз:",
           "options": [
             "Sağ ol, başka zaman!",
             "Yazık, memnuniyetle!",
@@ -562,6 +766,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Sağ ol — спасибо (неформ.), başka zaman — в другой раз.",
+          "explain_kk": "Sağ ol — рақмет (бейресми), başka zaman — басқа уақытта.",
           "audio": null
         },
         {
@@ -569,24 +774,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткое сообщение и ответьте на вопрос:",
+          "prompt_kk": "Қысқа хабарламаны оқып, сұраққа жауап беріңіз:",
           "passage": "Merhaba Emre! Doğum günü davetin için sağ ol. Çok isterdim ama maalesef yarın şehir dışında (за городом) olacağım. Bu yüzden kabul edemiyorum, ne yazık! Bir dahaki sefer mutlaka buluşalım.",
+          "passage_kk": "Merhaba Emre! Doğum günü davetin için sağ ol. Çok isterdim ama maalesef yarın şehir dışında (қала сыртында) olacağım. Bu yüzden kabul edemiyorum, ne yazık! Bir dahaki sefer mutlaka buluşalım.",
           "questions": [
             {
               "question_ru": "Почему автор не может прийти на день рождения Эмре?",
+              "question_kk": "Автор Эмренің туған күніне неге келе алмайды?",
               "options": [
                 "Завтра он будет за городом",
                 "Он забыл адрес вечеринки",
                 "Он не любит вечеринки",
                 "Он заболел и пойдёт к врачу"
               ],
+              "options_kk": [
+                "Ертең ол қала сыртында болады",
+                "Ол кештің мекенжайын ұмытып қалды",
+                "Ол кештерді ұнатпайды",
+                "Ол ауырып қалды және дәрігерге барады"
+              ],
               "correct_index": 0,
               "accepted": [
                 "он будет за городом",
                 "за городом"
+              ],
+              "accepted_kk": [
+                "ол қала сыртында болады",
+                "қала сыртында"
               ]
             }
           ],
           "explain_ru": "Yarın şehir dışında olacağım — Завтра я буду за городом.",
+          "explain_kk": "Yarın şehir dışında olacağım — Ертең мен қала сыртында боламын.",
           "audio": null
         }
       ]

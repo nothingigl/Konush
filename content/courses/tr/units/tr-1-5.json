@@ -5,6 +5,7 @@
   "order": 5,
   "slug": "1-5-accusative-case",
   "title_ru": "Винительный падеж",
+  "title_kk": "Табыс септігі",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-5-w01",
       "text": "kitap",
       "ru": "книга",
+      "kk": "кітап",
       "audio": "tr/1-5/w01.mp3"
     },
     {
       "id": "tr-1-5-w02",
       "text": "kalem",
       "ru": "ручка",
+      "kk": "қалам",
       "audio": "tr/1-5/w02.mp3"
     },
     {
       "id": "tr-1-5-w03",
       "text": "defter",
       "ru": "тетрадь",
+      "kk": "дәптер",
       "audio": "tr/1-5/w03.mp3"
     },
     {
       "id": "tr-1-5-w04",
       "text": "anahtar",
       "ru": "ключ",
+      "kk": "кілт",
       "audio": "tr/1-5/w04.mp3"
     },
     {
       "id": "tr-1-5-w05",
       "text": "telefon",
       "ru": "телефон",
+      "kk": "телефон",
       "audio": "tr/1-5/w05.mp3"
     },
     {
       "id": "tr-1-5-w06",
       "text": "kapı",
       "ru": "дверь",
+      "kk": "есік",
       "audio": "tr/1-5/w06.mp3"
     },
     {
       "id": "tr-1-5-w07",
       "text": "görmek",
       "ru": "видеть",
+      "kk": "көру",
       "audio": "tr/1-5/w07.mp3"
     },
     {
       "id": "tr-1-5-w08",
       "text": "almak",
       "ru": "брать; покупать",
+      "kk": "алу; сатып алу",
       "audio": "tr/1-5/w08.mp3"
     },
     {
       "id": "tr-1-5-w09",
       "text": "sevmek",
       "ru": "любить",
+      "kk": "жақсы көру, сүю",
       "audio": "tr/1-5/w09.mp3"
     },
     {
       "id": "tr-1-5-w10",
       "text": "açmak",
       "ru": "открывать",
+      "kk": "ашу",
       "audio": "tr/1-5/w10.mp3"
     },
     {
       "id": "tr-1-5-w11",
       "text": "kapatmak",
       "ru": "закрывать",
+      "kk": "жабу",
       "audio": "tr/1-5/w11.mp3"
     },
     {
       "id": "tr-1-5-w12",
       "text": "okumak",
       "ru": "читать",
+      "kk": "оқу",
       "audio": "tr/1-5/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Проверка сумки (1/2): назовите действия с предметами в винительном падеже:",
+          "prompt_kk": "Сөмкені тексеру (1/2): заттармен жасалатын әрекеттерді табыс септігінде атаңыз:",
           "target_text": "Kalemi alıyorum. Defteri açıyorum. Anahtarı görüyorum.",
           "translation_ru": "Я беру (эту) ручку. Я открываю (эту) тетрадь. Я вижу (этот) ключ.",
+          "translation_kk": "Мен (осы) қаламды аламын. Мен (осы) дәптерді ашамын. Мен (осы) кілтті көремін.",
           "explain_ru": "Определённый предмет в винительном падеже получает аффикс -ı/-i/-u/-ü по гармонии гласных.",
+          "explain_kk": "Белгілі бір зат табыс септігінде үндестік заңы бойынша -ı/-i/-u/-ü жалғауын алады (қазақшадағы -ны/-ні/-ды/-ді сияқты).",
           "audio": "tr/1-5/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Проверка сумки (2/2): произнесите формы kitabı, telefonu, kapıyı в предложениях:",
+          "prompt_kk": "Сөмкені тексеру (2/2): kitabı, telefonu, kapıyı тұлғаларын сөйлемдерде айтыңыз:",
           "target_text": "Kitabı okuyorum. Telefonu alıyorum. Kapıyı kapatıyorum.",
           "translation_ru": "Я читаю (эту) книгу. Я беру (этот) телефон. Я закрываю (эту) дверь.",
+          "translation_kk": "Мен (осы) кітапты оқимын. Мен (осы) телефонды аламын. Мен (осы) есікті жабамын.",
           "explain_ru": "В слове kitap глухая p перед гласной озвончается в b (kitabı), а после гласной в kapı вставляется соединительная y (kapıyı).",
+          "explain_kk": "kitap сөзінде қатаң p дауысты алдында b-ға ұяңдайды (kitabı — қазақша кітап → кітабы сияқты!), ал дауыстыға біткен kapı сөзінен кейін дәнекер y қосылады (kapıyı).",
           "audio": "tr/1-5/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите инфинитивы первых трёх глаголов:",
+          "prompt_kk": "Алғашқы үш етістіктің тұйық етістік тұлғасын айтыңыз:",
           "target_text": "görmek, almak, sevmek",
           "translation_ru": "видеть, брать, любить",
+          "translation_kk": "көру, алу, жақсы көру",
           "explain_ru": "Инфинитив глагола в турецком оканчивается на -mak или -mek.",
+          "explain_kk": "Түрік тілінде тұйық етістік (инфинитив) -mak немесе -mek жұрнағымен аяқталады.",
           "audio": "tr/1-5/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите инфинитивы остальных трёх глаголов:",
+          "prompt_kk": "Қалған үш етістіктің тұйық етістік тұлғасын айтыңыз:",
           "target_text": "açmak, kapatmak, okumak",
           "translation_ru": "открывать, закрывать, читать",
+          "translation_kk": "ашу, жабу, оқу",
           "explain_ru": "Açmak — открывать, kapatmak — закрывать, okumak — читать.",
+          "explain_kk": "Açmak — ашу, kapatmak — жабу, okumak — оқу.",
           "audio": "tr/1-5/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите эту книгу и эту тетрадь:",
+          "prompt_kk": "Бұл кітапты және бұл дәптерді жақсы көретініңізді айтыңыз:",
           "target_text": "Bu kitabı ve bu defteri seviyorum.",
           "translation_ru": "Я люблю эту книгу и эту тетрадь.",
+          "translation_kk": "Мен бұл кітапты және бұл дәптерді жақсы көремін.",
           "explain_ru": "Глагол sevmek (любить) обычно ставится с винительным падежом (kitabı sevmek).",
+          "explain_kk": "sevmek (жақсы көру) етістігі әдетте табыс септігін талап етеді (kitabı sevmek).",
           "audio": "tr/1-5/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух названия шести предметов в начальной форме:",
+          "prompt_kk": "Алты заттың атауын атау септігінде дауыстап айтыңыз:",
           "target_text": "kitap, kalem, defter, anahtar, telefon, kapı",
           "translation_ru": "книга, ручка, тетрадь, ключ, телефон, дверь",
+          "translation_kk": "кітап, қалам, дәптер, кілт, телефон, есік",
           "explain_ru": "Начальная форма используется, когда предмет неопределённый или выступает подлежащим.",
+          "explain_kk": "Атау тұлғасы зат белгісіз болғанда немесе бастауыш қызметінде қолданылады.",
           "audio": "tr/1-5/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я открываю дверь и вижу ключ»:",
+          "prompt_kk": "Айтыңыз: «Мен есікті ашамын және кілтті көремін»:",
           "target_text": "Kapıyı açıyorum ve anahtarı görüyorum.",
           "translation_ru": "Я открываю дверь и вижу ключ.",
+          "translation_kk": "Мен есікті ашамын және кілтті көремін.",
           "explain_ru": "Kapı → kapıyı, anahtar → anahtarı.",
+          "explain_kk": "Kapı → kapıyı, anahtar → anahtarı.",
           "audio": "tr/1-5/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я закрываю тетрадь и беру ручку»:",
+          "prompt_kk": "Айтыңыз: «Мен дәптерді жабамын және қаламды аламын»:",
           "target_text": "Defteri kapatıyorum ve kalemi alıyorum.",
           "translation_ru": "Я закрываю тетрадь и беру ручку.",
+          "translation_kk": "Мен дәптерді жабамын және қаламды аламын.",
           "explain_ru": "Defter → defteri, kalem → kalemi.",
+          "explain_kk": "Defter → defteri, kalem → kalemi.",
           "audio": "tr/1-5/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Что делают? Прослушайте аудио и выберите три предмета в винительном падеже:",
+          "prompt_kk": "Не істеп жатыр? Аудионы тыңдап, табыс септігіндегі үш затты таңдаңыз:",
           "transcript": "Kapıyı açıyorum. Telefonu görüyorum. Kitabı okuyorum.",
           "options": [
             "kapıyı, telefonu, kitabı",
@@ -182,6 +220,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "В скрипте звучат: Kapıyı (дверь), Telefonu (телефон), Kitabı (книгу).",
+          "explain_kk": "Мәтінде мыналар естіледі: Kapıyı (есікті), Telefonu (телефонды), Kitabı (кітапты).",
           "audio": "tr/1-5/ls-01.mp3"
         },
         {
@@ -189,9 +228,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «ключ»:",
+          "prompt_kk": "Тыңдап, «кілт» сөзін түрікше жазыңыз:",
           "transcript": "anahtar",
-          "accepted": ["anahtar"],
+          "accepted": [
+            "anahtar"
+          ],
           "explain_ru": "Anahtar — ключ.",
+          "explain_kk": "Anahtar — кілт.",
           "audio": "tr/1-5/w04.mp3"
         },
         {
@@ -199,9 +242,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки глагол «читать» (инфинитив):",
+          "prompt_kk": "Тыңдап, «оқу» етістігін түрікше (тұйық етістік) жазыңыз:",
           "transcript": "okumak",
-          "accepted": ["okumak"],
+          "accepted": [
+            "okumak"
+          ],
           "explain_ru": "Okumak — читать.",
+          "explain_kk": "Okumak — оқу.",
           "audio": "tr/1-5/w12.mp3"
         },
         {
@@ -209,6 +256,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает говорящий?",
+          "prompt_kk": "Сөйлеуші не істеп жатыр?",
           "transcript": "Defteri kapatıyorum ve kalemi alıyorum.",
           "options": [
             "Закрывает тетрадь и берёт ручку",
@@ -216,8 +264,15 @@
             "Читает книгу и пьёт чай",
             "Видит ключ и открывает тетрадь"
           ],
+          "options_kk": [
+            "Дәптерді жауып, қаламды алады",
+            "Есікті ашып, телефонды алады",
+            "Кітап оқып, шай ішеді",
+            "Кілтті көріп, дәптерді ашады"
+          ],
           "correct_index": 0,
           "explain_ru": "Defteri kapatıyorum (закрываю тетрадь) ve kalemi alıyorum (и беру ручку).",
+          "explain_kk": "Defteri kapatıyorum (дәптерді жабамын) ve kalemi alıyorum (және қаламды аламын).",
           "audio": "tr/1-5/sp-08.mp3"
         },
         {
@@ -225,9 +280,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки глагол «открывать»:",
+          "prompt_kk": "Тыңдап, «ашу» етістігін түрікше жазыңыз:",
           "transcript": "açmak",
-          "accepted": ["açmak"],
+          "accepted": [
+            "açmak"
+          ],
           "explain_ru": "Açmak — открывать.",
+          "explain_kk": "Açmak — ашу.",
           "audio": "tr/1-5/w10.mp3"
         },
         {
@@ -235,9 +294,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки глагол «закрывать»:",
+          "prompt_kk": "Тыңдап, «жабу» етістігін түрікше жазыңыз:",
           "transcript": "kapatmak",
-          "accepted": ["kapatmak"],
+          "accepted": [
+            "kapatmak"
+          ],
           "explain_ru": "Kapatmak — закрывать.",
+          "explain_kk": "Kapatmak — жабу.",
           "audio": "tr/1-5/w11.mp3"
         },
         {
@@ -245,6 +308,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любит говорящий?",
+          "prompt_kk": "Сөйлеуші нені жақсы көреді?",
           "transcript": "Bu kitabı ve bu defteri seviyorum.",
           "options": [
             "эту книгу и эту тетрадь",
@@ -252,8 +316,15 @@
             "эту дверь и этот дом",
             "эту ручку и эту сумку"
           ],
+          "options_kk": [
+            "бұл кітапты және бұл дәптерді",
+            "бұл телефонды және бұл кілтті",
+            "бұл есікті және бұл үйді",
+            "бұл қаламды және бұл сөмкені"
+          ],
           "correct_index": 0,
           "explain_ru": "Bu kitabı (эту книгу) ve bu defteri (и эту тетрадь) seviyorum (я люблю).",
+          "explain_kk": "Bu kitabı (бұл кітапты) ve bu defteri (және бұл дәптерді) seviyorum (жақсы көремін).",
           "audio": "tr/1-5/sp-05.mp3"
         },
         {
@@ -261,9 +332,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки глагол «видеть»:",
+          "prompt_kk": "Тыңдап, «көру» етістігін түрікше жазыңыз:",
           "transcript": "görmek",
-          "accepted": ["görmek"],
+          "accepted": [
+            "görmek"
+          ],
           "explain_ru": "Görmek — видеть.",
+          "explain_kk": "Görmek — көру.",
           "audio": "tr/1-5/w07.mp3"
         }
       ]
@@ -275,9 +350,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Поставь в винительный падеж (1/3): Я вижу *этот* ключ: Anahtar___ görüyorum",
+          "prompt_kk": "Табыс септігіне қой (1/3): Мен *осы* кілтті көремін: Anahtar___ görüyorum",
           "source_text": "Anahtar___ görüyorum",
-          "accepted": ["Anahtarı"],
+          "accepted": [
+            "Anahtarı"
+          ],
           "explain_ru": "Последняя гласная в anahtar — a, поэтому добавляется -ı: anahtarı.",
+          "explain_kk": "anahtar сөзіндегі соңғы дауысты — a, сондықтан үндестік заңымен -ı жалғанады: anahtarı.",
           "audio": null
         },
         {
@@ -285,9 +364,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Поставь в винительный падеж (2/3): Я закрываю *эту* дверь: Kapı___ kapatıyorum",
+          "prompt_kk": "Табыс септігіне қой (2/3): Мен *осы* есікті жабамын: Kapı___ kapatıyorum",
           "source_text": "Kapı___ kapatıyorum",
-          "accepted": ["Kapıyı"],
+          "accepted": [
+            "Kapıyı"
+          ],
           "explain_ru": "Слово kapı заканчивается на гласную, поэтому между гласными появляется буква y: kapıyı.",
+          "explain_kk": "kapı сөзі дауыстыға аяқталады, сондықтан екі дауыстының арасына дәнекер y қойылады: kapıyı.",
           "audio": null
         },
         {
@@ -295,9 +378,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Поставь в винительный падеж (3/3): Я беру *этот* телефон: Telefon___ alıyorum",
+          "prompt_kk": "Табыс септігіне қой (3/3): Мен *осы* телефонды аламын: Telefon___ alıyorum",
           "source_text": "Telefon___ alıyorum",
-          "accepted": ["Telefonu"],
+          "accepted": [
+            "Telefonu"
+          ],
           "explain_ru": "Последняя гласная в telefon — o, поэтому добавляется -u: telefonu.",
+          "explain_kk": "telefon сөзіндегі соңғы дауысты — o, сондықтан ерін үндестігімен -u жалғанады: telefonu.",
           "audio": null
         },
         {
@@ -305,13 +392,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы с их формой в винительном падеже:",
+          "prompt_kk": "Заттарды олардың табыс септігіндегі тұлғасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kitap (книга)", "right": "kitabı" },
-            { "left": "kalem (ручка)", "right": "kalemi" },
-            { "left": "defter (тетрадь)", "right": "defteri" },
-            { "left": "kapı (дверь)", "right": "kapıyı" }
+            {
+              "left": "kitap (книга)",
+              "right": "kitabı"
+            },
+            {
+              "left": "kalem (ручка)",
+              "right": "kalemi"
+            },
+            {
+              "left": "defter (тетрадь)",
+              "right": "defteri"
+            },
+            {
+              "left": "kapı (дверь)",
+              "right": "kapıyı"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kitap (кітап)",
+              "right": "kitabı"
+            },
+            {
+              "left": "kalem (қалам)",
+              "right": "kalemi"
+            },
+            {
+              "left": "defter (дәптер)",
+              "right": "defteri"
+            },
+            {
+              "left": "kapı (есік)",
+              "right": "kapıyı"
+            }
           ],
           "explain_ru": "Гармония гласных винительного падежа: a/ı → -ı, e/i → -i, o/u → -u, ö/ü → -ü.",
+          "explain_kk": "Табыс септігінің үндестік заңы: a/ı → -ı, e/i → -i, o/u → -u, ö/ü → -ü.",
           "audio": null
         },
         {
@@ -319,13 +438,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы с переводом:",
+          "prompt_kk": "Етістіктерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "görmek", "right": "видеть" },
-            { "left": "almak", "right": "брать" },
-            { "left": "sevmek", "right": "любить" },
-            { "left": "okumak", "right": "читать" }
+            {
+              "left": "görmek",
+              "right": "видеть"
+            },
+            {
+              "left": "almak",
+              "right": "брать"
+            },
+            {
+              "left": "sevmek",
+              "right": "любить"
+            },
+            {
+              "left": "okumak",
+              "right": "читать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "görmek",
+              "right": "көру"
+            },
+            {
+              "left": "almak",
+              "right": "алу"
+            },
+            {
+              "left": "sevmek",
+              "right": "жақсы көру"
+            },
+            {
+              "left": "okumak",
+              "right": "оқу"
+            }
           ],
           "explain_ru": "Все эти переходные глаголы управляют винительным падежом.",
+          "explain_kk": "Бұл сабақты етістіктердің барлығы табыс септігін меңгереді.",
           "audio": null
         },
         {
@@ -333,10 +484,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я беру ручку и открываю тетрадь»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Мен қаламды аламын және дәптерді ашамын»",
           "source_text": "Я беру ручку и открываю тетрадь.",
-          "bank": ["açıyorum", "kalemi", "alıyorum", "ve", "defteri"],
-          "accepted": ["Kalemi alıyorum ve defteri açıyorum"],
+          "source_text_kk": "Мен қаламды аламын және дәптерді ашамын.",
+          "bank": [
+            "açıyorum",
+            "kalemi",
+            "alıyorum",
+            "ve",
+            "defteri"
+          ],
+          "accepted": [
+            "Kalemi alıyorum ve defteri açıyorum"
+          ],
           "explain_ru": "Kalemi alıyorum ve defteri açıyorum.",
+          "explain_kk": "Kalemi alıyorum ve defteri açıyorum.",
           "audio": null
         },
         {
@@ -344,9 +506,13 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Поставьте слово «kitap» в винительный падеж («Я читаю эту книгу: ___ okuyorum»):",
+          "prompt_kk": "«kitap» сөзін табыс септігіне қойыңыз («Мен бұл кітапты оқимын: ___ okuyorum»):",
           "source_text": "kitap → ?",
-          "accepted": ["kitabı"],
+          "accepted": [
+            "kitabı"
+          ],
           "explain_ru": "Глухая p переходит в звонкую b перед гласной: kitap → kitabı.",
+          "explain_kk": "Қатаң p дауысты алдында ұяң b-ға айналады: kitap → kitabı.",
           "audio": null
         },
         {
@@ -354,9 +520,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не глагол):",
-          "items": ["almak", "sevmek", "açmak", "anahtar"],
+          "prompt_kk": "Артық сөзді табыңыз (етістік емес):",
+          "items": [
+            "almak",
+            "sevmek",
+            "açmak",
+            "anahtar"
+          ],
           "odd_index": 3,
           "explain_ru": "Anahtar — ключ (существительное), остальные три слова — инфинитивы глаголов на -mak/-mek.",
+          "explain_kk": "Anahtar — кілт (зат есім), қалған үш сөз — -mak/-mek жұрнақты тұйық етістіктер.",
           "audio": null
         }
       ]
@@ -368,22 +541,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Утро. Прочитайте текст и ответьте на два вопроса (sabah — утром):",
+          "prompt_kk": "Таңертең. Мәтінді оқып, екі сұраққа жауап беріңіз (sabah — таңертең):",
           "passage": "Sabah anahtarı alıyorum, kapıyı kapatıyorum ve kitabı okuyorum.",
           "questions": [
             {
               "question_ru": "Что я закрываю (kapatıyorum)?",
-              "options": ["дверь (kapıyı)", "книгу (kitabı)", "тетрадь (defteri)", "телефон"],
+              "question_kk": "Мен нені жабамын (kapatıyorum)?",
+              "options": [
+                "дверь (kapıyı)",
+                "книгу (kitabı)",
+                "тетрадь (defteri)",
+                "телефон"
+              ],
+              "options_kk": [
+                "есікті (kapıyı)",
+                "кітапты (kitabı)",
+                "дәптерді (defteri)",
+                "телефонды"
+              ],
               "correct_index": 0,
-              "accepted": ["дверь", "kapıyı"]
+              "accepted": [
+                "дверь",
+                "kapıyı"
+              ],
+              "accepted_kk": [
+                "есікті",
+                "есік",
+                "kapıyı"
+              ]
             },
             {
               "question_ru": "Что я читаю (okuyorum)?",
-              "options": ["книгу (kitabı)", "тетрадь (defteri)", "ключ", "меню"],
+              "question_kk": "Мен нені оқимын (okuyorum)?",
+              "options": [
+                "книгу (kitabı)",
+                "тетрадь (defteri)",
+                "ключ",
+                "меню"
+              ],
+              "options_kk": [
+                "кітапты (kitabı)",
+                "дәптерді (defteri)",
+                "кілтті",
+                "мәзірді"
+              ],
               "correct_index": 0,
-              "accepted": ["книгу", "kitabı"]
+              "accepted": [
+                "книгу",
+                "kitabı"
+              ],
+              "accepted_kk": [
+                "кітапты",
+                "кітап",
+                "kitabı"
+              ]
             }
           ],
           "explain_ru": "Kapıyı kapatıyorum — закрываю дверь; kitabı okuyorum — читаю книгу.",
+          "explain_kk": "Kapıyı kapatıyorum — есікті жабамын; kitabı okuyorum — кітапты оқимын.",
           "audio": null
         },
         {
@@ -391,10 +606,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает глагол «almak»?",
+          "prompt_kk": "«almak» етістігі нені білдіреді?",
           "question_text": "almak",
-          "options": ["брать / покупать", "закрывать", "видеть", "любить"],
+          "options": [
+            "брать / покупать",
+            "закрывать",
+            "видеть",
+            "любить"
+          ],
+          "options_kk": [
+            "алу / сатып алу",
+            "жабу",
+            "көру",
+            "жақсы көру"
+          ],
           "correct_index": 0,
           "explain_ru": "Almak — брать (а также покупать).",
+          "explain_kk": "Almak — алу (сондай-ақ сатып алу).",
           "audio": "tr/1-5/w08.mp3"
         },
         {
@@ -402,7 +630,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая пара глаголов является антонимами?",
+          "prompt_kk": "Қай етістік жұбы антоним болып табылады?",
           "question_text": "открывать ↔ закрывать",
+          "question_text_kk": "ашу ↔ жабу",
           "options": [
             "açmak ↔ kapatmak",
             "görmek ↔ okumak",
@@ -411,6 +641,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Açmak — открывать, kapatmak — закрывать.",
+          "explain_kk": "Açmak — ашу, kapatmak — жабу.",
           "audio": null
         },
         {
@@ -418,21 +649,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую сцену и ответьте на вопрос:",
+          "prompt_kk": "Қысқа көріністі оқып, сұраққа жауап беріңіз:",
           "passage": "Ben yeni telefonu görüyorum. Telefon çok güzel ama pahalı. Ben eski kitabı ve eski defteri alıyorum.",
           "questions": [
             {
               "question_ru": "Что видит автор?",
+              "question_kk": "Автор нені көреді?",
               "options": [
                 "новый телефон (yeni telefonu)",
                 "старый ключ",
                 "большую дверь",
                 "ручку"
               ],
+              "options_kk": [
+                "жаңа телефонды (yeni telefonu)",
+                "ескі кілтті",
+                "үлкен есікті",
+                "қаламды"
+              ],
               "correct_index": 0,
-              "accepted": ["новый телефон", "телефон"]
+              "accepted": [
+                "новый телефон",
+                "телефон"
+              ],
+              "accepted_kk": [
+                "жаңа телефонды",
+                "жаңа телефон",
+                "телефон"
+              ]
             }
           ],
           "explain_ru": "Ben yeni telefonu görüyorum — Я вижу новый телефон.",
+          "explain_kk": "Ben yeni telefonu görüyorum — Мен жаңа телефонды көремін.",
           "audio": null
         },
         {
@@ -440,11 +688,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «любить»:",
+          "prompt_kk": "«Жақсы көру» етістігін есте сақтаңыз:",
           "target_text": "sevmek",
           "translation_ru": "любить",
+          "translation_kk": "жақсы көру, сүю",
           "example_text": "Ben çayı ve kahveyi seviyorum.",
           "example_ru": "Я люблю чай и кофе.",
+          "example_kk": "Мен шай мен кофені жақсы көремін.",
           "explain_ru": "Sevmek обычно ставится с винительным падежом (kitabı sevmek).",
+          "explain_kk": "Sevmek әдетте табыс септігімен қолданылады (kitabı sevmek).",
           "audio": "tr/1-5/w09.mp3"
         },
         {
@@ -452,6 +704,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Почему в «Kalemi alıyorum» у слова kalem стоит окончание -i?",
+          "prompt_kk": "Неліктен «Kalemi alıyorum» сөйлемінде kalem сөзіне -i жалғауы жалғанған?",
           "question_text": "Kalemi alıyorum.",
           "options": [
             "Речь идёт о конкретной (этой) ручке — прямое дополнение в винительном падеже",
@@ -459,8 +712,15 @@
             "Это вопрос",
             "Это отрицание"
           ],
+          "options_kk": [
+            "Сөз нақты (осы) қалам туралы — табыс септігіндегі тура толықтауыш",
+            "Себебі қаламдар көп",
+            "Бұл сұрақ",
+            "Бұл болымсыздық"
+          ],
           "correct_index": 0,
           "explain_ru": "Аффикс -i указывает на конкретный предмет, на который направлено действие.",
+          "explain_kk": "-i жалғауы іс-әрекет бағытталған нақты затты (табыс септігін) білдіреді.",
           "audio": null
         },
         {
@@ -468,10 +728,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «defter»:",
+          "prompt_kk": "«defter» сөзінің аудармасын таңдаңыз:",
           "question_text": "defter",
-          "options": ["тетрадь", "дверь", "ключ", "книга"],
+          "options": [
+            "тетрадь",
+            "дверь",
+            "ключ",
+            "книга"
+          ],
+          "options_kk": [
+            "дәптер",
+            "есік",
+            "кілт",
+            "кітап"
+          ],
           "correct_index": 0,
           "explain_ru": "Defter — тетрадь.",
+          "explain_kk": "Defter — дәптер.",
           "audio": "tr/1-5/w03.mp3"
         },
         {
@@ -479,9 +752,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте действия в том порядке, как в утренней истории («беру ключ → закрываю дверь → читаю книгу»):",
-          "items_shuffled": ["Kitabı okuyorum.", "Anahtarı alıyorum.", "Kapıyı kapatıyorum."],
-          "correct_order": ["Anahtarı alıyorum.", "Kapıyı kapatıyorum.", "Kitabı okuyorum."],
+          "prompt_kk": "Әрекеттерді таңғы оқиғадағы ретпен орналастырыңыз («кілтті аламын → есікті жабамын → кітапты оқимын»):",
+          "items_shuffled": [
+            "Kitabı okuyorum.",
+            "Anahtarı alıyorum.",
+            "Kapıyı kapatıyorum."
+          ],
+          "correct_order": [
+            "Anahtarı alıyorum.",
+            "Kapıyı kapatıyorum.",
+            "Kitabı okuyorum."
+          ],
           "explain_ru": "Сначала берём ключ (Anahtarı alıyorum), затем закрываем дверь (Kapıyı kapatıyorum) и читаем книгу (Kitabı okuyorum).",
+          "explain_kk": "Алдымен кілтті аламыз (Anahtarı alıyorum), сосын есікті жабамыз (Kapıyı kapatıyorum) және кітапты оқимыз (Kitabı okuyorum).",
           "audio": null
         }
       ]

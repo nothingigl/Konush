@@ -5,6 +5,7 @@
   "order": 17,
   "slug": "2-17-talk-at-a-picnic",
   "title_ru": "Пикник",
+  "title_kk": "Пикник",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-17-w01",
       "text": "picnic",
       "ru": "пикник",
+      "kk": "пикник",
       "audio": "en/2-17/w01.mp3"
     },
     {
       "id": "en-2-17-w02",
       "text": "blanket",
       "ru": "плед",
+      "kk": "плед",
       "audio": "en/2-17/w02.mp3"
     },
     {
       "id": "en-2-17-w03",
       "text": "sandwich",
       "ru": "бутерброд",
+      "kk": "бутерброд",
       "audio": "en/2-17/w03.mp3"
     },
     {
       "id": "en-2-17-w04",
       "text": "grass",
       "ru": "трава",
+      "kk": "шөп",
       "audio": "en/2-17/w04.mp3"
     },
     {
       "id": "en-2-17-w05",
       "text": "sun",
       "ru": "солнце",
+      "kk": "күн",
       "audio": "en/2-17/w05.mp3"
     },
     {
       "id": "en-2-17-w06",
       "text": "lake",
       "ru": "озеро",
+      "kk": "көл",
       "audio": "en/2-17/w06.mp3"
     },
     {
       "id": "en-2-17-w07",
       "text": "tree",
       "ru": "дерево",
+      "kk": "ағаш",
       "audio": "en/2-17/w07.mp3"
     },
     {
       "id": "en-2-17-w08",
       "text": "shade",
       "ru": "тень",
+      "kk": "көлеңке",
       "audio": "en/2-17/w08.mp3"
     },
     {
       "id": "en-2-17-w09",
       "text": "fruit",
       "ru": "фрукты",
+      "kk": "жемістер",
       "audio": "en/2-17/w09.mp3"
     },
     {
       "id": "en-2-17-w10",
       "text": "ball",
       "ru": "мяч",
+      "kk": "доп",
       "audio": "en/2-17/w10.mp3"
     },
     {
       "id": "en-2-17-w11",
       "text": "sunscreen",
       "ru": "крем от загара",
+      "kk": "күннен қорғайтын крем",
       "audio": "en/2-17/w11.mp3"
     },
     {
       "id": "en-2-17-w12",
       "text": "enjoy",
       "ru": "наслаждаться",
+      "kk": "ләззат алу",
       "audio": "en/2-17/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Давайте на пикник! Пригласите друзей на пикник у озера («Let's» — давайте):",
+          "prompt_kk": "Пикникке барайық! Достарыңызды көл жағасындағы пикникке шақырыңыз («Let's» — ...-айық/-ейік):",
           "target_text": "Let's have a picnic! I bring sandwiches and fruit. We sit on the grass near the lake.",
           "translation_ru": "Давайте устроим пикник! Я принесу бутерброды и фрукты. Мы сидим на траве рядом с озером.",
+          "translation_kk": "Пикник ұйымдастырайық! Мен бутербродтар мен жемістер әкелемін. Біз көлдің жанында шөпте отырамыз.",
           "explain_ru": "Let's have a picnic — Давайте устроим пикник; on the grass — на траве.",
+          "explain_kk": "Let's have a picnic — Пикник ұйымдастырайық; on the grass — шөптің үстінде.",
           "audio": "en/2-17/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас есть большой плед и крем от загара:",
+          "prompt_kk": "Үлкен пледіңіз бен күннен қорғайтын креміңіз бар екенін айтыңыз:",
           "target_text": "I have a big blanket and sunscreen in my bag.",
           "translation_ru": "У меня в сумке большой плед и крем от загара.",
+          "translation_kk": "Сөмкемде үлкен плед пен күннен қорғайтын крем бар.",
           "explain_ru": "Blanket — плед; sunscreen — крем от загара.",
+          "explain_kk": "Blanket — плед; sunscreen — күннен қорғайтын крем.",
           "audio": "en/2-17/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы сидите в тени под деревом:",
+          "prompt_kk": "Ағаштың астында көлеңкеде отырғаныңызды айтыңыз:",
           "target_text": "We sit in the shade under a big tree.",
           "translation_ru": "Мы сидим в тени под большим деревом.",
+          "translation_kk": "Біз үлкен ағаштың астында көлеңкеде отырмыз.",
           "explain_ru": "In the shade — в тени; tree — дерево.",
+          "explain_kk": "In the shade — көлеңкеде; tree — ағаш.",
           "audio": "en/2-17/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что этот бутерброд вкусный:",
+          "prompt_kk": "Бұл бутерброд дәмді екенін айтыңыз:",
           "target_text": "This cheese sandwich is very delicious.",
           "translation_ru": "Этот бутерброд с сыром очень вкусный.",
+          "translation_kk": "Мына ірімшік қосылған бутерброд өте дәмді.",
           "explain_ru": "Sandwich — бутерброд (во множественном числе — sandwiches).",
+          "explain_kk": "Sandwich — бутерброд (көпше түрде — sandwiches).",
           "audio": "en/2-17/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы наслаждаетесь солнцем и природой:",
+          "prompt_kk": "Күн мен табиғаттан ләззат алып жатқаныңызды айтыңыз:",
           "target_text": "We enjoy the sun and nature near the lake.",
           "translation_ru": "Мы наслаждаемся солнцем и природой возле озера.",
+          "translation_kk": "Біз көлдің жанында күн мен табиғаттан ләззат аламыз.",
           "explain_ru": "Enjoy — наслаждаться (употребляется без предлога: enjoy the sun).",
+          "explain_kk": "Enjoy — ләззат алу (демеуліксіз қолданылады: enjoy the sun).",
           "audio": "en/2-17/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Предложите поиграть с мячом на траве:",
+          "prompt_kk": "Шөптің үстінде доп ойнауды ұсыныңыз:",
           "target_text": "Let's play with the ball on the grass.",
           "translation_ru": "Давайте поиграем с мячом на траве.",
+          "translation_kk": "Шөптің үстінде доп ойнайық.",
           "explain_ru": "Ball — мяч; grass — трава.",
+          "explain_kk": "Ball — доп; grass — шөп.",
           "audio": "en/2-17/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите свежие фрукты на пикнике:",
+          "prompt_kk": "Пикникте балғын жемістерді ұнататыныңызды айтыңыз:",
           "target_text": "I like fresh fruit at a picnic.",
           "translation_ru": "Мне нравятся свежие фрукты на пикнике.",
+          "translation_kk": "Маған пикникте балғын жемістер ұнайды.",
           "explain_ru": "Слово fruit обычно неисчисляемое, когда речь идёт о фруктах вообще.",
+          "explain_kk": "Жалпы жемістер туралы айтқанда fruit сөзі әдетте саналмайтын зат есім ретінде қолданылады.",
           "audio": "en/2-17/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Напомните взять крем от загара:",
+          "prompt_kk": "Күннен қорғайтын крем алуды еске салыңыз:",
           "target_text": "Please bring sunscreen, the sun is strong today.",
           "translation_ru": "Пожалуйста, возьми крем от загара, солнце сегодня сильное.",
+          "translation_kk": "Өтінемін, күннен қорғайтын крем ала кел, бүгін күн өте өткір.",
           "explain_ru": "Sunscreen — крем от загара; sun — солнце.",
+          "explain_kk": "Sunscreen — күннен қорғайтын крем; sun — күн.",
           "audio": "en/2-17/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Солнечный день (1/2): прослушайте скрипт («weather» — погода, «sunny» — солнечный) и ответьте, где они сидят:",
+          "prompt_kk": "Шуақты күн (1/2): жазбаны тыңдап («weather» — ауа райы, «sunny» — шуақты), олардың қайда отырғанына жауап беріңіз:",
           "transcript": "The weather is sunny. We sit in the shade of a big tree. The sandwiches are delicious.",
           "options": [
             "в тени большого дерева",
@@ -180,8 +218,15 @@
             "на кухне",
             "в автобусе"
           ],
+          "options_kk": [
+            "үлкен ағаштың көлеңкесінде",
+            "мейрамханада",
+            "асүйде",
+            "автобуста"
+          ],
           "correct_index": 0,
           "explain_ru": "We sit in the shade of a big tree — Мы сидим в тени большого дерева.",
+          "explain_kk": "We sit in the shade of a big tree — Біз үлкен ағаштың көлеңкесінде отырамыз.",
           "audio": "en/2-17/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Солнечный день (2/2): какие бутерброды?",
+          "prompt_kk": "Шуақты күн (2/2): бутербродтар қандай?",
           "transcript": "The weather is sunny. We sit in the shade of a big tree. The sandwiches are delicious.",
-          "options": ["вкусные", "дорогие", "маленькие", "старые"],
+          "options": [
+            "вкусные",
+            "дорогие",
+            "маленькие",
+            "старые"
+          ],
+          "options_kk": [
+            "дәмді",
+            "қымбат",
+            "кішкентай",
+            "ескі"
+          ],
           "correct_index": 0,
           "explain_ru": "The sandwiches are delicious — Бутерброды вкусные.",
+          "explain_kk": "The sandwiches are delicious — Бутербродтар дәмді.",
           "audio": "en/2-17/ls-02.mp3"
         },
         {
@@ -200,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна кладёт на траву возле озера?",
+          "prompt_kk": "Анна көлдің жанындағы шөпке не төсейді?",
           "transcript": "Anna puts a big blanket on the grass near the lake.",
-          "options": ["большой плед", "новую тетрадь", "компьютер", "подарок"],
+          "options": [
+            "большой плед",
+            "новую тетрадь",
+            "компьютер",
+            "подарок"
+          ],
+          "options_kk": [
+            "үлкен плед",
+            "жаңа дәптер",
+            "компьютер",
+            "сыйлық"
+          ],
           "correct_index": 0,
           "explain_ru": "A big blanket on the grass — большой плед на траву.",
+          "explain_kk": "A big blanket on the grass — шөптің үстіне үлкен плед.",
           "audio": "en/2-17/ls-03.mp3"
         },
         {
@@ -211,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что забыл взять Том на пикник?",
+          "prompt_kk": "Том пикникке не алуды ұмытып кетті?",
           "transcript": "Tom has fruit and a sandwich, but he needs sunscreen because of the sun.",
-          "options": ["крем от загара", "мяч", "воду", "плед"],
+          "options": [
+            "крем от загара",
+            "мяч",
+            "воду",
+            "плед"
+          ],
+          "options_kk": [
+            "күннен қорғайтын крем",
+            "доп",
+            "су",
+            "плед"
+          ],
           "correct_index": 0,
           "explain_ru": "He needs sunscreen — Ему нужен крем от загара.",
+          "explain_kk": "He needs sunscreen — Оған күннен қорғайтын крем керек.",
           "audio": "en/2-17/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чем заняты братья в парке?",
+          "prompt_kk": "Ағайындылар саябақта немен айналысып жүр?",
           "transcript": "The brothers play with a red ball on the grass. They really enjoy the picnic.",
           "options": [
             "играют с красным мячом на траве",
@@ -229,8 +314,15 @@
             "упаковывают коробки",
             "идут в аптеку"
           ],
+          "options_kk": [
+            "шөптің үстінде қызыл доппен ойнап жүр",
+            "емтиханға дайындалып жатыр",
+            "қораптарды буып-түйіп жатыр",
+            "дәріханаға бара жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Play with a red ball on the grass — играют с красным мячом на траве.",
+          "explain_kk": "Play with a red ball on the grass — шөптің үстінде қызыл доппен ойнап жүр.",
           "audio": "en/2-17/ls-05.mp3"
         },
         {
@@ -238,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что лежит в корзине у Сары?",
+          "prompt_kk": "Сараның себетінде не бар?",
           "transcript": "Sara brings a basket with fresh fruit, juice and cheese sandwiches.",
           "options": [
             "свежие фрукты, сок и бутерброды с сыром",
@@ -245,8 +338,15 @@
             "суп и торт",
             "лекарство и вода"
           ],
+          "options_kk": [
+            "балғын жемістер, шырын және ірімшік бутербродтары",
+            "картоп пен сары май",
+            "сорпа мен торт",
+            "дәрі мен су"
+          ],
           "correct_index": 0,
           "explain_ru": "Fresh fruit, juice and cheese sandwiches — свежие фрукты, сок и бутерброды с сыром.",
+          "explain_kk": "Fresh fruit, juice and cheese sandwiches — балғын жемістер, шырын және ірімшік қосылған бутербродтар.",
           "audio": "en/2-17/ls-06.mp3"
         },
         {
@@ -254,10 +354,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где семья устраивает пикник?",
+          "prompt_kk": "Отбасы пикникті қайда ұйымдастырады?",
           "transcript": "Our family enjoys a quiet picnic near the blue lake.",
-          "options": ["рядом с синим озером", "в центре города", "в библиотеке", "на площади"],
+          "options": [
+            "рядом с синим озером",
+            "в центре города",
+            "в библиотеке",
+            "на площади"
+          ],
+          "options_kk": [
+            "көк көлдің жанында",
+            "қала орталығында",
+            "кітапханада",
+            "алаңда"
+          ],
           "correct_index": 0,
           "explain_ru": "Near the blue lake — рядом с синим озером.",
+          "explain_kk": "Near the blue lake — көк көлдің жанында.",
           "audio": "en/2-17/ls-07.mp3"
         },
         {
@@ -265,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "Let's have a picnic.",
-          "accepted": ["Let's have a picnic."],
+          "accepted": [
+            "Let's have a picnic."
+          ],
           "explain_ru": "Let's have a picnic — Давайте устроим пикник.",
+          "explain_kk": "Let's have a picnic — Пикник ұйымдастырайық.",
           "audio": "en/2-17/ls-08.mp3"
         }
       ]
@@ -279,9 +396,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее: выберите слово, которое не относится к природе:",
-          "items": ["grass", "tree", "lake", "blanket"],
+          "prompt_kk": "Артығын тап: табиғатқа қатысы жоқ сөзді таңдаңыз:",
+          "items": [
+            "grass",
+            "tree",
+            "lake",
+            "blanket"
+          ],
           "odd_index": 3,
           "explain_ru": "Blanket (плед) — предмет, а grass (трава), tree (дерево) и lake (озеро) — природа.",
+          "explain_kk": "Blanket (плед) — зат, ал grass (шөп), tree (ағаш) және lake (көл) — табиғат.",
           "audio": null
         },
         {
@@ -289,10 +413,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Давайте устроим пикник»:",
+          "prompt_kk": "Текшелер: «Пикник ұйымдастырайық» сөйлемін құрастырыңыз:",
           "source_text": "Давайте устроим пикник.",
-          "bank": ["picnic", "let's", "a", "have"],
-          "accepted": ["Let's have a picnic"],
+          "source_text_kk": "Пикник ұйымдастырайық.",
+          "bank": [
+            "picnic",
+            "let's",
+            "a",
+            "have"
+          ],
+          "accepted": [
+            "Let's have a picnic"
+          ],
           "explain_ru": "Let's have a picnic — Давайте устроим пикник.",
+          "explain_kk": "Let's have a picnic — Пикник ұйымдастырайық.",
           "audio": null
         },
         {
@@ -300,9 +434,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите и исправьте ошибку в глаголе:",
+          "prompt_kk": "Қатені түзет: етістіктегі қатені тауып, түзетіңіз:",
           "buggy_text": "We eats sandwiches.",
-          "accepted": ["We eat sandwiches."],
+          "accepted": [
+            "We eat sandwiches."
+          ],
           "explain_ru": "С местоимением we глагол используется без -s: We eat sandwiches.",
+          "explain_kk": "We есімдігімен етістік -s жалғауынсыз қолданылады: We eat sandwiches.",
           "audio": null
         },
         {
@@ -310,13 +448,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова природы с переводом:",
+          "prompt_kk": "Табиғат сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "grass", "right": "трава" },
-            { "left": "sun", "right": "солнце" },
-            { "left": "lake", "right": "озеро" },
-            { "left": "shade", "right": "тень" }
+            {
+              "left": "grass",
+              "right": "трава"
+            },
+            {
+              "left": "sun",
+              "right": "солнце"
+            },
+            {
+              "left": "lake",
+              "right": "озеро"
+            },
+            {
+              "left": "shade",
+              "right": "тень"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "grass",
+              "right": "шөп"
+            },
+            {
+              "left": "sun",
+              "right": "күн"
+            },
+            {
+              "left": "lake",
+              "right": "көл"
+            },
+            {
+              "left": "shade",
+              "right": "көлеңке"
+            }
           ],
           "explain_ru": "Grass — трава, sun — солнце, lake — озеро, shade — тень.",
+          "explain_kk": "Grass — шөп, sun — күн, lake — көл, shade — көлеңке.",
           "audio": null
         },
         {
@@ -324,13 +494,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вещи для пикника с переводом:",
+          "prompt_kk": "Пикникке арналған заттарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "blanket", "right": "плед" },
-            { "left": "sandwich", "right": "бутерброд" },
-            { "left": "ball", "right": "мяч" },
-            { "left": "sunscreen", "right": "крем от загара" }
+            {
+              "left": "blanket",
+              "right": "плед"
+            },
+            {
+              "left": "sandwich",
+              "right": "бутерброд"
+            },
+            {
+              "left": "ball",
+              "right": "мяч"
+            },
+            {
+              "left": "sunscreen",
+              "right": "крем от загара"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "blanket",
+              "right": "плед"
+            },
+            {
+              "left": "sandwich",
+              "right": "бутерброд"
+            },
+            {
+              "left": "ball",
+              "right": "доп"
+            },
+            {
+              "left": "sunscreen",
+              "right": "күннен қорғайтын крем"
+            }
           ],
           "explain_ru": "Blanket — плед, sandwich — бутерброд, ball — мяч, sunscreen — крем от загара.",
+          "explain_kk": "Blanket — плед, sandwich — бутерброд, ball — доп, sunscreen — күннен қорғайтын крем.",
           "audio": null
         },
         {
@@ -338,9 +540,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в форме глагола:",
+          "prompt_kk": "Етістік формасындағы қатені түзетіңіз:",
           "buggy_text": "She enjoy the sun in the park.",
-          "accepted": ["She enjoys the sun in the park."],
+          "accepted": [
+            "She enjoys the sun in the park."
+          ],
           "explain_ru": "После she к глаголу добавляется -s: She enjoys the sun.",
+          "explain_kk": "She есімдігінен кейін етістікке -s жалғанады: She enjoys the sun.",
           "audio": null
         },
         {
@@ -348,10 +554,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Мы наслаждаемся солнцем»:",
+          "prompt_kk": "«Біз күннен ләззат аламыз» сөйлемін құрастырыңыз:",
           "source_text": "Мы наслаждаемся солнцем.",
-          "bank": ["sun", "we", "the", "enjoy"],
-          "accepted": ["We enjoy the sun"],
+          "source_text_kk": "Біз күннен ләззат аламыз.",
+          "bank": [
+            "sun",
+            "we",
+            "the",
+            "enjoy"
+          ],
+          "accepted": [
+            "We enjoy the sun"
+          ],
           "explain_ru": "We enjoy the sun — Мы наслаждаемся солнцем.",
+          "explain_kk": "We enjoy the sun — Біз күннен ләззат аламыз.",
           "audio": null
         },
         {
@@ -359,9 +575,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «дерево» по-английски:",
+          "prompt_kk": "«Ағаш» сөзін ағылшынша аударыңыз:",
           "source_text": "дерево",
-          "accepted": ["tree"],
+          "source_text_kk": "ағаш",
+          "accepted": [
+            "tree"
+          ],
           "explain_ru": "Tree — дерево.",
+          "explain_kk": "Tree — ағаш.",
           "audio": null
         }
       ]
@@ -373,27 +594,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Воскресенье: прочитайте текст («kids» — дети) и ответьте на вопросы:",
+          "prompt_kk": "Жексенбі: мәтінді оқып («kids» — балалар), сұрақтарға жауап беріңіз:",
           "passage": "On Sunday we go to the park. We bring a blanket, a ball and a basket with fruit. The kids play and we enjoy the sun.",
           "questions": [
             {
               "question_ru": "Что они берут с собой в парк?",
+              "question_kk": "Олар саябаққа өздерімен бірге не алады?",
               "options": [
                 "плед, мяч и корзину с фруктами",
                 "тетрадь, книгу и принтер",
                 "паспорт, карту и чемодан",
                 "цветы, свечи и подарок"
               ],
+              "options_kk": [
+                "плед, доп және жемістер салынған себет",
+                "дәптер, кітап және принтер",
+                "төлқұжат, карта және чемодан",
+                "гүлдер, майшамдар және сыйлық"
+              ],
               "correct_index": 0,
-              "accepted": ["плед, мяч и корзину с фруктами", "плед, мяч, корзину с фруктами"]
+              "accepted": [
+                "плед, мяч и корзину с фруктами",
+                "плед, мяч, корзину с фруктами"
+              ],
+              "accepted_kk": [
+                "плед, доп және жемістер салынған себет",
+                "плед, доп, жеміс себеті"
+              ]
             },
             {
               "question_ru": "Что делают дети?",
-              "options": ["играют", "учатся", "готовят обед", "спят"],
+              "question_kk": "Балалар не істейді?",
+              "options": [
+                "играют",
+                "учатся",
+                "готовят обед",
+                "спят"
+              ],
+              "options_kk": [
+                "ойнайды",
+                "оқиды",
+                "түскі ас пісіреді",
+                "ұйықтайды"
+              ],
               "correct_index": 0,
-              "accepted": ["играют", "play"]
+              "accepted": [
+                "играют",
+                "play"
+              ],
+              "accepted_kk": [
+                "ойнайды",
+                "play"
+              ]
             }
           ],
           "explain_ru": "A blanket, a ball and a basket with fruit — плед, мяч и корзину с фруктами; The kids play — Дети играют.",
+          "explain_kk": "A blanket, a ball and a basket with fruit — плед, доп және жемістер салынған себет; The kids play — Балалар ойнайды.",
           "audio": null
         },
         {
@@ -401,10 +657,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «shade»:",
+          "prompt_kk": "«shade» сөзінің аудармасын таңдаңыз:",
           "question_text": "shade",
-          "options": ["тень", "солнце", "трава", "озеро"],
+          "options": [
+            "тень",
+            "солнце",
+            "трава",
+            "озеро"
+          ],
+          "options_kk": [
+            "көлеңке",
+            "күн",
+            "шөп",
+            "көл"
+          ],
           "correct_index": 0,
           "explain_ru": "Shade — тень.",
+          "explain_kk": "Shade — көлеңке.",
           "audio": null
         },
         {
@@ -412,10 +681,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «sunscreen»:",
+          "prompt_kk": "«sunscreen» сөзінің аудармасын таңдаңыз:",
           "question_text": "sunscreen",
-          "options": ["крем от загара", "лекарство", "плед", "солнце"],
+          "options": [
+            "крем от загара",
+            "лекарство",
+            "плед",
+            "солнце"
+          ],
+          "options_kk": [
+            "күннен қорғайтын крем",
+            "дәрі",
+            "плед",
+            "күн"
+          ],
           "correct_index": 0,
           "explain_ru": "Sunscreen — солнцезащитный крем (крем от загара).",
+          "explain_kk": "Sunscreen — күннен қорғайтын крем.",
           "audio": null
         },
         {
@@ -423,10 +705,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «enjoy»:",
+          "prompt_kk": "«enjoy» сөзінің аудармасын таңдаңыз:",
           "question_text": "enjoy",
-          "options": ["наслаждаться", "упаковывать", "праздновать", "улыбаться"],
+          "options": [
+            "наслаждаться",
+            "упаковывать",
+            "праздновать",
+            "улыбаться"
+          ],
+          "options_kk": [
+            "ләззат алу",
+            "буып-түю",
+            "тойлау",
+            "күлімсіреу"
+          ],
           "correct_index": 0,
           "explain_ru": "Enjoy — наслаждаться.",
+          "explain_kk": "Enjoy — ләззат алу.",
           "audio": null
         },
         {
@@ -434,10 +729,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «blanket»:",
+          "prompt_kk": "«blanket» сөзінің аудармасын таңдаңыз:",
           "question_text": "blanket",
-          "options": ["плед", "корзина", "диван", "полотенце"],
+          "options": [
+            "плед",
+            "корзина",
+            "диван",
+            "полотенце"
+          ],
+          "options_kk": [
+            "плед",
+            "себет",
+            "диван",
+            "сүлгі"
+          ],
           "correct_index": 0,
           "explain_ru": "Blanket — плед, одеяло.",
+          "explain_kk": "Blanket — плед, көрпе.",
           "audio": null
         },
         {
@@ -445,10 +753,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «lake»:",
+          "prompt_kk": "«lake» сөзінің аудармасын таңдаңыз:",
           "question_text": "lake",
-          "options": ["озеро", "мост", "парк", "дерево"],
+          "options": [
+            "озеро",
+            "мост",
+            "парк",
+            "дерево"
+          ],
+          "options_kk": [
+            "көл",
+            "көпір",
+            "саябақ",
+            "ағаш"
+          ],
           "correct_index": 0,
           "explain_ru": "Lake — озеро.",
+          "explain_kk": "Lake — көл.",
           "audio": null
         },
         {
@@ -456,10 +777,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fruit»:",
+          "prompt_kk": "«fruit» сөзінің аудармасын таңдаңыз:",
           "question_text": "fruit",
-          "options": ["фрукты", "овощи", "бутерброд", "мяч"],
+          "options": [
+            "фрукты",
+            "овощи",
+            "бутерброд",
+            "мяч"
+          ],
+          "options_kk": [
+            "жемістер",
+            "көкөністер",
+            "бутерброд",
+            "доп"
+          ],
           "correct_index": 0,
           "explain_ru": "Fruit — фрукты.",
+          "explain_kk": "Fruit — жемістер.",
           "audio": null
         },
         {
@@ -467,21 +801,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую историю о пикнике и ответьте на вопрос:",
+          "prompt_kk": "Пикник туралы қысқа оқиғаны оқып, сұраққа жауап беріңіз:",
           "passage": "Kate and Paul have a picnic near a quiet lake. They sit on a blanket in the shade of a tall tree. They eat sandwiches and fresh fruit.",
           "questions": [
             {
               "question_ru": "Где Кейт и Пол сидят на пледе?",
+              "question_kk": "Кейт пен Пол пледте қай жерде отыр?",
               "options": [
                 "в тени высокого дерева",
                 "возле больницы",
                 "на шумной улице",
                 "в библиотеке"
               ],
+              "options_kk": [
+                "биік ағаштың көлеңкесінде",
+                "аурухананың жанында",
+                "шулы көшеде",
+                "кітапханада"
+              ],
               "correct_index": 0,
-              "accepted": ["в тени высокого дерева", "в тени дерева"]
+              "accepted": [
+                "в тени высокого дерева",
+                "в тени дерева"
+              ],
+              "accepted_kk": [
+                "биік ағаштың көлеңкесінде",
+                "ағаштың көлеңкесінде"
+              ]
             }
           ],
           "explain_ru": "In the shade of a tall tree — в тени высокого дерева.",
+          "explain_kk": "In the shade of a tall tree — биік ағаштың көлеңкесінде.",
           "audio": null
         }
       ]

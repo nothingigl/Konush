@@ -5,6 +5,7 @@
   "order": 6,
   "slug": "1-6-introduce-friends",
   "title_ru": "Друзья",
+  "title_kk": "Достар",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-6-w01",
       "text": "friend",
       "ru": "друг",
+      "kk": "дос",
       "audio": "en/1-6/w01.mp3"
     },
     {
       "id": "en-1-6-w02",
       "text": "this is",
       "ru": "это",
+      "kk": "бұл",
       "audio": "en/1-6/w02.mp3"
     },
     {
       "id": "en-1-6-w03",
       "text": "they",
       "ru": "они",
+      "kk": "олар",
       "audio": "en/1-6/w03.mp3"
     },
     {
       "id": "en-1-6-w04",
       "text": "we",
       "ru": "мы",
+      "kk": "біз",
       "audio": "en/1-6/w04.mp3"
     },
     {
       "id": "en-1-6-w05",
       "text": "boy",
       "ru": "мальчик",
+      "kk": "ұл бала",
       "audio": "en/1-6/w05.mp3"
     },
     {
       "id": "en-1-6-w06",
       "text": "girl",
       "ru": "девочка",
+      "kk": "қыз бала",
       "audio": "en/1-6/w06.mp3"
     },
     {
       "id": "en-1-6-w07",
       "text": "man",
       "ru": "мужчина",
+      "kk": "ер адам",
       "audio": "en/1-6/w07.mp3"
     },
     {
       "id": "en-1-6-w08",
       "text": "woman",
       "ru": "женщина",
+      "kk": "әйел адам",
       "audio": "en/1-6/w08.mp3"
     },
     {
       "id": "en-1-6-w09",
       "text": "nice",
       "ru": "приятный",
+      "kk": "сүйкімді, жағымды",
       "audio": "en/1-6/w09.mp3"
     },
     {
       "id": "en-1-6-w10",
       "text": "too",
       "ru": "тоже",
+      "kk": "да, де (сондай-ақ)",
       "audio": "en/1-6/w10.mp3"
     },
     {
       "id": "en-1-6-w11",
       "text": "neighbor",
       "ru": "сосед",
+      "kk": "көрші",
       "audio": "en/1-6/w11.mp3"
     },
     {
       "id": "en-1-6-w12",
       "text": "colleague",
       "ru": "коллега",
+      "kk": "әріптес",
       "audio": "en/1-6/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Представь друзей (1/2): представьте Анну и Тома вслух:",
+          "prompt_kk": "Достарыңды таныстыр (1/2): Анна мен Томды дауыстап таныстырыңыз:",
           "target_text": "This is my friend Anna. She is nice. This is my friend Tom. He is nice too.",
           "translation_ru": "Это моя подруга Анна. Она приятная. Это мой друг Том. Он тоже приятный.",
+          "translation_kk": "Бұл менің досым Анна. Ол жағымды жан. Бұл менің досым Том. Ол да жағымды.",
           "explain_ru": "В английском friend — и друг, и подруга; too («тоже») ставится в конце фразы.",
+          "explain_kk": "Ағылшын тілінде friend — ұл дос та, қыз дос та; too («да/де») сөйлем соңында тұрады.",
           "audio": "en/1-6/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Представь друзей (2/2): представьте третьего друга:",
+          "prompt_kk": "Достарыңды таныстыр (2/2): үшінші досыңызды таныстырыңыз:",
           "target_text": "This is my friend Ali. He is a student. He is nice too.",
           "translation_ru": "Это мой друг Али. Он студент. Он тоже приятный.",
+          "translation_kk": "Бұл менің досым Әли. Ол студент. Ол да жағымды.",
           "explain_ru": "Конструкция This is... используется, чтобы познакомить людей.",
+          "explain_kk": "This is... құрылымы адамдарды таныстыру үшін қолданылады.",
           "audio": "en/1-6/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите о мальчике и девочке:",
+          "prompt_kk": "Ұл бала мен қыз бала туралы айтыңыз:",
           "target_text": "He is a nice boy. She is a nice girl.",
           "translation_ru": "Он приятный мальчик. Она приятная девочка.",
+          "translation_kk": "Ол жағымды ұл бала. Ол сүйкімді қыз бала.",
           "explain_ru": "Перед существительным с прилагательным в единственном числе ставится артикль a.",
+          "explain_kk": "Жекеше түрдегі сын есімді зат есімнің алдында a артиклі қойылады.",
           "audio": "en/1-6/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что они ваши друзья:",
+          "prompt_kk": "Олардың сіздің достарыңыз екенін айтыңыз:",
           "target_text": "They are my friends.",
           "translation_ru": "Они мои друзья.",
+          "translation_kk": "Олар менің достарым.",
           "explain_ru": "С местоимением they глагол to be имеет форму are; friend + -s = friends.",
+          "explain_kk": "they есімдігімен to be етістігі are формасында келеді; friend + -s = friends.",
           "audio": "en/1-6/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что мы студенты:",
+          "prompt_kk": "Біздің студент екенімізді айтыңыз:",
           "target_text": "We are students. We are friends too.",
           "translation_ru": "Мы студенты. Мы тоже друзья.",
+          "translation_kk": "Біз студентпіз. Біз де доспыз.",
           "explain_ru": "We are — мы есть; после we существительное ставится во множественном числе.",
+          "explain_kk": "We are — біз (боламыз); we-ден кейін зат есім көпше түрде тұрады.",
           "audio": "en/1-6/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите мужчину и женщину:",
+          "prompt_kk": "Ер адам мен әйел адамды сипаттаңыз:",
           "target_text": "He is a nice man. She is a nice woman.",
           "translation_ru": "Он приятный мужчина. Она приятная женщина.",
+          "translation_kk": "Ол жағымды ер адам. Ол жағымды әйел адам.",
           "explain_ru": "Man — мужчина, woman — женщина.",
+          "explain_kk": "Man — ер адам, woman — әйел адам.",
           "audio": "en/1-6/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Представьте своего соседа:",
+          "prompt_kk": "Көршіңізді таныстырыңыз:",
           "target_text": "This is my neighbor. He is a nice man.",
           "translation_ru": "Это мой сосед. Он приятный мужчина.",
+          "translation_kk": "Бұл менің көршім. Ол жағымды ер адам.",
           "explain_ru": "Neighbor (в британском варианте neighbour) — сосед.",
+          "explain_kk": "Neighbor (британша нұсқада neighbour) — көрші.",
           "audio": "en/1-6/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Представьте коллегу:",
+          "prompt_kk": "Әріптесіңізді таныстырыңыз:",
           "target_text": "This is my colleague Kate. She is a nice woman.",
           "translation_ru": "Это моя коллега Кейт. Она приятная женщина.",
+          "translation_kk": "Бұл менің әріптесім Кейт. Ол жағымды әйел адам.",
           "explain_ru": "Colleague — коллега (и о мужчине, и о женщине).",
+          "explain_kk": "Colleague — әріптес (ер адамға да, әйел адамға да).",
           "audio": "en/1-6/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто они? Прослушайте аудио и ответьте: кто такой «he»?",
+          "prompt_kk": "Олар кім? Аудионы тыңдап, жауап беріңіз: «he» деген кім?",
           "transcript": "They are my friends. We are students. This is my neighbor. He is a nice man.",
           "options": [
             "сосед, приятный мужчина",
@@ -180,8 +218,15 @@
             "брат, студент",
             "мальчик из школы"
           ],
+          "options_kk": [
+            "көрші, жағымды ер адам",
+            "әріптес, мұғалім",
+            "аға, студент",
+            "мектептегі ұл бала"
+          ],
           "correct_index": 0,
           "explain_ru": "This is my neighbor. He is a nice man — Это мой сосед. Он приятный мужчина.",
+          "explain_kk": "This is my neighbor. He is a nice man — Бұл менің көршім. Ол жағымды ер адам.",
           "audio": "en/1-6/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кем работают или учатся говорящий и его друзья?",
+          "prompt_kk": "Сөйлеуші мен оның достары кім болып жұмыс істейді немесе оқиды?",
           "transcript": "They are my friends. We are students.",
-          "options": ["студенты", "учителя", "соседи по офису", "родители"],
+          "options": [
+            "студенты",
+            "учителя",
+            "соседи по офису",
+            "родители"
+          ],
+          "options_kk": [
+            "студенттер",
+            "мұғалімдер",
+            "кеңседегі көршілер",
+            "ата-аналар"
+          ],
           "correct_index": 0,
           "explain_ru": "We are students — Мы студенты.",
+          "explain_kk": "We are students — Біз студенттерміз.",
           "audio": "en/1-6/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кого представляет говорящий?",
+          "prompt_kk": "Сөйлеуші кімді таныстырып жатыр?",
           "transcript": "This is my colleague. She is a nice woman.",
           "options": [
             "коллегу, приятную женщину",
@@ -207,8 +266,15 @@
             "соседа, мужчину",
             "маму, учительницу"
           ],
+          "options_kk": [
+            "әріптесін, жағымды әйел адамды",
+            "әпкесін, студентті",
+            "көршісін, ер адамды",
+            "анасын, мұғалімді"
+          ],
           "correct_index": 0,
           "explain_ru": "Colleague — коллега, nice woman — приятная женщина.",
+          "explain_kk": "Colleague — әріптес, nice woman — жағымды әйел адам.",
           "audio": "en/1-6/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О ком идёт речь в фразе?",
+          "prompt_kk": "Сөйлемде кім туралы айтылған?",
           "transcript": "Tom is a nice boy and Emma is a nice girl.",
           "options": [
             "о мальчике Томе и девочке Эмме",
@@ -223,8 +290,15 @@
             "о папе и маме",
             "о соседе и коллеге"
           ],
+          "options_kk": [
+            "Том атты ұл бала мен Эмма атты қыз бала туралы",
+            "Том атты ер адам мен Эмма атты әйел туралы",
+            "әке мен ана туралы",
+            "көрші мен әріптес туралы"
+          ],
           "correct_index": 0,
           "explain_ru": "Boy — мальчик, girl — девочка.",
+          "explain_kk": "Boy — ұл бала, girl — қыз бала.",
           "audio": "en/1-6/ls-04.mp3"
         },
         {
@@ -232,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто Анна для говорящего?",
+          "prompt_kk": "Анна сөйлеушіге кім болады?",
           "transcript": "Anna is my neighbor. She is my friend too.",
           "options": [
             "соседка и подруга",
@@ -239,8 +314,15 @@
             "учительница",
             "сестра"
           ],
+          "options_kk": [
+            "көршісі және досы",
+            "тек әріптесі",
+            "мұғалімі",
+            "әпкесі"
+          ],
           "correct_index": 0,
           "explain_ru": "Neighbor (соседка) и friend too (тоже подруга).",
+          "explain_kk": "Neighbor (көрші) және friend too (досы да).",
           "audio": "en/1-6/ls-05.mp3"
         },
         {
@@ -248,9 +330,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "This is my friend.",
-          "accepted": ["This is my friend."],
+          "accepted": [
+            "This is my friend."
+          ],
           "explain_ru": "This is my friend — Это мой друг.",
+          "explain_kk": "This is my friend — Бұл менің досым.",
           "audio": "en/1-6/ls-06.mp3"
         },
         {
@@ -258,9 +344,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "He is nice too.",
-          "accepted": ["He is nice too."],
+          "accepted": [
+            "He is nice too."
+          ],
           "explain_ru": "He is nice too — Он тоже приятный.",
+          "explain_kk": "He is nice too — Ол да жағымды.",
           "audio": "en/1-6/ls-07.mp3"
         },
         {
@@ -268,6 +358,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой офис у коллеги говорящего?",
+          "prompt_kk": "Сөйлеушінің әріптесінің кеңсесі қандай?",
           "transcript": "Jack is my colleague. We live in a big city. Our office is small.",
           "options": [
             "маленький",
@@ -275,8 +366,15 @@
             "в другом городе",
             "рядом с больницей"
           ],
+          "options_kk": [
+            "кішкентай",
+            "үлкен",
+            "басқа қалада",
+            "аурухананың жанында"
+          ],
           "correct_index": 0,
           "explain_ru": "Our office is small — Наш офис маленький.",
+          "explain_kk": "Our office is small — Біздің кеңсеміз кішкентай.",
           "audio": "en/1-6/ls-08.mp3"
         }
       ]
@@ -288,9 +386,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери местоимение (1/2): Anna and I — ___ are friends.",
+          "prompt_kk": "Есімдікті таңдаңыз (1/2): Anna and I — ___ are friends.",
           "source_text": "Anna and I — ___ are friends.",
-          "accepted": ["We"],
+          "accepted": [
+            "We"
+          ],
           "explain_ru": "«Анна и я» = «мы» → We.",
+          "explain_kk": "«Анна және мен» = «біз» → We.",
           "audio": null
         },
         {
@@ -298,9 +400,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Подбери местоимение (2/2): Tom and Ali — ___ are students.",
+          "prompt_kk": "Есімдікті таңдаңыз (2/2): Tom and Ali — ___ are students.",
           "source_text": "Tom and Ali — ___ are students.",
-          "accepted": ["They"],
+          "accepted": [
+            "They"
+          ],
           "explain_ru": "«Том и Али» = «они» → They.",
+          "explain_kk": "«Том және Әли» = «олар» → They.",
           "audio": null
         },
         {
@@ -308,10 +414,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Это мой друг»:",
+          "prompt_kk": "Текшелер: «Бұл менің досым» сөйлемін құрастырыңыз:",
           "source_text": "Это мой друг.",
-          "bank": ["my", "this", "is", "friend"],
-          "accepted": ["This is my friend"],
+          "source_text_kk": "Бұл менің досым.",
+          "bank": [
+            "my",
+            "this",
+            "is",
+            "friend"
+          ],
+          "accepted": [
+            "This is my friend"
+          ],
           "explain_ru": "Порядок слов: This is + my friend.",
+          "explain_kk": "Сөз тәртібі: This is + my friend.",
           "audio": null
         },
         {
@@ -319,13 +435,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о людях с переводом:",
+          "prompt_kk": "Адамдар туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "friend", "right": "друг" },
-            { "left": "neighbor", "right": "сосед" },
-            { "left": "colleague", "right": "коллега" },
-            { "left": "nice", "right": "приятный" }
+            {
+              "left": "friend",
+              "right": "друг"
+            },
+            {
+              "left": "neighbor",
+              "right": "сосед"
+            },
+            {
+              "left": "colleague",
+              "right": "коллега"
+            },
+            {
+              "left": "nice",
+              "right": "приятный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "friend",
+              "right": "дос"
+            },
+            {
+              "left": "neighbor",
+              "right": "көрші"
+            },
+            {
+              "left": "colleague",
+              "right": "әріптес"
+            },
+            {
+              "left": "nice",
+              "right": "жағымды"
+            }
           ],
           "explain_ru": "Friend — друг, neighbor — сосед, colleague — коллега, nice — приятный.",
+          "explain_kk": "Friend — дос, neighbor — көрші, colleague — әріптес, nice — жағымды.",
           "audio": null
         },
         {
@@ -333,13 +481,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините пары по возрасту и полу:",
+          "prompt_kk": "Жас пен жыныс бойынша жұптарды сәйкестендіріңіз:",
           "pairs": [
-            { "left": "boy", "right": "мальчик" },
-            { "left": "girl", "right": "девочка" },
-            { "left": "man", "right": "мужчина" },
-            { "left": "woman", "right": "женщина" }
+            {
+              "left": "boy",
+              "right": "мальчик"
+            },
+            {
+              "left": "girl",
+              "right": "девочка"
+            },
+            {
+              "left": "man",
+              "right": "мужчина"
+            },
+            {
+              "left": "woman",
+              "right": "женщина"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "boy",
+              "right": "ұл бала"
+            },
+            {
+              "left": "girl",
+              "right": "қыз бала"
+            },
+            {
+              "left": "man",
+              "right": "ер адам"
+            },
+            {
+              "left": "woman",
+              "right": "әйел адам"
+            }
           ],
           "explain_ru": "Boy / girl — мальчик / девочка; man / woman — мужчина / женщина.",
+          "explain_kk": "Boy / girl — ұл бала / қыз бала; man / woman — ер адам / әйел адам.",
           "audio": null
         },
         {
@@ -347,9 +527,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "They is nice friends.",
-          "accepted": ["They are nice friends."],
+          "accepted": [
+            "They are nice friends."
+          ],
           "explain_ru": "С местоимением they используется форма are: They are nice friends.",
+          "explain_kk": "they есімдігімен are формасы қолданылады: They are nice friends.",
           "audio": null
         },
         {
@@ -357,10 +541,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Она тоже приятная»:",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Ол да жағымды»:",
           "source_text": "Она тоже приятная.",
-          "bank": ["too", "is", "nice", "she"],
-          "accepted": ["She is nice too"],
+          "source_text_kk": "Ол да жағымды.",
+          "bank": [
+            "too",
+            "is",
+            "nice",
+            "she"
+          ],
+          "accepted": [
+            "She is nice too"
+          ],
           "explain_ru": "Слово too («тоже») ставится в конце предложения.",
+          "explain_kk": "too («да/де») сөзі сөйлемнің соңында тұрады.",
           "audio": null
         },
         {
@@ -368,9 +562,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на английский: «Мы соседи.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз: «Біз көршіміз.»",
           "source_text": "Мы соседи.",
-          "accepted": ["We are neighbors.", "We are neighbours."],
+          "source_text_kk": "Біз көршіміз.",
+          "accepted": [
+            "We are neighbors.",
+            "We are neighbours."
+          ],
           "explain_ru": "We are + neighbors (мн. ч. от neighbor).",
+          "explain_kk": "We are + neighbors (neighbor сөзінің көпше түрі).",
           "audio": null
         }
       ]
@@ -382,27 +582,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Вечеринка: прочитайте текст и ответьте на вопросы (people — люди):",
+          "prompt_kk": "Кеш: мәтінді оқып, сұрақтарға жауап беріңіз (people — адамдар):",
           "passage": "Today I am at a party. Kate is my friend. Her colleague Jack is here too. They are nice people.",
           "questions": [
             {
               "question_ru": "Кто друг автора?",
-              "options": ["Кейт", "Джек", "Том", "Али"],
+              "question_kk": "Автордың досы кім?",
+              "options": [
+                "Кейт",
+                "Джек",
+                "Том",
+                "Али"
+              ],
+              "options_kk": [
+                "Кейт",
+                "Джек",
+                "Том",
+                "Әли"
+              ],
               "correct_index": 0,
-              "accepted": ["Кейт", "Kate"]
+              "accepted": [
+                "Кейт",
+                "Kate"
+              ],
+              "accepted_kk": [
+                "Кейт",
+                "Kate"
+              ]
             },
             {
               "question_ru": "Кто ещё пришёл?",
+              "question_kk": "Тағы кім келді?",
               "options": [
                 "Джек (коллега Кейт)",
                 "брат автора",
                 "сосед автора",
                 "учитель"
               ],
+              "options_kk": [
+                "Джек (Кейттің әріптесі)",
+                "автордың ағасы",
+                "автордың көршісі",
+                "мұғалім"
+              ],
               "correct_index": 0,
-              "accepted": ["Джек", "Jack"]
+              "accepted": [
+                "Джек",
+                "Jack"
+              ],
+              "accepted_kk": [
+                "Джек",
+                "Jack"
+              ]
             }
           ],
           "explain_ru": "Kate is my friend — Кейт мой друг; Her colleague Jack is here too — Её коллега Джек тоже здесь.",
+          "explain_kk": "Kate is my friend — Кейт менің досым; Her colleague Jack is here too — Оның әріптесі Джек те осында.",
           "audio": null
         },
         {
@@ -410,10 +645,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «boy»:",
+          "prompt_kk": "«boy» сөзінің аудармасын таңдаңыз:",
           "question_text": "boy",
-          "options": ["мальчик", "девочка", "мужчина", "сосед"],
+          "options": [
+            "мальчик",
+            "девочка",
+            "мужчина",
+            "сосед"
+          ],
+          "options_kk": [
+            "ұл бала",
+            "қыз бала",
+            "ер адам",
+            "көрші"
+          ],
           "correct_index": 0,
           "explain_ru": "Boy — мальчик.",
+          "explain_kk": "Boy — ұл бала.",
           "audio": null
         },
         {
@@ -421,10 +669,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «girl»:",
+          "prompt_kk": "«girl» сөзінің аудармасын таңдаңыз:",
           "question_text": "girl",
-          "options": ["девочка", "мальчик", "женщина", "коллега"],
+          "options": [
+            "девочка",
+            "мальчик",
+            "женщина",
+            "коллега"
+          ],
+          "options_kk": [
+            "қыз бала",
+            "ұл бала",
+            "әйел адам",
+            "әріптес"
+          ],
           "correct_index": 0,
           "explain_ru": "Girl — девочка.",
+          "explain_kk": "Girl — қыз бала.",
           "audio": null
         },
         {
@@ -432,7 +693,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как по-английски представить человека: «Это Анна»?",
+          "prompt_kk": "Ағылшынша адамды қалай таныстырады: «Бұл Анна»?",
           "question_text": "Это Анна.",
+          "question_text_kk": "Бұл Анна.",
           "options": [
             "This is Anna.",
             "They are Anna.",
@@ -441,6 +704,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "This is + имя — стандартная фраза для знакомства.",
+          "explain_kk": "This is + есім — таныстыруға арналған стандартты тіркес.",
           "audio": null
         },
         {
@@ -448,10 +712,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое местоимение означает «мы»?",
+          "prompt_kk": "Қай есімдік «біз» дегенді білдіреді?",
           "question_text": "мы",
-          "options": ["we", "they", "you", "he"],
+          "question_text_kk": "біз",
+          "options": [
+            "we",
+            "they",
+            "you",
+            "he"
+          ],
           "correct_index": 0,
           "explain_ru": "We — мы, they — они.",
+          "explain_kk": "We — біз, they — олар.",
           "audio": null
         },
         {
@@ -459,21 +731,35 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткое описание и ответьте на вопрос:",
+          "prompt_kk": "Қысқа сипаттаманы оқып, сұраққа жауап беріңіз:",
           "passage": "This is Paul. He is a nice man. His wife Maria is a nice woman. They live in a big house.",
           "questions": [
             {
               "question_ru": "Где живут Пол и Мария?",
+              "question_kk": "Пол мен Мария қайда тұрады?",
               "options": [
                 "в большом доме",
                 "в маленькой комнате",
                 "рядом со школой",
                 "в офисе"
               ],
+              "options_kk": [
+                "үлкен үйде",
+                "кішкентай бөлмеде",
+                "мектептің жанында",
+                "кеңседе"
+              ],
               "correct_index": 0,
-              "accepted": ["в большом доме"]
+              "accepted": [
+                "в большом доме"
+              ],
+              "accepted_kk": [
+                "үлкен үйде"
+              ]
             }
           ],
           "explain_ru": "They live in a big house — Они живут в большом доме.",
+          "explain_kk": "They live in a big house — Олар үлкен үйде тұрады.",
           "audio": null
         },
         {
@@ -481,10 +767,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Кто такой «neighbor»?",
+          "prompt_kk": "«neighbor» деген кім?",
           "question_text": "neighbor",
-          "options": ["сосед", "коллега", "учитель", "брат"],
+          "options": [
+            "сосед",
+            "коллега",
+            "учитель",
+            "брат"
+          ],
+          "options_kk": [
+            "көрші",
+            "әріптес",
+            "мұғалім",
+            "аға"
+          ],
           "correct_index": 0,
           "explain_ru": "Neighbor — сосед (живёт рядом).",
+          "explain_kk": "Neighbor — көрші (жақын жерде тұрады).",
           "audio": null
         },
         {
@@ -492,10 +791,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Кто такой «colleague»?",
+          "prompt_kk": "«colleague» деген кім?",
           "question_text": "colleague",
-          "options": ["коллега", "сосед", "студент", "друг детства"],
+          "options": [
+            "коллега",
+            "сосед",
+            "студент",
+            "друг детства"
+          ],
+          "options_kk": [
+            "әріптес",
+            "көрші",
+            "студент",
+            "балалық шақтағы дос"
+          ],
           "correct_index": 0,
           "explain_ru": "Colleague — коллега по работе.",
+          "explain_kk": "Colleague — жұмыстағы әріптес.",
           "audio": null
         }
       ]

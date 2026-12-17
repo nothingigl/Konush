@@ -5,6 +5,7 @@
   "order": 1,
   "slug": "2-1-professions",
   "title_ru": "Профессии",
+  "title_kk": "Мамандықтар",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-1-w01",
       "text": "hemşire",
       "ru": "медсестра",
+      "kk": "мейірбике",
       "audio": "tr/2-1/w01.mp3"
     },
     {
       "id": "tr-2-1-w02",
       "text": "polis",
       "ru": "полицейский",
+      "kk": "полицей",
       "audio": "tr/2-1/w02.mp3"
     },
     {
       "id": "tr-2-1-w03",
       "text": "aşçı",
       "ru": "повар",
+      "kk": "аспаз",
       "audio": "tr/2-1/w03.mp3"
     },
     {
       "id": "tr-2-1-w04",
       "text": "garson",
       "ru": "официант",
+      "kk": "даяшы",
       "audio": "tr/2-1/w04.mp3"
     },
     {
       "id": "tr-2-1-w05",
       "text": "şoför",
       "ru": "водитель",
+      "kk": "жүргізуші",
       "audio": "tr/2-1/w05.mp3"
     },
     {
       "id": "tr-2-1-w06",
       "text": "avukat",
       "ru": "адвокат",
+      "kk": "адвокат / заңгер",
       "audio": "tr/2-1/w06.mp3"
     },
     {
       "id": "tr-2-1-w07",
       "text": "işçi",
       "ru": "рабочий",
+      "kk": "жұмысшы",
       "audio": "tr/2-1/w07.mp3"
     },
     {
       "id": "tr-2-1-w08",
       "text": "satıcı",
       "ru": "продавец",
+      "kk": "сатушы",
       "audio": "tr/2-1/w08.mp3"
     },
     {
       "id": "tr-2-1-w09",
       "text": "çiftçi",
       "ru": "фермер",
+      "kk": "фермер / шаруа",
       "audio": "tr/2-1/w09.mp3"
     },
     {
       "id": "tr-2-1-w10",
       "text": "berber",
       "ru": "парикмахер",
+      "kk": "шаштараз",
       "audio": "tr/2-1/w10.mp3"
     },
     {
       "id": "tr-2-1-w11",
       "text": "gazeteci",
       "ru": "журналист",
+      "kk": "журналист",
       "audio": "tr/2-1/w11.mp3"
     },
     {
       "id": "tr-2-1-w12",
       "text": "müdür",
       "ru": "директор",
+      "kk": "директор",
       "audio": "tr/2-1/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Кто я? (1/2): назовите вслух профессии по эмодзи 👩‍⚕️ 👮 👨‍🍳:",
+          "prompt_kk": "Мен кіммін? (1/2): эмодзи бойынша мамандықтарды дауыстап атаңыз 👩‍⚕️ 👮 👨‍🍳:",
           "target_text": "Ben hemşireyim. Ben polisim. Ben aşçıyım.",
           "translation_ru": "Я медсестра. Я полицейский. Я повар.",
+          "translation_kk": "Мен мейірбикемін. Мен полицеймін. Мен аспазбын.",
           "explain_ru": "Личный аффикс 1-го лица (-ım/-im/-um/-üm; после гласной -yım/-yim/-yum/-yüm) следует гармонии гласных: hemşire-yim, polis-im, aşçı-yım.",
+          "explain_kk": "1-жақтың жіктік жалғауы (-ım/-im/-um/-üm; дауыстыдан кейін -yım/-yim/-yum/-yüm) үндестік заңына бағынады: hemşire-yim, polis-im, aşçı-yım.",
           "audio": "tr/2-1/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Кто я? (2/2): назовите вслух ещё три профессии из списка:",
+          "prompt_kk": "Мен кіммін? (2/2): тізімнен тағы үш мамандықты дауыстап атаңыз:",
           "target_text": "Ben şoförüm. Ben işçiyim. Ben müdürüm.",
           "translation_ru": "Я водитель. Я рабочий. Я директор.",
+          "translation_kk": "Мен жүргізушімін. Мен жұмысшымын. Мен директормын.",
           "explain_ru": "После ö и ü используется аффикс -üm: şoförüm, müdürüm. После гласной i — -yim: işçiyim.",
+          "explain_kk": "ö және ü дыбыстарынан кейін ерін үндестігімен -üm жалғауы келеді: şoförüm, müdürüm. i дауыстысынан кейін — -yim: işçiyim.",
           "audio": "tr/2-1/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите о профессиях друзей: официант, адвокат и парикмахер:",
+          "prompt_kk": "Достарыңыздың мамандықтарын айтыңыз: даяшы, адвокат және шаштараз:",
           "target_text": "Ahmet garson. Ayşe avukat. Mehmet berber.",
           "translation_ru": "Ахмет — официант. Айше — адвокат. Мехмет — парикмахер.",
+          "translation_kk": "Ахмет — даяшы. Айше — адвокат. Мехмет — шаштараз.",
           "explain_ru": "В 3-м лице единственного числа в разговорной речи личный аффикс обычно опускается.",
+          "explain_kk": "Ауызекі тілде 3-жақ жекеше түрде жіктік жалғауы әдетте түсіп қалады (қазақшадағыдай).",
           "audio": "tr/2-1/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите собеседника о его профессии:",
+          "prompt_kk": "Сұхбаттасыңыздан мамандығы туралы сұраңыз:",
           "target_text": "Sen gazeteci misin? Hayır, ben çiftçiyim.",
           "translation_ru": "Ты журналист? Нет, я фермер.",
+          "translation_kk": "Сен журналиссің бе? Жоқ, мен фермермін.",
           "explain_ru": "Вопросительная частица mi с личным окончанием -sin пишется отдельно от слова: gazeteci misin?",
+          "explain_kk": "-sin жіктік жалғаулы mi сұраулық шылауы сөзден бөлек жазылады: gazeteci misin?",
           "audio": "tr/2-1/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите работу продавца и повара:",
+          "prompt_kk": "Сатушы мен аспаздың жұмысын сипаттаңыз:",
           "target_text": "Satıcı hızlı. Aşçı lezzetli çorba yapıyor.",
           "translation_ru": "Продавец быстрый. Повар готовит вкусный суп.",
+          "translation_kk": "Сатушы жылдам. Аспаз дәмді сорпа дайындап жатыр.",
           "explain_ru": "Satıcı — продавец, aşçı — повар.",
+          "explain_kk": "Satıcı — сатушы, aşçı — аспаз.",
           "audio": "tr/2-1/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про директора и его новый телефон:",
+          "prompt_kk": "Директор және оның жаңа телефоны туралы айтыңыз:",
           "target_text": "Bu bizim müdürümüz. Onun telefonu yeni.",
           "translation_ru": "Это наш директор. Его телефон новый.",
+          "translation_kk": "Бұл біздің директорымыз. Оның телефоны жаңа.",
           "explain_ru": "Bizim müdürümüz — наш директор (от müdür).",
+          "explain_kk": "Bizim müdürümüz — біздің директорымыз (müdür сөзінен).",
           "audio": "tr/2-1/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите шесть профессий в начальной форме чётко по слогам:",
+          "prompt_kk": "Алты мамандықты атау тұлғасында буындап анық айтыңыз:",
           "target_text": "hemşire, polis, garson, avukat, berber, satıcı",
           "translation_ru": "медсестра, полицейский, официант, адвокат, парикмахер, продавец",
+          "translation_kk": "мейірбике, полицей, даяшы, адвокат, шаштараз, сатушы",
           "explain_ru": "Обратите внимание на звук ş в hemşire и ı в satıcı.",
+          "explain_kk": "hemşire сөзіндегі ş және satıcı сөзіндегі ı дыбысына назар аударыңыз.",
           "audio": "tr/2-1/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мой друг — водитель, а его друг — рабочий»:",
+          "prompt_kk": "Айтыңыз: «Менің досым — жүргізуші, ал оның досы — жұмысшы»:",
           "target_text": "Benim arkadaşım şoför, onun arkadaşı işçi.",
           "translation_ru": "Мой друг — водитель, его друг — рабочий.",
+          "translation_kk": "Менің досым — жүргізуші, оның досы — жұмысшы.",
           "explain_ru": "Şoför — водитель, işçi — рабочий.",
+          "explain_kk": "Şoför — жүргізуші, işçi — жұмысшы.",
           "audio": "tr/2-1/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто парикмахер? Прослушайте аудио и выберите правильное имя:",
+          "prompt_kk": "Шаштараз кім? Аудионы тыңдап, дұрыс есімді таңдаңыз:",
           "transcript": "Ahmet garson. Ayşe avukat. Mehmet berber.",
           "options": [
             "Мехмет (Mehmet)",
@@ -180,8 +218,15 @@
             "Айше (Ayşe)",
             "Али (Ali)"
           ],
+          "options_kk": [
+            "Мехмет (Mehmet)",
+            "Ахмет (Ahmet)",
+            "Айше (Ayşe)",
+            "Али (Ali)"
+          ],
           "correct_index": 0,
           "explain_ru": "Mehmet berber — Мехмет парикмахер (garson — официант, avukat — адвокат).",
+          "explain_kk": "Mehmet berber — Мехмет шаштараз (garson — даяшы, avukat — адвокат).",
           "audio": "tr/2-1/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «медсестра»:",
+          "prompt_kk": "Тыңдап, «мейірбике» сөзін түрікше жазыңыз:",
           "transcript": "hemşire",
-          "accepted": ["hemşire"],
+          "accepted": [
+            "hemşire"
+          ],
           "explain_ru": "Hemşire — медсестра.",
+          "explain_kk": "Hemşire — мейірбике.",
           "audio": "tr/2-1/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «повар»:",
+          "prompt_kk": "Тыңдап, «аспаз» сөзін түрікше жазыңыз:",
           "transcript": "aşçı",
-          "accepted": ["aşçı"],
+          "accepted": [
+            "aşçı"
+          ],
           "explain_ru": "Aşçı — повар (пишется с ş, ç и ı без точки).",
+          "explain_kk": "Aşçı — аспаз (ş, ç және нүктесіз ı әріптерімен жазылады).",
           "audio": "tr/2-1/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кем работают герои в записи?",
+          "prompt_kk": "Жазбадағы кейіпкерлер кім болып жұмыс істейді?",
           "transcript": "Ben çiftçiyim. Benim arkadaşım gazeteci.",
           "options": [
             "Я фермер, а мой друг журналист",
@@ -216,8 +270,15 @@
             "Я директор, а мой друг повар",
             "Я рабочий, а мой друг водитель"
           ],
+          "options_kk": [
+            "Мен фермермін, ал досым журналист",
+            "Мен сатушымын, ал досым полицей",
+            "Мен директормын, ал досым аспаз",
+            "Мен жұмысшымын, ал досым жүргізуші"
+          ],
           "correct_index": 0,
           "explain_ru": "Çiftçi — фермер, gazeteci — журналист.",
+          "explain_kk": "Çiftçi — фермер, gazeteci — журналист.",
           "audio": "tr/2-1/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «водитель»:",
+          "prompt_kk": "Тыңдап, «жүргізуші» сөзін түрікше жазыңыз:",
           "transcript": "şoför",
-          "accepted": ["şoför"],
+          "accepted": [
+            "şoför"
+          ],
           "explain_ru": "Şoför — водитель (первая гласная o, вторая ö).",
+          "explain_kk": "Şoför — жүргізуші (бірінші дауысты o, екіншісі ö).",
           "audio": "tr/2-1/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «директор»:",
+          "prompt_kk": "Тыңдап, «директор» сөзін түрікше жазыңыз:",
           "transcript": "müdür",
-          "accepted": ["müdür"],
+          "accepted": [
+            "müdür"
+          ],
           "explain_ru": "Müdür — директор (обе гласные — ü).",
+          "explain_kk": "Müdür — директор (екі дауыстысы да — ü).",
           "audio": "tr/2-1/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая профессия НЕ прозвучала в записи?",
+          "prompt_kk": "Жазбада қай мамандық ЖОҚ екені айтылды?",
           "transcript": "Bu restoranda aşçı ve garson var. Polis yok.",
           "options": [
             "полицейский (его там нет)",
@@ -252,8 +322,15 @@
             "официант (есть)",
             "повар и официант"
           ],
+          "options_kk": [
+            "полицей (ол онда жоқ)",
+            "аспаз (бар)",
+            "даяшы (бар)",
+            "аспаз және даяшы"
+          ],
           "correct_index": 0,
           "explain_ru": "Polis yok — Полицейского нет. В ресторане есть aşçı (повар) и garson (официант).",
+          "explain_kk": "Polis yok — Полицей жоқ. Мейрамханада aşçı (аспаз) мен garson (даяшы) бар.",
           "audio": "tr/2-1/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «рабочий»:",
+          "prompt_kk": "Тыңдап, «жұмысшы» сөзін түрікше жазыңыз:",
           "transcript": "işçi",
-          "accepted": ["işçi"],
+          "accepted": [
+            "işçi"
+          ],
           "explain_ru": "İşçi — рабочий (от слова iş — работа + суффикс профессии -çi).",
+          "explain_kk": "İşçi — жұмысшы (iş — жұмыс + -çi мамандық жұрнағы, қазақша -шы/-ші сияқты).",
           "audio": "tr/2-1/ls-08.mp3"
         }
       ]
@@ -275,10 +356,18 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я фермер»:",
+          "prompt_kk": "Текшелер: «Мен фермермін» сөйлемін құрастырыңыз:",
           "source_text": "Я фермер.",
-          "bank": ["çiftçiyim", "ben"],
-          "accepted": ["Ben çiftçiyim"],
+          "source_text_kk": "Мен фермермін.",
+          "bank": [
+            "çiftçiyim",
+            "ben"
+          ],
+          "accepted": [
+            "Ben çiftçiyim"
+          ],
           "explain_ru": "Ben çiftçiyim — Я фермер (çiftçi + -yim).",
+          "explain_kk": "Ben çiftçiyim — Мен фермермін (çiftçi + -yim).",
           "audio": null
         },
         {
@@ -286,10 +375,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Ты журналист?»:",
+          "prompt_kk": "Текшелер: «Сен журналиссің бе?» сұрағын құрастырыңыз:",
           "source_text": "Ты журналист?",
-          "bank": ["misin", "gazeteci", "sen"],
-          "accepted": ["Sen gazeteci misin"],
+          "source_text_kk": "Сен журналиссің бе?",
+          "bank": [
+            "misin",
+            "gazeteci",
+            "sen"
+          ],
+          "accepted": [
+            "Sen gazeteci misin"
+          ],
           "explain_ru": "Sen gazeteci misin? — Ты журналист?",
+          "explain_kk": "Sen gazeteci misin? — Сен журналиссің бе?",
           "audio": null
         },
         {
@@ -297,9 +395,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите профессию (юрист / адвокат): «Ayşe ___»",
+          "prompt_kk": "Мамандықты жазыңыз (заңгер / адвокат): «Ayşe ___»",
           "source_text": "Ayşe ___ (юрист)",
-          "accepted": ["avukat", "Ayşe avukat"],
+          "source_text_kk": "Ayşe ___ (заңгер)",
+          "accepted": [
+            "avukat",
+            "Ayşe avukat"
+          ],
           "explain_ru": "Avukat — адвокат, юрист.",
+          "explain_kk": "Avukat — адвокат, заңгер.",
           "audio": null
         },
         {
@@ -307,13 +411,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините профессии с их русским переводом (1/2):",
+          "prompt_kk": "Мамандықтарды аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
-            { "left": "hemşire", "right": "медсестра" },
-            { "left": "polis", "right": "полицейский" },
-            { "left": "aşçı", "right": "повар" },
-            { "left": "garson", "right": "официант" }
+            {
+              "left": "hemşire",
+              "right": "медсестра"
+            },
+            {
+              "left": "polis",
+              "right": "полицейский"
+            },
+            {
+              "left": "aşçı",
+              "right": "повар"
+            },
+            {
+              "left": "garson",
+              "right": "официант"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hemşire",
+              "right": "мейірбике"
+            },
+            {
+              "left": "polis",
+              "right": "полицей"
+            },
+            {
+              "left": "aşçı",
+              "right": "аспаз"
+            },
+            {
+              "left": "garson",
+              "right": "даяшы"
+            }
           ],
           "explain_ru": "Hemşire, polis, aşçı, garson.",
+          "explain_kk": "Hemşire, polis, aşçı, garson.",
           "audio": null
         },
         {
@@ -321,13 +457,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините профессии с их русским переводом (2/2):",
+          "prompt_kk": "Мамандықтарды аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
-            { "left": "satıcı", "right": "продавец" },
-            { "left": "berber", "right": "парикмахер" },
-            { "left": "gazeteci", "right": "журналист" },
-            { "left": "müdür", "right": "директор" }
+            {
+              "left": "satıcı",
+              "right": "продавец"
+            },
+            {
+              "left": "berber",
+              "right": "парикмахер"
+            },
+            {
+              "left": "gazeteci",
+              "right": "журналист"
+            },
+            {
+              "left": "müdür",
+              "right": "директор"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "satıcı",
+              "right": "сатушы"
+            },
+            {
+              "left": "berber",
+              "right": "шаштараз"
+            },
+            {
+              "left": "gazeteci",
+              "right": "журналист"
+            },
+            {
+              "left": "müdür",
+              "right": "директор"
+            }
           ],
           "explain_ru": "Satıcı, berber, gazeteci, müdür.",
+          "explain_kk": "Satıcı, berber, gazeteci, müdür.",
           "audio": null
         },
         {
@@ -335,9 +503,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: проверьте гармонию гласных в личном окончании («Я водитель»):",
+          "prompt_kk": "Қатені түзет: жіктік жалғаудағы үндестік заңын тексеріңіз («Мен жүргізушімін»):",
           "buggy_text": "Ben şoförim.",
-          "accepted": ["Ben şoförüm."],
+          "accepted": [
+            "Ben şoförüm."
+          ],
           "explain_ru": "После огублённой гласной ö требуется аффикс -üm, а не -im: Ben şoförüm.",
+          "explain_kk": "Еріндік ö дауыстысынан кейін -im емес, -üm жалғауы қажет: Ben şoförüm.",
           "audio": null
         },
         {
@@ -345,9 +517,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «Я полицейский»",
+          "prompt_kk": "Түрікше жазыңыз: «Мен полицеймін»",
           "source_text": "Я полицейский.",
-          "accepted": ["Ben polisim", "Polisim"],
+          "source_text_kk": "Мен полицеймін.",
+          "accepted": [
+            "Ben polisim",
+            "Polisim"
+          ],
           "explain_ru": "Ben polisim — Я полицейский (polis + -im).",
+          "explain_kk": "Ben polisim — Мен полицеймін (polis + -im).",
           "audio": null
         },
         {
@@ -355,9 +533,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не профессия):",
-          "items": ["avukat", "işçi", "çiftçi", "cüzdan"],
+          "prompt_kk": "Артығын табыңыз (мамандық емес):",
+          "items": [
+            "avukat",
+            "işçi",
+            "çiftçi",
+            "cüzdan"
+          ],
           "odd_index": 3,
           "explain_ru": "Cüzdan — кошелёк (предмет), а avukat, işçi и çiftçi — профессии.",
+          "explain_kk": "Cüzdan — әмиян (зат), ал avukat, işçi және çiftçi — мамандықтар.",
           "audio": null
         }
       ]
@@ -369,21 +554,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Профессии друзей. Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Достардың мамандықтары. Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Ali çiftçi. Ayşe satıcı. Mehmet şoför. Ayşe pazarda (на рынке) çalışıyor (работает).",
+          "passage_kk": "Ali çiftçi. Ayşe satıcı. Mehmet şoför. Ayşe pazarda (базарда) çalışıyor (жұмыс істейді).",
           "questions": [
             {
               "question_ru": "Кто работает на рынке (pazarda)?",
+              "question_kk": "Базарда (pazarda) кім жұмыс істейді?",
               "options": [
                 "Айше (Ayşe)",
                 "Али (Ali)",
                 "Мехмет (Mehmet)",
                 "никто"
               ],
+              "options_kk": [
+                "Айше (Ayşe)",
+                "Али (Ali)",
+                "Мехмет (Mehmet)",
+                "ешкім"
+              ],
               "correct_index": 0,
-              "accepted": ["Айше", "Ayşe"]
+              "accepted": [
+                "Айше",
+                "Ayşe"
+              ],
+              "accepted_kk": [
+                "Айше",
+                "Ayşe"
+              ]
             }
           ],
           "explain_ru": "Ayşe satıcı. Ayşe pazarda çalışıyor — Айше продавец, она работает на рынке.",
+          "explain_kk": "Ayşe satıcı. Ayşe pazarda çalışıyor — Айше сатушы, ол базарда жұмыс істейді.",
           "audio": null
         },
         {
@@ -391,10 +593,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «berber»:",
+          "prompt_kk": "«berber» сөзінің аудармасын таңдаңыз:",
           "question_text": "berber",
-          "options": ["парикмахер", "повар", "фермер", "водитель"],
+          "options": [
+            "парикмахер",
+            "повар",
+            "фермер",
+            "водитель"
+          ],
+          "options_kk": [
+            "шаштараз",
+            "аспаз",
+            "фермер",
+            "жүргізуші"
+          ],
           "correct_index": 0,
           "explain_ru": "Berber — парикмахер.",
+          "explain_kk": "Berber — шаштараз.",
           "audio": "tr/2-1/w10.mp3"
         },
         {
@@ -402,10 +617,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Кто приносит чай и еду в ресторане?",
+          "prompt_kk": "Мейрамханада шай мен тамақты кім әкеледі?",
           "question_text": "Bu restoranda çay ve yemek getiriyor (приносит):",
-          "options": ["garson", "polis", "avukat", "çiftçi"],
+          "question_text_kk": "Bu restoranda çay ve yemek getiriyor (әкеледі):",
+          "options": [
+            "garson",
+            "polis",
+            "avukat",
+            "çiftçi"
+          ],
           "correct_index": 0,
           "explain_ru": "Garson — официант.",
+          "explain_kk": "Garson — даяшы.",
           "audio": null
         },
         {
@@ -413,21 +636,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте мини-диалог и ответьте на вопрос:",
+          "prompt_kk": "Шағын диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Merhaba! Benim arkadaşım Ahmet müdür. Sen avukat mısın? — Hayır, ben gazeteciyim. Benim arkadaşım hemşire.",
           "questions": [
             {
               "question_ru": "Кем работает второй собеседник?",
+              "question_kk": "Екінші сұхбаттасушы кім болып жұмыс істейді?",
               "options": [
                 "журналистом (gazeteci)",
                 "директором (müdür)",
                 "адвокатом (avukat)",
                 "медсестрой (hemşire)"
               ],
+              "options_kk": [
+                "журналист (gazeteci)",
+                "директор (müdür)",
+                "адвокат (avukat)",
+                "мейірбике (hemşire)"
+              ],
               "correct_index": 0,
-              "accepted": ["журналистом", "журналист", "gazeteci"]
+              "accepted": [
+                "журналистом",
+                "журналист",
+                "gazeteci"
+              ],
+              "accepted_kk": [
+                "журналист",
+                "gazeteci"
+              ]
             }
           ],
           "explain_ru": "Hayır, ben gazeteciyim — Нет, я журналист.",
+          "explain_kk": "Hayır, ben gazeteciyim — Жоқ, мен журналиспін.",
           "audio": null
         },
         {
@@ -435,11 +675,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните суффикс профессий -cı/-ci/-çı/-çi на примере слова «işçi»:",
+          "prompt_kk": "«işçi» сөзінің мысалында -cı/-ci/-çı/-çi мамандық жұрнағын есте сақтаңыз:",
           "target_text": "işçi",
           "translation_ru": "рабочий",
+          "translation_kk": "жұмысшы",
           "example_text": "Bu adam işçi.",
           "example_ru": "Этот мужчина — рабочий.",
+          "example_kk": "Бұл ер адам — жұмысшы.",
           "explain_ru": "Суффикс -cı/-ci (после глухих согласных -çı/-çi) образует названия профессий: iş → işçi, çift → çiftçi, gazete → gazeteci.",
+          "explain_kk": "-cı/-ci (қатаң дауыссыздардан кейін -çı/-çi) жұрнағы мамандық атауларын жасайды (қазақша -шы/-ші сияқты): iş → işçi, çift → çiftçi, gazete → gazeteci.",
           "audio": "tr/2-1/w07.mp3"
         },
         {
@@ -447,10 +691,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает фраза «Ben aşçıyım»?",
+          "prompt_kk": "«Ben aşçıyım» сөйлемі нені білдіреді?",
           "question_text": "Ben aşçıyım.",
-          "options": ["Я повар.", "Я фермер.", "Я продавец.", "Я адвокат."],
+          "options": [
+            "Я повар.",
+            "Я фермер.",
+            "Я продавец.",
+            "Я адвокат."
+          ],
+          "options_kk": [
+            "Мен аспазбын.",
+            "Мен фермермін.",
+            "Мен сатушымын.",
+            "Мен адвокатпын."
+          ],
           "correct_index": 0,
           "explain_ru": "Aşçı — повар, -yım — личное окончание 1-го лица.",
+          "explain_kk": "Aşçı — аспаз, -yım — 1-жақтың жіктік жалғауы.",
           "audio": null
         },
         {
@@ -458,10 +715,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая пара «профессия — предмет/место» подходит лучше всего?",
+          "prompt_kk": "Қай «мамандық — зат/орын» жұбы ең жақсы сәйкес келеді?",
           "question_text": "şoför ↔ ?",
-          "options": ["araba (машина)", "çorba (суп)", "defter (тетрадь)", "çiçek (цветок)"],
+          "options": [
+            "araba (машина)",
+            "çorba (суп)",
+            "defter (тетрадь)",
+            "çiçek (цветок)"
+          ],
+          "options_kk": [
+            "araba (көлік)",
+            "çorba (сорпа)",
+            "defter (дәптер)",
+            "çiçek (гүл)"
+          ],
           "correct_index": 0,
           "explain_ru": "Şoför — водитель, araba — машина.",
+          "explain_kk": "Şoför — жүргізуші, araba — көлік.",
           "audio": null
         },
         {
@@ -469,10 +739,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму для «Я продавец»:",
+          "prompt_kk": "«Мен сатушымын» үшін дұрыс тұлғаны таңдаңыз:",
           "question_text": "Ben ___ (satıcı)",
-          "options": ["satıcıyım", "satıcım", "satıcıyim", "satıcıyum"],
+          "options": [
+            "satıcıyım",
+            "satıcım",
+            "satıcıyim",
+            "satıcıyum"
+          ],
           "correct_index": 0,
           "explain_ru": "Слово satıcı заканчивается на гласную ı, поэтому добавляется соединительная y + -ım → satıcıyım.",
+          "explain_kk": "satıcı сөзі ı дауыстысына аяқталады, сондықтан дәнекер y + -ım қосылады → satıcıyım.",
           "audio": null
         }
       ]

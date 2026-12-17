@@ -5,6 +5,7 @@
   "order": 11,
   "slug": "3-11-at-the-pharmacy",
   "title_ru": "В аптеке",
+  "title_kk": "Дәріханада",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-11-w01",
       "text": "ilaç",
       "ru": "лекарство",
+      "kk": "дәрі",
       "audio": "tr/3-11/w01.mp3"
     },
     {
       "id": "tr-3-11-w02",
       "text": "eczane",
       "ru": "аптека",
+      "kk": "дәріхана",
       "audio": "tr/3-11/w02.mp3"
     },
     {
       "id": "tr-3-11-w03",
       "text": "eczacı",
       "ru": "фармацевт",
+      "kk": "фармацевт (дәріханашы)",
       "audio": "tr/3-11/w03.mp3"
     },
     {
       "id": "tr-3-11-w04",
       "text": "hap",
       "ru": "таблетка",
+      "kk": "таблетка (дәрі түйірі)",
       "audio": "tr/3-11/w04.mp3"
     },
     {
       "id": "tr-3-11-w05",
       "text": "şurup",
       "ru": "сироп",
+      "kk": "шәрбат (сироп)",
       "audio": "tr/3-11/w05.mp3"
     },
     {
       "id": "tr-3-11-w06",
       "text": "krem",
       "ru": "крем",
+      "kk": "крем (жақпамай)",
       "audio": "tr/3-11/w06.mp3"
     },
     {
       "id": "tr-3-11-w07",
       "text": "reçete",
       "ru": "рецепт",
+      "kk": "рецепт",
       "audio": "tr/3-11/w07.mp3"
     },
     {
       "id": "tr-3-11-w08",
       "text": "günde",
       "ru": "в день",
+      "kk": "күніне",
       "audio": "tr/3-11/w08.mp3"
     },
     {
       "id": "tr-3-11-w09",
       "text": "kez",
       "ru": "раз",
+      "kk": "рет",
       "audio": "tr/3-11/w09.mp3"
     },
     {
       "id": "tr-3-11-w10",
       "text": "yemekten önce",
       "ru": "перед едой",
+      "kk": "тамақтан бұрын",
       "audio": "tr/3-11/w10.mp3"
     },
     {
       "id": "tr-3-11-w11",
       "text": "yemekten sonra",
       "ru": "после еды",
+      "kk": "тамақтан кейін",
       "audio": "tr/3-11/w11.mp3"
     },
     {
       "id": "tr-3-11-w12",
       "text": "iyileşmek",
       "ru": "выздороветь",
+      "kk": "жазылу (сауығу)",
       "audio": "tr/3-11/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Аптекарь (1/2): прочитайте вслух «этикетку» на лекарстве:",
+          "prompt_kk": "Дәріханашы (1/2): дәрінің «жапсырмасын» дауыстап оқыңыз:",
           "target_text": "Günde üç kez, yemekten sonra bir hap.",
           "translation_ru": "Три раза в день, после еды одна таблетка.",
+          "translation_kk": "Күніне үш рет, тамақтан кейін бір таблетка.",
           "explain_ru": "Günde — в день, üç kez — три раза, yemekten sonra — после еды, hap — таблетка.",
+          "explain_kk": "Günde — күніне, üç kez — үш рет, yemekten sonra — тамақтан кейін, hap — таблетка.",
           "audio": "tr/3-11/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Аптекарь (2/2): прочитайте вторую «этикетку» (kaşık — ложка):",
+          "prompt_kk": "Дәріханашы (2/2): екінші «жапсырманы» оқыңыз (kaşık — қасық):",
           "target_text": "Günde iki kez, yemekten önce bir kaşık şurup.",
           "translation_ru": "Два раза в день, перед едой одна ложка сиропа.",
+          "translation_kk": "Күніне екі рет, тамақтан бұрын бір қасық шәрбат (сироп).",
           "explain_ru": "Yemekten önce — перед едой, şurup — сироп, bir kaşık — одна ложка.",
+          "explain_kk": "Yemekten önce — тамақтан бұрын, şurup — шәрбат (сироп), bir kaşık — бір қасық.",
           "audio": "tr/3-11/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы идёте в аптеку за лекарством:",
+          "prompt_kk": "Дәрі алу үшін дәріханаға бара жатқаныңызды айтыңыз:",
           "target_text": "Eczaneye gidiyorum, ilaç alacağım.",
           "translation_ru": "Я иду в аптеку, куплю лекарство.",
+          "translation_kk": "Дәріханаға бара жатырмын, дәрі сатып аламын.",
           "explain_ru": "Eczane — аптека (eczaneye — в аптеку), ilaç — лекарство.",
+          "explain_kk": "Eczane — дәріхана (eczaneye — дәріханаға), ilaç — дәрі.",
           "audio": "tr/3-11/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поздоровайтесь с фармацевтом и покажите рецепт:",
+          "prompt_kk": "Фармацевтпен амандасып, рецептті көрсетіңіз:",
           "target_text": "Merhaba, eczacı hanım. Reçetem burada.",
           "translation_ru": "Здравствуйте, госпожа фармацевт. Мой рецепт здесь.",
+          "translation_kk": "Сәлеметсіз бе, фармацевт ханым. Менің рецептім міне.",
           "explain_ru": "Eczacı — фармацевт, reçete — рецепт (reçetem — мой рецепт).",
+          "explain_kk": "Eczacı — фармацевт, reçete — рецепт (reçetem — менің рецептім).",
           "audio": "tr/3-11/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что нужно использовать крем утром и вечером:",
+          "prompt_kk": "Кремді таңертең және кешке жағу керек екенін айтыңыз:",
           "target_text": "Bu krem sabah ve akşam için.",
           "translation_ru": "Этот крем для утра и вечера.",
+          "translation_kk": "Бұл крем таңертең және кешке арналған.",
           "explain_ru": "Krem — крем, için — для.",
+          "explain_kk": "Krem — крем, için — үшін (арналған).",
           "audio": "tr/3-11/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы хотите быстро выздороветь:",
+          "prompt_kk": "Тез жазылғыңыз келетінін айтыңыз:",
           "target_text": "Çabuk iyileşmek istiyorum.",
           "translation_ru": "Я хочу быстро выздороветь.",
+          "translation_kk": "Тез жазылғым келеді.",
           "explain_ru": "İyileşmek — выздороветь (инфинитив перед глаголом istiyorum — хочу).",
+          "explain_kk": "İyileşmek — жазылу, сауығу (istiyorum «қалаймын» етістігінің алдында тұйық етістік түрінде тұрады).",
           "audio": "tr/3-11/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Уточните у фармацевта, когда принимать это лекарство:",
+          "prompt_kk": "Фармацевтен бұл дәріні қашан ішу керектігін нақтылаңыз:",
           "target_text": "Bu ilaç yemekten önce mi, yemekten sonra mı?",
           "translation_ru": "Это лекарство перед едой или после еды?",
+          "translation_kk": "Бұл дәрі тамақтан бұрын ба, әлде тамақтан кейін бе?",
           "explain_ru": "Yemekten önce — перед едой, yemekten sonra — после еды.",
+          "explain_kk": "Yemekten önce — тамақтан бұрын, yemekten sonra — тамақтан кейін.",
           "audio": "tr/3-11/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, сколько раз в день нужно принимать сироп:",
+          "prompt_kk": "Сиропты күніне неше рет ішу керектігін сұраңыз:",
           "target_text": "Bu şurup günde kaç kez?",
           "translation_ru": "Сколько раз в день этот сироп?",
+          "translation_kk": "Бұл шәрбат (сироп) күніне неше рет?",
           "explain_ru": "Günde kaç kez? — Сколько раз в день?",
+          "explain_kk": "Günde kaç kez? — Күніне неше рет?",
           "audio": "tr/3-11/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Как принимать? Прослушайте аудио и ответьте: сколько раз в день и когда нужно пить лекарство?",
+          "prompt_kk": "Қалай қабылдау керек? Аудионы тыңдап, жауап беріңіз: дәріні күніне неше рет және қашан ішу керек?",
           "transcript": "Bu ilaç günde iki kez. Sabah ve akşam, yemekten sonra bir hap.",
           "options": [
             "Два раза в день, утром и вечером, после еды",
@@ -180,8 +218,15 @@
             "Один раз в день, утром, перед едой",
             "Два раза в день, днём и ночью"
           ],
+          "options_kk": [
+            "Күніне екі рет, таңертең және кешке, тамақтан кейін",
+            "Күніне үш рет, тамақтан бұрын",
+            "Күніне бір рет, таңертең, тамақтан бұрын",
+            "Күніне екі рет, күндіз және түнде"
+          ],
           "correct_index": 0,
           "explain_ru": "Günde iki kez — два раза в день; sabah ve akşam, yemekten sonra — утром и вечером, после еды.",
+          "explain_kk": "Günde iki kez — күніне екі рет; sabah ve akşam, yemekten sonra — таңертең және кешке, тамақтан кейін.",
           "audio": "tr/3-11/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «аптека»:",
+          "prompt_kk": "Тыңдап, «дәріхана» сөзін түрікше жазыңыз:",
           "transcript": "eczane",
-          "accepted": ["eczane"],
+          "accepted": [
+            "eczane"
+          ],
           "explain_ru": "Eczane — аптека.",
+          "explain_kk": "Eczane — дәріхана.",
           "audio": "tr/3-11/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «рецепт»:",
+          "prompt_kk": "Тыңдап, «рецепт» сөзін түрікше жазыңыз:",
           "transcript": "reçete",
-          "accepted": ["reçete"],
+          "accepted": [
+            "reçete"
+          ],
           "explain_ru": "Reçete — рецепт (пишется с ç).",
+          "explain_kk": "Reçete — рецепт (ç әрпімен жазылады).",
           "audio": "tr/3-11/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что посоветовал фармацевт?",
+          "prompt_kk": "Фармацевт не кеңес берді?",
           "transcript": "Eczacı dedi ki: bu şurup yemekten önce, bu krem akşam için.",
           "options": [
             "Сироп — перед едой, крем — на вечер",
@@ -216,8 +270,15 @@
             "Крем — перед едой, сироп — утром",
             "Только таблетки два раза в день"
           ],
+          "options_kk": [
+            "Сироп — тамақтан бұрын, крем — кешке",
+            "Сироп — тамақтан кейін, таблетка — таңертең",
+            "Крем — тамақтан бұрын, сироп — таңертең",
+            "Тек күніне екі рет таблетка"
+          ],
           "correct_index": 0,
           "explain_ru": "Eczacı — фармацевт, şurup yemekten önce — сироп перед едой, krem akşam için — крем на вечер.",
+          "explain_kk": "Eczacı — фармацевт, şurup yemekten önce — сироп тамақтан бұрын, krem akşam için — крем кешке.",
           "audio": "tr/3-11/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «лекарство»:",
+          "prompt_kk": "Тыңдап, «дәрі» сөзін түрікше жазыңыз:",
           "transcript": "ilaç",
-          "accepted": ["ilaç"],
+          "accepted": [
+            "ilaç"
+          ],
           "explain_ru": "İlaç — лекарство (на конце буква ç).",
+          "explain_kk": "İlaç — дәрі (соңында ç әрпі бар).",
           "audio": "tr/3-11/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «выздороветь»:",
+          "prompt_kk": "Тыңдап, «жазылу (сауығу)» сөзін түрікше жазыңыз:",
           "transcript": "iyileşmek",
-          "accepted": ["iyileşmek"],
+          "accepted": [
+            "iyileşmek"
+          ],
           "explain_ru": "İyileşmek — выздороветь (от iyi — хороший).",
+          "explain_kk": "İyileşmek — жазылу, сауығу (iyi — жақсы сөзінен жасалған).",
           "audio": "tr/3-11/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Есть ли у покупателя рецепт?",
+          "prompt_kk": "Сатып алушының рецепті бар ма?",
           "transcript": "Merhaba, bu eczane açık mı? Reçetem var, hap ve şurup almak istiyorum.",
           "options": [
             "Да, у него есть рецепт, он хочет купить таблетки и сироп",
@@ -252,8 +322,15 @@
             "Аптека закрыта",
             "У него есть рецепт только на крем"
           ],
+          "options_kk": [
+            "Иә, рецепті бар, ол таблетка мен сироп сатып алғысы келеді",
+            "Жоқ, рецепті жоқ, тек крем алғысы келеді",
+            "Дәріхана жабық",
+            "Оның тек кремге арналған рецепті бар"
+          ],
           "correct_index": 0,
           "explain_ru": "Reçetem var — У меня есть рецепт; hap ve şurup almak istiyorum — хочу купить таблетки и сироп.",
+          "explain_kk": "Reçetem var — Менің рецептім бар; hap ve şurup almak istiyorum — таблетка мен сироп сатып алғым келеді.",
           "audio": "tr/3-11/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «фармацевт»:",
+          "prompt_kk": "Тыңдап, «фармацевт» сөзін түрікше жазыңыз:",
           "transcript": "eczacı",
-          "accepted": ["eczacı"],
+          "accepted": [
+            "eczacı"
+          ],
           "explain_ru": "Eczacı — фармацевт (на конце гласная ı без точки).",
+          "explain_kk": "Eczacı — фармацевт (соңында нүктесіз ı дауыстысы бар).",
           "audio": "tr/3-11/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите направительный падеж («Я иду в аптеку»): «Eczane___ gidiyorum.»",
+          "prompt_kk": "Барыс септігін толықтырыңыз («Мен дәріханаға бара жатырмын»): «Eczane___ gidiyorum.»",
           "source_text": "Eczane___ gidiyorum.",
-          "accepted": ["eczaneye", "Eczaneye gidiyorum"],
+          "accepted": [
+            "eczaneye",
+            "Eczaneye gidiyorum"
+          ],
           "explain_ru": "Слово eczane оканчивается на гласную переднего ряда e, поэтому присоединяется -ye: eczaneye.",
+          "explain_kk": "Eczane сөзі жіңішке e дауыстысымен аяқталады, сондықтан -ye жалғанады: eczaneye.",
           "audio": null
         },
         {
@@ -285,12 +371,37 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Пары: соедините формы лекарств с их переводом:",
+          "prompt_kk": "Жұптар: дәрі түрлерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hap", "right": "таблетка" },
-            { "left": "şurup", "right": "сироп" },
-            { "left": "krem", "right": "крем" }
+            {
+              "left": "hap",
+              "right": "таблетка"
+            },
+            {
+              "left": "şurup",
+              "right": "сироп"
+            },
+            {
+              "left": "krem",
+              "right": "крем"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hap",
+              "right": "таблетка (дәрі түйірі)"
+            },
+            {
+              "left": "şurup",
+              "right": "шәрбат (сироп)"
+            },
+            {
+              "left": "krem",
+              "right": "крем (жақпамай)"
+            }
           ],
           "explain_ru": "Hap — таблетка, şurup — сироп, krem — крем.",
+          "explain_kk": "Hap — таблетка, şurup — шәрбат (сироп), krem — крем.",
           "audio": null
         },
         {
@@ -298,10 +409,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите фразу «Два раза в день»:",
+          "prompt_kk": "Текшелер: «Күніне екі рет» тіркесін құрастырыңыз:",
           "source_text": "Два раза в день.",
-          "bank": ["günde", "kez", "iki"],
-          "accepted": ["Günde iki kez"],
+          "source_text_kk": "Күніне екі рет.",
+          "bank": [
+            "günde",
+            "kez",
+            "iki"
+          ],
+          "accepted": [
+            "Günde iki kez"
+          ],
           "explain_ru": "Günde iki kez — два раза в день.",
+          "explain_kk": "Günde iki kez — күніне екі рет.",
           "audio": null
         },
         {
@@ -309,13 +429,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова темы «В аптеке» с переводом:",
+          "prompt_kk": "«Дәріханада» тақырыбының сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "eczane", "right": "аптека" },
-            { "left": "eczacı", "right": "фармацевт" },
-            { "left": "reçete", "right": "рецепт" },
-            { "left": "iyileşmek", "right": "выздороветь" }
+            {
+              "left": "eczane",
+              "right": "аптека"
+            },
+            {
+              "left": "eczacı",
+              "right": "фармацевт"
+            },
+            {
+              "left": "reçete",
+              "right": "рецепт"
+            },
+            {
+              "left": "iyileşmek",
+              "right": "выздороветь"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "eczane",
+              "right": "дәріхана"
+            },
+            {
+              "left": "eczacı",
+              "right": "фармацевт (дәріханашы)"
+            },
+            {
+              "left": "reçete",
+              "right": "рецепт"
+            },
+            {
+              "left": "iyileşmek",
+              "right": "жазылу (сауығу)"
+            }
           ],
           "explain_ru": "Eczane — аптека, eczacı — фармацевт, reçete — рецепт, iyileşmek — выздороветь.",
+          "explain_kk": "Eczane — дәріхана, eczacı — фармацевт, reçete — рецепт, iyileşmek — жазылу.",
           "audio": null
         },
         {
@@ -323,10 +475,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Кубики: соберите инструкцию «Одна таблетка после еды»:",
+          "prompt_kk": "Текшелер: «Тамақтан кейін бір таблетка» нұсқаулығын құрастырыңыз:",
           "source_text": "Одна таблетка после еды.",
-          "bank": ["hap", "sonra", "bir", "yemekten"],
-          "accepted": ["Yemekten sonra bir hap", "Bir hap yemekten sonra"],
+          "source_text_kk": "Тамақтан кейін бір таблетка.",
+          "bank": [
+            "hap",
+            "sonra",
+            "bir",
+            "yemekten"
+          ],
+          "accepted": [
+            "Yemekten sonra bir hap",
+            "Bir hap yemekten sonra"
+          ],
           "explain_ru": "Yemekten sonra bir hap — одна таблетка после еды.",
+          "explain_kk": "Yemekten sonra bir hap — тамақтан кейін бір таблетка.",
           "audio": null
         },
         {
@@ -334,9 +497,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: проверьте гармонию гласных в направительном падеже («Я иду в аптеку»):",
+          "prompt_kk": "Қатені түзе: барыс септігіндегі үндестік заңын тексеріңіз («Мен дәріханаға бара жатырмын»):",
           "buggy_text": "Eczaneya gidiyorum.",
-          "accepted": ["Eczaneye gidiyorum."],
+          "accepted": [
+            "Eczaneye gidiyorum."
+          ],
           "explain_ru": "Последняя гласная в слове eczane — передняя (e), поэтому нужен аффикс -ye, а не -ya: Eczaneye gidiyorum.",
+          "explain_kk": "Eczane сөзінің соңғы дауыстысы жіңішке (e), сондықтан -ya емес, -ye жалғауы керек: Eczaneye gidiyorum.",
           "audio": null
         },
         {
@@ -344,9 +511,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «перед едой»:",
+          "prompt_kk": "Түрікше жазыңыз: «тамақтан бұрын»:",
           "source_text": "перед едой",
-          "accepted": ["yemekten önce"],
+          "source_text_kk": "тамақтан бұрын",
+          "accepted": [
+            "yemekten önce"
+          ],
           "explain_ru": "Yemek + -ten (исходный падеж после глухого k) + önce = yemekten önce.",
+          "explain_kk": "Yemek + -ten (қатаң k дыбысынан кейінгі шығыс септігі) + önce = yemekten önce.",
           "audio": null
         },
         {
@@ -354,9 +526,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не связано с аптекой):",
-          "items": ["ilaç", "reçete", "şurup", "bavul"],
+          "prompt_kk": "Артығын табыңыз (дәріханаға қатысы жоқ):",
+          "items": [
+            "ilaç",
+            "reçete",
+            "şurup",
+            "bavul"
+          ],
           "odd_index": 3,
           "explain_ru": "Bavul — чемодан, а ilaç (лекарство), reçete (рецепт) и şurup (сироп) — аптечная лексика.",
+          "explain_kk": "Bavul — чемодан, ал ilaç (дәрі), reçete (рецепт) және şurup (сироп) — дәріхана сөздері.",
           "audio": null
         }
       ]
@@ -368,21 +547,43 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В аптеке. Прочитайте диалог и ответьте на вопрос:",
+          "prompt_kk": "Дәріханада. Диалогты оқып, сұраққа жауап беріңіз:",
           "passage": "— Merhaba, reçeteniz var mı? — Evet, buyurun. — Bu şurup günde üç kez. Bu krem sabah ve akşam. — Teşekkürler.",
           "questions": [
             {
               "question_ru": "Сколько раз в день нужно принимать сироп?",
+              "question_kk": "Сиропты күніне неше рет қабылдау керек?",
               "options": [
                 "три раза (üç kez)",
                 "два раза (iki kez)",
                 "один раз (bir kez)",
                 "только вечером"
               ],
+              "options_kk": [
+                "үш рет (üç kez)",
+                "екі рет (iki kez)",
+                "бір рет (bir kez)",
+                "тек кешке"
+              ],
               "correct_index": 0,
-              "accepted": ["три", "три раза", "3", "üç", "üç kez"]
+              "accepted": [
+                "три",
+                "три раза",
+                "3",
+                "üç",
+                "üç kez"
+              ],
+              "accepted_kk": [
+                "үш",
+                "үш рет",
+                "3",
+                "üç",
+                "üç kez"
+              ]
             }
           ],
           "explain_ru": "Bu şurup günde üç kez — Этот сироп три раза в день.",
+          "explain_kk": "Bu şurup günde üç kez — Бұл сироп күніне үш рет.",
           "audio": null
         },
         {
@@ -390,11 +591,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «iyileşmek»:",
+          "prompt_kk": "«iyileşmek» етістігін есте сақтаңыз:",
           "target_text": "iyileşmek",
           "translation_ru": "выздороветь",
+          "translation_kk": "жазылу (сауығу)",
           "example_text": "İlaç içiyorum, çabuk iyileşeceğim.",
           "example_ru": "Я пью лекарство, скоро выздоровею.",
+          "example_kk": "Дәрі ішіп жүрмін, тез жазыламын.",
           "explain_ru": "Глагол iyileşmek образован от прилагательного iyi (хороший) + суффикс -leş- + -mek.",
+          "explain_kk": "İyileşmek етістігі iyi (жақсы) сын есімінен -leş- + -mek жұрнақтары арқылы жасалған.",
           "audio": "tr/3-11/w12.mp3"
         },
         {
@@ -402,6 +607,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильный перевод фразы «yemekten önce»:",
+          "prompt_kk": "«yemekten önce» тіркесінің дұрыс аудармасын таңдаңыз:",
           "question_text": "yemekten önce",
           "options": [
             "перед едой",
@@ -409,8 +615,15 @@
             "во время еды",
             "без еды"
           ],
+          "options_kk": [
+            "тамақтан бұрын",
+            "тамақтан кейін",
+            "тамақ кезінде",
+            "тамақсыз"
+          ],
           "correct_index": 0,
           "explain_ru": "Önce — до, перед; sonra — после. Yemekten önce — перед едой.",
+          "explain_kk": "Önce — бұрын, дейін; sonra — кейін. Yemekten önce — тамақтан бұрын.",
           "audio": "tr/3-11/w10.mp3"
         },
         {
@@ -418,10 +631,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Кто работает в аптеке (eczane)?",
+          "prompt_kk": "Дәріханада (eczane) кім жұмыс істейді?",
           "question_text": "Eczanede kim çalışıyor?",
-          "options": ["eczacı", "berber", "aşçı", "garson"],
+          "options": [
+            "eczacı",
+            "berber",
+            "aşçı",
+            "garson"
+          ],
           "correct_index": 0,
           "explain_ru": "Eczacı — фармацевт, он работает в аптеке (eczane).",
+          "explain_kk": "Eczacı — фармацевт, ол дәріханада (eczane) жұмыс істейді.",
           "audio": null
         },
         {
@@ -429,6 +649,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «günde iki kez»?",
+          "prompt_kk": "«günde iki kez» нені білдіреді?",
           "question_text": "günde iki kez",
           "options": [
             "два раза в день",
@@ -436,8 +657,15 @@
             "через два дня",
             "дважды в неделю"
           ],
+          "options_kk": [
+            "күніне екі рет",
+            "қатарынан екі күн",
+            "екі күннен кейін",
+            "аптасына екі рет"
+          ],
           "correct_index": 0,
           "explain_ru": "Günde — в день, iki — два, kez — раз.",
+          "explain_kk": "Günde — күніне, iki — екі, kez — рет.",
           "audio": null
         },
         {
@@ -445,21 +673,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку фармацевта и ответьте на вопрос:",
+          "prompt_kk": "Фармацевттің жазбасын оқып, сұраққа жауап беріңіз:",
           "passage": "Ali'nin ateşi var. Eczacı ona bir ilaç ve bir hap verdi. İlaç yemekten sonra, günde iki kez içilecek (будет приниматься).",
+          "passage_kk": "Ali'nin ateşi var. Eczacı ona bir ilaç ve bir hap verdi. İlaç yemekten sonra, günde iki kez içilecek (ішіледі / қабылданады).",
           "questions": [
             {
               "question_ru": "Когда Али нужно принимать лекарство?",
+              "question_kk": "Әли дәріні қашан ішуі керек?",
               "options": [
                 "после еды, два раза в день",
                 "перед едой, три раза в день",
                 "только один раз вечером",
                 "перед сном"
               ],
+              "options_kk": [
+                "тамақтан кейін, күніне екі рет",
+                "тамақтан бұрын, күніне үш рет",
+                "тек кешке бір рет",
+                "ұйықтар алдында"
+              ],
               "correct_index": 0,
-              "accepted": ["после еды", "после еды, два раза в день", "yemekten sonra"]
+              "accepted": [
+                "после еды",
+                "после еды, два раза в день",
+                "yemekten sonra"
+              ],
+              "accepted_kk": [
+                "тамақтан кейін",
+                "тамақтан кейін, күніне екі рет",
+                "yemekten sonra"
+              ]
             }
           ],
           "explain_ru": "İlaç yemekten sonra, günde iki kez — лекарство после еды, два раза в день.",
+          "explain_kk": "İlaç yemekten sonra, günde iki kez — дәрі тамақтан кейін, күніне екі рет.",
           "audio": null
         },
         {
@@ -467,10 +714,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «reçete»:",
+          "prompt_kk": "«reçete» сөзінің аудармасын таңдаңыз:",
           "question_text": "reçete",
-          "options": ["рецепт", "таблетка", "аптека", "крем"],
+          "options": [
+            "рецепт",
+            "таблетка",
+            "аптека",
+            "крем"
+          ],
+          "options_kk": [
+            "рецепт",
+            "таблетка",
+            "дәріхана",
+            "крем"
+          ],
           "correct_index": 0,
           "explain_ru": "Reçete — рецепт врача.",
+          "explain_kk": "Reçete — дәрігердің рецепті.",
           "audio": "tr/3-11/w07.mp3"
         },
         {
@@ -478,6 +738,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что нужно купить, если врач выписал «krem» и «hap»?",
+          "prompt_kk": "Дәрігер «krem» мен «hap» жазып берсе, не сатып алу керек?",
           "question_text": "krem ve hap",
           "options": [
             "крем и таблетки",
@@ -485,8 +746,15 @@
             "рецепт и сироп",
             "таблетки и воду"
           ],
+          "options_kk": [
+            "крем және таблетка",
+            "сироп және дәрі",
+            "рецепт және сироп",
+            "таблетка және су"
+          ],
           "correct_index": 0,
           "explain_ru": "Krem — крем, hap — таблетка.",
+          "explain_kk": "Krem — крем, hap — таблетка.",
           "audio": null
         }
       ]

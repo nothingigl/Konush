@@ -5,6 +5,7 @@
   "order": 12,
   "slug": "3-12-describe-where-you-live",
   "title_ru": "Где вы живёте",
+  "title_kk": "Қайда тұрасыз",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-12-w01",
       "text": "living room",
       "ru": "гостиная",
+      "kk": "қонақ бөлме",
       "audio": "en/3-12/w01.mp3"
     },
     {
       "id": "en-3-12-w02",
       "text": "bedroom",
       "ru": "спальня",
+      "kk": "жатын бөлме",
       "audio": "en/3-12/w02.mp3"
     },
     {
       "id": "en-3-12-w03",
       "text": "balcony",
       "ru": "балкон",
+      "kk": "балкон",
       "audio": "en/3-12/w03.mp3"
     },
     {
       "id": "en-3-12-w04",
       "text": "garden",
       "ru": "сад",
+      "kk": "бақ",
       "audio": "en/3-12/w04.mp3"
     },
     {
       "id": "en-3-12-w05",
       "text": "window",
       "ru": "окно",
+      "kk": "терезе",
       "audio": "en/3-12/w05.mp3"
     },
     {
       "id": "en-3-12-w06",
       "text": "wall",
       "ru": "стена",
+      "kk": "қабырға",
       "audio": "en/3-12/w06.mp3"
     },
     {
       "id": "en-3-12-w07",
       "text": "roof",
       "ru": "крыша",
+      "kk": "шатыр",
       "audio": "en/3-12/w07.mp3"
     },
     {
       "id": "en-3-12-w08",
       "text": "ceiling",
       "ru": "потолок",
+      "kk": "төбе",
       "audio": "en/3-12/w08.mp3"
     },
     {
       "id": "en-3-12-w09",
       "text": "curtains",
       "ru": "шторы",
+      "kk": "перделер",
       "audio": "en/3-12/w09.mp3"
     },
     {
       "id": "en-3-12-w10",
       "text": "carpet",
       "ru": "ковёр",
+      "kk": "кілем",
       "audio": "en/3-12/w10.mp3"
     },
     {
       "id": "en-3-12-w11",
       "text": "lamp",
       "ru": "лампа",
+      "kk": "шам",
       "audio": "en/3-12/w11.mp3"
     },
     {
       "id": "en-3-12-w12",
       "text": "spacious",
       "ru": "просторный",
+      "kk": "кең",
       "audio": "en/3-12/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой дом (1/2): расскажите о своей квартире:",
+          "prompt_kk": "Менің үйім (1/2): пәтеріңіз туралы айтыңыз:",
           "target_text": "I live in an apartment. It has a living room, a bedroom and a balcony.",
           "translation_ru": "Я живу в квартире. В ней есть гостиная, спальня и балкон.",
+          "translation_kk": "Мен пәтерде тұрамын. Онда қонақ бөлме, жатын бөлме және балкон бар.",
           "explain_ru": "Living room — гостиная, bedroom — спальня, balcony — балкон.",
+          "explain_kk": "Living room — қонақ бөлме, bedroom — жатын бөлме, balcony — балкон.",
           "audio": "en/3-12/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой дом (2/2): опишите гостиную и пол:",
+          "prompt_kk": "Менің үйім (2/2): қонақ бөлме мен еденді сипаттаңыз:",
           "target_text": "The living room is spacious. There is a carpet on the floor.",
           "translation_ru": "Гостиная просторная. На полу лежит ковёр.",
+          "translation_kk": "Қонақ бөлме кең. Еденде кілем жатыр.",
           "explain_ru": "Spacious — просторный; There is a carpet on the floor — На полу есть ковёр.",
+          "explain_kk": "Spacious — кең; There is a carpet on the floor — Еденде кілем төселген.",
           "audio": "en/3-12/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у дома есть зелёный сад и красная крыша:",
+          "prompt_kk": "Үйдің жасыл бағы мен қызыл шатыры бар екенін айтыңыз:",
           "target_text": "Our house has a green garden and a red roof.",
           "translation_ru": "У нашего дома есть зелёный сад и красная крыша.",
+          "translation_kk": "Біздің үйіміздің жасыл бағы мен қызыл шатыры бар.",
           "explain_ru": "Garden — сад, roof — крыша.",
+          "explain_kk": "Garden — бақ, roof — шатыр.",
           "audio": "en/3-12/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что на потолке есть большая лампа:",
+          "prompt_kk": "Төбеде үлкен шам бар екенін айтыңыз:",
           "target_text": "There is a big lamp on the ceiling.",
           "translation_ru": "На потолке есть большая лампа.",
+          "translation_kk": "Төбеде үлкен шам бар.",
           "explain_ru": "Lamp — лампа, ceiling — потолок.",
+          "explain_kk": "Lamp — шам, ceiling — төбе.",
           "audio": "en/3-12/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите белые шторы на большом окне:",
+          "prompt_kk": "Үлкен терезедегі ақ перделерді сипаттаңыз:",
           "target_text": "The white curtains are on the big window.",
           "translation_ru": "Белые шторы висят на большом окне.",
+          "translation_kk": "Үлкен терезеде ақ перделер ілулі тұр.",
           "explain_ru": "Curtains — шторы (множественное число, глагол are); window — окно.",
+          "explain_kk": "Curtains — перделер (көпше түр, are етістігі); window — терезе.",
           "audio": "en/3-12/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что на стене висит красивая картина:",
+          "prompt_kk": "Қабырғада әдемі сурет ілулі тұрғанын айтыңыз:",
           "target_text": "There is a nice picture on the wall.",
           "translation_ru": "На стене висит красивая картина.",
+          "translation_kk": "Қабырғада әдемі сурет ілулі тұр.",
           "explain_ru": "On the wall — на стене.",
+          "explain_kk": "On the wall — қабырғада.",
           "audio": "en/3-12/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша спальня уютная и в ней есть балкон:",
+          "prompt_kk": "Жатын бөлмеңіз жайлы және онда балкон бар екенін айтыңыз:",
           "target_text": "My bedroom is cozy, and it has a small balcony.",
           "translation_ru": "Моя спальня уютная, и в ней есть маленький балкон.",
+          "translation_kk": "Менің жатын бөлмем жайлы, әрі онда шағын балкон бар.",
           "explain_ru": "Cozy — уютный, bedroom — спальня, balcony — балкон.",
+          "explain_kk": "Cozy — жайлы, bedroom — жатын бөлме, balcony — балкон.",
           "audio": "en/3-12/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что потолок высокий, и комната просторная:",
+          "prompt_kk": "Төбесі биік, бөлме кең екенін айтыңыз:",
           "target_text": "The ceiling is high, and the room is spacious.",
           "translation_ru": "Потолок высокий, и комната просторная.",
+          "translation_kk": "Төбесі биік, және бөлме кең.",
           "explain_ru": "Ceiling — потолок, spacious — просторный.",
+          "explain_kk": "Ceiling — төбе, spacious — кең.",
           "audio": "en/3-12/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Дом с садом (1/2): прослушайте скрипт и ответьте, где находится спальня:",
+          "prompt_kk": "Бағы бар үй (1/2): аудионы тыңдап, жатын бөлме қайда орналасқанын таңдаңыз:",
           "transcript": "The house has a garden and a big roof. The bedroom is on the second floor. There are curtains on the windows.",
           "options": [
             "на втором этаже",
@@ -180,8 +218,15 @@
             "на третьем этаже",
             "в саду"
           ],
+          "options_kk": [
+            "екінші қабатта",
+            "бірінші қабатта",
+            "үшінші қабатта",
+            "бақта"
+          ],
           "correct_index": 0,
           "explain_ru": "The bedroom is on the second floor — Спальня на втором этаже.",
+          "explain_kk": "The bedroom is on the second floor — Жатын бөлме екінші қабатта.",
           "audio": "en/3-12/ls-01.mp3"
         },
         {
@@ -189,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Дом с садом (2/2): что висит на окнах?",
+          "prompt_kk": "Бағы бар үй (2/2): терезелерде не ілулі тұр?",
           "transcript": "The house has a garden and a big roof. The bedroom is on the second floor. There are curtains on the windows.",
-          "options": ["шторы", "лампы", "ковры", "цветы"],
+          "options": [
+            "шторы",
+            "лампы",
+            "ковры",
+            "цветы"
+          ],
+          "options_kk": [
+            "перделер",
+            "шамдар",
+            "кілемдер",
+            "гүлдер"
+          ],
           "correct_index": 0,
           "explain_ru": "There are curtains on the windows — На окнах шторы.",
+          "explain_kk": "There are curtains on the windows — Терезелерде перделер бар.",
           "audio": "en/3-12/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть в просторной гостиной?",
+          "prompt_kk": "Кең қонақ бөлмеде не бар?",
           "transcript": "Our living room is spacious. There is a blue carpet and a tall lamp near the sofa.",
           "options": [
             "синий ковёр и высокая лампа",
@@ -207,8 +266,15 @@
             "сад и крыша",
             "большой балкон и стол"
           ],
+          "options_kk": [
+            "көк кілем мен биік шам",
+            "төсек пен перделер",
+            "бақ пен шатыр",
+            "үлкен балкон мен үстел"
+          ],
           "correct_index": 0,
           "explain_ru": "A blue carpet and a tall lamp — синий ковёр и высокая лампа.",
+          "explain_kk": "A blue carpet and a tall lamp — көк кілем және биік шам.",
           "audio": "en/3-12/ls-03.mp3"
         },
         {
@@ -216,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где говорящий сидит вечером?",
+          "prompt_kk": "Сөйлеуші кешке қайда отырады?",
           "transcript": "In the evening I sit on the balcony and look at the garden.",
-          "options": ["на балконе", "на крыше", "на кухне", "в офисе"],
+          "options": [
+            "на балконе",
+            "на крыше",
+            "на кухне",
+            "в офисе"
+          ],
+          "options_kk": [
+            "балконда",
+            "шатырда",
+            "асүйде",
+            "кеңседе"
+          ],
           "correct_index": 0,
           "explain_ru": "Sit on the balcony — сидеть на балконе.",
+          "explain_kk": "Sit on the balcony — балконда отыру.",
           "audio": "en/3-12/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что находится на стене и на потолке?",
+          "prompt_kk": "Қабырғада және төбеде не орналасқан?",
           "transcript": "There is a big map on the wall and a white lamp on the ceiling.",
           "options": [
             "большая карта на стене и белая лампа на потолке",
@@ -234,8 +314,15 @@
             "окно на стене и сад на крыше",
             "диван у стены и кровать на балконе"
           ],
+          "options_kk": [
+            "қабырғада үлкен карта және төбеде ақ шам",
+            "қабырғада перде және төбеде кілем",
+            "қабырғада терезе және шатырда бақ",
+            "қабырға жанында диван және балконда төсек"
+          ],
           "correct_index": 0,
           "explain_ru": "Map on the wall — карта на стене; white lamp on the ceiling — белая лампа на потолке.",
+          "explain_kk": "Map on the wall — қабырғадағы карта; white lamp on the ceiling — төбедегі ақ шам.",
           "audio": "en/3-12/ls-05.mp3"
         },
         {
@@ -243,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая крыша у старого дома?",
+          "prompt_kk": "Ескі үйдің шатыры қандай түсті?",
           "transcript": "The old house has a brown roof and two big windows.",
-          "options": ["коричневая", "синяя", "белая", "зелёная"],
+          "options": [
+            "коричневая",
+            "синяя",
+            "белая",
+            "зелёная"
+          ],
+          "options_kk": [
+            "қоңыр",
+            "көк",
+            "ақ",
+            "жасыл"
+          ],
           "correct_index": 0,
           "explain_ru": "A brown roof — коричневая крыша.",
+          "explain_kk": "A brown roof — қоңыр шатыр.",
           "audio": "en/3-12/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Сара купила для спальни?",
+          "prompt_kk": "Сара жатын бөлмесіне не сатып алды?",
           "transcript": "Sara bought new curtains and a warm carpet for her bedroom.",
           "options": [
             "новые шторы и тёплый ковёр",
@@ -261,8 +362,15 @@
             "карту и стол",
             "цветы для балкона"
           ],
+          "options_kk": [
+            "жаңа перделер мен жылы кілем",
+            "үлкен шам мен диван",
+            "карта мен үстел",
+            "балконға арналған гүлдер"
+          ],
           "correct_index": 0,
           "explain_ru": "New curtains and a warm carpet — новые шторы и тёплый ковёр.",
+          "explain_kk": "New curtains and a warm carpet — жаңа перделер мен жылы кілем.",
           "audio": "en/3-12/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "The balcony is small.",
-          "accepted": ["The balcony is small."],
+          "accepted": [
+            "The balcony is small."
+          ],
           "explain_ru": "The balcony is small — Балкон маленький.",
+          "explain_kk": "The balcony is small — Балкон кішкентай.",
           "audio": "en/3-12/ls-08.mp3"
         }
       ]
@@ -284,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Предлоги (1/2): впишите предлог «на» (картина на стене):",
+          "prompt_kk": "Предлогтар (1/2): «үстінде / -да» предлогын жазыңыз (қабырғадағы сурет):",
           "source_text": "The picture is ___ the wall.",
-          "accepted": ["on"],
+          "accepted": [
+            "on"
+          ],
           "explain_ru": "Для поверхности используется предлог on: on the wall — на стене.",
+          "explain_kk": "Беткі жазықтық үшін on предлогы қолданылады: on the wall — қабырғада.",
           "audio": null
         },
         {
@@ -294,9 +410,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Предлоги (2/2): впишите предлог «под» (кот под кроватью):",
+          "prompt_kk": "Предлогтар (2/2): «астында» предлогын жазыңыз (мысық төсектің астында):",
           "source_text": "The cat is ___ the bed.",
-          "accepted": ["under"],
+          "accepted": [
+            "under"
+          ],
           "explain_ru": "Under означает «под»: under the bed — под кроватью.",
+          "explain_kk": "Under «астында» дегенді білдіреді: under the bed — төсектің астында.",
           "audio": null
         },
         {
@@ -304,10 +424,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Балкон маленький»:",
+          "prompt_kk": "Текшелер: «Балкон кішкентай» сөйлемін құрастырыңыз:",
           "source_text": "Балкон маленький.",
-          "bank": ["is", "the", "balcony", "small"],
-          "accepted": ["The balcony is small"],
+          "source_text_kk": "Балкон кішкентай.",
+          "bank": [
+            "is",
+            "the",
+            "balcony",
+            "small"
+          ],
+          "accepted": [
+            "The balcony is small"
+          ],
           "explain_ru": "Порядок слов: The balcony + is + small.",
+          "explain_kk": "Сөз тәртібі: The balcony + is + small.",
           "audio": null
         },
         {
@@ -315,9 +445,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в конструкции there is / there are:",
+          "prompt_kk": "there is / there are құрылымындағы қатені түзетіңіз:",
           "buggy_text": "There is two windows.",
-          "accepted": ["There are two windows."],
+          "accepted": [
+            "There are two windows."
+          ],
           "explain_ru": "Со множественным числом (two windows) используется There are.",
+          "explain_kk": "Көпше түрмен (two windows) There are қолданылады.",
           "audio": null
         },
         {
@@ -325,13 +459,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините части дома и комнаты с переводом:",
+          "prompt_kk": "Үйдің бөліктері мен бөлмелерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "living room", "right": "гостиная" },
-            { "left": "bedroom", "right": "спальня" },
-            { "left": "ceiling", "right": "потолок" },
-            { "left": "roof", "right": "крыша" }
+            {
+              "left": "living room",
+              "right": "гостиная"
+            },
+            {
+              "left": "bedroom",
+              "right": "спальня"
+            },
+            {
+              "left": "ceiling",
+              "right": "потолок"
+            },
+            {
+              "left": "roof",
+              "right": "крыша"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "living room",
+              "right": "қонақ бөлме"
+            },
+            {
+              "left": "bedroom",
+              "right": "жатын бөлме"
+            },
+            {
+              "left": "ceiling",
+              "right": "төбе"
+            },
+            {
+              "left": "roof",
+              "right": "шатыр"
+            }
           ],
           "explain_ru": "Living room — гостиная, bedroom — спальня, ceiling — потолок, roof — крыша.",
+          "explain_kk": "Living room — қонақ бөлме, bedroom — жатын бөлме, ceiling — төбе, roof — шатыр.",
           "audio": null
         },
         {
@@ -339,13 +505,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы интерьера и описание с переводом:",
+          "prompt_kk": "Интерьер заттары мен сипаттамасын аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "curtains", "right": "шторы" },
-            { "left": "carpet", "right": "ковёр" },
-            { "left": "lamp", "right": "лампа" },
-            { "left": "spacious", "right": "просторный" }
+            {
+              "left": "curtains",
+              "right": "шторы"
+            },
+            {
+              "left": "carpet",
+              "right": "ковёр"
+            },
+            {
+              "left": "lamp",
+              "right": "лампа"
+            },
+            {
+              "left": "spacious",
+              "right": "просторный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "curtains",
+              "right": "перделер"
+            },
+            {
+              "left": "carpet",
+              "right": "кілем"
+            },
+            {
+              "left": "lamp",
+              "right": "шам"
+            },
+            {
+              "left": "spacious",
+              "right": "кең"
+            }
           ],
           "explain_ru": "Curtains — шторы, carpet — ковёр, lamp — лампа, spacious — просторный.",
+          "explain_kk": "Curtains — перделер, carpet — кілем, lamp — шам, spacious — кең.",
           "audio": null
         },
         {
@@ -353,10 +551,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Гостиная просторная»:",
+          "prompt_kk": "«Қонақ бөлме кең» сөйлемін құрастырыңыз:",
           "source_text": "Гостиная просторная.",
-          "bank": ["living", "room", "the", "spacious", "is"],
-          "accepted": ["The living room is spacious"],
+          "source_text_kk": "Қонақ бөлме кең.",
+          "bank": [
+            "living",
+            "room",
+            "the",
+            "spacious",
+            "is"
+          ],
+          "accepted": [
+            "The living room is spacious"
+          ],
           "explain_ru": "The living room (гостиная) + is + spacious (просторная).",
+          "explain_kk": "The living room (қонақ бөлме) + is + spacious (кең).",
           "audio": null
         },
         {
@@ -364,9 +573,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «сад»:",
+          "prompt_kk": "«Бақ» сөзін ағылшынша жазыңыз:",
           "source_text": "сад",
-          "accepted": ["garden"],
+          "source_text_kk": "бақ",
+          "accepted": [
+            "garden"
+          ],
           "explain_ru": "Garden — сад.",
+          "explain_kk": "Garden — бақ.",
           "audio": null
         }
       ]
@@ -378,32 +592,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Наша квартира: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Біздің пәтер: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Our apartment is small but cozy. The living room has a sofa and a lamp. The bedroom has a window and curtains.",
           "questions": [
             {
               "question_ru": "Что есть в гостиной?",
+              "question_kk": "Қонақ бөлмеде не бар?",
               "options": [
                 "диван и лампа",
                 "окно и шторы",
                 "кровать и ковёр",
                 "сад и балкон"
               ],
+              "options_kk": [
+                "диван мен шам",
+                "терезе мен перде",
+                "төсек пен кілем",
+                "бақ пен балкон"
+              ],
               "correct_index": 0,
-              "accepted": ["диван и лампа", "a sofa and a lamp"]
+              "accepted": [
+                "диван и лампа",
+                "a sofa and a lamp"
+              ],
+              "accepted_kk": [
+                "диван мен шам",
+                "a sofa and a lamp"
+              ]
             },
             {
               "question_ru": "Что есть в спальне?",
+              "question_kk": "Жатын бөлмеде не бар?",
               "options": [
                 "окно и шторы",
                 "диван и лампа",
                 "крыша и потолок",
                 "стол и стул"
               ],
+              "options_kk": [
+                "терезе мен перде",
+                "диван мен шам",
+                "шатыр мен төбе",
+                "үстел мен орындық"
+              ],
               "correct_index": 0,
-              "accepted": ["окно и шторы", "a window and curtains"]
+              "accepted": [
+                "окно и шторы",
+                "a window and curtains"
+              ],
+              "accepted_kk": [
+                "терезе мен перде",
+                "a window and curtains"
+              ]
             }
           ],
           "explain_ru": "The living room has a sofa and a lamp — В гостиной диван и лампа; The bedroom has a window and curtains — В спальне окно и шторы.",
+          "explain_kk": "The living room has a sofa and a lamp — Қонақ бөлмеде диван мен шам бар; The bedroom has a window and curtains — Жатын бөлмеде терезе мен перде бар.",
           "audio": null
         },
         {
@@ -411,10 +655,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «ceiling»:",
+          "prompt_kk": "«ceiling» сөзінің аудармасын таңдаңыз:",
           "question_text": "ceiling",
-          "options": ["потолок", "крыша", "стена", "окно"],
+          "options": [
+            "потолок",
+            "крыша",
+            "стена",
+            "окно"
+          ],
+          "options_kk": [
+            "төбе",
+            "шатыр",
+            "қабырға",
+            "терезе"
+          ],
           "correct_index": 0,
           "explain_ru": "Ceiling — потолок.",
+          "explain_kk": "Ceiling — төбе.",
           "audio": null
         },
         {
@@ -422,10 +679,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «roof»:",
+          "prompt_kk": "«roof» сөзінің аудармасын таңдаңыз:",
           "question_text": "roof",
-          "options": ["крыша", "потолок", "балкон", "сад"],
+          "options": [
+            "крыша",
+            "потолок",
+            "балкон",
+            "сад"
+          ],
+          "options_kk": [
+            "шатыр",
+            "төбе",
+            "балкон",
+            "бақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Roof — крыша.",
+          "explain_kk": "Roof — шатыр.",
           "audio": null
         },
         {
@@ -433,10 +703,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «carpet»:",
+          "prompt_kk": "«carpet» сөзінің аудармасын таңдаңыз:",
           "question_text": "carpet",
-          "options": ["ковёр", "шторы", "лампа", "стена"],
+          "options": [
+            "ковёр",
+            "шторы",
+            "лампа",
+            "стена"
+          ],
+          "options_kk": [
+            "кілем",
+            "перделер",
+            "шам",
+            "қабырға"
+          ],
           "correct_index": 0,
           "explain_ru": "Carpet — ковёр.",
+          "explain_kk": "Carpet — кілем.",
           "audio": null
         },
         {
@@ -444,10 +727,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «wall»:",
+          "prompt_kk": "«wall» сөзінің аудармасын таңдаңыз:",
           "question_text": "wall",
-          "options": ["стена", "окно", "балкон", "спальня"],
+          "options": [
+            "стена",
+            "окно",
+            "балкон",
+            "спальня"
+          ],
+          "options_kk": [
+            "қабырға",
+            "терезе",
+            "балкон",
+            "жатын бөлме"
+          ],
           "correct_index": 0,
           "explain_ru": "Wall — стена.",
+          "explain_kk": "Wall — қабырға.",
           "audio": null
         },
         {
@@ -455,10 +751,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «spacious»:",
+          "prompt_kk": "«spacious» сөзінің аудармасын таңдаңыз:",
           "question_text": "spacious",
-          "options": ["просторный", "уютный", "маленький", "шумный"],
+          "options": [
+            "просторный",
+            "уютный",
+            "маленький",
+            "шумный"
+          ],
+          "options_kk": [
+            "кең",
+            "жайлы",
+            "кішкентай",
+            "шулы"
+          ],
           "correct_index": 0,
           "explain_ru": "Spacious — просторный.",
+          "explain_kk": "Spacious — кең.",
           "audio": null
         },
         {
@@ -466,9 +775,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не относится к дому):",
-          "items": ["window", "wall", "roof", "banana"],
+          "prompt_kk": "Артық сөзді табыңыз (үйге қатысы жоқ):",
+          "items": [
+            "window",
+            "wall",
+            "roof",
+            "banana"
+          ],
           "odd_index": 3,
           "explain_ru": "Banana — «банан» (фрукт), а window, wall и roof — части дома.",
+          "explain_kk": "Banana — «банан» (жеміс), ал window, wall және roof — үйдің бөліктері.",
           "audio": null
         },
         {
@@ -476,21 +792,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание дома Пола и ответьте на вопрос:",
+          "prompt_kk": "Полдың үйінің сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Paul lives in a spacious house with a garden. There is a red carpet in the living room, a lamp on the desk, and a balcony upstairs.",
           "questions": [
             {
               "question_ru": "Что находится наверху в доме Пола?",
+              "question_kk": "Полдың үйінде жоғарыда не орналасқан?",
               "options": [
                 "балкон",
                 "сад",
                 "гостиная",
                 "кухня"
               ],
+              "options_kk": [
+                "балкон",
+                "бақ",
+                "қонақ бөлме",
+                "асүй"
+              ],
               "correct_index": 0,
-              "accepted": ["балкон", "a balcony"]
+              "accepted": [
+                "балкон",
+                "a balcony"
+              ],
+              "accepted_kk": [
+                "балкон",
+                "a balcony"
+              ]
             }
           ],
           "explain_ru": "And a balcony upstairs — и балкон наверху.",
+          "explain_kk": "And a balcony upstairs — және жоғарыда балкон бар.",
           "audio": null
         }
       ]

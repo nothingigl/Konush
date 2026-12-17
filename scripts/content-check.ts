@@ -14,7 +14,7 @@ const ROOT_DIR = process.cwd();
 const CONTENT_SRC_DIR = path.join(ROOT_DIR, 'content-src');
 const CONTENT_DIR = path.join(ROOT_DIR, 'content');
 const PUBLIC_AUDIO_DIR = path.join(ROOT_DIR, 'public', 'audio');
-const MAX_UNIT_JSON_BYTES = 40 * 1024; // 40 KB ceiling per unit JSON
+const MAX_UNIT_JSON_BYTES = 60 * 1024; // 60 KB ceiling per bilingual (ru+kk) unit JSON
 
 /**
  * Approved Russian translation clarifications explicitly logged in docs/CONTENT_CHANGELOG.md.

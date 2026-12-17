@@ -5,6 +5,7 @@
   "order": 26,
   "slug": "2-26-organize-a-trip",
   "title_ru": "Организуйте поездку",
+  "title_kk": "Сапарды ұйымдастырыңыз",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-26-w01",
       "text": "plan",
       "ru": "планировать",
+      "kk": "жоспарлау",
       "audio": "en/2-26/w01.mp3"
     },
     {
       "id": "en-2-26-w02",
       "text": "book",
       "ru": "бронировать",
+      "kk": "брондау",
       "audio": "en/2-26/w02.mp3"
     },
     {
       "id": "en-2-26-w03",
       "text": "route",
       "ru": "маршрут",
+      "kk": "бағыт",
       "audio": "en/2-26/w03.mp3"
     },
     {
       "id": "en-2-26-w04",
       "text": "destination",
       "ru": "пункт назначения",
+      "kk": "баратын жер",
       "audio": "en/2-26/w04.mp3"
     },
     {
       "id": "en-2-26-w05",
       "text": "rent",
       "ru": "арендовать",
+      "kk": "жалға алу",
       "audio": "en/2-26/w05.mp3"
     },
     {
       "id": "en-2-26-w06",
       "text": "guide",
       "ru": "гид",
+      "kk": "гид",
       "audio": "en/2-26/w06.mp3"
     },
     {
       "id": "en-2-26-w07",
       "text": "visa",
       "ru": "виза",
+      "kk": "виза",
       "audio": "en/2-26/w07.mp3"
     },
     {
       "id": "en-2-26-w08",
       "text": "insurance",
       "ru": "страховка",
+      "kk": "сақтандыру",
       "audio": "en/2-26/w08.mp3"
     },
     {
       "id": "en-2-26-w09",
       "text": "itinerary",
       "ru": "программа поездки",
+      "kk": "сапар бағдарламасы",
       "audio": "en/2-26/w09.mp3"
     },
     {
       "id": "en-2-26-w10",
       "text": "budget",
       "ru": "бюджет",
+      "kk": "бюджет",
       "audio": "en/2-26/w10.mp3"
     },
     {
       "id": "en-2-26-w11",
       "text": "adventure",
       "ru": "приключение",
+      "kk": "шытырман оқиға",
       "audio": "en/2-26/w11.mp3"
     },
     {
       "id": "en-2-26-w12",
       "text": "depart",
       "ru": "отправляться",
+      "kk": "жолға шығу",
       "audio": "en/2-26/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Планирую поездку (1/2): расскажите о планах, брони отеля и аренде машины:",
+          "prompt_kk": "Сапарды жоспарлаймын (1/2): жоспарларыңыз, қонақүй брондау және көлік жалға алу туралы айтып беріңіз:",
           "target_text": "I plan a trip to Turkey. I book a hotel and rent a car.",
           "translation_ru": "Я планирую поездку в Турцию. Я бронирую отель и арендую машину.",
+          "translation_kk": "Мен Түркияға сапар жоспарлап жүрмін. Қонақүй брондаймын және көлік жалға аламын.",
           "explain_ru": "Book как глагол означает «бронировать»; rent — арендовать.",
+          "explain_kk": "Book етістік ретінде «брондау» дегенді білдіреді; rent — жалға алу.",
           "audio": "en/2-26/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Планирую поездку (2/2): скажите про бюджет и желание приключений:",
+          "prompt_kk": "Сапарды жоспарлаймын (2/2): бюджет пен шытырман оқиғаларға деген құштарлық туралы айтыңыз:",
           "target_text": "My budget is small, but I want an adventure.",
           "translation_ru": "Мой бюджет небольшой, но я хочу приключений.",
+          "translation_kk": "Менің бюджетім шағын, бірақ шытырман оқиғаларды қалаймын.",
           "explain_ru": "Budget — бюджет; перед словом adventure на гласный ставится артикль an.",
+          "explain_kk": "Budget — бюджет; дауысты дыбыстан басталатын adventure сөзінің алдында an артиклі қойылады.",
           "audio": "en/2-26/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите пункт назначения вашей поездки:",
+          "prompt_kk": "Сапарыңыздың баратын жерін атаңыз:",
           "target_text": "Our destination is a small island.",
           "translation_ru": "Наш пункт назначения — маленький остров.",
+          "translation_kk": "Біздің баратын жеріміз — кішкентай арал.",
           "explain_ru": "Destination — пункт назначения.",
+          "explain_kk": "Destination — баратын жер, межелі орын.",
           "audio": "en/2-26/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про маршрут на карте и ранний отъезд:",
+          "prompt_kk": "Картадағы бағыт пен ерте жолға шығу туралы айтыңыз:",
           "target_text": "The route is on the map. We depart early.",
           "translation_ru": "Маршрут на карте. Мы отправляемся рано.",
+          "translation_kk": "Бағыт картада көрсетілген. Біз ерте жолға шығамыз.",
           "explain_ru": "Route — маршрут; depart — отправляться, уезжать.",
+          "explain_kk": "Route — бағыт; depart — жолға шығу, аттану.",
           "audio": "en/2-26/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, нужны ли виза и страховка для этой поездки:",
+          "prompt_kk": "Бұл сапарға виза мен сақтандыру қажет пе деп сұраңыз:",
           "target_text": "Do I need a visa and insurance for this trip?",
           "translation_ru": "Мне нужны виза и страховка для этой поездки?",
+          "translation_kk": "Бұл сапар үшін маған виза мен сақтандыру керек пе?",
           "explain_ru": "Visa — виза (исчисляемое: a visa); insurance — страховка (неисчисляемое).",
+          "explain_kk": "Visa — виза (саналатын: a visa); insurance — сақтандыру (саналмайтын).",
           "audio": "en/2-26/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у гида есть программа поездки на три дня:",
+          "prompt_kk": "Гидте үш күнге арналған сапар бағдарламасы бар екенін айтыңыз:",
           "target_text": "Our guide has a good itinerary for three days.",
           "translation_ru": "У нашего гида хорошая программа поездки на три дня.",
+          "translation_kk": "Біздің гидте үш күнге арналған жақсы сапар бағдарламасы бар.",
           "explain_ru": "Guide — гид; itinerary — программа поездки, маршрут по дням.",
+          "explain_kk": "Guide — гид; itinerary — сапар бағдарламасы, күндер бойынша бағыт.",
           "audio": "en/2-26/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы сегодня планируете маршрут и бронируете билеты:",
+          "prompt_kk": "Бүгін бағытты жоспарлап, билеттерді брондайтыныңызды айтыңыз:",
           "target_text": "We plan the route and book the tickets today.",
           "translation_ru": "Сегодня мы планируем маршрут и бронируем билеты.",
+          "translation_kk": "Бүгін біз бағытты жоспарлап, билеттерді брондаймыз.",
           "explain_ru": "Plan the route — планировать маршрут; book the tickets — бронировать билеты.",
+          "explain_kk": "Plan the route — бағытты жоспарлау; book the tickets — билеттерді брондау.",
           "audio": "en/2-26/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, можно ли арендовать машину в аэропорту:",
+          "prompt_kk": "Әуежайда көлік жалға алуға бола ма деп сұраңыз:",
           "target_text": "Can we rent a car at the airport?",
           "translation_ru": "Можем ли мы арендовать машину в аэропорту?",
+          "translation_kk": "Біз әуежайда көлік жалға ала аламыз ба?",
           "explain_ru": "Rent a car — арендовать машину; at the airport — в аэропорту.",
+          "explain_kk": "Rent a car — көлік жалға алу; at the airport — әуежайда.",
           "audio": "en/2-26/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Отъезд (1/2): прослушайте запись и ответьте, когда отъезд:",
+          "prompt_kk": "Жолға шығу (1/2): жазбаны тыңдап, жолға қашан шығатынына жауап беріңіз:",
           "transcript": "We depart on Monday. The route is long. We have a guide and a visa.",
-          "options": ["в понедельник", "во вторник", "в пятницу", "в субботу"],
+          "options": [
+            "в понедельник",
+            "во вторник",
+            "в пятницу",
+            "в субботу"
+          ],
+          "options_kk": [
+            "дүйсенбіде",
+            "сейсенбіде",
+            "жұмада",
+            "сенбіде"
+          ],
           "correct_index": 0,
           "explain_ru": "We depart on Monday — Мы отправляемся в понедельник.",
+          "explain_kk": "We depart on Monday — Біз дүйсенбіде жолға шығамыз.",
           "audio": "en/2-26/ls-01.mp3"
         },
         {
@@ -184,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Отъезд (2/2): что есть у путешественников?",
+          "prompt_kk": "Жолға шығу (2/2): саяхатшыларда не бар?",
           "transcript": "We depart on Monday. The route is long. We have a guide and a visa.",
           "options": [
             "гид и виза",
@@ -191,8 +242,15 @@
             "машина и билет",
             "отель и страховка"
           ],
+          "options_kk": [
+            "гид және виза",
+            "чемодан және карта",
+            "көлік және билет",
+            "қонақүй және сақтандыру"
+          ],
           "correct_index": 0,
           "explain_ru": "We have a guide and a visa — У нас есть гид и виза.",
+          "explain_kk": "We have a guide and a visa — Бізде гид және виза бар.",
           "audio": "en/2-26/ls-02.mp3"
         },
         {
@@ -200,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой пункт назначения у героев?",
+          "prompt_kk": "Кейіпкерлердің баратын жері қай ел?",
           "transcript": "Our destination is Germany. We need a visa and insurance.",
-          "options": ["Германия", "Турция", "Англия", "США"],
+          "options": [
+            "Германия",
+            "Турция",
+            "Англия",
+            "США"
+          ],
+          "options_kk": [
+            "Германия",
+            "Түркия",
+            "Англия",
+            "АҚШ"
+          ],
           "correct_index": 0,
           "explain_ru": "Our destination is Germany — Наш пункт назначения — Германия.",
+          "explain_kk": "Our destination is Germany — Біздің баратын жеріміз — Германия.",
           "audio": "en/2-26/ls-03.mp3"
         },
         {
@@ -211,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда Анна записывает программу поездки (writes — пишет)?",
+          "prompt_kk": "Анна сапар бағдарламасын қайда жазады (writes — жазады)?",
           "transcript": "Anna plans a big adventure. She writes the itinerary in her notebook.",
-          "options": ["в тетрадь", "в телефон", "на карту", "в паспорт"],
+          "options": [
+            "в тетрадь",
+            "в телефон",
+            "на карту",
+            "в паспорт"
+          ],
+          "options_kk": [
+            "дәптерге",
+            "телефонға",
+            "картаға",
+            "төлқұжатқа"
+          ],
           "correct_index": 0,
           "explain_ru": "In her notebook — в своей тетради.",
+          "explain_kk": "In her notebook — өзінің дәптеріне.",
           "audio": "en/2-26/ls-04.mp3"
         },
         {
@@ -222,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему герои бронируют дешёвый отель и едут на автобусе?",
+          "prompt_kk": "Кейіпкерлер неге арзан қонақүй брондап, автобуспен барады?",
           "transcript": "Our budget is small, so we book a cheap hotel and take the bus.",
           "options": [
             "у них небольшой бюджет",
@@ -229,8 +314,15 @@
             "все поезда заняты",
             "у них нет визы"
           ],
+          "options_kk": [
+            "олардың бюджеті шағын",
+            "олар автобустарды жақсы көреді",
+            "барлық пойыздар бос емес",
+            "оларда виза жоқ"
+          ],
           "correct_index": 0,
           "explain_ru": "Our budget is small — Наш бюджет небольшой.",
+          "explain_kk": "Our budget is small — Біздің бюджетіміз шағын.",
           "audio": "en/2-26/ls-05.mp3"
         },
         {
@@ -238,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что герои делают в аэропорту?",
+          "prompt_kk": "Кейіпкерлер әуежайда не істейді?",
           "transcript": "At the airport we rent a car and go to the resort.",
           "options": [
             "арендуют машину",
@@ -245,8 +338,15 @@
             "встречают гида",
             "идут в ресторан"
           ],
+          "options_kk": [
+            "көлік жалға алады",
+            "кәдесыйлар сатып алады",
+            "гидті қарсы алады",
+            "мейрамханаға барады"
+          ],
           "correct_index": 0,
           "explain_ru": "We rent a car — Мы арендуем машину.",
+          "explain_kk": "We rent a car — Біз көлік жалға аламыз.",
           "audio": "en/2-26/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть у гида для экскурсии по старому городу?",
+          "prompt_kk": "Гидте ескі қала бойынша экскурсияға арналған не бар?",
           "transcript": "The guide has the map and the itinerary for the old town.",
           "options": [
             "карта и программа поездки",
@@ -261,8 +362,15 @@
             "ключи и багаж",
             "виза и страховка"
           ],
+          "options_kk": [
+            "карта және сапар бағдарламасы",
+            "билеттер мен төлқұжаттар",
+            "кілттер мен жүк",
+            "виза және сақтандыру"
+          ],
           "correct_index": 0,
           "explain_ru": "The map and the itinerary — карта и программа поездки.",
+          "explain_kk": "The map and the itinerary — карта және сапар бағдарламасы.",
           "audio": "en/2-26/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "We depart on Monday.",
-          "accepted": ["We depart on Monday."],
+          "accepted": [
+            "We depart on Monday."
+          ],
           "explain_ru": "We depart on Monday — Мы отправляемся в понедельник.",
+          "explain_kk": "We depart on Monday — Біз дүйсенбіде жолға шығамыз.",
           "audio": "en/2-26/ls-08.mp3"
         }
       ]
@@ -284,9 +396,21 @@
           "type": "order_items",
           "origin": "source",
           "prompt_ru": "Порядок: расставьте этапы подготовки к поездке в логическом порядке:",
-          "items_shuffled": ["depart", "pack", "plan", "book"],
-          "correct_order": ["plan", "book", "pack", "depart"],
+          "prompt_kk": "Реттілік: сапарға дайындық кезеңдерін логикалық ретпен орналастырыңыз:",
+          "items_shuffled": [
+            "depart",
+            "pack",
+            "plan",
+            "book"
+          ],
+          "correct_order": [
+            "plan",
+            "book",
+            "pack",
+            "depart"
+          ],
           "explain_ru": "Сначала планируем (plan), потом бронируем (book), собираем вещи (pack) и отправляемся (depart).",
+          "explain_kk": "Алдымен жоспарлаймыз (plan), содан кейін брондаймыз (book), заттарды жинаймыз (pack) және жолға шығамыз (depart).",
           "audio": null
         },
         {
@@ -294,10 +418,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я бронирую отель»:",
+          "prompt_kk": "Текшелер: «Мен қонақүй брондаймын» сөйлемін құрастырыңыз:",
           "source_text": "Я бронирую отель.",
-          "bank": ["book", "I", "hotel", "a"],
-          "accepted": ["I book a hotel"],
+          "source_text_kk": "Мен қонақүй брондаймын.",
+          "bank": [
+            "book",
+            "I",
+            "hotel",
+            "a"
+          ],
+          "accepted": [
+            "I book a hotel"
+          ],
           "explain_ru": "I book a hotel — Я бронирую отель.",
+          "explain_kk": "I book a hotel — Мен қонақүй брондаймын.",
           "audio": null
         },
         {
@@ -305,9 +439,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите ошибку в числе существительного и напишите верно:",
+          "prompt_kk": "Қатені түзет: зат есімнің санындағы қатені тауып, дұрыс жазыңыз:",
           "buggy_text": "I need a visas.",
-          "accepted": ["I need a visa."],
+          "accepted": [
+            "I need a visa."
+          ],
           "explain_ru": "С артиклем a существительное используется в единственном числе: a visa.",
+          "explain_kk": "a артиклімен зат есім жекеше түрде қолданылады: a visa.",
           "audio": null
         },
         {
@@ -315,13 +453,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о маршруте с переводом:",
+          "prompt_kk": "Бағыт туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "route", "right": "маршрут" },
-            { "left": "destination", "right": "пункт назначения" },
-            { "left": "guide", "right": "гид" },
-            { "left": "itinerary", "right": "программа поездки" }
+            {
+              "left": "route",
+              "right": "маршрут"
+            },
+            {
+              "left": "destination",
+              "right": "пункт назначения"
+            },
+            {
+              "left": "guide",
+              "right": "гид"
+            },
+            {
+              "left": "itinerary",
+              "right": "программа поездки"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "route",
+              "right": "бағыт"
+            },
+            {
+              "left": "destination",
+              "right": "баратын жер"
+            },
+            {
+              "left": "guide",
+              "right": "гид"
+            },
+            {
+              "left": "itinerary",
+              "right": "сапар бағдарламасы"
+            }
           ],
           "explain_ru": "Route — маршрут, destination — пункт назначения, guide — гид, itinerary — программа поездки.",
+          "explain_kk": "Route — бағыт, destination — баратын жер, guide — гид, itinerary — сапар бағдарламасы.",
           "audio": null
         },
         {
@@ -329,13 +499,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова об организации поездки с переводом:",
+          "prompt_kk": "Сапарды ұйымдастыру туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "insurance", "right": "страховка" },
-            { "left": "budget", "right": "бюджет" },
-            { "left": "adventure", "right": "приключение" },
-            { "left": "rent", "right": "арендовать" }
+            {
+              "left": "insurance",
+              "right": "страховка"
+            },
+            {
+              "left": "budget",
+              "right": "бюджет"
+            },
+            {
+              "left": "adventure",
+              "right": "приключение"
+            },
+            {
+              "left": "rent",
+              "right": "арендовать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "insurance",
+              "right": "сақтандыру"
+            },
+            {
+              "left": "budget",
+              "right": "бюджет"
+            },
+            {
+              "left": "adventure",
+              "right": "шытырман оқиға"
+            },
+            {
+              "left": "rent",
+              "right": "жалға алу"
+            }
           ],
           "explain_ru": "Insurance — страховка, budget — бюджет, adventure — приключение, rent — арендовать.",
+          "explain_kk": "Insurance — сақтандыру, budget — бюджет, adventure — шытырман оқиға, rent — жалға алу.",
           "audio": null
         },
         {
@@ -343,10 +545,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Мы планируем поездку»:",
+          "prompt_kk": "«Біз сапар жоспарлаймыз» сөйлемін құрастырыңыз:",
           "source_text": "Мы планируем поездку.",
-          "bank": ["plan", "we", "trip", "a"],
-          "accepted": ["We plan a trip"],
+          "source_text_kk": "Біз сапар жоспарлаймыз.",
+          "bank": [
+            "plan",
+            "we",
+            "trip",
+            "a"
+          ],
+          "accepted": [
+            "We plan a trip"
+          ],
           "explain_ru": "We plan a trip — Мы планируем поездку.",
+          "explain_kk": "We plan a trip — Біз сапар жоспарлаймыз.",
           "audio": null
         },
         {
@@ -354,9 +566,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "He book a single room.",
-          "accepted": ["He books a single room."],
+          "accepted": [
+            "He books a single room."
+          ],
           "explain_ru": "После he к глаголу добавляется окончание -s: He books a single room.",
+          "explain_kk": "He есімдігінен кейін етістікке -s жалғанады: He books a single room.",
           "audio": null
         },
         {
@@ -364,9 +580,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите пропущенное слово «страховка» по-английски:",
+          "prompt_kk": "Қалып қойған «сақтандыру» сөзін ағылшынша толықтырыңыз:",
           "source_text": "We need ___ for the trip. (страховка)",
-          "accepted": ["insurance"],
+          "source_text_kk": "We need ___ for the trip. (сақтандыру)",
+          "accepted": [
+            "insurance"
+          ],
           "explain_ru": "Insurance — страховка.",
+          "explain_kk": "Insurance — сақтандыру.",
           "audio": null
         }
       ]
@@ -378,27 +599,64 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Программа: прочитайте план поездки и ответьте на вопросы:",
+          "prompt_kk": "Бағдарлама: сапар жоспарын оқып, сұрақтарға жауап беріңіз:",
           "passage": "Day 1: city tour. Day 2: museum. Day 3: beach. The budget is 300 dollars. We have insurance.",
           "questions": [
             {
               "question_ru": "В какой день запланирован пляж?",
-              "options": ["в 3-й день", "в 1-й день", "во 2-й день", "в 4-й день"],
+              "question_kk": "Жағажай қай күнге жоспарланған?",
+              "options": [
+                "в 3-й день",
+                "в 1-й день",
+                "во 2-й день",
+                "в 4-й день"
+              ],
+              "options_kk": [
+                "3-күнге",
+                "1-күнге",
+                "2-күнге",
+                "4-күнге"
+              ],
               "correct_index": 0,
-              "accepted": ["в 3-й день", "в 3-й", "3"]
+              "accepted": [
+                "в 3-й день",
+                "в 3-й",
+                "3"
+              ],
+              "accepted_kk": [
+                "3-күнге",
+                "3-күні",
+                "3"
+              ]
             },
             {
               "question_ru": "Какой бюджет поездки?",
+              "question_kk": "Сапардың бюджеті қандай?",
               "options": [
                 "300 долларов",
                 "100 долларов",
                 "500 долларов",
                 "200 долларов"
               ],
+              "options_kk": [
+                "300 доллар",
+                "100 доллар",
+                "500 доллар",
+                "200 доллар"
+              ],
               "correct_index": 0,
-              "accepted": ["300 долларов", "300"]
+              "accepted": [
+                "300 долларов",
+                "300"
+              ],
+              "accepted_kk": [
+                "300 доллар",
+                "300"
+              ]
             }
           ],
           "explain_ru": "Day 3: beach — День 3: пляж; The budget is 300 dollars — Бюджет 300 долларов.",
+          "explain_kk": "Day 3: beach — 3-күн: жағажай; The budget is 300 dollars — Бюджет 300 доллар.",
           "audio": null
         },
         {
@@ -406,10 +664,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «destination»:",
+          "prompt_kk": "«destination» сөзінің аудармасын таңдаңыз:",
           "question_text": "destination",
-          "options": ["пункт назначения", "программа поездки", "страховка", "маршрут"],
+          "options": [
+            "пункт назначения",
+            "программа поездки",
+            "страховка",
+            "маршрут"
+          ],
+          "options_kk": [
+            "баратын жер",
+            "сапар бағдарламасы",
+            "сақтандыру",
+            "бағыт"
+          ],
           "correct_index": 0,
           "explain_ru": "Destination — пункт назначения.",
+          "explain_kk": "Destination — баратын жер.",
           "audio": null
         },
         {
@@ -417,10 +688,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «itinerary»:",
+          "prompt_kk": "«itinerary» сөзінің аудармасын таңдаңыз:",
           "question_text": "itinerary",
-          "options": ["программа поездки", "бюджет", "приключение", "виза"],
+          "options": [
+            "программа поездки",
+            "бюджет",
+            "приключение",
+            "виза"
+          ],
+          "options_kk": [
+            "сапар бағдарламасы",
+            "бюджет",
+            "шытырман оқиға",
+            "виза"
+          ],
           "correct_index": 0,
           "explain_ru": "Itinerary — программа поездки, подробный план маршрута.",
+          "explain_kk": "Itinerary — сапар бағдарламасы, бағыттың егжей-тегжейлі жоспары.",
           "audio": null
         },
         {
@@ -428,10 +712,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «insurance»:",
+          "prompt_kk": "«insurance» сөзінің аудармасын таңдаңыз:",
           "question_text": "insurance",
-          "options": ["страховка", "виза", "гид", "бюджет"],
+          "options": [
+            "страховка",
+            "виза",
+            "гид",
+            "бюджет"
+          ],
+          "options_kk": [
+            "сақтандыру",
+            "виза",
+            "гид",
+            "бюджет"
+          ],
           "correct_index": 0,
           "explain_ru": "Insurance — страховка.",
+          "explain_kk": "Insurance — сақтандыру.",
           "audio": null
         },
         {
@@ -439,10 +736,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «adventure»:",
+          "prompt_kk": "«adventure» сөзінің аудармасын таңдаңыз:",
           "question_text": "adventure",
-          "options": ["приключение", "отпуск", "маршрут", "экскурсия"],
+          "options": [
+            "приключение",
+            "отпуск",
+            "маршрут",
+            "экскурсия"
+          ],
+          "options_kk": [
+            "шытырман оқиға",
+            "демалыс",
+            "бағыт",
+            "экскурсия"
+          ],
           "correct_index": 0,
           "explain_ru": "Adventure — приключение.",
+          "explain_kk": "Adventure — шытырман оқиға.",
           "audio": null
         },
         {
@@ -450,10 +760,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «depart»:",
+          "prompt_kk": "«depart» етістігінің аудармасын таңдаңыз:",
           "question_text": "depart",
-          "options": ["отправляться", "прибывать", "бронировать", "арендовать"],
+          "options": [
+            "отправляться",
+            "прибывать",
+            "бронировать",
+            "арендовать"
+          ],
+          "options_kk": [
+            "жолға шығу",
+            "келу",
+            "брондау",
+            "жалға алу"
+          ],
           "correct_index": 0,
           "explain_ru": "Depart — отправляться (антоним к arrive — прибывать).",
+          "explain_kk": "Depart — жолға шығу (arrive — келу сөзінің антонимі).",
           "audio": null
         },
         {
@@ -461,10 +784,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «route»:",
+          "prompt_kk": "«route» сөзінің аудармасын таңдаңыз:",
           "question_text": "route",
-          "options": ["маршрут", "билет", "багаж", "поездка"],
+          "options": [
+            "маршрут",
+            "билет",
+            "багаж",
+            "поездка"
+          ],
+          "options_kk": [
+            "бағыт",
+            "билет",
+            "жүк",
+            "сапар"
+          ],
           "correct_index": 0,
           "explain_ru": "Route — маршрут.",
+          "explain_kk": "Route — бағыт.",
           "audio": null
         },
         {
@@ -472,16 +808,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий текст о поездке Тома и ответьте на вопрос:",
+          "prompt_kk": "Томның сапары туралы қысқа мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Tom plans a trip to England. His destination is a famous city. He has a visa, insurance and a small budget. On Monday he departs from the airport and wants a nice adventure.",
           "questions": [
             {
               "question_ru": "В какую страну Том планирует поездку?",
-              "options": ["в Англию", "в Германию", "в Турцию", "в США"],
+              "question_kk": "Том қай елге сапар жоспарлайды?",
+              "options": [
+                "в Англию",
+                "в Германию",
+                "в Турцию",
+                "в США"
+              ],
+              "options_kk": [
+                "Англияға",
+                "Германияға",
+                "Түркияға",
+                "АҚШ-қа"
+              ],
               "correct_index": 0,
-              "accepted": ["в Англию", "Англия", "England"]
+              "accepted": [
+                "в Англию",
+                "Англия",
+                "England"
+              ],
+              "accepted_kk": [
+                "Англияға",
+                "Англия",
+                "England"
+              ]
             }
           ],
           "explain_ru": "Tom plans a trip to England — Том планирует поездку в Англию.",
+          "explain_kk": "Tom plans a trip to England — Том Англияға сапар жоспарлайды.",
           "audio": null
         }
       ]

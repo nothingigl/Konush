@@ -5,6 +5,7 @@
   "order": 10,
   "slug": "1-boss-cafe",
   "title_ru": "Босс: «Кафе»",
+  "title_kk": "Босс: «Дәмхана»",
   "character": "kemal",
   "boss": true,
   "words": [],
@@ -16,9 +17,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Босс-заказ (1/2): вслух закажите как вежливый гость в кафе:",
+          "prompt_kk": "Босс-тапсырыс (1/2): дәмханадағы сыпайы қонақ ретінде дауыстап тапсырыс беріңіз:",
           "target_text": "Çay, ekmek ve peynir lütfen. Teşekkürler!",
           "translation_ru": "Чай, хлеб и сыр, пожалуйста. Спасибо!",
+          "translation_kk": "Шай, нан және ірімшік, өтінемін. Рахмет!",
           "explain_ru": "Сочетает лексику юнитов 1.1 (Еда) и 1.2 (Вежливые фразы).",
+          "explain_kk": "1.1 (Тағам) және 1.2 (Сыпайы тіркестер) юниттерінің сөздігін біріктіреді.",
           "audio": "tr/1-boss/sp-01.mp3"
         },
         {
@@ -26,9 +30,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Босс-заказ (2/2): попросите воду и соль:",
+          "prompt_kk": "Босс-тапсырыс (2/2): су мен тұз сұраңыз:",
           "target_text": "Su ve tuz lütfen.",
           "translation_ru": "Воду и соль, пожалуйста.",
+          "translation_kk": "Су мен тұз, өтінемін.",
           "explain_ru": "Su — вода, tuz — соль.",
+          "explain_kk": "Su — су, tuz — тұз.",
           "audio": "tr/1-boss/sp-02.mp3"
         },
         {
@@ -36,9 +43,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поприветствуйте официанта и закажите завтрак",
+          "prompt_kk": "Даяшымен амандасып, таңғы асқа тапсырыс беріңіз",
           "target_text": "Günaydın! Kahvaltı lütfen. Peynir, yumurta ve sıcak çay istiyorum.",
           "translation_ru": "Доброе утро! Завтрак, пожалуйста. Я хочу сыр, яйцо и горячий чай.",
+          "translation_kk": "Қайырлы таң! Таңғы ас, өтінемін. Ірімшік, жұмыртқа және ыстық шай қалаймын.",
           "explain_ru": "Повторяем юниты 1.1, 1.2, 1.4 и 1.8.",
+          "explain_kk": "1.1, 1.2, 1.4 және 1.8-юниттерді қайталаймыз.",
           "audio": "tr/1-boss/sp-03.mp3"
         },
         {
@@ -46,9 +56,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите о своих вещах на столике в кафе:",
+          "prompt_kk": "Дәмханадағы үстелдегі өз заттарыңыз туралы айтыңыз:",
           "target_text": "Bu benim telefonum, bu benim cüzdanım ve bu benim anahtarım.",
           "translation_ru": "Это мой телефон, это мой кошелёк и это мой ключ.",
+          "translation_kk": "Бұл менің телефоным, бұл менің әмияным және бұл менің кілтім.",
           "explain_ru": "Повторяем юниты 1.5 и 1.9 (принадлежность).",
+          "explain_kk": "1.5 және 1.9-юниттерді (тәуелдік) қайталаймыз.",
           "audio": "tr/1-boss/sp-04.mp3"
         }
       ]
@@ -60,6 +73,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Прослушайте аудио: что нового у друга?",
+          "prompt_kk": "Аудионы тыңдаңыз: досының несі жаңа?",
           "transcript": "Merhaba! Bu benim arkadaşım. Onun gözlüğü yeni. Çok güzel!",
           "options": [
             "очки (gözlüğü)",
@@ -67,8 +81,15 @@
             "часы (saati)",
             "машина (arabası)"
           ],
+          "options_kk": [
+            "көзілдірігі (gözlüğü)",
+            "әмияны (cüzdanı)",
+            "сағаты (saati)",
+            "көлігі (arabası)"
+          ],
           "correct_index": 0,
           "explain_ru": "Onun gözlüğü yeni — Его/её очки новые.",
+          "explain_kk": "Onun gözlüğü yeni — Оның көзілдірігі жаңа.",
           "audio": "tr/1-boss/ls-01.mp3"
         },
         {
@@ -76,6 +97,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что заказали гости за соседним столиком?",
+          "prompt_kk": "Көрші үстелдегі қонақтар неге тапсырыс берді?",
           "transcript": "Biz kahve, süt ve yumurta istiyoruz.",
           "options": [
             "кофе, молоко и яйцо",
@@ -83,8 +105,15 @@
             "воду, хлеб и соль",
             "яблоко и апельсин"
           ],
+          "options_kk": [
+            "кофе, сүт және жұмыртқа",
+            "шай, балық және күріш",
+            "су, нан және тұз",
+            "алма және апельсин"
+          ],
           "correct_index": 0,
           "explain_ru": "Kahve (кофе), süt (молоко) ve yumurta (яйцо).",
+          "explain_kk": "Kahve (кофе), süt (сүт) ve yumurta (жұмыртқа).",
           "audio": "tr/1-boss/ls-02.mp3"
         },
         {
@@ -92,9 +121,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-турецки: «Спасибо! — Не за что!»",
+          "prompt_kk": "Тыңдап, «Рахмет! — Оқасы жоқ!» тіркесін түрікше жазыңыз:",
           "transcript": "Teşekkürler! Rica ederim!",
-          "accepted": ["Teşekkürler! Rica ederim!"],
+          "accepted": [
+            "Teşekkürler! Rica ederim!"
+          ],
           "explain_ru": "Teşekkürler — спасибо, rica ederim — не за что.",
+          "explain_kk": "Teşekkürler — рахмет, rica ederim — оқасы жоқ.",
           "audio": "tr/1-boss/ls-03.mp3"
         },
         {
@@ -102,6 +135,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает гость у входа в кафе?",
+          "prompt_kk": "Дәмхананың кіреберісінде қонақ не істеп жатыр?",
           "transcript": "Ben kapıyı açıyorum ve menüyü okuyorum.",
           "options": [
             "Открывает дверь и читает меню",
@@ -109,8 +143,15 @@
             "Пьёт горячий чай",
             "Зовет кошку и собаку"
           ],
+          "options_kk": [
+            "Есікті ашып, мәзірді оқиды",
+            "Есікті жауып, кілтті алады",
+            "Ыстық шай ішеді",
+            "Мысық пен итті шақырады"
+          ],
           "correct_index": 0,
           "explain_ru": "Kapıyı açıyorum — я открываю дверь (винительный падеж из юнита 1.5).",
+          "explain_kk": "Kapıyı açıyorum — есікті ашамын (1.5-юниттегі табыс септігі).",
           "audio": "tr/1-boss/ls-04.mp3"
         }
       ]
@@ -122,9 +163,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на турецкий (1/2): «Мои яблоки большие.»",
+          "prompt_kk": "Түрікшеге аударыңыз (1/2): «Менің алмаларым үлкен.»",
           "source_text": "Мои яблоки большие.",
-          "accepted": ["Elmalarım büyük.", "Benim elmalarım büyük."],
+          "source_text_kk": "Менің алмаларым үлкен.",
+          "accepted": [
+            "Elmalarım büyük.",
+            "Benim elmalarım büyük."
+          ],
           "explain_ru": "Elma + -lar (мн. ч.) + -ım (мои) = Elmalarım büyük.",
+          "explain_kk": "Elma + -lar (көпше) + -ım (менің) = Elmalarım büyük.",
           "audio": null
         },
         {
@@ -132,9 +179,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на турецкий (2/2): «Это не твоя собака.»",
+          "prompt_kk": "Түрікшеге аударыңыз (2/2): «Бұл сенің итің емес.»",
           "source_text": "Это не твоя собака.",
-          "accepted": ["Bu senin köpeğin değil."],
+          "source_text_kk": "Бұл сенің итің емес.",
+          "accepted": [
+            "Bu senin köpeğin değil."
+          ],
           "explain_ru": "Köpek + -in (твоя, с переходом k → ğ) = senin köpeğin; отрицание değil в конце.",
+          "explain_kk": "Köpek + -in (сенің, k → ğ ұяңдауымен) = senin köpeğin; болымсыз değil сөйлем соңында.",
           "audio": null
         },
         {
@@ -142,10 +194,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я беру книгу и открываю тетрадь»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Мен кітапты аламын және дәптерді ашамын»",
           "source_text": "Я беру книгу и открываю тетрадь.",
-          "bank": ["açıyorum", "kitabı", "alıyorum", "ve", "defteri"],
-          "accepted": ["Kitabı alıyorum ve defteri açıyorum"],
+          "source_text_kk": "Мен кітапты аламын және дәптерді ашамын.",
+          "bank": [
+            "açıyorum",
+            "kitabı",
+            "alıyorum",
+            "ve",
+            "defteri"
+          ],
+          "accepted": [
+            "Kitabı alıyorum ve defteri açıyorum"
+          ],
           "explain_ru": "Винительный падеж из юнита 1.5: kitabı, defteri.",
+          "explain_kk": "1.5-юниттегі табыс септігі: kitabı, defteri.",
           "audio": null
         },
         {
@@ -153,9 +216,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз",
           "buggy_text": "Üç bardaklar dolu değil, boş.",
-          "accepted": ["Üç bardak dolu değil, boş."],
+          "accepted": [
+            "Üç bardak dolu değil, boş."
+          ],
           "explain_ru": "После числительного üç существительное остаётся в единственном числе: üç bardak.",
+          "explain_kk": "üç сан есімінен кейін зат есім жекеше түрде қалады: üç bardak.",
           "audio": null
         }
       ]
@@ -167,21 +234,35 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Прочитайте отзыв о кафе и ответьте на вопрос (fiyatlar — цены, masa — стол):",
+          "prompt_kk": "Дәмхана туралы пікірді оқып, сұраққа жауап беріңіз (fiyatlar — бағалар, masa — үстел):",
           "passage": "Bu restoranda çorba sıcak ve lezzetli. Masa temiz. Fiyatlar ucuz.",
           "questions": [
             {
               "question_ru": "Какая здесь еда, стол и цены?",
+              "question_kk": "Мұндағы тағам, үстел және бағалар қандай?",
               "options": [
                 "суп горячий и вкусный, стол чистый, цены дешёвые",
                 "суп холодный, стол грязный, цены дорогие",
                 "суп горячий, но стол грязный и цены высокие",
                 "суп невкусный, стол пустой, цены средние"
               ],
+              "options_kk": [
+                "сорпа ыстық және дәмді, үстел таза, бағалар арзан",
+                "сорпа суық, үстел кір, бағалар қымбат",
+                "сорпа ыстық, бірақ үстел кір және бағалар жоғары",
+                "сорпа дәмсіз, үстел бос, бағалар орташа"
+              ],
               "correct_index": 0,
-              "accepted": ["суп горячий и вкусный, стол чистый, цены дешёвые"]
+              "accepted": [
+                "суп горячий и вкусный, стол чистый, цены дешёвые"
+              ],
+              "accepted_kk": [
+                "сорпа ыстық және дәмді, үстел таза, бағалар арзан"
+              ]
             }
           ],
           "explain_ru": "Çorba sıcak ve lezzetli (суп горячий и вкусный), masa temiz (стол чистый), fiyatlar ucuz (цены дешёвые).",
+          "explain_kk": "Çorba sıcak ve lezzetli (сорпа ыстық және дәмді), masa temiz (үстел таза), fiyatlar ucuz (бағалар арзан).",
           "audio": null
         },
         {
@@ -189,21 +270,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте сцену у кафе и ответьте на вопрос:",
+          "prompt_kk": "Дәмхана жанындағы көріністі оқып, сұраққа жауап беріңіз:",
           "passage": "Parkta büyük ağaçlar ve güzel çiçekler var. Çocuklar kediyi ve köpeği seviyor. Bizim masada sıcak çay, kahve, peynir ve ekmek var.",
           "questions": [
             {
               "question_ru": "Кого любят дети (çocuklar)?",
+              "question_kk": "Балалар (çocuklar) нені жақсы көреді?",
               "options": [
                 "кошку и собаку (kediyi ve köpeği)",
                 "льва и тигра",
                 "слона и обезьяну",
                 "лошадь"
               ],
+              "options_kk": [
+                "мысық пен итті (kediyi ve köpeği)",
+                "арыстан мен жолбарысты",
+                "піл мен маймылды",
+                "жылқыны"
+              ],
               "correct_index": 0,
-              "accepted": ["кошку и собаку", "kediyi ve köpeği"]
+              "accepted": [
+                "кошку и собаку",
+                "kediyi ve köpeği"
+              ],
+              "accepted_kk": [
+                "мысық пен итті",
+                "мысық және ит",
+                "kediyi ve köpeği"
+              ]
             }
           ],
           "explain_ru": "Çocuklar kediyi ve köpeği seviyor — Дети любят кошку и собаку.",
+          "explain_kk": "Çocuklar kediyi ve köpeği seviyor — Балалар мысық пен итті жақсы көреді.",
           "audio": null
         },
         {
@@ -211,10 +309,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Финальный вопрос босса Секции 1: выберите правильный ответ гостя на приветствие «Hoş geldiniz!»:",
+          "prompt_kk": "1-бөлім боссының соңғы сұрағы: «Hoş geldiniz!» амандасуына қонақтың дұрыс жауабын таңдаңыз:",
           "question_text": "— Hoş geldiniz!",
-          "options": ["Hoş bulduk!", "Özür dilerim!", "İyi geceler!", "Hayır!"],
+          "options": [
+            "Hoş bulduk!",
+            "Özür dilerim!",
+            "İyi geceler!",
+            "Hayır!"
+          ],
           "correct_index": 0,
           "explain_ru": "На «Hoş geldiniz!» (Добро пожаловать!) всегда отвечают «Hoş bulduk!» (Рад быть у вас!).",
+          "explain_kk": "«Hoş geldiniz!» (Қош келдіңіз!) дегенге әрқашан «Hoş bulduk!» (Қош көрдік!) деп жауап береді.",
           "audio": null
         }
       ]

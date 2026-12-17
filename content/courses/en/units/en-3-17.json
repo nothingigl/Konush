@@ -5,6 +5,7 @@
   "order": 17,
   "slug": "3-17-share-achievements",
   "title_ru": "Достижения",
+  "title_kk": "Жетістіктер",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-17-w01",
       "text": "achievement",
       "ru": "достижение",
+      "kk": "жетістік",
       "audio": "en/3-17/w01.mp3"
     },
     {
       "id": "en-3-17-w02",
       "text": "prize",
       "ru": "приз",
+      "kk": "жүлде, сыйлық",
       "audio": "en/3-17/w02.mp3"
     },
     {
       "id": "en-3-17-w03",
       "text": "graduate",
       "ru": "окончить учебное заведение",
+      "kk": "оқу орнын бітіру",
       "audio": "en/3-17/w03.mp3"
     },
     {
       "id": "en-3-17-w04",
       "text": "succeed",
       "ru": "добиться успеха",
+      "kk": "табысқа жету",
       "audio": "en/3-17/w04.mp3"
     },
     {
       "id": "en-3-17-w05",
       "text": "record",
       "ru": "рекорд",
+      "kk": "рекорд",
       "audio": "en/3-17/w05.mp3"
     },
     {
       "id": "en-3-17-w06",
       "text": "result",
       "ru": "результат",
+      "kk": "нәтиже",
       "audio": "en/3-17/w06.mp3"
     },
     {
       "id": "en-3-17-w07",
       "text": "medal",
       "ru": "медаль",
+      "kk": "медаль",
       "audio": "en/3-17/w07.mp3"
     },
     {
       "id": "en-3-17-w08",
       "text": "degree",
       "ru": "степень",
+      "kk": "дәреже",
       "audio": "en/3-17/w08.mp3"
     },
     {
       "id": "en-3-17-w09",
       "text": "diploma",
       "ru": "диплом",
+      "kk": "диплом",
       "audio": "en/3-17/w09.mp3"
     },
     {
       "id": "en-3-17-w10",
       "text": "hard work",
       "ru": "упорный труд",
+      "kk": "қажырлы еңбек",
       "audio": "en/3-17/w10.mp3"
     },
     {
       "id": "en-3-17-w11",
       "text": "dream",
       "ru": "мечта",
+      "kk": "арман",
       "audio": "en/3-17/w11.mp3"
     },
     {
       "id": "en-3-17-w12",
       "text": "proud",
       "ru": "гордый",
+      "kk": "мақтанатын, мақтан тұтатын",
       "audio": "en/3-17/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Моё достижение: расскажите об окончании университета (came true — «сбылась»):",
+          "prompt_kk": "Менің жетістігім: университетті бітіргеніңіз туралы айтыңыз (came true — «орындалды»):",
           "target_text": "I graduated from university. I am proud of my diploma. It was hard work, but my dream came true.",
           "translation_ru": "Я окончил университет. Я горжусь своим дипломом. Это был упорный труд, но моя мечта сбылась.",
+          "translation_kk": "Мен университетті бітірдім. Дипломыммен мақтанамын. Бұл қажырлы еңбек болды, бірақ арманым орындалды.",
           "explain_ru": "Graduate from — окончить учебное заведение; proud of — гордиться чем-либо; hard work — упорный труд.",
+          "explain_kk": "Graduate from — оқу орнын бітіру; proud of — мақтану; hard work — қажырлы еңбек.",
           "audio": "en/3-17/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что эта работа — ваше большое достижение:",
+          "prompt_kk": "Бұл жұмыс сіз үшін үлкен жетістік екенін айтыңыз:",
           "target_text": "This new job is a big achievement for me.",
           "translation_ru": "Эта новая работа — большое достижение для меня.",
+          "translation_kk": "Бұл жаңа жұмыс мен үшін үлкен жетістік.",
           "explain_ru": "Achievement — достижение.",
+          "explain_kk": "Achievement — жетістік.",
           "audio": "en/3-17/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша сестра выиграла первый приз:",
+          "prompt_kk": "Әпкеңіз кеше бірінші жүлдені жеңіп алғанын айтыңыз:",
           "target_text": "My sister won the first prize yesterday.",
           "translation_ru": "Моя сестра вчера выиграла первый приз.",
+          "translation_kk": "Менің әпкем кеше бірінші жүлдені жеңіп алды.",
           "explain_ru": "Prize — приз; won — прошедшая форма от win.",
+          "explain_kk": "Prize — жүлде; won — win етістігінің өткен шағы.",
           "audio": "en/3-17/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в следующем году вы окончите университет и получите степень:",
+          "prompt_kk": "Келесі жылы университетті бітіріп, дәреже алатыныңызды айтыңыз:",
           "target_text": "Next year I will graduate and get my degree.",
           "translation_ru": "В следующем году я окончу учёбу и получу свою степень.",
+          "translation_kk": "Келесі жылы мен оқуды бітіріп, дәрежемді аламын.",
           "explain_ru": "Graduate — окончить учебное заведение; degree — учёная степень / высшее образование.",
+          "explain_kk": "Graduate — оқу орнын бітіру; degree — академиялық дәреже / жоғары білім.",
           "audio": "en/3-17/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что с упорным трудом можно добиться успеха:",
+          "prompt_kk": "Қажырлы еңбекпен табысқа жетуге болатынын айтыңыз:",
           "target_text": "With hard work, you can succeed.",
           "translation_ru": "С упорным трудом ты сможешь добиться успеха.",
+          "translation_kk": "Қажырлы еңбекпен сен табысқа жете аласың.",
           "explain_ru": "Hard work — упорный труд; succeed — добиться успеха.",
+          "explain_kk": "Hard work — қажырлы еңбек; succeed — табысқа жету.",
           "audio": "en/3-17/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что бегун установил новый рекорд и выиграл медаль:",
+          "prompt_kk": "Ойыншы жаңа рекорд орнатып, медаль жеңіп алғанын айтыңыз:",
           "target_text": "The player set a new record and won a medal.",
           "translation_ru": "Игрок установил новый рекорд и выиграл медаль.",
+          "translation_kk": "Ойыншы жаңа рекорд орнатып, медаль жеңіп алды.",
           "explain_ru": "Record — рекорд; medal — медаль.",
+          "explain_kk": "Record — рекорд; medal — медаль.",
           "audio": "en/3-17/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы гордитесь своим хорошим результатом:",
+          "prompt_kk": "Жақсы нәтижеңізбен мақтанатыныңызды айтыңыз:",
           "target_text": "I am proud of my good result.",
           "translation_ru": "Я горжусь своим хорошим результатом.",
+          "translation_kk": "Мен өзімнің жақсы нәтижеммен мақтанамын.",
           "explain_ru": "Proud of — гордиться кем-то или чем-то; result — результат.",
+          "explain_kk": "Proud of — біреумен немесе бір нәрсемен мақтану; result — нәтиже.",
           "audio": "en/3-17/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваша мечта — путешествовать по миру:",
+          "prompt_kk": "Арманыңыз — әлемді аралап саяхаттау екенін айтыңыз:",
           "target_text": "My dream is to travel and see new countries.",
           "translation_ru": "Моя мечта — путешествовать и увидеть новые страны.",
+          "translation_kk": "Менің арманым — саяхаттап, жаңа елдерді көру.",
           "explain_ru": "Dream — мечта.",
+          "explain_kk": "Dream — арман.",
           "audio": "en/3-17/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Медаль (1/2): прослушайте скрипт (competition — «соревнование») и ответьте, что выиграла Сара:",
+          "prompt_kk": "Медаль (1/2): аудионы тыңдап (competition — «жарыс»), Сараның не жеңіп алғанын таңдаңыз:",
           "transcript": "Sara won a medal at the competition. Her result was a new record. Everybody is proud of her.",
-          "options": ["медаль", "диплом", "билет", "книгу"],
+          "options": [
+            "медаль",
+            "диплом",
+            "билет",
+            "книгу"
+          ],
+          "options_kk": [
+            "медаль",
+            "диплом",
+            "билет",
+            "кітап"
+          ],
           "correct_index": 0,
           "explain_ru": "Sara won a medal — Сара выиграла медаль.",
+          "explain_kk": "Sara won a medal — Сара медаль жеңіп алды.",
           "audio": "en/3-17/ls-01.mp3"
         },
         {
@@ -184,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Медаль (2/2): каким был результат Сары?",
+          "prompt_kk": "Медаль (2/2): Сараның нәтижесі қандай болды?",
           "transcript": "Sara won a medal at the competition. Her result was a new record. Everybody is proud of her.",
           "options": [
             "новым рекордом",
@@ -191,8 +242,15 @@
             "вторым местом",
             "неожиданным поражением"
           ],
+          "options_kk": [
+            "жаңа рекорд",
+            "әдеттегі нәтиже",
+            "екінші орын",
+            "күтпеген жеңіліс"
+          ],
           "correct_index": 0,
           "explain_ru": "Her result was a new record — Её результат стал новым рекордом.",
+          "explain_kk": "Her result was a new record — Оның нәтижесі жаңа рекорд болды.",
           "audio": "en/3-17/ls-02.mp3"
         },
         {
@@ -200,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чем гордится семья Макса?",
+          "prompt_kk": "Макстың отбасы немен мақтанады?",
           "transcript": "Max got his diploma today. His parents say it is a wonderful achievement.",
           "options": [
             "его дипломом и достижением",
@@ -207,8 +266,15 @@
             "его поездкой в горы",
             "его победой в футболе"
           ],
+          "options_kk": [
+            "оның дипломы мен жетістігімен",
+            "оның жаңа пәтерімен",
+            "оның тауға сапарымен",
+            "оның футболдағы жеңісімен"
+          ],
           "correct_index": 0,
           "explain_ru": "Diploma — диплом; achievement — достижение.",
+          "explain_kk": "Diploma — диплом; achievement — жетістік.",
           "audio": "en/3-17/ls-03.mp3"
         },
         {
@@ -216,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём мечтает Анна?",
+          "prompt_kk": "Анна нені армандайды?",
           "transcript": "Anna loves photography. Her dream is to win a big art prize.",
           "options": [
             "выиграть большой приз в искусстве",
@@ -223,8 +290,15 @@
             "купить дом с садом",
             "стать учителем истории"
           ],
+          "options_kk": [
+            "өнер саласында үлкен жүлде жеңіп алуды",
+            "медицина мектебіне түсуді",
+            "бағы бар үй сатып алуды",
+            "тарих мұғалімі болуды"
+          ],
           "correct_index": 0,
           "explain_ru": "Her dream is to win a big art prize — Её мечта выиграть большой приз в искусстве.",
+          "explain_kk": "Her dream is to win a big art prize — Оның арманы — өнер саласында үлкен жүлде жеңіп алу.",
           "audio": "en/3-17/ls-04.mp3"
         },
         {
@@ -232,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что планирует сделать Али летом?",
+          "prompt_kk": "Әли жазда не істеуді жоспарлап отыр?",
           "transcript": "Ali will graduate in June and receive his university degree.",
           "options": [
             "окончить университет и получить степень",
@@ -239,8 +314,15 @@
             "поехать на остров с друзьями",
             "начать учить новый язык"
           ],
+          "options_kk": [
+            "университетті бітіріп, дәреже алуды",
+            "мейрамханаға аспаз болып кіруді",
+            "достарымен аралға баруды",
+            "жаңа тіл үйренуді бастауды"
+          ],
           "correct_index": 0,
           "explain_ru": "Graduate — окончить учебное заведение; degree — степень.",
+          "explain_kk": "Graduate — оқу орнын бітіру; degree — дәреже.",
           "audio": "en/3-17/ls-05.mp3"
         },
         {
@@ -248,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорит тренер игрокам?",
+          "prompt_kk": "Жаттықтырушы ойыншыларға не дейді?",
           "transcript": "The coach says: If you practice every day, you will succeed.",
           "options": [
             "если тренироваться каждый день, добьётесь успеха",
@@ -255,8 +338,15 @@
             "нужно купить новую форму",
             "матч начнётся в семь часов"
           ],
+          "options_kk": [
+            "күн сайын жаттықсаңдар, табысқа жетесіңдер",
+            "ертең жаттығу болмайды",
+            "жаңа форма сатып алу керек",
+            "матч сағат жетіде басталады"
+          ],
           "correct_index": 0,
           "explain_ru": "You will succeed — вы добьётесь успеха.",
+          "explain_kk": "You will succeed — сендер табысқа жетесіңдер.",
           "audio": "en/3-17/ls-06.mp3"
         },
         {
@@ -264,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Благодаря чему Кейт получила отличный результат?",
+          "prompt_kk": "Кейт тамаша нәтижеге ненің арқасында жетті?",
           "transcript": "Kate got a great exam result because of her hard work.",
           "options": [
             "благодаря упорному труду",
@@ -271,8 +362,15 @@
             "благодаря долгому отпуску",
             "благодаря новой тетради"
           ],
+          "options_kk": [
+            "қажырлы еңбегінің арқасында",
+            "көршісінің кеңесінің арқасында",
+            "ұзақ демалысының арқасында",
+            "жаңа дәптерінің арқасында"
+          ],
           "correct_index": 0,
           "explain_ru": "Because of her hard work — благодаря её упорному труду.",
+          "explain_kk": "Because of her hard work — оның қажырлы еңбегінің арқасында.",
           "audio": "en/3-17/ls-07.mp3"
         },
         {
@@ -280,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I am proud of you.",
-          "accepted": ["I am proud of you."],
+          "accepted": [
+            "I am proud of you."
+          ],
           "explain_ru": "I am proud of you — Я горжусь тобой.",
+          "explain_kk": "I am proud of you — Мен сенімен мақтанамын.",
           "audio": "en/3-17/ls-08.mp3"
         }
       ]
@@ -294,10 +396,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я горжусь тобой»:",
+          "prompt_kk": "Текшелер: «Мен сенімен мақтанамын» сөйлемін құрастырыңыз:",
           "source_text": "Я горжусь тобой.",
-          "bank": ["proud", "am", "of", "I", "you"],
-          "accepted": ["I am proud of you"],
+          "source_text_kk": "Мен сенімен мақтанамын.",
+          "bank": [
+            "proud",
+            "am",
+            "of",
+            "I",
+            "you"
+          ],
+          "accepted": [
+            "I am proud of you"
+          ],
           "explain_ru": "Be proud of someone — гордиться кем-либо: I am proud of you.",
+          "explain_kk": "Be proud of someone — біреумен мақтану: I am proud of you.",
           "audio": null
         },
         {
@@ -305,9 +418,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг с предлогом после слова proud:",
+          "prompt_kk": "proud сөзінен кейінгі предлог қатесін түзетіңіз:",
           "buggy_text": "I am proud about my result.",
-          "accepted": ["I am proud of my result."],
+          "accepted": [
+            "I am proud of my result."
+          ],
           "explain_ru": "После прилагательного proud всегда используется предлог of, а не about.",
+          "explain_kk": "proud сын есімінен кейін әрқашан about емес, of предлогы қолданылады.",
           "audio": null
         },
         {
@@ -315,13 +432,45 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери перевод слов о достижениях и учёбе:",
+          "prompt_kk": "Жетістік пен оқуға қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hard work", "right": "упорный труд" },
-            { "left": "achievement", "right": "достижение" },
-            { "left": "degree", "right": "степень" },
-            { "left": "diploma", "right": "диплом" }
+            {
+              "left": "hard work",
+              "right": "упорный труд"
+            },
+            {
+              "left": "achievement",
+              "right": "достижение"
+            },
+            {
+              "left": "degree",
+              "right": "степень"
+            },
+            {
+              "left": "diploma",
+              "right": "диплом"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hard work",
+              "right": "қажырлы еңбек"
+            },
+            {
+              "left": "achievement",
+              "right": "жетістік"
+            },
+            {
+              "left": "degree",
+              "right": "дәреже"
+            },
+            {
+              "left": "diploma",
+              "right": "диплом"
+            }
           ],
           "explain_ru": "Hard work — упорный труд, achievement — достижение, degree — степень, diploma — диплом.",
+          "explain_kk": "Hard work — қажырлы еңбек, achievement — жетістік, degree — дәреже, diploma — диплом.",
           "audio": null
         },
         {
@@ -329,13 +478,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о победах и целях с переводом:",
+          "prompt_kk": "Жеңіс пен мақсатқа қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "prize", "right": "приз" },
-            { "left": "record", "right": "рекорд" },
-            { "left": "medal", "right": "медаль" },
-            { "left": "dream", "right": "мечта" }
+            {
+              "left": "prize",
+              "right": "приз"
+            },
+            {
+              "left": "record",
+              "right": "рекорд"
+            },
+            {
+              "left": "medal",
+              "right": "медаль"
+            },
+            {
+              "left": "dream",
+              "right": "мечта"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "prize",
+              "right": "жүлде, сыйлық"
+            },
+            {
+              "left": "record",
+              "right": "рекорд"
+            },
+            {
+              "left": "medal",
+              "right": "медаль"
+            },
+            {
+              "left": "dream",
+              "right": "арман"
+            }
           ],
           "explain_ru": "Prize — приз, record — рекорд, medal — медаль, dream — мечта.",
+          "explain_kk": "Prize — жүлде, record — рекорд, medal — медаль, dream — арман.",
           "audio": null
         },
         {
@@ -343,13 +524,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы и слова с переводом:",
+          "prompt_kk": "Етістіктер мен сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "graduate", "right": "окончить учебное заведение" },
-            { "left": "succeed", "right": "добиться успеха" },
-            { "left": "result", "right": "результат" },
-            { "left": "proud", "right": "гордый" }
+            {
+              "left": "graduate",
+              "right": "окончить учебное заведение"
+            },
+            {
+              "left": "succeed",
+              "right": "добиться успеха"
+            },
+            {
+              "left": "result",
+              "right": "результат"
+            },
+            {
+              "left": "proud",
+              "right": "гордый"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "graduate",
+              "right": "оқу орнын бітіру"
+            },
+            {
+              "left": "succeed",
+              "right": "табысқа жету"
+            },
+            {
+              "left": "result",
+              "right": "нәтиже"
+            },
+            {
+              "left": "proud",
+              "right": "мақтанатын"
+            }
           ],
           "explain_ru": "Graduate — окончить учебное заведение, succeed — добиться успеха, result — результат, proud — гордый.",
+          "explain_kk": "Graduate — оқу орнын бітіру, succeed — табысқа жету, result — нәтиже, proud — мақтанатын.",
           "audio": null
         },
         {
@@ -357,10 +570,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Упорный труд помогает тебе добиться успеха»:",
+          "prompt_kk": "«Қажырлы еңбек саған табысқа жетуге көмектеседі» сөйлемін құрастырыңыз:",
           "source_text": "Упорный труд помогает тебе добиться успеха.",
-          "bank": ["work", "helps", "hard", "succeed", "you"],
-          "accepted": ["Hard work helps you succeed"],
+          "source_text_kk": "Қажырлы еңбек саған табысқа жетуге көмектеседі.",
+          "bank": [
+            "work",
+            "helps",
+            "hard",
+            "succeed",
+            "you"
+          ],
+          "accepted": [
+            "Hard work helps you succeed"
+          ],
           "explain_ru": "Hard work (подлежащее) + helps + you + succeed.",
+          "explain_kk": "Hard work (бастауыш) + helps + you + succeed.",
           "audio": null
         },
         {
@@ -368,9 +592,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с глаголом в 3-м лице единственного числа:",
+          "prompt_kk": "3-жақ жекеше түрдегі етістік қатесін түзетіңіз:",
           "buggy_text": "She graduate from university this year.",
-          "accepted": ["She graduates from university this year."],
+          "accepted": [
+            "She graduates from university this year."
+          ],
           "explain_ru": "С подлежащим she в Present Simple нужно окончание -s: graduates.",
+          "explain_kk": "Present Simple-де she бастауышымен -s жалғауы керек: graduates.",
           "audio": null
         },
         {
@@ -378,9 +606,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «гордый»:",
+          "prompt_kk": "«Мақтанатын» сөзін ағылшынша жазыңыз:",
           "source_text": "гордый",
-          "accepted": ["proud"],
+          "source_text_kk": "мақтанатын",
+          "accepted": [
+            "proud"
+          ],
           "explain_ru": "Proud — гордый.",
+          "explain_kk": "Proud — мақтанатын, мақтан тұтатын.",
           "audio": null
         }
       ]
@@ -392,27 +625,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Диплом Тома: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Томның дипломы: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Tom studied hard for four years. Now he has a degree and a diploma. His biggest achievement is his first job.",
           "questions": [
             {
               "question_ru": "Сколько лет учился Том?",
-              "options": ["четыре года", "два года", "три года", "пять лет"],
+              "question_kk": "Том неше жыл оқыды?",
+              "options": [
+                "четыре года",
+                "два года",
+                "три года",
+                "пять лет"
+              ],
+              "options_kk": [
+                "төрт жыл",
+                "екі жыл",
+                "үш жыл",
+                "бес жыл"
+              ],
               "correct_index": 0,
-              "accepted": ["четыре года", "4 года", "four years"]
+              "accepted": [
+                "четыре года",
+                "4 года",
+                "four years"
+              ],
+              "accepted_kk": [
+                "төрт жыл",
+                "4 жыл",
+                "four years"
+              ]
             },
             {
               "question_ru": "Какое главное достижение Тома?",
+              "question_kk": "Томның ең үлкен жетістігі қандай?",
               "options": [
                 "его первая работа",
                 "медаль по бегу",
                 "приз за песню",
                 "поездка за границу"
               ],
+              "options_kk": [
+                "оның алғашқы жұмысы",
+                "жүгіруден медаль",
+                "ән үшін жүлде",
+                "шетелге сапар"
+              ],
               "correct_index": 0,
-              "accepted": ["его первая работа", "первая работа", "his first job"]
+              "accepted": [
+                "его первая работа",
+                "первая работа",
+                "his first job"
+              ],
+              "accepted_kk": [
+                "оның алғашқы жұмысы",
+                "алғашқы жұмысы",
+                "his first job"
+              ]
             }
           ],
           "explain_ru": "For four years — четыре года; His biggest achievement is his first job — Его главное достижение — первая работа.",
+          "explain_kk": "For four years — төрт жыл; His biggest achievement is his first job — Оның басты жетістігі — алғашқы жұмысы.",
           "audio": null
         },
         {
@@ -420,10 +692,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «prize»:",
+          "prompt_kk": "«prize» сөзінің аудармасын таңдаңыз:",
           "question_text": "prize",
-          "options": ["приз", "рекорд", "диплом", "мечта"],
+          "options": [
+            "приз",
+            "рекорд",
+            "диплом",
+            "мечта"
+          ],
+          "options_kk": [
+            "жүлде, сыйлық",
+            "рекорд",
+            "диплом",
+            "арман"
+          ],
           "correct_index": 0,
           "explain_ru": "Prize — приз.",
+          "explain_kk": "Prize — жүлде, сыйлық.",
           "audio": null
         },
         {
@@ -431,6 +716,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «graduate»:",
+          "prompt_kk": "«graduate» етістігінің аудармасын таңдаңыз:",
           "question_text": "graduate",
           "options": [
             "окончить учебное заведение",
@@ -438,8 +724,15 @@
             "выиграть медаль",
             "сдать экзамен"
           ],
+          "options_kk": [
+            "оқу орнын бітіру",
+            "табысқа жету",
+            "медаль жеңу",
+            "емтихан тапсыру"
+          ],
           "correct_index": 0,
           "explain_ru": "Graduate — окончить учебное заведение.",
+          "explain_kk": "Graduate — оқу орнын бітіру.",
           "audio": null
         },
         {
@@ -447,6 +740,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «succeed»:",
+          "prompt_kk": "«succeed» етістігінің аудармасын таңдаңыз:",
           "question_text": "succeed",
           "options": [
             "добиться успеха",
@@ -454,8 +748,15 @@
             "переезжать",
             "приглашать"
           ],
+          "options_kk": [
+            "табысқа жету",
+            "ұмыту",
+            "көшу",
+            "шақыру"
+          ],
           "correct_index": 0,
           "explain_ru": "Succeed — добиться успеха.",
+          "explain_kk": "Succeed — табысқа жету.",
           "audio": null
         },
         {
@@ -463,10 +764,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «result»:",
+          "prompt_kk": "«result» сөзінің аудармасын таңдаңыз:",
           "question_text": "result",
-          "options": ["результат", "степень", "приз", "упорный труд"],
+          "options": [
+            "результат",
+            "степень",
+            "приз",
+            "упорный труд"
+          ],
+          "options_kk": [
+            "нәтиже",
+            "дәреже",
+            "жүлде",
+            "қажырлы еңбек"
+          ],
           "correct_index": 0,
           "explain_ru": "Result — результат.",
+          "explain_kk": "Result — нәтиже.",
           "audio": null
         },
         {
@@ -474,10 +788,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «dream»:",
+          "prompt_kk": "«dream» сөзінің аудармасын таңдаңыз:",
           "question_text": "dream",
-          "options": ["мечта", "достижение", "медаль", "диплом"],
+          "options": [
+            "мечта",
+            "достижение",
+            "медаль",
+            "диплом"
+          ],
+          "options_kk": [
+            "арман",
+            "жетістік",
+            "медаль",
+            "диплом"
+          ],
           "correct_index": 0,
           "explain_ru": "Dream — мечта.",
+          "explain_kk": "Dream — арман.",
           "audio": null
         },
         {
@@ -485,9 +812,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не является наградой или документом об учёбе):",
-          "items": ["medal", "prize", "diploma", "curtain"],
+          "prompt_kk": "Артық сөзді табыңыз (марапат немесе оқу құжаты емес):",
+          "items": [
+            "medal",
+            "prize",
+            "diploma",
+            "curtain"
+          ],
           "odd_index": 3,
           "explain_ru": "Curtain — «занавес», а medal, prize и diploma связаны с наградами и образованием.",
+          "explain_kk": "Curtain — «шымылдық», ал medal, prize және diploma марапат пен білімге қатысты.",
           "audio": null
         },
         {
@@ -495,24 +829,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткую историю о бегунье и ответьте на вопрос:",
+          "prompt_kk": "Жүгіруші қыз туралы қысқа оқиғаны оқып, сұраққа жауап беріңіз:",
           "passage": "After two years of hard work, Emma won a gold medal and set a new school record. Her coach is very proud of her.",
           "questions": [
             {
               "question_ru": "Что сделала Эмма после двух лет упорного труда?",
+              "question_kk": "Эмма екі жылдық қажырлы еңбектен кейін не істеді?",
               "options": [
                 "выиграла медаль и установила новый школьный рекорд",
                 "получила диплом в университете",
                 "переехала в другой город",
                 "устроилась на первую работу"
               ],
+              "options_kk": [
+                "медаль жеңіп алып, мектептің жаңа рекордын орнатты",
+                "университеттен диплом алды",
+                "басқа қалаға көшті",
+                "алғашқы жұмысына орналасты"
+              ],
               "correct_index": 0,
               "accepted": [
                 "выиграла медаль и установила новый школьный рекорд",
+                "won a gold medal and set a new school record"
+              ],
+              "accepted_kk": [
+                "медаль жеңіп алып, мектептің жаңа рекордын орнатты",
                 "won a gold medal and set a new school record"
               ]
             }
           ],
           "explain_ru": "Won a gold medal and set a new school record — выиграла золотую медаль и установила новый школьный рекорд.",
+          "explain_kk": "Won a gold medal and set a new school record — алтын медаль жеңіп алып, мектептің жаңа рекордын орнатты.",
           "audio": null
         }
       ]

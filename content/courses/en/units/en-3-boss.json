@@ -5,6 +5,7 @@
   "order": 26,
   "slug": "3-boss-story-about-the-past",
   "title_ru": "Босс: «Рассказ о прошлом»",
+  "title_kk": "Босс: «Өткен туралы әңгіме»",
   "character": "zeynep",
   "boss": true,
   "words": [],
@@ -16,9 +17,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "За 60 секунд расскажите о прошлом лете (1/2): повторите пример (можно подставить своё место):",
+          "prompt_kk": "60 секундта өткен жаз туралы айтып беріңіз (1/2): мысалды қайталаңыз (өз орныңызды қоюға болады):",
           "target_text": "Last summer I went to the mountains. We stayed in a small hotel. I took photos. I was tired but happy.",
           "translation_ru": "Прошлым летом я ездил в горы. Мы остановились в маленьком отеле. Я делал фото. Я был уставшим, но счастливым.",
+          "translation_kk": "Өткен жазда мен тауға бардым. Біз шағын қонақүйге тоқтадық. Мен суретке түсірдім. Мен шаршадым, бірақ бақытты болдым.",
           "explain_ru": "Соединяет лексику и прошедшее время из юнита 3.5: went, stayed, took photos, tired.",
+          "explain_kk": "3.5-бөлімнің сөздігі мен өткен шағын біріктіреді: went, stayed, took photos, tired.",
           "audio": "en/3-boss/sp-01.mp3"
         },
         {
@@ -26,9 +30,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "За 60 секунд расскажите о прошлом лете (2/2): добавьте план на выходные:",
+          "prompt_kk": "60 секундта өткен жаз туралы айтып беріңіз (2/2): демалыс күндеріне жоспар қосыңыз:",
           "target_text": "This weekend I usually sleep in.",
           "translation_ru": "В эти выходные я обычно сплю подольше.",
+          "translation_kk": "Бұл демалыс күндері мен әдетте ұзағырақ ұйықтаймын.",
           "explain_ru": "Sleep in — поспать подольше (юнит 3.9 «Выходные»).",
+          "explain_kk": "Sleep in — ұзағырақ ұйықтау (3.9 «Демалыс күндері» бөлімі).",
           "audio": "en/3-boss/sp-02.mp3"
         },
         {
@@ -36,9 +43,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Поделитесь хорошей новостью об экзамене и дипломе:",
+          "prompt_kk": "Емтихан мен диплом туралы жақсы жаңалықпен бөлісіңіз:",
           "target_text": "I have good news! I finally passed the exam and graduated from university.",
           "translation_ru": "У меня хорошая новость! Я наконец сдал экзамен и окончил университет.",
+          "translation_kk": "Менде жақсы жаңалық бар! Мен ақыры емтиханнан өтіп, университетті бітірдім.",
           "explain_ru": "Объединяет юниты 3.14 (good news, finally, passed) и 3.17 (graduated).",
+          "explain_kk": "3.14 (good news, finally, passed) және 3.17 (graduated) бөлімдерін біріктіреді.",
           "audio": "en/3-boss/sp-03.mp3"
         },
         {
@@ -46,9 +56,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о своей ежедневной практике английского и гордости за прогресс:",
+          "prompt_kk": "Күнделікті ағылшын тілі жаттығуыңыз және ілгерілеуіңізбен мақтанатыныңыз туралы айтыңыз:",
           "target_text": "I practice English daily, and I am proud of my progress.",
           "translation_ru": "Я практикую английский ежедневно, и я горжусь своим прогрессом.",
+          "translation_kk": "Мен күн сайын ағылшын тілінде жаттығамын және өз ілгерілеуіммен мақтанамын.",
           "explain_ru": "Объединяет юниты 3.17 (proud of) и 3.25 (practice daily, progress).",
+          "explain_kk": "3.17 (proud of) және 3.25 (practice daily, progress) бөлімдерін біріктіреді.",
           "audio": "en/3-boss/sp-04.mp3"
         }
       ]
@@ -60,6 +73,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Рассказ о прошлых выходных (1/2): что приготовила Анна?",
+          "prompt_kk": "Өткен демалыс күндері туралы әңгіме (1/2): Анна не дайындады?",
           "transcript": "Last weekend we had a barbecue. Anna made a sweet cake. Tom was late. We talked for three hours.",
           "options": [
             "сладкий торт",
@@ -67,8 +81,15 @@
             "варёный рис",
             "фруктовый салат"
           ],
+          "options_kk": [
+            "тәтті торт",
+            "ащы сорпа",
+            "қайнатылған күріш",
+            "жеміс салаты"
+          ],
           "correct_index": 0,
           "explain_ru": "Anna made a sweet cake — Анна приготовила сладкий торт.",
+          "explain_kk": "Anna made a sweet cake — Анна тәтті торт дайындады.",
           "audio": "en/3-boss/ls-01.mp3"
         },
         {
@@ -76,6 +97,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Рассказ о прошлых выходных (2/2): кто опоздал?",
+          "prompt_kk": "Өткен демалыс күндері туралы әңгіме (2/2): кім кешігіп қалды?",
           "transcript": "Last weekend we had a barbecue. Anna made a sweet cake. Tom was late. We talked for three hours.",
           "options": [
             "Том",
@@ -83,8 +105,15 @@
             "Сара",
             "Бен"
           ],
+          "options_kk": [
+            "Том",
+            "Анна",
+            "Сара",
+            "Бен"
+          ],
           "correct_index": 0,
           "explain_ru": "Tom was late — Том опоздал.",
+          "explain_kk": "Tom was late — Том кешігіп қалды.",
           "audio": "en/3-boss/ls-02.mp3"
         },
         {
@@ -92,9 +121,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I have good news.",
-          "accepted": ["I have good news."],
+          "accepted": [
+            "I have good news."
+          ],
           "explain_ru": "I have good news — У меня хорошая новость (юнит 3.14).",
+          "explain_kk": "I have good news — Менде жақсы жаңалық бар (3.14-бөлім).",
           "audio": "en/3-boss/ls-03.mp3"
         },
         {
@@ -102,6 +135,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где Бен спал в летнем лагере два года назад?",
+          "prompt_kk": "Бен екі жыл бұрын жазғы лагерьде қайда ұйықтады?",
           "transcript": "Two years ago Ben went to a summer camp in the forest. He slept in a cabin, sat around the campfire and ate marshmallows.",
           "options": [
             "в домике",
@@ -109,8 +143,15 @@
             "в отеле",
             "у дяди"
           ],
+          "options_kk": [
+            "үйшікте",
+            "шатырда",
+            "қонақүйде",
+            "ағасының үйінде"
+          ],
           "correct_index": 0,
           "explain_ru": "He slept in a cabin — Он спал в домике (юниты 3.16 и 3.23).",
+          "explain_kk": "He slept in a cabin — Ол үйшікте ұйықтады (3.16 және 3.23-бөлімдер).",
           "audio": "en/3-boss/ls-04.mp3"
         }
       ]
@@ -122,12 +163,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (1/3): «В детстве я любил мультфильмы.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз (1/3): «Бала кезімде мен мультфильмдерді жақсы көрдім.»",
           "source_text": "В детстве я любил мультфильмы.",
+          "source_text_kk": "Бала кезімде мен мультфильмдерді жақсы көрдім.",
           "accepted": [
             "As a child, I liked cartoons.",
             "When I was a child, I liked cartoons."
           ],
           "explain_ru": "As a child, I liked cartoons — выражение из юнита 3.11 «Детство».",
+          "explain_kk": "As a child, I liked cartoons — 3.11 «Балалық шақ» бөліміндегі тіркес.",
           "audio": null
         },
         {
@@ -135,9 +179,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (2/3): «Он получил повышение.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз (2/3): «Ол қызметте өсті.»",
           "source_text": "Он получил повышение.",
-          "accepted": ["He got a promotion."],
+          "source_text_kk": "Ол қызметте өсті.",
+          "accepted": [
+            "He got a promotion."
+          ],
           "explain_ru": "Got — прошедшее время от get; a promotion — повышение (юнит 3.14).",
+          "explain_kk": "Got — get етістігінің өткен шағы; a promotion — қызметте өсу (3.14-бөлім).",
           "audio": null
         },
         {
@@ -145,12 +194,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (3/3): «Я бы лучше остался дома.»",
+          "prompt_kk": "Ағылшыншаға аударыңыз (3/3): «Мен үйде қалғанды жөн көрер едім.»",
           "source_text": "Я бы лучше остался дома.",
+          "source_text_kk": "Мен үйде қалғанды жөн көрер едім.",
           "accepted": [
             "I would rather stay at home.",
             "I would rather stay home."
           ],
           "explain_ru": "После would rather глагол идёт без частицы to: would rather stay (юнит 3.18).",
+          "explain_kk": "would rather-ден кейін етістік to шылауынсыз келеді: would rather stay (3.18-бөлім).",
           "audio": null
         },
         {
@@ -158,9 +210,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте глагол в прошедшем времени:",
+          "prompt_kk": "Өткен шақтағы етістікті түзетіңіз:",
           "buggy_text": "Yesterday we go to the theater and watched a comedy.",
-          "accepted": ["Yesterday we went to the theater and watched a comedy."],
+          "accepted": [
+            "Yesterday we went to the theater and watched a comedy."
+          ],
           "explain_ru": "Со словом yesterday используется Past Simple: go → went.",
+          "explain_kk": "yesterday сөзімен Past Simple қолданылады: go → went.",
           "audio": null
         }
       ]
@@ -172,36 +228,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Прочитайте рассказ о хорошей новости Сары и ответьте на вопросы:",
+          "prompt_kk": "Сараның жақсы жаңалығы туралы әңгімені оқып, сұрақтарға жауап беріңіз:",
           "passage": "Sara has good news. She passed the exam and now she has a diploma. Her family celebrates with a big dinner. She says, \"I am so happy and proud.\"",
           "questions": [
             {
               "question_ru": "Какая хорошая новость у Сары?",
+              "question_kk": "Сарада қандай жақсы жаңалық бар?",
               "options": [
                 "она сдала экзамен и получила диплом",
                 "она поехала в летний лагерь",
                 "она выиграла награду в кино",
                 "она переехала в новую квартиру"
               ],
+              "options_kk": [
+                "ол емтиханнан өтіп, диплом алды",
+                "ол жазғы лагерьге барды",
+                "ол кинода марапат жеңіп алды",
+                "ол жаңа пәтерге көшті"
+              ],
               "correct_index": 0,
               "accepted": [
                 "она сдала экзамен и получила диплом",
                 "сдала экзамен и получила диплом",
                 "passed the exam and has a diploma"
+              ],
+              "accepted_kk": [
+                "ол емтиханнан өтіп, диплом алды",
+                "емтиханнан өтіп, диплом алды",
+                "passed the exam and has a diploma"
               ]
             },
             {
               "question_ru": "Как семья отмечает эту новость?",
+              "question_kk": "Отбасы бұл жаңалықты қалай атап өтеді?",
               "options": [
                 "большим ужином",
                 "походом в лес",
                 "поездкой на море",
                 "посещением балета"
               ],
+              "options_kk": [
+                "үлкен кешкі аспен",
+                "орманға жорықпен",
+                "теңізге сапармен",
+                "балетке барумен"
+              ],
               "correct_index": 0,
-              "accepted": ["большим ужином", "with a big dinner", "a big dinner"]
+              "accepted": [
+                "большим ужином",
+                "with a big dinner",
+                "a big dinner"
+              ],
+              "accepted_kk": [
+                "үлкен кешкі аспен",
+                "with a big dinner",
+                "a big dinner"
+              ]
             }
           ],
           "explain_ru": "Passed the exam and now she has a diploma — сдала экзамен и получила диплом; celebrates with a big dinner — отмечает большим ужином.",
+          "explain_kk": "Passed the exam and now she has a diploma — емтиханнан өтіп, диплом алды; celebrates with a big dinner — үлкен кешкі аспен атап өтеді.",
           "audio": null
         },
         {
@@ -209,25 +295,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте рассказ о новой квартире Тома и ответьте на вопрос:",
+          "prompt_kk": "Томның жаңа пәтері туралы әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Last year Tom moved to a new apartment. His neighbor upstairs is very friendly and is a native speaker of English. On weekends they cook together using Tom's favorite recipe and practice vocabulary.",
           "questions": [
             {
               "question_ru": "Кто живёт этажом выше Тома?",
+              "question_kk": "Томнан бір қабат жоғары кім тұрады?",
               "options": [
                 "дружелюбный сосед, носитель английского языка",
                 "знаменитый режиссёр из журнала",
                 "его двоюродный брат из Канады",
                 "вожатый из летнего лагеря"
               ],
+              "options_kk": [
+                "ақжарқын көрші, ағылшын тілінің иесі",
+                "журналдағы атақты режиссёр",
+                "Канададағы немере ағасы",
+                "жазғы лагерьдің тәлімгері"
+              ],
               "correct_index": 0,
               "accepted": [
                 "дружелюбный сосед, носитель английского языка",
                 "дружелюбный сосед",
                 "his friendly neighbor"
+              ],
+              "accepted_kk": [
+                "ақжарқын көрші, ағылшын тілінің иесі",
+                "ақжарқын көрші",
+                "his friendly neighbor"
               ]
             }
           ],
           "explain_ru": "His neighbor upstairs is very friendly and is a native speaker of English — Его сосед сверху очень дружелюбный и носитель английского языка.",
+          "explain_kk": "His neighbor upstairs is very friendly and is a native speaker of English — Оның жоғарыдағы көршісі өте ақжарқын және ағылшын тілінің иесі.",
           "audio": null
         },
         {
@@ -235,7 +335,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Финальный вопрос босса Модуля 3: выберите грамматически правильное предложение о прошлом:",
+          "prompt_kk": "3-модуль боссының соңғы сұрағы: өткен шақ туралы грамматикалық дұрыс сөйлемді таңдаңыз:",
           "question_text": "Два года назад мы посетили старый замок.",
+          "question_text_kk": "Екі жыл бұрын біз ескі қамалға бардық.",
           "options": [
             "Two years ago we visited an old castle.",
             "Two years ago we visit an old castle.",
@@ -244,6 +346,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "С указателем прошлого two years ago используется Past Simple: visited (юниты 3.5 и 3.16).",
+          "explain_kk": "two years ago өткен шақ көрсеткішімен Past Simple қолданылады: visited (3.5 және 3.16-бөлімдер).",
           "audio": null
         }
       ]

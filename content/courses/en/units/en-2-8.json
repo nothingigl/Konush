@@ -5,6 +5,7 @@
   "order": 8,
   "slug": "2-8-book-a-hotel",
   "title_ru": "Бронь отеля",
+  "title_kk": "Қонақүй брондау",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-8-w01",
       "text": "hotel",
       "ru": "отель",
+      "kk": "қонақүй",
       "audio": "en/2-8/w01.mp3"
     },
     {
       "id": "en-2-8-w02",
       "text": "single room",
       "ru": "одноместный номер",
+      "kk": "бір орынды нөмір",
       "audio": "en/2-8/w02.mp3"
     },
     {
       "id": "en-2-8-w03",
       "text": "reservation",
       "ru": "бронь",
+      "kk": "бронь",
       "audio": "en/2-8/w03.mp3"
     },
     {
       "id": "en-2-8-w04",
       "text": "key",
       "ru": "ключ",
+      "kk": "кілт",
       "audio": "en/2-8/w04.mp3"
     },
     {
       "id": "en-2-8-w05",
       "text": "floor",
       "ru": "этаж",
+      "kk": "қабат",
       "audio": "en/2-8/w05.mp3"
     },
     {
       "id": "en-2-8-w06",
       "text": "reception",
       "ru": "стойка регистрации",
+      "kk": "тіркеу орны (ресепшен)",
       "audio": "en/2-8/w06.mp3"
     },
     {
       "id": "en-2-8-w07",
       "text": "night",
       "ru": "ночь",
+      "kk": "түн",
       "audio": "en/2-8/w07.mp3"
     },
     {
       "id": "en-2-8-w08",
       "text": "check in",
       "ru": "заселиться",
+      "kk": "орналасу (кіру)",
       "audio": "en/2-8/w08.mp3"
     },
     {
       "id": "en-2-8-w09",
       "text": "check out",
       "ru": "выселиться",
+      "kk": "шығу (босату)",
       "audio": "en/2-8/w09.mp3"
     },
     {
       "id": "en-2-8-w10",
       "text": "bed",
       "ru": "кровать",
+      "kk": "кереует",
       "audio": "en/2-8/w10.mp3"
     },
     {
       "id": "en-2-8-w11",
       "text": "bathroom",
       "ru": "ванная",
+      "kk": "жуынатын бөлме",
       "audio": "en/2-8/w11.mp3"
     },
     {
       "id": "en-2-8-w12",
       "text": "towel",
       "ru": "полотенце",
+      "kk": "сүлгі",
       "audio": "en/2-8/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "На ресепшене: скажите о своей брони (подставьте своё имя, здесь Anna):",
+          "prompt_kk": "Ресепшенде: броныңыз туралы айтыңыз (өз атыңызды қойыңыз, мұнда Anna):",
           "target_text": "Hello, I have a reservation. My name is Anna. I would like a single room for two nights.",
           "translation_ru": "Здравствуйте, у меня бронь. Меня зовут Анна. Я бы хотела одноместный номер на две ночи.",
+          "translation_kk": "Сәлеметсіз бе, менде бронь бар. Менің атым Анна. Маған екі түнге бір орынды нөмір керек еді.",
           "explain_ru": "Reservation — бронь, single room — одноместный номер, for two nights — на две ночи.",
+          "explain_kk": "Reservation — бронь, single room — бір орынды нөмір, for two nights — екі түнге.",
           "audio": "en/2-8/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите на стойке регистрации, что вы хотите заселиться:",
+          "prompt_kk": "Тіркеу орнында орналасқыңыз келетінін айтыңыз:",
           "target_text": "Excuse me, I would like to check in at the reception.",
           "translation_ru": "Простите, я бы хотел(а) заселиться на стойке регистрации.",
+          "translation_kk": "Кешіріңіз, мен тіркеу орнында орналасқым келеді.",
           "explain_ru": "Check in — заселиться, reception — стойка регистрации.",
+          "explain_kk": "Check in — орналасу (кіру), reception — тіркеу орны.",
           "audio": "en/2-8/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, во сколько выселение:",
+          "prompt_kk": "Нөмірді босату уақыты сағат нешеде екенін сұраңыз:",
           "target_text": "When is check out at this hotel?",
           "translation_ru": "Во сколько выселение в этом отеле?",
+          "translation_kk": "Бұл қонақүйде шығу уақыты сағат нешеде?",
           "explain_ru": "Check out — выселиться / выселение, hotel — отель.",
+          "explain_kk": "Check out — шығу (нөмірді босату), hotel — қонақүй.",
           "audio": "en/2-8/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите дополнительное полотенце (clean — «чистое»):",
+          "prompt_kk": "Қосымша сүлгі сұраңыз (clean — «таза»):",
           "target_text": "Could you give me a clean towel, please?",
           "translation_ru": "Не могли бы вы дать мне чистое полотенце, пожалуйста?",
+          "translation_kk": "Маған таза сүлгі бере аласыз ба, өтінемін?",
           "explain_ru": "Towel — полотенце (give me — «дайте мне»).",
+          "explain_kk": "Towel — сүлгі (give me — «маған беріңізші»).",
           "audio": "en/2-8/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про ключ и этаж:",
+          "prompt_kk": "Кілт пен қабат туралы айтыңыз:",
           "target_text": "Here is my key. My room is on the second floor.",
           "translation_ru": "Вот мой ключ. Мой номер на втором этаже.",
+          "translation_kk": "Міне менің кілтім. Менің нөмірім екінші қабатта.",
           "explain_ru": "Key — ключ, on the second floor — на втором этаже (second — «второй»).",
+          "explain_kk": "Key — кілт, on the second floor — екінші қабатта (second — «екінші»).",
           "audio": "en/2-8/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите кровать и ванную в номере:",
+          "prompt_kk": "Нөмірдегі кереует пен жуынатын бөлмені сипаттаңыз:",
           "target_text": "The room has a big bed and a nice bathroom.",
           "translation_ru": "В номере большая кровать и хорошая ванная.",
+          "translation_kk": "Нөмірде үлкен кереует және жақсы жуынатын бөлме бар.",
           "explain_ru": "Bed — кровать, bathroom — ванная.",
+          "explain_kk": "Bed — кереует, bathroom — жуынатын бөлме.",
           "audio": "en/2-8/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы остаётесь на одну ночь:",
+          "prompt_kk": "Бір түнге қалатыныңызды айтыңыз:",
           "target_text": "I need a single room for one night.",
           "translation_ru": "Мне нужен одноместный номер на одну ночь.",
+          "translation_kk": "Маған бір түнге бір орынды нөмір керек.",
           "explain_ru": "Single room — одноместный номер, night — ночь.",
+          "explain_kk": "Single room — бір орынды нөмір, night — түн.",
           "audio": "en/2-8/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы хотите выселиться рано утром:",
+          "prompt_kk": "Таңертең ерте шыққыңыз келетінін айтыңыз:",
           "target_text": "I would like to check out early in the morning.",
           "translation_ru": "Я бы хотел(а) выселиться рано утром.",
+          "translation_kk": "Мен таңертең ерте шыққым келеді.",
           "explain_ru": "Check out — выселиться; early in the morning — рано утром.",
+          "explain_kk": "Check out — шығу; early in the morning — таңертең ерте.",
           "audio": "en/2-8/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ваш номер (1/2): прослушайте скрипт (third — «третий») и ответьте, на каком этаже номер:",
+          "prompt_kk": "Сіздің нөміріңіз (1/2): жазбаны тыңдап (third — «үшінші»), нөмір нешінші қабатта екенін айтыңыз:",
           "transcript": "Your room is on the third floor. Here is the key. Check out is at eleven.",
-          "options": ["на 3-м этаже", "на 1-м этаже", "на 2-м этаже", "на 5-м этаже"],
+          "options": [
+            "на 3-м этаже",
+            "на 1-м этаже",
+            "на 2-м этаже",
+            "на 5-м этаже"
+          ],
+          "options_kk": [
+            "3-қабатта",
+            "1-қабатта",
+            "2-қабатта",
+            "5-қабатта"
+          ],
           "correct_index": 0,
           "explain_ru": "On the third floor — на третьем этаже.",
+          "explain_kk": "On the third floor — үшінші қабатта.",
           "audio": "en/2-8/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ваш номер (2/2): во сколько выселение?",
+          "prompt_kk": "Сіздің нөміріңіз (2/2): шығу уақыты сағат нешеде?",
           "transcript": "Your room is on the third floor. Here is the key. Check out is at eleven.",
-          "options": ["в 11", "в 10", "в 12", "в 9"],
+          "options": [
+            "в 11",
+            "в 10",
+            "в 12",
+            "в 9"
+          ],
+          "options_kk": [
+            "11-де",
+            "10-да",
+            "12-де",
+            "9-да"
+          ],
           "correct_index": 0,
           "explain_ru": "Check out is at eleven — Выселение в 11.",
+          "explain_kk": "Check out is at eleven — Шығу уақыты 11-де.",
           "audio": "en/2-8/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда можно заселиться в отель?",
+          "prompt_kk": "Қонақүйге қашан орналасуға болады?",
           "transcript": "Welcome to our hotel! Check in is at two o'clock in the afternoon.",
           "options": [
             "в 2 часа дня",
@@ -202,8 +266,15 @@
             "в 9 вечера",
             "в 8 утра"
           ],
+          "options_kk": [
+            "күндізгі 2-де",
+            "таңғы 11-де",
+            "кешкі 9-да",
+            "таңғы 8-де"
+          ],
           "correct_index": 0,
           "explain_ru": "Check in is at two o'clock in the afternoon — Заселение в 2 часа после полудня.",
+          "explain_kk": "Check in is at two o'clock in the afternoon — Орналасу түстен кейін сағат 2-де.",
           "audio": "en/2-8/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где нужно оставить ключ?",
+          "prompt_kk": "Кілтті қайда қалдыру керек?",
           "transcript": "Please leave your key at the reception before you leave.",
           "options": [
             "на стойке регистрации",
@@ -218,8 +290,15 @@
             "в ванной",
             "в такси"
           ],
+          "options_kk": [
+            "тіркеу орнында",
+            "кереуетте",
+            "жуынатын бөлмеде",
+            "таксиде"
+          ],
           "correct_index": 0,
           "explain_ru": "At the reception — на стойке регистрации (before — «до того как»).",
+          "explain_kk": "At the reception — тіркеу орнында (before — «дейін»).",
           "audio": "en/2-8/ls-04.mp3"
         },
         {
@@ -227,10 +306,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чего не хватает в ванной у гостя?",
+          "prompt_kk": "Қонақтың жуынатын бөлмесінде не жетіспейді?",
           "transcript": "Excuse me, there is no towel in my bathroom.",
-          "options": ["полотенца", "ключа", "кровати", "воды"],
+          "options": [
+            "полотенца",
+            "ключа",
+            "кровати",
+            "воды"
+          ],
+          "options_kk": [
+            "сүлгі",
+            "кілт",
+            "кереует",
+            "су"
+          ],
           "correct_index": 0,
           "explain_ru": "No towel in my bathroom — В моей ванной нет полотенца.",
+          "explain_kk": "No towel in my bathroom — Менің жуынатын бөлмемде сүлгі жоқ.",
           "audio": "en/2-8/ls-05.mp3"
         },
         {
@@ -238,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "На сколько ночей у Макса бронь?",
+          "prompt_kk": "Макстың броны неше түнге жасалған?",
           "transcript": "Max has a reservation for three nights in a single room.",
-          "options": ["на три ночи", "на одну ночь", "на две ночи", "на неделю"],
+          "options": [
+            "на три ночи",
+            "на одну ночь",
+            "на две ночи",
+            "на неделю"
+          ],
+          "options_kk": [
+            "үш түнге",
+            "бір түнге",
+            "екі түнге",
+            "бір аптаға"
+          ],
           "correct_index": 0,
           "explain_ru": "A reservation for three nights — бронь на три ночи.",
+          "explain_kk": "A reservation for three nights — үш түнге бронь.",
           "audio": "en/2-8/ls-06.mp3"
         },
         {
@@ -249,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему Саре нравится этот отель?",
+          "prompt_kk": "Сараға бұл қонақүй неге ұнайды?",
           "transcript": "The hotel is small, the bed is big, and breakfast is delicious.",
           "options": [
             "большая кровать и вкусный завтрак",
@@ -256,8 +362,15 @@
             "номер на первом этаже",
             "есть парк и магазин"
           ],
+          "options_kk": [
+            "үлкен кереует және дәмді таңғы ас",
+            "әуежай жақын",
+            "нөмір бірінші қабатта",
+            "саябақ пен дүкен бар"
+          ],
           "correct_index": 0,
           "explain_ru": "The bed is big, and breakfast is delicious — кровать большая, а завтрак вкусный.",
+          "explain_kk": "The bed is big, and breakfast is delicious — кереует үлкен, ал таңғы ас дәмді.",
           "audio": "en/2-8/ls-07.mp3"
         },
         {
@@ -265,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I have a reservation.",
-          "accepted": ["I have a reservation."],
+          "accepted": [
+            "I have a reservation."
+          ],
           "explain_ru": "I have a reservation — У меня есть бронь.",
+          "explain_kk": "I have a reservation — Менде бронь бар.",
           "audio": "en/2-8/ls-08.mp3"
         }
       ]
@@ -279,10 +396,22 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите фразу «Я бы хотел(а) одноместный номер»:",
+          "prompt_kk": "Текшелер: «Мен бір орынды нөмір алғым келеді» тіркесін құрастырыңыз:",
           "source_text": "Я бы хотел(а) одноместный номер.",
-          "bank": ["room", "a", "would", "I", "like", "single"],
-          "accepted": ["I would like a single room"],
+          "source_text_kk": "Мен бір орынды нөмір алғым келеді.",
+          "bank": [
+            "room",
+            "a",
+            "would",
+            "I",
+            "like",
+            "single"
+          ],
+          "accepted": [
+            "I would like a single room"
+          ],
           "explain_ru": "I would like a single room — Я бы хотел(а) одноместный номер.",
+          "explain_kk": "I would like a single room — Мен бір орынды нөмір алғым келеді.",
           "audio": null
         },
         {
@@ -290,9 +419,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши вопрос на ресепшене «Сколько ночей?» (во множественном числе):",
+          "prompt_kk": "Ресепшендегі «Неше түн?» сұрағын толықтырыңыз (көпше түрде):",
           "source_text": "How many ___?",
-          "accepted": ["nights"],
+          "accepted": [
+            "nights"
+          ],
           "explain_ru": "После how many («сколько») существительное ставится во множественном числе: How many nights?",
+          "explain_kk": "how many («неше») тіркесінен кейін зат есім көпше түрде қойылады: How many nights?",
           "audio": null
         },
         {
@@ -300,9 +433,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении «Нам нужны две кровати»:",
+          "prompt_kk": "«Бізге екі кереует керек» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "We need two bed.",
-          "accepted": ["We need two beds."],
+          "accepted": [
+            "We need two beds."
+          ],
           "explain_ru": "После числительного two существительное ставится во множественном числе: two beds.",
+          "explain_kk": "two сан есімінен кейін зат есім көпше түрде қойылады: two beds.",
           "audio": null
         },
         {
@@ -310,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова отеля с переводом:",
+          "prompt_kk": "Қонақүй сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hotel", "right": "отель" },
-            { "left": "reservation", "right": "бронь" },
-            { "left": "reception", "right": "стойка регистрации" },
-            { "left": "floor", "right": "этаж" }
+            {
+              "left": "hotel",
+              "right": "отель"
+            },
+            {
+              "left": "reservation",
+              "right": "бронь"
+            },
+            {
+              "left": "reception",
+              "right": "стойка регистрации"
+            },
+            {
+              "left": "floor",
+              "right": "этаж"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hotel",
+              "right": "қонақүй"
+            },
+            {
+              "left": "reservation",
+              "right": "бронь"
+            },
+            {
+              "left": "reception",
+              "right": "тіркеу орны"
+            },
+            {
+              "left": "floor",
+              "right": "қабат"
+            }
           ],
           "explain_ru": "Hotel — отель, reservation — бронь, reception — стойка регистрации, floor — этаж.",
+          "explain_kk": "Hotel — қонақүй, reservation — бронь, reception — тіркеу орны, floor — қабат.",
           "audio": null
         },
         {
@@ -324,13 +493,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова номера с переводом:",
+          "prompt_kk": "Нөмір сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "key", "right": "ключ" },
-            { "left": "bed", "right": "кровать" },
-            { "left": "bathroom", "right": "ванная" },
-            { "left": "towel", "right": "полотенце" }
+            {
+              "left": "key",
+              "right": "ключ"
+            },
+            {
+              "left": "bed",
+              "right": "кровать"
+            },
+            {
+              "left": "bathroom",
+              "right": "ванная"
+            },
+            {
+              "left": "towel",
+              "right": "полотенце"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "key",
+              "right": "кілт"
+            },
+            {
+              "left": "bed",
+              "right": "кереует"
+            },
+            {
+              "left": "bathroom",
+              "right": "жуынатын бөлме"
+            },
+            {
+              "left": "towel",
+              "right": "сүлгі"
+            }
           ],
           "explain_ru": "Key — ключ, bed — кровать, bathroom — ванная, towel — полотенце.",
+          "explain_kk": "Key — кілт, bed — кереует, bathroom — жуынатын бөлме, towel — сүлгі.",
           "audio": null
         },
         {
@@ -338,13 +539,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините выражения отеля с переводом:",
+          "prompt_kk": "Қонақүй тіркестерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "check in", "right": "заселиться" },
-            { "left": "check out", "right": "выселиться" },
-            { "left": "single room", "right": "одноместный номер" },
-            { "left": "night", "right": "ночь" }
+            {
+              "left": "check in",
+              "right": "заселиться"
+            },
+            {
+              "left": "check out",
+              "right": "выселиться"
+            },
+            {
+              "left": "single room",
+              "right": "одноместный номер"
+            },
+            {
+              "left": "night",
+              "right": "ночь"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "check in",
+              "right": "орналасу"
+            },
+            {
+              "left": "check out",
+              "right": "шығу"
+            },
+            {
+              "left": "single room",
+              "right": "бір орынды нөмір"
+            },
+            {
+              "left": "night",
+              "right": "түн"
+            }
           ],
           "explain_ru": "Check in — заселиться, check out — выселиться, single room — одноместный номер, night — ночь.",
+          "explain_kk": "Check in — орналасу, check out — шығу, single room — бір орынды нөмір, night — түн.",
           "audio": null
         },
         {
@@ -352,9 +585,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении «У него есть ключ»:",
+          "prompt_kk": "«Онда кілт бар» сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "He have the key.",
-          "accepted": ["He has the key."],
+          "accepted": [
+            "He has the key."
+          ],
           "explain_ru": "С he используется has: He has the key.",
+          "explain_kk": "he есімдігімен has қолданылады: He has the key.",
           "audio": null
         },
         {
@@ -362,9 +599,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите слово «полотенце» на английский:",
+          "prompt_kk": "«сүлгі» сөзін ағылшыншаға аударыңыз:",
           "source_text": "полотенце",
-          "accepted": ["towel"],
+          "source_text_kk": "сүлгі",
+          "accepted": [
+            "towel"
+          ],
           "explain_ru": "Towel — полотенце.",
+          "explain_kk": "Towel — сүлгі.",
           "audio": null
         }
       ]
@@ -376,27 +618,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Номер: прочитайте описание (window — «окно») и ответьте на вопросы:",
+          "prompt_kk": "Нөмір: сипаттаманы оқып (window — «терезе»), сұрақтарға жауап беріңіз:",
           "passage": "The hotel is small but nice. The room has a bed, a bathroom and a big window. There are two towels.",
           "questions": [
             {
               "question_ru": "Что есть в номере?",
+              "question_kk": "Нөмірде не бар?",
               "options": [
                 "кровать, ванная и большое окно",
                 "кухня и две кровати",
                 "офис и телевизор",
                 "только кровать"
               ],
+              "options_kk": [
+                "кереует, жуынатын бөлме және үлкен терезе",
+                "асүй және екі кереует",
+                "кеңсе және теледидар",
+                "тек кереует"
+              ],
               "correct_index": 0,
-              "accepted": ["кровать, ванная, большое окно", "кровать, ванная и большое окно"]
+              "accepted": [
+                "кровать, ванная, большое окно",
+                "кровать, ванная и большое окно"
+              ],
+              "accepted_kk": [
+                "кереует, жуынатын бөлме, үлкен терезе",
+                "кереует, жуынатын бөлме және үлкен терезе"
+              ]
             },
             {
               "question_ru": "Сколько полотенец в номере?",
-              "options": ["два", "одно", "три", "ни одного"],
+              "question_kk": "Нөмірде неше сүлгі бар?",
+              "options": [
+                "два",
+                "одно",
+                "три",
+                "ни одного"
+              ],
+              "options_kk": [
+                "екеу",
+                "біреу",
+                "үшеу",
+                "бірде-біреу"
+              ],
               "correct_index": 0,
-              "accepted": ["два", "2", "two"]
+              "accepted": [
+                "два",
+                "2",
+                "two"
+              ],
+              "accepted_kk": [
+                "екеу",
+                "екі",
+                "2",
+                "two"
+              ]
             }
           ],
           "explain_ru": "A bed, a bathroom and a big window — кровать, ванная и большое окно; two towels — два полотенца.",
+          "explain_kk": "A bed, a bathroom and a big window — кереует, жуынатын бөлме және үлкен терезе; two towels — екі сүлгі.",
           "audio": null
         },
         {
@@ -404,10 +684,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «check in»:",
+          "prompt_kk": "«check in» тіркесінің аудармасын таңдаңыз:",
           "question_text": "check in",
-          "options": ["заселиться", "выселиться", "просыпаться", "прибывать"],
+          "options": [
+            "заселиться",
+            "выселиться",
+            "просыпаться",
+            "прибывать"
+          ],
+          "options_kk": [
+            "орналасу (кіру)",
+            "шығу (босату)",
+            "ояну",
+            "келу"
+          ],
           "correct_index": 0,
           "explain_ru": "Check in — заселиться в отель.",
+          "explain_kk": "Check in — қонақүйге орналасу.",
           "audio": null
         },
         {
@@ -415,10 +708,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «check out»:",
+          "prompt_kk": "«check out» тіркесінің аудармасын таңдаңыз:",
           "question_text": "check out",
-          "options": ["выселиться", "заселиться", "уезжать", "заканчивать"],
+          "options": [
+            "выселиться",
+            "заселиться",
+            "уезжать",
+            "заканчивать"
+          ],
+          "options_kk": [
+            "шығу (босату)",
+            "орналасу (кіру)",
+            "кету",
+            "аяқтау"
+          ],
           "correct_index": 0,
           "explain_ru": "Check out — выселиться из отеля.",
+          "explain_kk": "Check out — қонақүйден шығу.",
           "audio": null
         },
         {
@@ -426,10 +732,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «reception»:",
+          "prompt_kk": "«reception» сөзінің аудармасын таңдаңыз:",
           "question_text": "reception",
-          "options": ["стойка регистрации", "бронь", "этаж", "ванная"],
+          "options": [
+            "стойка регистрации",
+            "бронь",
+            "этаж",
+            "ванная"
+          ],
+          "options_kk": [
+            "тіркеу орны",
+            "бронь",
+            "қабат",
+            "жуынатын бөлме"
+          ],
           "correct_index": 0,
           "explain_ru": "Reception — стойка регистрации (ресепшен).",
+          "explain_kk": "Reception — тіркеу орны (ресепшен).",
           "audio": null
         },
         {
@@ -437,10 +756,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «floor»:",
+          "prompt_kk": "«floor» сөзінің аудармасын таңдаңыз:",
           "question_text": "floor",
-          "options": ["этаж", "ключ", "кровать", "полотенце"],
+          "options": [
+            "этаж",
+            "ключ",
+            "кровать",
+            "полотенце"
+          ],
+          "options_kk": [
+            "қабат",
+            "кілт",
+            "кереует",
+            "сүлгі"
+          ],
           "correct_index": 0,
           "explain_ru": "Floor — этаж (а также «пол»).",
+          "explain_kk": "Floor — қабат (сондай-ақ «еден»).",
           "audio": null
         },
         {
@@ -448,10 +780,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bathroom»:",
+          "prompt_kk": "«bathroom» сөзінің аудармасын таңдаңыз:",
           "question_text": "bathroom",
-          "options": ["ванная", "кухня", "комната", "отель"],
+          "options": [
+            "ванная",
+            "кухня",
+            "комната",
+            "отель"
+          ],
+          "options_kk": [
+            "жуынатын бөлме",
+            "асүй",
+            "бөлме",
+            "қонақүй"
+          ],
           "correct_index": 0,
           "explain_ru": "Bathroom — ванная комната.",
+          "explain_kk": "Bathroom — жуынатын бөлме.",
           "audio": null
         },
         {
@@ -459,10 +804,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «reservation»:",
+          "prompt_kk": "«reservation» сөзінің аудармасын таңдаңыз:",
           "question_text": "reservation",
-          "options": ["бронь", "билет", "паспорт", "счёт"],
+          "options": [
+            "бронь",
+            "билет",
+            "паспорт",
+            "счёт"
+          ],
+          "options_kk": [
+            "бронь",
+            "билет",
+            "төлқұжат",
+            "есепшот"
+          ],
           "correct_index": 0,
           "explain_ru": "Reservation — бронь (в отеле или ресторане).",
+          "explain_kk": "Reservation — бронь (қонақүйде немесе мейрамханада).",
           "audio": null
         },
         {
@@ -470,16 +828,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте табличку на стойке регистрации и ответьте на вопрос:",
+          "prompt_kk": "Тіркеу орнындағы тақтайшаны оқып, сұраққа жауап беріңіз:",
           "passage": "Park Hotel. Check in: 14:00. Check out: 11:00. Breakfast: 7:00 – 10:00 on the first floor.",
           "questions": [
             {
               "question_ru": "На каком этаже проходит завтрак (first — «первый»)?",
-              "options": ["на первом этаже", "на втором этаже", "на третьем этаже", "в номере"],
+              "question_kk": "Таңғы ас нешінші қабатта өтеді (first — «бірінші»)?",
+              "options": [
+                "на первом этаже",
+                "на втором этаже",
+                "на третьем этаже",
+                "в номере"
+              ],
+              "options_kk": [
+                "бірінші қабатта",
+                "екінші қабатта",
+                "үшінші қабатта",
+                "нөмірде"
+              ],
               "correct_index": 0,
-              "accepted": ["на первом этаже", "first floor"]
+              "accepted": [
+                "на первом этаже",
+                "first floor"
+              ],
+              "accepted_kk": [
+                "бірінші қабатта",
+                "first floor"
+              ]
             }
           ],
           "explain_ru": "On the first floor — на первом этаже.",
+          "explain_kk": "On the first floor — бірінші қабатта.",
           "audio": null
         }
       ]

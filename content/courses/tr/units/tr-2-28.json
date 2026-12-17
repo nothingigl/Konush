@@ -5,6 +5,7 @@
   "order": 28,
   "slug": "2-28-past-events",
   "title_ru": "Прошедшие события",
+  "title_kk": "Өткен оқиғалар",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-28-w01",
       "text": "geçen",
       "ru": "прошлый",
+      "kk": "өткен",
       "audio": "tr/2-28/w01.mp3"
     },
     {
       "id": "tr-2-28-w02",
       "text": "önce",
       "ru": "назад",
+      "kk": "бұрын",
       "audio": "tr/2-28/w02.mp3"
     },
     {
       "id": "tr-2-28-w03",
       "text": "az önce",
       "ru": "только что",
+      "kk": "жаңа ғана",
       "audio": "tr/2-28/w03.mp3"
     },
     {
       "id": "tr-2-28-w04",
       "text": "doğmak",
       "ru": "родиться",
+      "kk": "туылу, дүниеге келу",
       "audio": "tr/2-28/w04.mp3"
     },
     {
       "id": "tr-2-28-w05",
       "text": "büyümek",
       "ru": "вырасти",
+      "kk": "өсу, ержету",
       "audio": "tr/2-28/w05.mp3"
     },
     {
       "id": "tr-2-28-w06",
       "text": "evlenmek",
       "ru": "жениться",
+      "kk": "үйлену / тұрмысқа шығу",
       "audio": "tr/2-28/w06.mp3"
     },
     {
       "id": "tr-2-28-w07",
       "text": "taşınmak",
       "ru": "переехать",
+      "kk": "көшу",
       "audio": "tr/2-28/w07.mp3"
     },
     {
       "id": "tr-2-28-w08",
       "text": "kazanmak",
       "ru": "выиграть",
+      "kk": "жеңу, ұту",
       "audio": "tr/2-28/w08.mp3"
     },
     {
       "id": "tr-2-28-w09",
       "text": "buluşmak",
       "ru": "встретиться",
+      "kk": "кездесу",
       "audio": "tr/2-28/w09.mp3"
     },
     {
       "id": "tr-2-28-w10",
       "text": "satın almak",
       "ru": "купить",
+      "kk": "сатып алу",
       "audio": "tr/2-28/w10.mp3"
     },
     {
       "id": "tr-2-28-w11",
       "text": "geç kalmak",
       "ru": "опоздать",
+      "kk": "кешігу",
       "audio": "tr/2-28/w11.mp3"
     },
     {
       "id": "tr-2-28-w12",
       "text": "hafta",
       "ru": "неделя",
+      "kk": "апта",
       "audio": "tr/2-28/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Рассказ о себе: произнесите вслух три предложения о прошлом (yıl — год, orada — там):",
+          "prompt_kk": "Өзіңіз туралы әңгіме: өткен шақтағы үш сөйлемді дауыстап айтыңыз (yıl — жыл, orada — сонда):",
           "target_text": "Ben İstanbul'da doğdum. Orada büyüdüm. Geçen yıl taşındım.",
           "translation_ru": "Я родился в Стамбуле. Там я вырос. В прошлом году я переехал.",
+          "translation_kk": "Мен Ыстамбұлда туылдым. Сонда өстім. Өткен жылы көштім.",
           "explain_ru": "Прошедшее время -dı/-di/-du/-dü + личное окончание -m: doğmak → doğdum, büyümek → büyüdüm, taşınmak → taşındım.",
+          "explain_kk": "Жедел өткен шақ -dı/-di/-du/-dü + жіктік жалғауы -m (қазақша «туылдым, өстім» сияқты): doğmak → doğdum, büyümek → büyüdüm, taşınmak → taşındım.",
           "audio": "tr/2-28/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «На прошлой неделе я встретился с другом»:",
+          "prompt_kk": "«Өткен аптада досыммен кездестім» деп айтыңыз:",
           "target_text": "Geçen hafta arkadaşımla buluştum.",
           "translation_ru": "На прошлой неделе я встретился с другом.",
+          "translation_kk": "Өткен аптада досыммен кездестім.",
           "explain_ru": "Geçen hafta — на прошлой неделе; от buluşmak после глухой ş ставится -tu: buluştum.",
+          "explain_kk": "Geçen hafta — өткен аптада; buluşmak етістігінде қатаң ş дыбысынан кейін -tu жалғанады: buluştum.",
           "audio": "tr/2-28/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Неделю назад я купил новую книгу»:",
+          "prompt_kk": "«Бір апта бұрын жаңа кітап сатып алдым» деп айтыңыз:",
           "target_text": "Bir hafta önce yeni bir kitap satın aldım.",
           "translation_ru": "Неделю назад я купил новую книгу.",
+          "translation_kk": "Бір апта бұрын жаңа кітап сатып алдым.",
           "explain_ru": "Bir hafta önce — неделю назад; от глагола satın almak → satın aldım.",
+          "explain_kk": "Bir hafta önce — бір апта бұрын; satın almak → satın aldım.",
           "audio": "tr/2-28/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я только что пришёл, извини, я опоздал»:",
+          "prompt_kk": "«Мен жаңа ғана келдім, кешір, кешігіп қалдым» деп айтыңыз:",
           "target_text": "Az önce geldim, özür dilerim, geç kaldım.",
           "translation_ru": "Я только что пришёл, прошу прощения, я опоздал.",
+          "translation_kk": "Жаңа ғана келдім, кешірім өтінемін, кешігіп қалдым.",
           "explain_ru": "Az önce — только что; geç kaldım — от глагола geç kalmak (опоздать).",
+          "explain_kk": "Az önce — жаңа ғана; geç kaldım — geç kalmak (кешігу) етістігінен.",
           "audio": "tr/2-28/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Моя старшая сестра вышла замуж в прошлом году»:",
+          "prompt_kk": "«Менің әпкем өткен жылы тұрмысқа шықты» деп айтыңыз:",
           "target_text": "Ablam geçen yıl evlendi.",
           "translation_ru": "Моя старшая сестра вышла замуж в прошлом году.",
+          "translation_kk": "Менің әпкем өткен жылы тұрмысқа шықты.",
           "explain_ru": "Evlenmek (жениться / выйти замуж) → evlendi.",
+          "explain_kk": "Evlenmek (үйлену / тұрмысқа шығу) → evlendi.",
           "audio": "tr/2-28/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы выиграли и очень счастливы»:",
+          "prompt_kk": "«Біз жеңдік және өте бақыттымыз» деп айтыңыз:",
           "target_text": "Biz kazandık ve çok mutluyuz.",
           "translation_ru": "Мы выиграли и очень счастливы.",
+          "translation_kk": "Біз жеңдік және өте бақыттымыз.",
           "explain_ru": "От глагола kazanmak (выиграть): мы выиграли — kazandık.",
+          "explain_kk": "kazanmak (жеңу/ұту) етістігінен: біз жеңдік — kazandık.",
           "audio": "tr/2-28/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Две недели назад мы переехали в новый дом»:",
+          "prompt_kk": "«Екі апта бұрын біз жаңа үйге көштік» деп айтыңыз:",
           "target_text": "İki hafta önce yeni bir eve taşındık.",
           "translation_ru": "Две недели назад мы переехали в новый дом.",
+          "translation_kk": "Екі апта бұрын жаңа үйге көштік.",
           "explain_ru": "İki hafta önce — две недели назад; taşınmak → taşındık.",
+          "explain_kk": "İki hafta önce — екі апта бұрын; taşınmak → taşındık.",
           "audio": "tr/2-28/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Вчера автобус опоздал, но мы встретились в парке»:",
+          "prompt_kk": "«Кеше автобус кешікті, бірақ біз саябақта кездестік» деп айтыңыз:",
           "target_text": "Dün otobüs geç kaldı ama parkta buluştuk.",
           "translation_ru": "Вчера автобус опоздал, но мы встретились в парке.",
+          "translation_kk": "Кеше автобус кешікті, бірақ саябақта кездестік.",
           "explain_ru": "Geç kalmak → geç kaldı; buluşmak → buluştuk (мы встретились).",
+          "explain_kk": "Geç kalmak → geç kaldı; buluşmak → buluştuk (біз кездестік).",
           "audio": "tr/2-28/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Недавние события: прослушайте скрипт и ответьте, что купил говорящий:",
+          "prompt_kk": "Жуырдағы оқиғалар: аудионы тыңдап, сөйлеушінің не сатып алғанын табыңыз:",
           "transcript": "Geçen hafta arkadaşımla buluştum. Bir hafta önce yeni bir telefon satın aldım. Az önce eve geldim.",
           "options": [
             "новый телефон (yeni bir telefon)",
@@ -180,8 +218,15 @@
             "билет на поезд (tren bileti)",
             "новую книгу (kitap)"
           ],
+          "options_kk": [
+            "жаңа телефон (yeni bir telefon)",
+            "жаңа шабадан (bavul)",
+            "пойыз билетін (tren bileti)",
+            "жаңа кітап (kitap)"
+          ],
           "correct_index": 0,
           "explain_ru": "Bir hafta önce yeni bir telefon satın aldım — Неделю назад я купил новый телефон (от satın almak).",
+          "explain_kk": "Bir hafta önce yeni bir telefon satın aldım — Бір апта бұрын жаңа телефон сатып алдым (satın almak).",
           "audio": "tr/2-28/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите выражение «только что» по-турецки:",
+          "prompt_kk": "«Жаңа ғана» тіркесін тыңдап, түрікше жазыңыз:",
           "transcript": "az önce",
-          "accepted": ["az önce"],
+          "accepted": [
+            "az önce"
+          ],
           "explain_ru": "Az önce — только что, немного раньше.",
+          "explain_kk": "Az önce — жаңа ғана (сөзбе-сөз «аз бұрын»).",
           "audio": "tr/2-28/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «неделя» по-турецки:",
+          "prompt_kk": "«Апта» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "hafta",
-          "accepted": ["hafta"],
+          "accepted": [
+            "hafta"
+          ],
           "explain_ru": "Hafta — неделя.",
+          "explain_kk": "Hafta — апта.",
           "audio": "tr/2-28/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что случилось с Али сегодня утром?",
+          "prompt_kk": "Бүгін таңертең Әлимен не болды?",
           "transcript": "Ali sabah geç uyandı ve derse geç kaldı.",
           "options": [
             "Поздно проснулся и опоздал на урок",
@@ -216,8 +270,15 @@
             "Переехал в другой город",
             "Купил новый свитер"
           ],
+          "options_kk": [
+            "Кеш оянды және сабаққа кешігіп қалды",
+            "Ерте тұрып, жарыста жеңіп шықты",
+            "Басқа қалаға көшіп кетті",
+            "Жаңа жемпір сатып алды"
+          ],
           "correct_index": 0,
           "explain_ru": "Geç uyandı (поздно проснулся) ve derse geç kaldı (и опоздал на урок).",
+          "explain_kk": "Geç uyandı (кеш оянды) ve derse geç kaldı (және сабаққа кешігіп қалды).",
           "audio": "tr/2-28/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «вырасти» по-турецки:",
+          "prompt_kk": "«Өсу / ержету» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "büyümek",
-          "accepted": ["büyümek"],
+          "accepted": [
+            "büyümek"
+          ],
           "explain_ru": "Büyümek — расти, вырасти.",
+          "explain_kk": "Büyümek — өсу, ержету.",
           "audio": "tr/2-28/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «переехать» по-турецки:",
+          "prompt_kk": "«Көшу» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "taşınmak",
-          "accepted": ["taşınmak"],
+          "accepted": [
+            "taşınmak"
+          ],
           "explain_ru": "Taşınmak — переезжать, переехать.",
+          "explain_kk": "Taşınmak — көшу.",
           "audio": "tr/2-28/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда и где встретились друзья?",
+          "prompt_kk": "Достар қашан және қайда кездесті?",
           "transcript": "Geçen hafta kütüphanede buluştuk. Sonra birlikte çay içtik.",
           "options": [
             "На прошлой неделе в библиотеке",
@@ -252,8 +322,15 @@
             "Год назад на пляже",
             "Только что в банке"
           ],
+          "options_kk": [
+            "Өткен аптада кітапханада",
+            "Кеше әуежайда",
+            "Бір жыл бұрын жағажайда",
+            "Жаңа ғана банкте"
+          ],
           "correct_index": 0,
           "explain_ru": "Geçen hafta kütüphanede buluştuk — На прошлой неделе мы встретились в библиотеке.",
+          "explain_kk": "Geçen hafta kütüphanede buluştuk — Өткен аптада кітапханада кездестік.",
           "audio": "tr/2-28/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «купить» по-турецки:",
+          "prompt_kk": "«Сатып алу» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "satın almak",
-          "accepted": ["satın almak"],
+          "accepted": [
+            "satın almak"
+          ],
           "explain_ru": "Satın almak — покупать, купить.",
+          "explain_kk": "Satın almak — сатып алу.",
           "audio": "tr/2-28/ls-08.mp3"
         }
       ]
@@ -275,9 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее время (1/4): поставьте «doğmak» в прошедшее время (ben — «я родился»):",
+          "prompt_kk": "Өткен шақ (1/4): «doğmak» етістігін өткен шаққа қойыңыз (ben — «мен туылдым»):",
           "source_text": "doğmak (ben) → ?",
-          "accepted": ["doğdum"],
+          "accepted": [
+            "doğdum"
+          ],
           "explain_ru": "Основа doğ- (гласная o, звонкая ğ) + -du + -m = doğdum.",
+          "explain_kk": "doğ- түбірі (o дауыстысы, ұяң ğ) + -du + -m = doğdum.",
           "audio": null
         },
         {
@@ -285,9 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее время (2/4): поставьте «kazanmak» в прошедшее время (ben — «я выиграл»):",
+          "prompt_kk": "Өткен шақ (2/4): «kazanmak» етістігін өткен шаққа қойыңыз (ben — «мен жеңдім»):",
           "source_text": "kazanmak (ben) → ?",
-          "accepted": ["kazandım"],
+          "accepted": [
+            "kazandım"
+          ],
           "explain_ru": "Основа kazan- (гласная a) + -dı + -m = kazandım.",
+          "explain_kk": "kazan- түбірі (a дауыстысы) + -dı + -m = kazandım.",
           "audio": null
         },
         {
@@ -295,9 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее время (3/4): поставьте «evlenmek» в прошедшее время (ben — «я женился / вышла замуж»):",
+          "prompt_kk": "Өткен шақ (3/4): «evlenmek» етістігін өткен шаққа қойыңыз (ben — «мен үйлендім / тұрмысқа шықтым»):",
           "source_text": "evlenmek (ben) → ?",
-          "accepted": ["evlendim"],
+          "accepted": [
+            "evlendim"
+          ],
           "explain_ru": "Основа evlen- (гласная e) + -di + -m = evlendim.",
+          "explain_kk": "evlen- түбірі (e дауыстысы) + -di + -m = evlendim.",
           "audio": null
         },
         {
@@ -305,9 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Прошедшее время (4/4): поставьте «geç kalmak» в прошедшее время (ben — «я опоздал»):",
+          "prompt_kk": "Өткен шақ (4/4): «geç kalmak» етістігін өткен шаққа қойыңыз (ben — «мен кешіктім»):",
           "source_text": "geç kalmak (ben) → ?",
-          "accepted": ["geç kaldım"],
+          "accepted": [
+            "geç kaldım"
+          ],
           "explain_ru": "Основа kal- + -dı + -m = geç kaldım.",
+          "explain_kk": "kal- түбірі + -dı + -m = geç kaldım.",
           "audio": null
         },
         {
@@ -315,13 +412,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы событий с переводом (часть 1):",
+          "prompt_kk": "Оқиға етістіктерін аудармасымен сәйкестендіріңіз (1-бөлім):",
           "pairs": [
-            { "left": "doğmak", "right": "родиться" },
-            { "left": "büyümek", "right": "вырасти" },
-            { "left": "evlenmek", "right": "жениться" },
-            { "left": "taşınmak", "right": "переехать" }
+            {
+              "left": "doğmak",
+              "right": "родиться"
+            },
+            {
+              "left": "büyümek",
+              "right": "вырасти"
+            },
+            {
+              "left": "evlenmek",
+              "right": "жениться"
+            },
+            {
+              "left": "taşınmak",
+              "right": "переехать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "doğmak",
+              "right": "туылу, дүниеге келу"
+            },
+            {
+              "left": "büyümek",
+              "right": "өсу, ержету"
+            },
+            {
+              "left": "evlenmek",
+              "right": "үйлену / тұрмысқа шығу"
+            },
+            {
+              "left": "taşınmak",
+              "right": "көшу"
+            }
           ],
           "explain_ru": "Doğmak — родиться, büyümek — вырасти, evlenmek — жениться, taşınmak — переехать.",
+          "explain_kk": "Doğmak — туылу, büyümek — өсу, evlenmek — үйлену, taşınmak — көшу.",
           "audio": null
         },
         {
@@ -329,13 +458,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы событий с переводом (часть 2):",
+          "prompt_kk": "Оқиға етістіктерін аудармасымен сәйкестендіріңіз (2-бөлім):",
           "pairs": [
-            { "left": "kazanmak", "right": "выиграть" },
-            { "left": "buluşmak", "right": "встретиться" },
-            { "left": "satın almak", "right": "купить" },
-            { "left": "geç kalmak", "right": "опоздать" }
+            {
+              "left": "kazanmak",
+              "right": "выиграть"
+            },
+            {
+              "left": "buluşmak",
+              "right": "встретиться"
+            },
+            {
+              "left": "satın almak",
+              "right": "купить"
+            },
+            {
+              "left": "geç kalmak",
+              "right": "опоздать"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kazanmak",
+              "right": "жеңу, ұту"
+            },
+            {
+              "left": "buluşmak",
+              "right": "кездесу"
+            },
+            {
+              "left": "satın almak",
+              "right": "сатып алу"
+            },
+            {
+              "left": "geç kalmak",
+              "right": "кешігу"
+            }
           ],
           "explain_ru": "Kazanmak — выиграть, buluşmak — встретиться, satın almak — купить, geç kalmak — опоздать.",
+          "explain_kk": "Kazanmak — жеңу, buluşmak — кездесу, satın almak — сатып алу, geç kalmak — кешігу.",
           "audio": null
         },
         {
@@ -343,13 +504,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова времени с переводом:",
+          "prompt_kk": "Уақыт сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "geçen", "right": "прошлый" },
-            { "left": "önce", "right": "назад" },
-            { "left": "az önce", "right": "только что" },
-            { "left": "hafta", "right": "неделя" }
+            {
+              "left": "geçen",
+              "right": "прошлый"
+            },
+            {
+              "left": "önce",
+              "right": "назад"
+            },
+            {
+              "left": "az önce",
+              "right": "только что"
+            },
+            {
+              "left": "hafta",
+              "right": "неделя"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "geçen",
+              "right": "өткен"
+            },
+            {
+              "left": "önce",
+              "right": "бұрын"
+            },
+            {
+              "left": "az önce",
+              "right": "жаңа ғана"
+            },
+            {
+              "left": "hafta",
+              "right": "апта"
+            }
           ],
           "explain_ru": "Geçen — прошлый, önce — назад (раньше), az önce — только что, hafta — неделя.",
+          "explain_kk": "Geçen — өткен, önce — бұрын, az önce — жаңа ғана, hafta — апта.",
           "audio": null
         },
         {
@@ -357,9 +550,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте оглушение согласной в прошедшем времени от «buluşmak» («Я встретился с другом»):",
+          "prompt_kk": "«buluşmak» етістігінің өткен шағындағы дауыссыз қатаңдануын түзетіңіз («Мен досыммен кездестім»):",
           "buggy_text": "Arkadaşımla buluşdum.",
-          "accepted": ["Arkadaşımla buluştum."],
+          "accepted": [
+            "Arkadaşımla buluştum."
+          ],
           "explain_ru": "Основа buluş- оканчивается на глухую ş (fıstıkçı şahap), поэтому аффикс прошедшего времени начинается с t: buluştum.",
+          "explain_kk": "buluş- түбірі қатаң ş дыбысына аяқталады (fıstıkçı şahap), сондықтан өткен шақ жұрнағы t-дан басталады: buluştum.",
           "audio": null
         }
       ]
@@ -371,32 +568,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Биография: прочитайте текст и ответьте на два вопроса:",
+          "prompt_kk": "Өмірбаян: мәтінді оқып, екі сұраққа жауап беріңіз:",
           "passage": "Ali 1995'te doğdu. İstanbul'da büyüdü. 2020'de Ankara'ya taşındı. Geçen yıl evlendi.",
           "questions": [
             {
               "question_ru": "Где вырос Али?",
+              "question_kk": "Әли қайда өсті?",
               "options": [
                 "в Стамбуле (İstanbul'da)",
                 "в Анкаре (Ankara'da)",
                 "в Измире (İzmir'de)",
                 "в деревне"
               ],
+              "options_kk": [
+                "Ыстамбұлда (İstanbul'da)",
+                "Анкарада (Ankara'da)",
+                "Измирде (İzmir'de)",
+                "ауылда"
+              ],
               "correct_index": 0,
-              "accepted": ["Стамбул", "в Стамбуле", "İstanbul'da"]
+              "accepted": [
+                "Стамбул",
+                "в Стамбуле",
+                "İstanbul'da"
+              ],
+              "accepted_kk": [
+                "Ыстамбұл",
+                "Ыстамбұлда",
+                "İstanbul'da"
+              ]
             },
             {
               "question_ru": "Когда Али переехал в Анкару?",
+              "question_kk": "Әли Анкараға қашан көшті?",
               "options": [
                 "в 2020 году (2020'de)",
                 "в 1995 году (1995'te)",
                 "на прошлой неделе",
                 "только что"
               ],
+              "options_kk": [
+                "2020 жылы (2020'de)",
+                "1995 жылы (1995'te)",
+                "өткен аптада",
+                "жаңа ғана"
+              ],
               "correct_index": 0,
-              "accepted": ["в 2020", "2020", "2020'de"]
+              "accepted": [
+                "в 2020",
+                "2020",
+                "2020'de"
+              ],
+              "accepted_kk": [
+                "2020 жылы",
+                "2020",
+                "2020'de"
+              ]
             }
           ],
           "explain_ru": "İstanbul'da büyüdü (вырос в Стамбуле). 2020'de Ankara'ya taşındı (переехал в Анкару в 2020; beş → 1995'te, yirmi → 2020'de).",
+          "explain_kk": "İstanbul'da büyüdü (Ыстамбұлда өсті). 2020'de Ankara'ya taşındı (2020 жылы Анкараға көшті; beş → 1995'te, yirmi → 2020'de).",
           "audio": null
         },
         {
@@ -404,6 +635,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Почему пишется «1995'te», но «2020'de»?",
+          "prompt_kk": "Неге «1995'te», бірақ «2020'de» деп жазылады?",
           "question_text": "1995'te / 2020'de",
           "options": [
             "beş (5) оканчивается на глухую ş → -te, а yirmi (20) на гласную i → -de",
@@ -411,8 +643,15 @@
             "Это случайное исключение",
             "В 1995 году правила были другими"
           ],
+          "options_kk": [
+            "beş (5) қатаң ş дыбысына аяқталады → -te, ал yirmi (20) i дауыстысына → -de",
+            "Тақ жылдар әрқашан -te, жұп жылдар -de алады",
+            "Бұл кездейсоқ ерекшелік",
+            "1995 жылы ережелер басқаша болған"
+          ],
           "correct_index": 0,
           "explain_ru": "Окончание выбирается по последнему слову произносимого числа: doksan beş (ş → -te), yirmi (i → -de).",
+          "explain_kk": "Жалғау санның айтылуындағы соңғы сөзге қарай таңдалады: doksan beş (ş → -te), yirmi (i → -de).",
           "audio": null
         },
         {
@@ -420,10 +659,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «az önce»?",
+          "prompt_kk": "«az önce» нені білдіреді?",
           "question_text": "Az önce eve geldim.",
-          "options": ["только что", "в прошлом году", "на следующей неделе", "давно"],
+          "options": [
+            "только что",
+            "в прошлом году",
+            "на следующей неделе",
+            "давно"
+          ],
+          "options_kk": [
+            "жаңа ғана",
+            "өткен жылы",
+            "келесі аптада",
+            "баяғыда"
+          ],
           "correct_index": 0,
           "explain_ru": "Az önce — только что (буквально «немного раньше»).",
+          "explain_kk": "Az önce — жаңа ғана (сөзбе-сөз «аз бұрын»).",
           "audio": "tr/2-28/w03.mp3"
         },
         {
@@ -431,21 +683,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ и ответьте на вопрос:",
+          "prompt_kk": "Қысқа әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Geçen hafta büyük bir yarışta (в соревновании) arkadaşım birinci oldu ve kazandı. Bugün birlikte buluştuk ve ona bir hediye satın aldım.",
+          "passage_kk": "Geçen hafta büyük bir yarışta (жарыста) arkadaşım birinci oldu ve kazandı. Bugün birlikte buluştuk ve ona bir hediye satın aldım.",
           "questions": [
             {
               "question_ru": "Что автор сделал для своего друга сегодня?",
+              "question_kk": "Автор бүгін досы үшін не істеді?",
               "options": [
                 "встретился с ним и купил подарок",
                 "опоздал и уехал домой",
                 "переехал в другую страну",
                 "потерял его телефон"
               ],
+              "options_kk": [
+                "онымен кездесті және сыйлық сатып алды",
+                "кешігіп, үйге кетіп қалды",
+                "басқа елге көшіп кетті",
+                "оның телефонын жоғалтып алды"
+              ],
               "correct_index": 0,
-              "accepted": ["купил подарок", "встретился и купил подарок"]
+              "accepted": [
+                "купил подарок",
+                "встретился и купил подарок"
+              ],
+              "accepted_kk": [
+                "сыйлық сатып алды",
+                "кездесті және сыйлық сатып алды"
+              ]
             }
           ],
           "explain_ru": "Bugün birlikte buluştuk (сегодня встретились вместе) ve ona bir hediye satın aldım (и купил ему подарок).",
+          "explain_kk": "Bugün birlikte buluştuk (бүгін бірге кездестік) ve ona bir hediye satın aldım (және оған сыйлық сатып алдым).",
           "audio": null
         },
         {
@@ -453,11 +722,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните глагол «buluşmak» (встретиться):",
+          "prompt_kk": "«buluşmak» (кездесу) етістігін есте сақтаңыз:",
           "target_text": "buluşmak",
           "translation_ru": "встретиться",
+          "translation_kk": "кездесу",
           "example_text": "Dün parkta buluştuk.",
           "example_ru": "Вчера мы встретились в парке.",
+          "example_kk": "Кеше біз саябақта кездестік.",
           "explain_ru": "В прошедшем времени после глухой ş ставится -tu: buluştum, buluştuk.",
+          "explain_kk": "Өткен шақта қатаң ş дыбысынан кейін -tu жалғанады: buluştum, buluştuk.",
           "audio": "tr/2-28/w09.mp3"
         },
         {
@@ -465,9 +738,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте жизненные этапы по порядку («родиться → вырасти → жениться»):",
-          "items_shuffled": ["evlenmek", "doğmak", "büyümek"],
-          "correct_order": ["doğmak", "büyümek", "evlenmek"],
+          "prompt_kk": "Өмір кезеңдерін ретімен қойыңыз («туылу → өсу → үйлену»):",
+          "items_shuffled": [
+            "evlenmek",
+            "doğmak",
+            "büyümek"
+          ],
+          "correct_order": [
+            "doğmak",
+            "büyümek",
+            "evlenmek"
+          ],
           "explain_ru": "Doğmak (родиться) → büyümek (вырасти) → evlenmek (жениться / выйти замуж).",
+          "explain_kk": "Doğmak (туылу) → büyümek (өсу) → evlenmek (үйлену / тұрмысқа шығу).",
           "audio": null
         },
         {
@@ -475,6 +758,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как перевести «İki hafta önce»?",
+          "prompt_kk": "«İki hafta önce» қалай аударылады?",
           "question_text": "İki hafta önce",
           "options": [
             "две недели назад",
@@ -482,8 +766,15 @@
             "на прошлой неделе",
             "только что"
           ],
+          "options_kk": [
+            "екі апта бұрын",
+            "екі аптадан кейін",
+            "өткен аптада",
+            "жаңа ғана"
+          ],
           "correct_index": 0,
           "explain_ru": "Önce после промежутка времени означает «назад»: iki hafta önce — две недели назад.",
+          "explain_kk": "Уақыт аралығынан кейін келген önce «бұрын» дегенді білдіреді: iki hafta önce — екі апта бұрын.",
           "audio": null
         },
         {
@@ -491,10 +782,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму прошедшего времени от «kazanmak» (они выиграли):",
+          "prompt_kk": "«kazanmak» етістігінің өткен шақ дұрыс тұлғасын таңдаңыз (олар жеңді):",
           "question_text": "Onlar ___.",
-          "options": ["kazandılar", "kazandiler", "kazantılar", "kazandular"],
+          "options": [
+            "kazandılar",
+            "kazandiler",
+            "kazantılar",
+            "kazandular"
+          ],
           "correct_index": 0,
           "explain_ru": "Основа kazan- (твёрдая a, звонкая n) + -dı + -lar = kazandılar.",
+          "explain_kk": "kazan- түбірі (жуан a, үнді n) + -dı + -lar = kazandılar.",
           "audio": null
         }
       ]

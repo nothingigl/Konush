@@ -5,6 +5,7 @@
   "order": 25,
   "slug": "2-25-talk-about-the-weather",
   "title_ru": "Погода",
+  "title_kk": "Ауа райы",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-25-w01",
       "text": "weather",
       "ru": "погода",
+      "kk": "ауа райы",
       "audio": "en/2-25/w01.mp3"
     },
     {
       "id": "en-2-25-w02",
       "text": "sunny",
       "ru": "солнечный",
+      "kk": "шуақты",
       "audio": "en/2-25/w02.mp3"
     },
     {
       "id": "en-2-25-w03",
       "text": "cloudy",
       "ru": "облачный",
+      "kk": "бұлтты",
       "audio": "en/2-25/w03.mp3"
     },
     {
       "id": "en-2-25-w04",
       "text": "rain",
       "ru": "дождь",
+      "kk": "жаңбыр",
       "audio": "en/2-25/w04.mp3"
     },
     {
       "id": "en-2-25-w05",
       "text": "snow",
       "ru": "снег",
+      "kk": "қар",
       "audio": "en/2-25/w05.mp3"
     },
     {
       "id": "en-2-25-w06",
       "text": "wind",
       "ru": "ветер",
+      "kk": "жел",
       "audio": "en/2-25/w06.mp3"
     },
     {
       "id": "en-2-25-w07",
       "text": "foggy",
       "ru": "туманный",
+      "kk": "тұманды",
       "audio": "en/2-25/w07.mp3"
     },
     {
       "id": "en-2-25-w08",
       "text": "cold",
       "ru": "холодный",
+      "kk": "суық",
       "audio": "en/2-25/w08.mp3"
     },
     {
       "id": "en-2-25-w09",
       "text": "warm",
       "ru": "тёплый",
+      "kk": "жылы",
       "audio": "en/2-25/w09.mp3"
     },
     {
       "id": "en-2-25-w10",
       "text": "cool",
       "ru": "прохладный",
+      "kk": "салқын",
       "audio": "en/2-25/w10.mp3"
     },
     {
       "id": "en-2-25-w11",
       "text": "storm",
       "ru": "буря",
+      "kk": "дауыл",
       "audio": "en/2-25/w11.mp3"
     },
     {
       "id": "en-2-25-w12",
       "text": "temperature",
       "ru": "температура",
+      "kk": "температура",
       "audio": "en/2-25/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Прогноз (1/2): спросите про погоду и опишите солнечный тёплый день:",
+          "prompt_kk": "Болжам (1/2): ауа райы туралы сұрап, шуақты жылы күнді сипаттаңыз:",
           "target_text": "What is the weather like? It is sunny and warm.",
           "translation_ru": "Какая сегодня погода? Солнечно и тепло.",
+          "translation_kk": "Бүгін ауа райы қандай? Күн шуақты әрі жылы.",
           "explain_ru": "What is the weather like? — стандартный вопрос «Какая погода?».",
+          "explain_kk": "What is the weather like? — «Ауа райы қандай?» деген стандартты сұрақ.",
           "audio": "en/2-25/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Прогноз (2/2): опишите холодную ветреную и дождливую погоду (windy — ветрено):",
+          "prompt_kk": "Болжам (2/2): суық, желді және жаңбырлы ауа райын сипаттаңыз (windy — желді):",
           "target_text": "It is cold and windy. It rains.",
           "translation_ru": "Холодно и ветрено. Идёт дождь.",
+          "translation_kk": "Суық әрі желді. Жаңбыр жауып тұр.",
           "explain_ru": "В английском про дождь говорят с безличным it: It rains.",
+          "explain_kk": "Ағылшын тілінде жаңбыр туралы жақсыз it есімдігімен айтылады: It rains.",
           "audio": "en/2-25/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня облачно и прохладно:",
+          "prompt_kk": "Бүгін бұлтты және салқын екенін айтыңыз:",
           "target_text": "Today it is cloudy and cool.",
           "translation_ru": "Сегодня облачно и прохладно.",
+          "translation_kk": "Бүгін бұлтты әрі салқын.",
           "explain_ru": "Cloudy — облачный; cool — прохладный.",
+          "explain_kk": "Cloudy — бұлтты; cool — салқын.",
           "audio": "en/2-25/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что утром у озера туманно:",
+          "prompt_kk": "Таңертең көл жағасында тұманды екенін айтыңыз:",
           "target_text": "In the morning it is foggy near the lake.",
           "translation_ru": "Утром у озера туманно.",
+          "translation_kk": "Таңертең көл жағасында тұманды.",
           "explain_ru": "Foggy — туманный; near the lake — у озера.",
+          "explain_kk": "Foggy — тұманды; near the lake — көлдің жанында.",
           "audio": "en/2-25/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня вечером на море сильная буря:",
+          "prompt_kk": "Бүгін кешке теңізде қатты дауыл бар екенін айтыңыз:",
           "target_text": "There is a big storm at sea tonight.",
           "translation_ru": "Сегодня вечером на море большая буря.",
+          "translation_kk": "Бүгін кешке теңізде үлкен дауыл бар.",
           "explain_ru": "Storm — буря, шторм.",
+          "explain_kk": "Storm — дауыл, боран.",
           "audio": "en/2-25/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про сильный ветер и холодный дождь:",
+          "prompt_kk": "Қатты жел мен суық жаңбыр туралы айтыңыз:",
           "target_text": "There is strong wind and cold rain.",
           "translation_ru": "Дует сильный ветер и идёт холодный дождь.",
+          "translation_kk": "Қатты жел соғып, суық жаңбыр жауып тұр.",
           "explain_ru": "Wind — ветер, rain — дождь (неисчисляемые, без артикля a).",
+          "explain_kk": "Wind — жел, rain — жаңбыр (саналмайтын зат есімдер, a артиклінсіз).",
           "audio": "en/2-25/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сегодня тёплая температура:",
+          "prompt_kk": "Бүгін температура жылы екенін айтыңыз:",
           "target_text": "The temperature is warm today.",
           "translation_ru": "Сегодня тёплая температура.",
+          "translation_kk": "Бүгін температура жылы.",
           "explain_ru": "Temperature — температура (воздуха); warm — тёплый.",
+          "explain_kk": "Temperature — температура (ауа); warm — жылы.",
           "audio": "en/2-25/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в парке лежит белый снег:",
+          "prompt_kk": "Саябақта ақ қар жатқанын айтыңыз:",
           "target_text": "There is white snow in the park.",
           "translation_ru": "В парке лежит белый снег.",
+          "translation_kk": "Саябақта ақ қар жатыр.",
           "explain_ru": "Snow — снег; конструкция There is используется для указания наличия.",
+          "explain_kk": "Snow — қар; There is құрылымы бір нәрсенің бар екенін көрсету үшін қолданылады.",
           "audio": "en/2-25/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Холодно (1/2): прослушайте прогноз и ответьте, какая температура (minus — минус):",
+          "prompt_kk": "Суық (1/2): болжамды тыңдап, температураның қандай екеніне жауап беріңіз (minus — минус):",
           "transcript": "It is cold today. There is snow and wind. The temperature is minus five.",
-          "options": ["минус 5", "плюс 5", "минус 10", "ноль"],
+          "options": [
+            "минус 5",
+            "плюс 5",
+            "минус 10",
+            "ноль"
+          ],
+          "options_kk": [
+            "минус 5",
+            "плюс 5",
+            "минус 10",
+            "нөл"
+          ],
           "correct_index": 0,
           "explain_ru": "The temperature is minus five — Температура минус пять.",
+          "explain_kk": "The temperature is minus five — Температура минус бес.",
           "audio": "en/2-25/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Холодно (2/2): что идёт сегодня?",
+          "prompt_kk": "Суық (2/2): бүгін не жауып тұр?",
           "transcript": "It is cold today. There is snow and wind. The temperature is minus five.",
-          "options": ["снег", "дождь", "буря", "туман"],
+          "options": [
+            "снег",
+            "дождь",
+            "буря",
+            "туман"
+          ],
+          "options_kk": [
+            "қар",
+            "жаңбыр",
+            "дауыл",
+            "тұман"
+          ],
           "correct_index": 0,
           "explain_ru": "There is snow and wind — Идёт снег и дует ветер.",
+          "explain_kk": "There is snow and wind — Қар жауып, жел соғып тұр.",
           "audio": "en/2-25/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая погода на острове?",
+          "prompt_kk": "Аралда ауа райы қандай?",
           "transcript": "What is the weather like on the island? It is sunny and warm.",
           "options": [
             "солнечная и тёплая",
@@ -202,8 +266,15 @@
             "облачная и прохладная",
             "дождливая и ветреная"
           ],
+          "options_kk": [
+            "шуақты және жылы",
+            "суық және тұманды",
+            "бұлтты және салқын",
+            "жаңбырлы және желді"
+          ],
           "correct_index": 0,
           "explain_ru": "It is sunny and warm — Солнечно и тепло.",
+          "explain_kk": "It is sunny and warm — Шуақты әрі жылы.",
           "audio": "en/2-25/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему советуют взять пальто?",
+          "prompt_kk": "Неліктен пальто алуға кеңес береді?",
           "transcript": "Take a coat. It is cloudy and cool this afternoon.",
           "options": [
             "днём облачно и прохладно",
@@ -218,8 +290,15 @@
             "идёт сильный снег",
             "сегодня жарко"
           ],
+          "options_kk": [
+            "түстен кейін бұлтты әрі салқын",
+            "теңізде қатты дауыл бар",
+            "қатты қар жауып тұр",
+            "бүгін ыстық"
+          ],
           "correct_index": 0,
           "explain_ru": "It is cloudy and cool — Облачно и прохладно.",
+          "explain_kk": "It is cloudy and cool — Бұлтты әрі салқын.",
           "audio": "en/2-25/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Почему водитель едет медленно?",
+          "prompt_kk": "Жүргізуші неге баяу жүріп келеді?",
           "transcript": "It is very foggy today. The driver goes slowly.",
           "options": [
             "сегодня очень туманно",
@@ -234,8 +314,15 @@
             "на улице многолюдно",
             "он потерялся"
           ],
+          "options_kk": [
+            "бүгін өте тұманды",
+            "бүгін өте ыстық",
+            "көшеде адам көп",
+            "ол адасып кетті"
+          ],
           "correct_index": 0,
           "explain_ru": "It is very foggy today — Сегодня очень туманно.",
+          "explain_kk": "It is very foggy today — Бүгін өте тұманды.",
           "audio": "en/2-25/ls-05.mp3"
         },
         {
@@ -243,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что ожидается сегодня вечером?",
+          "prompt_kk": "Бүгін кешке не күтілуде?",
           "transcript": "There is a storm tonight. There is a lot of rain and wind.",
           "options": [
             "буря, много дождя и ветра",
@@ -250,8 +338,15 @@
             "туман и снег",
             "тихий тёплый вечер"
           ],
+          "options_kk": [
+            "дауыл, көп жаңбыр мен жел",
+            "күн мен жылу",
+            "тұман мен қар",
+            "тыныш жылы кеш"
+          ],
           "correct_index": 0,
           "explain_ru": "Storm (буря), a lot of rain and wind (много дождя и ветра).",
+          "explain_kk": "Storm (дауыл), a lot of rain and wind (көп жаңбыр мен жел).",
           "audio": "en/2-25/ls-06.mp3"
         },
         {
@@ -259,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что герои делают из-за тёплой погоды?",
+          "prompt_kk": "Жылы ауа райына байланысты кейіпкерлер не істейді?",
           "transcript": "The temperature is warm today, so we relax on the beach.",
           "options": [
             "отдыхают на пляже",
@@ -266,8 +362,15 @@
             "идут в музей",
             "едут в аэропорт"
           ],
+          "options_kk": [
+            "жағажайда демалады",
+            "үйде отырады",
+            "мұражайға барады",
+            "әуежайға барады"
+          ],
           "correct_index": 0,
           "explain_ru": "We relax on the beach — Мы отдыхаем на пляже.",
+          "explain_kk": "We relax on the beach — Біз жағажайда демаламыз.",
           "audio": "en/2-25/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "It is sunny and warm.",
-          "accepted": ["It is sunny and warm."],
+          "accepted": [
+            "It is sunny and warm."
+          ],
           "explain_ru": "It is sunny and warm — Солнечно и тепло.",
+          "explain_kk": "It is sunny and warm — Шуақты әрі жылы.",
           "audio": "en/2-25/ls-08.mp3"
         }
       ]
@@ -289,13 +396,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Эмодзи → слово (1/2): соедините значки погоды со словами:",
+          "prompt_kk": "Эмодзи → сөз (1/2): ауа райы белгішелерін сөздермен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "☀️", "right": "sunny" },
-            { "left": "☁️", "right": "cloudy" },
-            { "left": "🌧", "right": "rain" },
-            { "left": "❄️", "right": "snow" }
+            {
+              "left": "☀️",
+              "right": "sunny"
+            },
+            {
+              "left": "☁️",
+              "right": "cloudy"
+            },
+            {
+              "left": "🌧",
+              "right": "rain"
+            },
+            {
+              "left": "❄️",
+              "right": "snow"
+            }
           ],
           "explain_ru": "Sunny — солнечный, cloudy — облачный, rain — дождь, snow — снег.",
+          "explain_kk": "Sunny — шуақты, cloudy — бұлтты, rain — жаңбыр, snow — қар.",
           "audio": null
         },
         {
@@ -303,12 +424,23 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Эмодзи → слово (2/2): соедините значки погоды со словами:",
+          "prompt_kk": "Эмодзи → сөз (2/2): ауа райы белгішелерін сөздермен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "🌬", "right": "wind" },
-            { "left": "🌫", "right": "foggy" },
-            { "left": "⛈", "right": "storm" }
+            {
+              "left": "🌬",
+              "right": "wind"
+            },
+            {
+              "left": "🌫",
+              "right": "foggy"
+            },
+            {
+              "left": "⛈",
+              "right": "storm"
+            }
           ],
           "explain_ru": "Wind — ветер, foggy — туманный, storm — буря.",
+          "explain_kk": "Wind — жел, foggy — тұманды, storm — дауыл.",
           "audio": null
         },
         {
@@ -316,10 +448,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите вопрос «Какая погода?»:",
+          "prompt_kk": "Текшелер: «Ауа райы қандай?» сұрағын құрастырыңыз:",
           "source_text": "Какая погода?",
-          "bank": ["weather", "what", "the", "is", "like"],
-          "accepted": ["What is the weather like"],
+          "source_text_kk": "Ауа райы қандай?",
+          "bank": [
+            "weather",
+            "what",
+            "the",
+            "is",
+            "like"
+          ],
+          "accepted": [
+            "What is the weather like"
+          ],
           "explain_ru": "What is the weather like? — Какая погода?",
+          "explain_kk": "What is the weather like? — Ауа райы қандай?",
           "audio": null
         },
         {
@@ -327,9 +470,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите ошибку в глаголе и напишите верное предложение:",
+          "prompt_kk": "Қатені түзет: етістіктегі қатені тауып, дұрыс сөйлемді жазыңыз:",
           "buggy_text": "It rain today.",
-          "accepted": ["It rains today."],
+          "accepted": [
+            "It rains today."
+          ],
           "explain_ru": "После местоимения it к глаголу добавляется окончание -s: It rains today.",
+          "explain_kk": "It есімдігінен кейін етістікке -s жалғанады: It rains today.",
           "audio": null
         },
         {
@@ -337,13 +484,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о температуре с переводом:",
+          "prompt_kk": "Температура туралы сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "cold", "right": "холодный" },
-            { "left": "warm", "right": "тёплый" },
-            { "left": "cool", "right": "прохладный" },
-            { "left": "temperature", "right": "температура" }
+            {
+              "left": "cold",
+              "right": "холодный"
+            },
+            {
+              "left": "warm",
+              "right": "тёплый"
+            },
+            {
+              "left": "cool",
+              "right": "прохладный"
+            },
+            {
+              "left": "temperature",
+              "right": "температура"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "cold",
+              "right": "суық"
+            },
+            {
+              "left": "warm",
+              "right": "жылы"
+            },
+            {
+              "left": "cool",
+              "right": "салқын"
+            },
+            {
+              "left": "temperature",
+              "right": "температура"
+            }
           ],
           "explain_ru": "Cold — холодный, warm — тёплый, cool — прохладный, temperature — температура.",
+          "explain_kk": "Cold — суық, warm — жылы, cool — салқын, temperature — температура.",
           "audio": null
         },
         {
@@ -351,10 +530,22 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Облачно и прохладно»:",
+          "prompt_kk": "«Бұлтты әрі салқын» сөйлемін құрастырыңыз:",
           "source_text": "Облачно и прохладно.",
-          "bank": ["is", "and", "it", "cloudy", "cool"],
-          "accepted": ["It is cloudy and cool", "It is cool and cloudy"],
+          "source_text_kk": "Бұлтты әрі салқын.",
+          "bank": [
+            "is",
+            "and",
+            "it",
+            "cloudy",
+            "cool"
+          ],
+          "accepted": [
+            "It is cloudy and cool",
+            "It is cool and cloudy"
+          ],
           "explain_ru": "It is cloudy and cool — Облачно и прохладно.",
+          "explain_kk": "It is cloudy and cool — Бұлтты әрі салқын.",
           "audio": null
         },
         {
@@ -362,9 +553,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "The weather are cold today.",
-          "accepted": ["The weather is cold today."],
+          "accepted": [
+            "The weather is cold today."
+          ],
           "explain_ru": "Weather — неисчисляемое слово в единственном числе, поэтому используется is.",
+          "explain_kk": "Weather — жекеше түрдегі саналмайтын сөз, сондықтан is қолданылады.",
           "audio": null
         },
         {
@@ -372,9 +567,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите пропущенное слово «буря» по-английски:",
+          "prompt_kk": "Қалып қойған «дауыл» сөзін ағылшынша толықтырыңыз:",
           "source_text": "There is a big ___ at sea. (буря)",
-          "accepted": ["storm"],
+          "source_text_kk": "There is a big ___ at sea. (дауыл)",
+          "accepted": [
+            "storm"
+          ],
           "explain_ru": "Storm — буря.",
+          "explain_kk": "Storm — дауыл.",
           "audio": null
         }
       ]
@@ -386,22 +586,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Времена года: прочитайте текст и ответьте на вопросы (spring — весна, summer — лето, autumn — осень, winter — зима):",
+          "prompt_kk": "Жыл мезгілдері: мәтінді оқып, сұрақтарға жауап беріңіз (spring — көктем, summer — жаз, autumn — күз, winter — қыс):",
           "passage": "Spring weather is warm, but sometimes cool. In summer it is sunny. In autumn there is rain and wind. In winter there is snow.",
           "questions": [
             {
               "question_ru": "Когда идёт снег?",
-              "options": ["зимой", "весной", "летом", "осенью"],
+              "question_kk": "Қар қашан жауады?",
+              "options": [
+                "зимой",
+                "весной",
+                "летом",
+                "осенью"
+              ],
+              "options_kk": [
+                "қыста",
+                "көктемде",
+                "жазда",
+                "күзде"
+              ],
               "correct_index": 0,
-              "accepted": ["зимой", "in winter", "winter"]
+              "accepted": [
+                "зимой",
+                "in winter",
+                "winter"
+              ],
+              "accepted_kk": [
+                "қыста",
+                "in winter",
+                "winter"
+              ]
             },
             {
               "question_ru": "Когда бывают дождь и ветер?",
-              "options": ["осенью", "летом", "зимой", "весной"],
+              "question_kk": "Жаңбыр мен жел қашан болады?",
+              "options": [
+                "осенью",
+                "летом",
+                "зимой",
+                "весной"
+              ],
+              "options_kk": [
+                "күзде",
+                "жазда",
+                "қыста",
+                "көктемде"
+              ],
               "correct_index": 0,
-              "accepted": ["осенью", "in autumn", "autumn"]
+              "accepted": [
+                "осенью",
+                "in autumn",
+                "autumn"
+              ],
+              "accepted_kk": [
+                "күзде",
+                "in autumn",
+                "autumn"
+              ]
             }
           ],
           "explain_ru": "In winter there is snow — Зимой идёт снег; In autumn there is rain and wind — Осенью бывают дождь и ветер.",
+          "explain_kk": "In winter there is snow — Қыста қар жауады; In autumn there is rain and wind — Күзде жаңбыр мен жел болады.",
           "audio": null
         },
         {
@@ -409,10 +653,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cloudy»:",
+          "prompt_kk": "«cloudy» сөзінің аудармасын таңдаңыз:",
           "question_text": "cloudy",
-          "options": ["облачный", "солнечный", "туманный", "жаркий"],
+          "options": [
+            "облачный",
+            "солнечный",
+            "туманный",
+            "жаркий"
+          ],
+          "options_kk": [
+            "бұлтты",
+            "шуақты",
+            "тұманды",
+            "ыстық"
+          ],
           "correct_index": 0,
           "explain_ru": "Cloudy — облачный.",
+          "explain_kk": "Cloudy — бұлтты.",
           "audio": null
         },
         {
@@ -420,10 +677,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «foggy»:",
+          "prompt_kk": "«foggy» сөзінің аудармасын таңдаңыз:",
           "question_text": "foggy",
-          "options": ["туманный", "ветреный", "облачный", "холодный"],
+          "options": [
+            "туманный",
+            "ветреный",
+            "облачный",
+            "холодный"
+          ],
+          "options_kk": [
+            "тұманды",
+            "желді",
+            "бұлтты",
+            "суық"
+          ],
           "correct_index": 0,
           "explain_ru": "Foggy — туманный.",
+          "explain_kk": "Foggy — тұманды.",
           "audio": null
         },
         {
@@ -431,10 +701,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cool» в контексте погоды:",
+          "prompt_kk": "Ауа райы контекстіндегі «cool» сөзінің аудармасын таңдаңыз:",
           "question_text": "cool",
-          "options": ["прохладный", "жаркий", "тёплый", "туманный"],
+          "options": [
+            "прохладный",
+            "жаркий",
+            "тёплый",
+            "туманный"
+          ],
+          "options_kk": [
+            "салқын",
+            "ыстық",
+            "жылы",
+            "тұманды"
+          ],
           "correct_index": 0,
           "explain_ru": "О погоде cool означает «прохладный» (прохладнее, чем warm, но теплее, чем cold).",
+          "explain_kk": "Ауа райы туралы cool «салқын» дегенді білдіреді (warm-нан салқынырақ, бірақ cold-тан жылырақ).",
           "audio": null
         },
         {
@@ -442,10 +725,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «storm»:",
+          "prompt_kk": "«storm» сөзінің аудармасын таңдаңыз:",
           "question_text": "storm",
-          "options": ["буря", "снег", "ветер", "дождь"],
+          "options": [
+            "буря",
+            "снег",
+            "ветер",
+            "дождь"
+          ],
+          "options_kk": [
+            "дауыл",
+            "қар",
+            "жел",
+            "жаңбыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Storm — буря, шторм.",
+          "explain_kk": "Storm — дауыл, боран.",
           "audio": null
         },
         {
@@ -453,10 +749,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «temperature»:",
+          "prompt_kk": "«temperature» сөзінің аудармасын таңдаңыз:",
           "question_text": "temperature",
-          "options": ["температура", "погода", "прогноз", "буря"],
+          "options": [
+            "температура",
+            "погода",
+            "прогноз",
+            "буря"
+          ],
+          "options_kk": [
+            "температура",
+            "ауа райы",
+            "болжам",
+            "дауыл"
+          ],
           "correct_index": 0,
           "explain_ru": "Temperature — температура.",
+          "explain_kk": "Temperature — температура.",
           "audio": null
         },
         {
@@ -464,10 +773,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «snow»:",
+          "prompt_kk": "«snow» сөзінің аудармасын таңдаңыз:",
           "question_text": "snow",
-          "options": ["снег", "дождь", "ветер", "туман"],
+          "options": [
+            "снег",
+            "дождь",
+            "ветер",
+            "туман"
+          ],
+          "options_kk": [
+            "қар",
+            "жаңбыр",
+            "жел",
+            "тұман"
+          ],
           "correct_index": 0,
           "explain_ru": "Snow — снег.",
+          "explain_kk": "Snow — қар.",
           "audio": null
         },
         {
@@ -475,21 +797,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий текст о погоде в выходной и ответьте на вопрос:",
+          "prompt_kk": "Демалыс күнгі ауа райы туралы қысқа мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Today is Saturday. The weather is sunny and the temperature is warm. There is no rain and no wind. We have a picnic in the park.",
           "questions": [
             {
               "question_ru": "Какая погода в субботу?",
+              "question_kk": "Сенбіде ауа райы қандай?",
               "options": [
                 "солнечная и тёплая",
                 "дождливая и ветреная",
                 "холодная и снежная",
                 "облачная и туманная"
               ],
+              "options_kk": [
+                "шуақты және жылы",
+                "жаңбырлы және желді",
+                "суық және қарлы",
+                "бұлтты және тұманды"
+              ],
               "correct_index": 0,
-              "accepted": ["солнечная и тёплая", "солнечно и тепло"]
+              "accepted": [
+                "солнечная и тёплая",
+                "солнечно и тепло"
+              ],
+              "accepted_kk": [
+                "шуақты және жылы",
+                "шуақты әрі жылы"
+              ]
             }
           ],
           "explain_ru": "The weather is sunny and the temperature is warm — Солнечная и тёплая погода.",
+          "explain_kk": "The weather is sunny and the temperature is warm — Ауа райы шуақты әрі жылы.",
           "audio": null
         }
       ]

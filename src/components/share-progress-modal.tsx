@@ -3,8 +3,10 @@
 import { Award, Check, Copy, Download, Flame, Share2, Trophy, X, Zap } from 'lucide-react';
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
-import type { CharacterPersona } from '@/lib/content/characters';
+import { getCharacterName, type CharacterPersona } from '@/lib/content/characters';
 import type { CourseId } from '@/lib/content/schema';
+import { getCourseName } from '@/lib/i18n';
+import { useI18n } from '@/lib/i18n/use-i18n';
 
 export interface ShareProgressModalProps {
   open: boolean;
@@ -48,6 +50,7 @@ export function ShareProgressModal({
   earnedBadgesCount,
   totalBadgesCount,
 }: ShareProgressModalProps) {
+  const { lang, m, t } = useI18n();
   const [notice, setNotice] = useState<string | null>(null);
 
   useEffect(() => {
@@ -61,11 +64,11 @@ export function ShareProgressModal({
 
   if (!open) return null;
 
-  const courseLabel = course === 'tr' ? 'Турецкий язык' : 'Английский язык';
+  const courseLabel = getCourseName(course, lang);
   const shareText = [
-    `Мой прогресс в Konuş! (${courseLabel}):`,
-    `Серия: ${streakDays} дн. · Опыт: ${totalXp} XP · Уроков закрыто: ${completedUnitsCount}`,
-    `Значков: ${earnedBadgesCount}/${totalBadgesCount}`,
+    t('share.shareLine1', { course: courseLabel }),
+    t('share.shareLine2', { days: streakDays, xp: totalXp, units: completedUnitsCount }),
+    t('share.shareLine3', { earned: earnedBadgesCount, total: totalBadgesCount }),
   ].join('\n');
 
   const showTempNotice = (msg: string) => {
@@ -78,7 +81,7 @@ export function ShareProgressModal({
     try {
       if (typeof navigator !== 'undefined' && navigator.share) {
         await navigator.share({
-          title: `Прогресс в Konuş! — ${displayName}`,
+          title: t('share.shareTitle', { name: displayName }),
           text: shareText,
           url: shareUrl,
         });
@@ -86,7 +89,7 @@ export function ShareProgressModal({
       }
       if (typeof navigator !== 'undefined' && navigator.clipboard) {
         await navigator.clipboard.writeText(`${shareText}\n${shareUrl}`);
-        showTempNotice('Текст прогресса скопирован!');
+        showTempNotice(m.share.copiedProgress);
       }
     } catch {
       // User dismissed share sheet
@@ -98,10 +101,10 @@ export function ShareProgressModal({
       const shareUrl = typeof window !== 'undefined' ? window.location.origin : '';
       if (typeof navigator !== 'undefined' && navigator.clipboard) {
         await navigator.clipboard.writeText(`${shareText}\n${shareUrl}`);
-        showTempNotice('Скопировано в буфер обмена!');
+        showTempNotice(m.share.copiedClipboard);
       }
     } catch {
-      showTempNotice('Не удалось скопировать текст.');
+      showTempNotice(m.share.copyError);
     }
   };
 
@@ -140,24 +143,24 @@ export function ShareProgressModal({
 
       ctx.fillStyle = '#5C636B';
       ctx.font = '600 24px system-ui, -apple-system, sans-serif';
-      ctx.fillText(`${courseLabel} · Практика по 4 навыкам`, 92, 246);
+      ctx.fillText(`${courseLabel} · ${m.share.fourSkillsPractice}`, 92, 246);
 
       // 3 clean metric tiles
       const tiles = [
         {
-          label: 'СЕРИЯ ДНЕЙ',
-          value: `${streakDays} дн.`,
+          label: m.share.pngStreak,
+          value: `${streakDays} ${m.share.daysShort}`,
           bg: 'rgba(224, 109, 59, 0.12)',
           fg: '#B84D22',
         },
         {
-          label: 'ВСЕГО ОПЫТА',
+          label: m.share.pngXp,
           value: `${totalXp} XP`,
           bg: 'rgba(13, 124, 123, 0.10)',
           fg: '#0A5352',
         },
         {
-          label: 'ЗАКРЫТО ЮНИТОВ',
+          label: m.share.pngUnits,
           value: `${completedUnitsCount}`,
           bg: 'rgba(46, 158, 107, 0.12)',
           fg: '#1D6342',
@@ -183,7 +186,7 @@ export function ShareProgressModal({
       ctx.fillStyle = '#7C838B';
       ctx.font = '700 20px system-ui, -apple-system, sans-serif';
       ctx.fillText(
-        `Значков открыто: ${earnedBadgesCount} из ${totalBadgesCount} · Мягкая практика без штрафов`,
+        t('share.pngFooter', { earned: earnedBadgesCount, total: totalBadgesCount }),
         92,
         512,
       );
@@ -192,9 +195,9 @@ export function ShareProgressModal({
       link.download = `konus-progress-${course}.png`;
       link.href = canvas.toDataURL('image/png');
       link.click();
-      showTempNotice('Карточка сохранена (PNG)!');
+      showTempNotice(m.share.pngSaved);
     } catch {
-      showTempNotice('Не удалось сохранить изображение.');
+      showTempNotice(m.share.pngError);
     }
   };
 
@@ -216,14 +219,14 @@ export function ShareProgressModal({
               id="share-progress-title"
               className="font-display text-base font-extrabold text-[var(--text-primary)]"
             >
-              Поделиться прогрессом
+              {m.share.title}
             </h2>
           </div>
           <button
             type="button"
             onClick={onClose}
-            aria-label="Закрыть окно"
-            className="flex h-10 w-10 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
+            aria-label={m.share.closeAria}
+            className="flex h-11 w-11 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
           >
             <X className="h-4 w-4" strokeWidth={2.4} />
           </button>
@@ -239,7 +242,7 @@ export function ShareProgressModal({
               <span className="inline-flex items-center gap-1 text-xs font-extrabold text-[var(--accent-olive-text)]">
                 <Award className="h-3.5 w-3.5" strokeWidth={2.3} />
                 <span>
-                  {earnedBadgesCount}/{totalBadgesCount} значков
+                  {t('share.badgesCount', { earned: earnedBadgesCount, total: totalBadgesCount })}
                 </span>
               </span>
             </div>
@@ -248,7 +251,7 @@ export function ShareProgressModal({
               <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-surface)] p-1">
                 <Image
                   src={persona.avatar}
-                  alt={persona.name_ru}
+                  alt={getCharacterName(persona, lang)}
                   width={52}
                   height={52}
                   className="rounded-full"
@@ -259,7 +262,7 @@ export function ShareProgressModal({
                   {displayName}
                 </div>
                 <div className="text-xs font-semibold text-[var(--text-secondary)]">
-                  {courseLabel} · 4 навыка
+                  {courseLabel} · {m.share.fourSkills}
                 </div>
               </div>
             </div>
@@ -274,7 +277,7 @@ export function ShareProgressModal({
                   {streakDays}
                 </div>
                 <div className="text-[10px] font-bold uppercase text-[var(--accent-terracotta-text)]">
-                  дней
+                  {m.share.daysLabel}
                 </div>
               </div>
 
@@ -294,7 +297,7 @@ export function ShareProgressModal({
                   {completedUnitsCount}
                 </div>
                 <div className="text-[10px] font-bold uppercase text-[var(--accent-olive-text)]">
-                  юнитов
+                  {m.share.unitsLabel}
                 </div>
               </div>
             </div>
@@ -317,7 +320,7 @@ export function ShareProgressModal({
               className="btn-3d inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)] sm:col-span-2"
             >
               <Share2 className="h-4 w-4" strokeWidth={2.3} />
-              <span>Поделиться</span>
+              <span>{m.share.shareBtn}</span>
             </button>
 
             <button
@@ -326,7 +329,7 @@ export function ShareProgressModal({
               className="btn-3d inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
             >
               <Download className="h-3.5 w-3.5 text-[var(--accent-primary)]" strokeWidth={2.3} />
-              <span>Скачать PNG</span>
+              <span>{m.share.downloadPng}</span>
             </button>
 
             <button
@@ -335,7 +338,7 @@ export function ShareProgressModal({
               className="btn-3d inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
             >
               <Copy className="h-3.5 w-3.5 text-[var(--text-secondary)]" strokeWidth={2.3} />
-              <span>Скопировать</span>
+              <span>{m.share.copyBtn}</span>
             </button>
           </div>
         </div>

@@ -2,6 +2,7 @@
 
 import { Download, RefreshCw, Share, Smartphone, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
+import { useI18n } from '@/lib/i18n/use-i18n';
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -27,6 +28,7 @@ function isIosSafariBrowser(): boolean {
 }
 
 export function PwaRegister() {
+  const { m } = useI18n();
   const [updateAvailable, setUpdateAvailable] = useState(false);
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [showIosInstallTip, setShowIosInstallTip] = useState(false);
@@ -170,14 +172,14 @@ export function PwaRegister() {
               className="h-4 w-4 shrink-0 text-[var(--accent-primary)]"
               strokeWidth={2.3}
             />
-            <span>Доступна новая версия Konuş!</span>
+            <span>{m.pwa.updateAvailable}</span>
           </span>
           <button
             type="button"
             onClick={handleApplyUpdate}
             className="btn-3d min-h-10 shrink-0 rounded-xl border-b-2 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
           >
-            Обновить
+            {m.pwa.updateBtn}
           </button>
         </div>
       )}
@@ -186,7 +188,7 @@ export function PwaRegister() {
       {!updateAvailable && deferredPrompt && (
         <div
           role="region"
-          aria-label="Установить приложение Konuş!"
+          aria-label={m.pwa.installAria}
           className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-sm items-center justify-between gap-2.5 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)]/96 px-3.5 py-2.5 shadow-lg backdrop-blur-md md:inset-x-auto md:bottom-4 md:left-4"
         >
           <div className="flex min-w-0 items-center gap-2.5">
@@ -195,10 +197,10 @@ export function PwaRegister() {
             </span>
             <div className="min-w-0">
               <div className="truncate font-display text-xs font-extrabold text-[var(--text-primary)]">
-                Установите Konuş!
+                {m.pwa.installTitle}
               </div>
               <div className="truncate text-[11px] text-[var(--text-secondary)]">
-                Быстрый запуск и офлайн
+                {m.pwa.installSubtitle}
               </div>
             </div>
           </div>
@@ -210,12 +212,12 @@ export function PwaRegister() {
               className="btn-3d inline-flex min-h-10 items-center gap-1 rounded-xl border-b-2 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-3 py-1.5 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
             >
               <Download className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>Установить</span>
+              <span>{m.pwa.installBtn}</span>
             </button>
             <button
               type="button"
               onClick={dismissInstallBanner}
-              aria-label="Скрыть предложение установки"
+              aria-label={m.pwa.dismissAria}
               className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
             >
               <X className="h-4 w-4" strokeWidth={2.2} />
@@ -228,7 +230,7 @@ export function PwaRegister() {
       {!updateAvailable && !deferredPrompt && showIosInstallTip && (
         <div
           role="region"
-          aria-label="Установка на iPhone"
+          aria-label={m.pwa.iosAria}
           className="animate-pop fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-sm items-center justify-between gap-2.5 rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface)]/96 px-3.5 py-2.5 shadow-lg backdrop-blur-md md:hidden"
         >
           <div className="flex min-w-0 items-center gap-2.5">
@@ -236,14 +238,14 @@ export function PwaRegister() {
               <Share className="h-4 w-4" strokeWidth={2.3} />
             </span>
             <p className="text-[11px] font-semibold leading-snug text-[var(--text-primary)]">
-              Установите <strong>Konuş!</strong> как приложение: нажмите <strong>Поделиться</strong>{' '}
-              → <strong>На экран «Домой»</strong>
+              {m.pwa.iosTipPrefix} <strong>Konuş!</strong> {m.pwa.iosTipMid}{' '}
+              <strong>{m.pwa.iosShare}</strong> → <strong>{m.pwa.iosHome}</strong>
             </p>
           </div>
           <button
             type="button"
             onClick={dismissInstallBanner}
-            aria-label="Закрыть подсказку"
+            aria-label={m.pwa.closeTipAria}
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-[var(--text-muted)] transition hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
           >
             <X className="h-4 w-4" strokeWidth={2.2} />

@@ -5,6 +5,7 @@
   "order": 5,
   "slug": "2-5-numbers",
   "title_ru": "Числа",
+  "title_kk": "Сан есімдер",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-5-w01",
       "text": "sıfır",
       "ru": "0",
+      "kk": "0",
       "audio": "tr/2-5/w01.mp3"
     },
     {
       "id": "tr-2-5-w02",
       "text": "on",
       "ru": "10",
+      "kk": "10",
       "audio": "tr/2-5/w02.mp3"
     },
     {
       "id": "tr-2-5-w03",
       "text": "yirmi",
       "ru": "20",
+      "kk": "20",
       "audio": "tr/2-5/w03.mp3"
     },
     {
       "id": "tr-2-5-w04",
       "text": "otuz",
       "ru": "30",
+      "kk": "30",
       "audio": "tr/2-5/w04.mp3"
     },
     {
       "id": "tr-2-5-w05",
       "text": "kırk",
       "ru": "40",
+      "kk": "40",
       "audio": "tr/2-5/w05.mp3"
     },
     {
       "id": "tr-2-5-w06",
       "text": "elli",
       "ru": "50",
+      "kk": "50",
       "audio": "tr/2-5/w06.mp3"
     },
     {
       "id": "tr-2-5-w07",
       "text": "altmış",
       "ru": "60",
+      "kk": "60",
       "audio": "tr/2-5/w07.mp3"
     },
     {
       "id": "tr-2-5-w08",
       "text": "yetmiş",
       "ru": "70",
+      "kk": "70",
       "audio": "tr/2-5/w08.mp3"
     },
     {
       "id": "tr-2-5-w09",
       "text": "seksen",
       "ru": "80",
+      "kk": "80",
       "audio": "tr/2-5/w09.mp3"
     },
     {
       "id": "tr-2-5-w10",
       "text": "doksan",
       "ru": "90",
+      "kk": "90",
       "audio": "tr/2-5/w10.mp3"
     },
     {
       "id": "tr-2-5-w11",
       "text": "yüz",
       "ru": "100",
+      "kk": "100",
       "audio": "tr/2-5/w11.mp3"
     },
     {
       "id": "tr-2-5-w12",
       "text": "bin",
       "ru": "1000",
+      "kk": "1000",
       "audio": "tr/2-5/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Счёт вперёд: посчитайте десятками от 10 до 100:",
+          "prompt_kk": "Алға санау: 10-нан 100-ге дейін ондықтармен санаңыз:",
           "target_text": "on, yirmi, otuz, kırk, elli, altmış, yetmiş, seksen, doksan, yüz",
           "translation_ru": "10, 20, 30, 40, 50, 60, 70, 80, 90, 100",
+          "translation_kk": "10, 20, 30, 40, 50, 60, 70, 80, 90, 100",
           "explain_ru": "Обратите внимание: altmış (60) пишется с буквой t (от altı — шесть), а yetmiş (70) — с t (от yedi — семь).",
+          "explain_kk": "Назар аударыңыз: altmış (60) t әрпімен жазылады (altı — алты), yetmiş (70) те t әрпімен (yedi — жеті). Қазақша ондықтарға өте ұқсас!",
           "audio": "tr/2-5/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Счёт назад: посчитайте десятками от 100 до 10:",
+          "prompt_kk": "Кері санау: 100-ден 10-ға дейін ондықтармен санаңыз:",
           "target_text": "yüz, doksan, seksen, yetmiş, altmış, elli, kırk, otuz, yirmi, on",
           "translation_ru": "100, 90, 80, 70, 60, 50, 40, 30, 20, 10",
+          "translation_kk": "100, 90, 80, 70, 60, 50, 40, 30, 20, 10",
           "explain_ru": "Обратный счёт отлично закрепляет быстрое припоминание чисел.",
+          "explain_kk": "Кері санау сандарды жылдам еске түсіруді тамаша бекітеді.",
           "audio": "tr/2-5/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Назовите вслух вразброс 100, 50, 1000, 0:",
+          "prompt_kk": "100, 50, 1000, 0 сандарын ретсіз дауыстап атаңыз:",
           "target_text": "yüz, elli, bin, sıfır",
           "translation_ru": "100, 50, 1000, 0",
+          "translation_kk": "100, 50, 1000, 0",
           "explain_ru": "Sıfır — 0 (обе гласные — ı без точки), yüz — 100, bin — 1000.",
+          "explain_kk": "Sıfır — 0 (екі дауыстысы да нүктесіз ı), yüz — 100 (жүз), bin — 1000 (мың).",
           "audio": "tr/2-5/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите цены в магазине (в турецких лирах):",
+          "prompt_kk": "Дүкендегі бағаларды атаңыз (түрік лирасымен):",
           "target_text": "Ekmek on lira. Çay yirmi lira. Kahve altmış lira.",
           "translation_ru": "Хлеб — 10 лир. Чай — 20 лир. Кофе — 60 лир.",
+          "translation_kk": "Нан — 10 лира. Шай — 20 лира. Кофе — 60 лира.",
           "explain_ru": "После числительных существительное всегда стоит в единственном числе: on lira (не liralar).",
+          "explain_kk": "Сан есімнен кейін зат есім әрқашан жекеше түрде тұрады: on lira (liralar емес).",
           "audio": "tr/2-5/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите круглые суммы: 30, 40, 80, 90 лир:",
+          "prompt_kk": "Дөңгелек сомаларды атаңыз: 30, 40, 80, 90 лира:",
           "target_text": "Otuz lira. Kırk lira. Seksen lira. Doksan lira.",
           "translation_ru": "30 лир. 40 лир. 80 лир. 90 лир.",
+          "translation_kk": "30 лира. 40 лира. 80 лира. 90 лира.",
           "explain_ru": "Otuz (30), kırk (40), seksen (80), doksan (90).",
+          "explain_kk": "Otuz (30), kırk (40), seksen (80), doksan (90).",
           "audio": "tr/2-5/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите цену и назовите большую сумму (1000 лир):",
+          "prompt_kk": "Бағасын сұрап, үлкен соманы (1000 лира) атаңыз:",
           "target_text": "Bu saat ne kadar? Bu saat bin lira.",
           "translation_ru": "Сколько стоят эти часы? Эти часы стоят тысячу лир.",
+          "translation_kk": "Бұл сағат қанша тұрады? Бұл сағат мың лира.",
           "explain_ru": "В турецком говорят просто bin (не bir bin) и yüz (не bir yüz).",
+          "explain_kk": "Түрік тілінде жай ғана bin (bir bin емес) және yüz (bir yüz емес) дейді.",
           "audio": "tr/2-5/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите пары с похожим звучанием (60 / 70 и 80 / 90):",
+          "prompt_kk": "Ұқсас естілетін жұптарды айтыңыз (60 / 70 және 80 / 90):",
           "target_text": "altmış, yetmiş; seksen, doksan",
           "translation_ru": "60, 70; 80, 90",
+          "translation_kk": "60, 70; 80, 90",
           "explain_ru": "Altmış — 60, yetmiş — 70, seksen — 80, doksan — 90.",
+          "explain_kk": "Altmış — 60, yetmiş — 70, seksen — 80, doksan — 90.",
           "audio": "tr/2-5/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В моем кошельке ноль лир, но в банке пятьсот лир»:",
+          "prompt_kk": "Айтыңыз: «Менің әмиянымда нөл лира бар, бірақ банкте бес жүз лира бар»:",
           "target_text": "Cüzdanımda sıfır lira var ama bankada beş yüz lira var.",
           "translation_ru": "В моём кошельке ноль лир, но в банке пятьсот лир.",
+          "translation_kk": "Менің әмиянымда нөл лира бар, бірақ банкте бес жүз лира бар.",
           "explain_ru": "Сотни образуются просто: beş yüz (500).",
+          "explain_kk": "Жүздіктер оңай жасалады: beş yüz (500 — бес жүз).",
           "audio": "tr/2-5/sp-08.mp3"
         }
       ]
@@ -173,11 +210,13 @@
           "type": "listen_type",
           "origin": "source",
           "prompt_ru": "Касса: прослушайте суммы и запишите их цифрами через запятую:",
+          "prompt_kk": "Касса: сомаларды тыңдап, цифрмен үтір арқылы жазыңыз:",
           "transcript": "Elli lira. Yetmiş lira. Doksan lira. Yüz lira.",
           "accepted": [
             "50, 70, 90, 100"
           ],
           "explain_ru": "Elli (50), yetmiş (70), doksan (90), yüz (100).",
+          "explain_kk": "Elli (50), yetmiş (70), doksan (90), yüz (100).",
           "audio": "tr/2-5/ls-01.mp3"
         },
         {
@@ -185,11 +224,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки число «60»:",
+          "prompt_kk": "Тыңдап, «60» санын түрікше жазыңыз:",
           "transcript": "altmış",
           "accepted": [
             "altmış"
           ],
           "explain_ru": "Altmış — 60.",
+          "explain_kk": "Altmış — 60.",
           "audio": "tr/2-5/ls-02.mp3"
         },
         {
@@ -197,11 +238,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки число «40»:",
+          "prompt_kk": "Тыңдап, «40» санын түрікше жазыңыз:",
           "transcript": "kırk",
           "accepted": [
             "kırk"
           ],
           "explain_ru": "Kırk — 40 (с гласной ı без точки).",
+          "explain_kk": "Kırk — 40 (нүктесіз ı әрпімен).",
           "audio": "tr/2-5/ls-03.mp3"
         },
         {
@@ -209,6 +252,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько стоит сумка в записи?",
+          "prompt_kk": "Жазбада сөмке қанша тұрады?",
           "transcript": "Bu yeni çanta seksen lira.",
           "options": [
             "80 лир (seksen)",
@@ -216,8 +260,15 @@
             "70 лир (yetmiş)",
             "60 лир (altmış)"
           ],
+          "options_kk": [
+            "80 лира (seksen)",
+            "90 лира (doksan)",
+            "70 лира (yetmiş)",
+            "60 лира (altmış)"
+          ],
           "correct_index": 0,
           "explain_ru": "Seksen lira — 80 лир.",
+          "explain_kk": "Seksen lira — 80 лира.",
           "audio": "tr/2-5/ls-04.mp3"
         },
         {
@@ -225,11 +276,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки число «0»:",
+          "prompt_kk": "Тыңдап, «0» санын түрікше жазыңыз:",
           "transcript": "sıfır",
           "accepted": [
             "sıfır"
           ],
           "explain_ru": "Sıfır — 0.",
+          "explain_kk": "Sıfır — 0.",
           "audio": "tr/2-5/ls-05.mp3"
         },
         {
@@ -237,11 +290,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки число «1000»:",
+          "prompt_kk": "Тыңдап, «1000» санын түрікше жазыңыз:",
           "transcript": "bin",
           "accepted": [
             "bin"
           ],
           "explain_ru": "Bin — 1000.",
+          "explain_kk": "Bin — 1000.",
           "audio": "tr/2-5/ls-06.mp3"
         },
         {
@@ -249,6 +304,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие три числа прозвучали в записи?",
+          "prompt_kk": "Жазбада қандай үш сан естілді?",
           "transcript": "Yirmi. Otuz. Yüz.",
           "options": [
             "20, 30, 100",
@@ -258,6 +314,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Yirmi (20), otuz (30), yüz (100).",
+          "explain_kk": "Yirmi (20), otuz (30), yüz (100).",
           "audio": "tr/2-5/ls-07.mp3"
         },
         {
@@ -265,11 +322,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки число «70»:",
+          "prompt_kk": "Тыңдап, «70» санын түрікше жазыңыз:",
           "transcript": "yetmiş",
           "accepted": [
             "yetmiş"
           ],
           "explain_ru": "Yetmiş — 70.",
+          "explain_kk": "Yetmiş — 70.",
           "audio": "tr/2-5/ls-08.mp3"
         }
       ]
@@ -281,11 +340,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Арифметика (1/4): запишите ответ по-турецки — yirmi + otuz = ?",
+          "prompt_kk": "Арифметика (1/4): жауабын түрікше жазыңыз — yirmi + otuz = ?",
           "source_text": "yirmi + otuz = ?",
           "accepted": [
             "elli"
           ],
           "explain_ru": "20 (yirmi) + 30 (otuz) = 50 (elli).",
+          "explain_kk": "20 (yirmi) + 30 (otuz) = 50 (elli).",
           "audio": null
         },
         {
@@ -293,11 +354,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Арифметика (2/4): запишите ответ по-турецки — yüz − kırk = ?",
+          "prompt_kk": "Арифметика (2/4): жауабын түрікше жазыңыз — yüz − kırk = ?",
           "source_text": "yüz − kırk = ?",
           "accepted": [
             "altmış"
           ],
           "explain_ru": "100 (yüz) − 40 (kırk) = 60 (altmış).",
+          "explain_kk": "100 (yüz) − 40 (kırk) = 60 (altmış).",
           "audio": null
         },
         {
@@ -305,11 +368,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Арифметика (3/4): запишите ответ по-турецки — on + yetmiş = ?",
+          "prompt_kk": "Арифметика (3/4): жауабын түрікше жазыңыз — on + yetmiş = ?",
           "source_text": "on + yetmiş = ?",
           "accepted": [
             "seksen"
           ],
           "explain_ru": "10 (on) + 70 (yetmiş) = 80 (seksen).",
+          "explain_kk": "10 (on) + 70 (yetmiş) = 80 (seksen).",
           "audio": null
         },
         {
@@ -317,11 +382,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Арифметика (4/4): запишите ответ по-турецки — doksan − elli = ?",
+          "prompt_kk": "Арифметика (4/4): жауабын түрікше жазыңыз — doksan − elli = ?",
           "source_text": "doksan − elli = ?",
           "accepted": [
             "kırk"
           ],
           "explain_ru": "90 (doksan) − 50 (elli) = 40 (kırk).",
+          "explain_kk": "90 (doksan) − 50 (elli) = 40 (kırk).",
           "audio": null
         },
         {
@@ -329,6 +396,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините числа с цифрами (1/2):",
+          "prompt_kk": "Сандарды цифрлармен сәйкестендіріңіз (1/2):",
           "pairs": [
             {
               "left": "sıfır",
@@ -348,6 +416,7 @@
             }
           ],
           "explain_ru": "Sıfır (0), on (10), yirmi (20), otuz (30).",
+          "explain_kk": "Sıfır (0), on (10), yirmi (20), otuz (30).",
           "audio": null
         },
         {
@@ -355,6 +424,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините числа с цифрами (2/2):",
+          "prompt_kk": "Сандарды цифрлармен сәйкестендіріңіз (2/2):",
           "pairs": [
             {
               "left": "yetmiş",
@@ -374,6 +444,7 @@
             }
           ],
           "explain_ru": "Yetmiş (70), doksan (90), yüz (100), bin (1000).",
+          "explain_kk": "Yetmiş (70), doksan (90), yüz (100), bin (1000).",
           "audio": null
         },
         {
@@ -381,11 +452,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: после числительного существительное стоит в единственном числе («двадцать книг»):",
+          "prompt_kk": "Қатені түзет: сан есімнен кейін зат есім жекеше түрде тұрады («жиырма кітап»):",
           "buggy_text": "yirmi kitaplar",
           "accepted": [
             "yirmi kitap"
           ],
           "explain_ru": "В турецком языке после любого числительного (yirmi, otuz, yüz и т.д.) аффикс -lar/-ler не добавляется: yirmi kitap.",
+          "explain_kk": "Түрік тілінде де, қазақ тіліндегідей, кез келген саннан кейін (yirmi, otuz, yüz т.б.) -lar/-ler қосылмайды: yirmi kitap.",
           "audio": null
         },
         {
@@ -393,7 +466,9 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Эта книга стоит пятьдесят лир»:",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Бұл кітап елу лира тұрады»:",
           "source_text": "Эта книга стоит пятьдесят лир.",
+          "source_text_kk": "Бұл кітап елу лира тұрады.",
           "bank": [
             "lira",
             "elli",
@@ -404,6 +479,7 @@
             "Bu kitap elli lira"
           ],
           "explain_ru": "Bu kitap elli lira — Эта книга стоит пятьдесят лир.",
+          "explain_kk": "Bu kitap elli lira — Бұл кітап елу лира тұрады.",
           "audio": null
         }
       ]
@@ -415,15 +491,24 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Цены. Прочитайте ценник и посчитайте общую сумму:",
+          "prompt_kk": "Бағалар. Баға белгісін оқып, жалпы соманы есептеңіз:",
           "passage": "Kitap yirmi lira. Defter on lira. Kalem beş (пять) lira.",
+          "passage_kk": "Kitap yirmi lira. Defter on lira. Kalem beş (бес) lira.",
           "questions": [
             {
               "question_ru": "Сколько всего за три вещи?",
+              "question_kk": "Үш заттың бәрі қанша тұрады?",
               "options": [
                 "35 лир (otuz beş lira)",
                 "30 лир (otuz lira)",
                 "25 лир (yirmi beş lira)",
                 "40 лир (kırk lira)"
+              ],
+              "options_kk": [
+                "35 лира (otuz beş lira)",
+                "30 лира (otuz lira)",
+                "25 лира (yirmi beş lira)",
+                "40 лира (kırk lira)"
               ],
               "correct_index": 0,
               "accepted": [
@@ -431,10 +516,17 @@
                 "otuz beş",
                 "35",
                 "35 лир"
+              ],
+              "accepted_kk": [
+                "otuz beş lira",
+                "otuz beş",
+                "35",
+                "35 лира"
               ]
             }
           ],
           "explain_ru": "20 (yirmi) + 10 (on) + 5 (beş) = 35 (otuz beş lira).",
+          "explain_kk": "20 (yirmi) + 10 (on) + 5 (beş) = 35 (otuz beş lira).",
           "audio": null
         },
         {
@@ -442,6 +534,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое число означает слово «seksen»?",
+          "prompt_kk": "«seksen» сөзі қай санды білдіреді?",
           "question_text": "seksen",
           "options": [
             "80",
@@ -451,6 +544,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Seksen — 80.",
+          "explain_kk": "Seksen — 80.",
           "audio": "tr/2-5/w09.mp3"
         },
         {
@@ -458,6 +552,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать по-турецки «1000»?",
+          "prompt_kk": "Түрікше «1000» деп қалай айтады?",
           "question_text": "1000",
           "options": [
             "bin",
@@ -467,6 +562,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Bin — 1000 (а yüz — 100).",
+          "explain_kk": "Bin — 1000 (ал yüz — 100).",
           "audio": null
         },
         {
@@ -474,24 +570,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте ценник в магазине и ответьте на вопрос:",
+          "prompt_kk": "Дүкендегі баға тізімін оқып, сұраққа жауап беріңіз:",
           "passage": "Market: Ekmek on lira. Peynir altmış lira. Balık yüz lira. Gözlük bin lira.",
           "questions": [
             {
               "question_ru": "Что стоит ровно сто лир (yüz lira)?",
+              "question_kk": "Дәл жүз лира (yüz lira) тұратын не?",
               "options": [
                 "рыба (balık)",
                 "сыр (peynir)",
                 "хлеб (ekmek)",
                 "очки (gözlük)"
               ],
+              "options_kk": [
+                "балық (balık)",
+                "ірімшік (peynir)",
+                "нан (ekmek)",
+                "көзілдірік (gözlük)"
+              ],
               "correct_index": 0,
               "accepted": [
                 "рыба",
+                "balık"
+              ],
+              "accepted_kk": [
+                "балық",
                 "balık"
               ]
             }
           ],
           "explain_ru": "Balık yüz lira — Рыба стоит сто лир.",
+          "explain_kk": "Balık yüz lira — Балық жүз лира тұрады.",
           "audio": null
         },
         {
@@ -499,11 +608,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните правописание числа «60»:",
+          "prompt_kk": "«60» санының жазылуын есте сақтаңыз:",
           "target_text": "altmış",
           "translation_ru": "60",
+          "translation_kk": "60",
           "example_text": "Bu çorba altmış lira.",
           "example_ru": "Этот суп стоит шестьдесят лир.",
+          "example_kk": "Бұл сорпа алпыс лира тұрады.",
           "explain_ru": "В слове altmış пишется буква t (не «almış»).",
+          "explain_kk": "altmış сөзінде t әрпі жазылады («almış» емес).",
           "audio": "tr/2-5/w07.mp3"
         },
         {
@@ -511,6 +624,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что больше: «yetmiş» или «kırk»?",
+          "prompt_kk": "Қайсысы үлкен: «yetmiş» пе, әлде «kırk» па?",
           "question_text": "yetmiş / kırk",
           "options": [
             "yetmiş (70 > 40)",
@@ -518,8 +632,15 @@
             "они равны",
             "yetmiş — это 17"
           ],
+          "options_kk": [
+            "yetmiş (70 > 40)",
+            "kırk (40 > 70)",
+            "олар тең",
+            "yetmiş — бұл 17"
+          ],
           "correct_index": 0,
           "explain_ru": "Yetmiş — 70, kırk — 40.",
+          "explain_kk": "Yetmiş — 70, kırk — 40.",
           "audio": null
         },
         {
@@ -527,6 +648,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как будет «120» по-турецки?",
+          "prompt_kk": "Түрікше «120» қалай болады?",
           "question_text": "120",
           "options": [
             "yüz yirmi",
@@ -536,6 +658,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Составные числа читаются от большего разряда к меньшему: yüz (100) + yirmi (20) = yüz yirmi.",
+          "explain_kk": "Құрама сандар үлкен разрядтан кішісіне қарай оқылады: yüz (100) + yirmi (20) = yüz yirmi.",
           "audio": null
         },
         {
@@ -543,6 +666,7 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте числа по возрастанию (от меньшего к большему):",
+          "prompt_kk": "Сандарды өсу ретімен орналастырыңыз (кішіден үлкенге қарай):",
           "items_shuffled": [
             "doksan",
             "otuz",
@@ -556,6 +680,7 @@
             "doksan"
           ],
           "explain_ru": "Sıfır (0) < otuz (30) < altmış (60) < doksan (90).",
+          "explain_kk": "Sıfır (0) < otuz (30) < altmış (60) < doksan (90).",
           "audio": null
         }
       ]

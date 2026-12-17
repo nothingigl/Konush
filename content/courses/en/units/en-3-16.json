@@ -5,6 +5,7 @@
   "order": 16,
   "slug": "3-16-talk-about-the-past",
   "title_ru": "Прошлое",
+  "title_kk": "Өткен шақ",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-16-w01",
       "text": "yesterday",
       "ru": "вчера",
+      "kk": "кеше",
       "audio": "en/3-16/w01.mp3"
     },
     {
       "id": "en-3-16-w02",
       "text": "last week",
       "ru": "на прошлой неделе",
+      "kk": "өткен аптада",
       "audio": "en/3-16/w02.mp3"
     },
     {
       "id": "en-3-16-w03",
       "text": "ago",
       "ru": "назад",
+      "kk": "бұрын",
       "audio": "en/3-16/w03.mp3"
     },
     {
       "id": "en-3-16-w04",
       "text": "last year",
       "ru": "в прошлом году",
+      "kk": "өткен жылы",
       "audio": "en/3-16/w04.mp3"
     },
     {
       "id": "en-3-16-w05",
       "text": "then",
       "ru": "тогда",
+      "kk": "сол кезде, сонда",
       "audio": "en/3-16/w05.mp3"
     },
     {
       "id": "en-3-16-w06",
       "text": "before",
       "ru": "раньше",
+      "kk": "бұрын, бұрынырақ",
       "audio": "en/3-16/w06.mp3"
     },
     {
       "id": "en-3-16-w07",
       "text": "remember",
       "ru": "помнить",
+      "kk": "есте сақтау, есінде болу",
       "audio": "en/3-16/w07.mp3"
     },
     {
       "id": "en-3-16-w08",
       "text": "forget",
       "ru": "забывать",
+      "kk": "ұмыту",
       "audio": "en/3-16/w08.mp3"
     },
     {
       "id": "en-3-16-w09",
       "text": "once",
       "ru": "однажды",
+      "kk": "бірде",
       "audio": "en/3-16/w09.mp3"
     },
     {
       "id": "en-3-16-w10",
       "text": "in the past",
       "ru": "в прошлом",
+      "kk": "өткенде, бұрынғы кезде",
       "audio": "en/3-16/w10.mp3"
     },
     {
       "id": "en-3-16-w11",
       "text": "long ago",
       "ru": "давным-давно",
+      "kk": "баяғыда, ертеде",
       "audio": "en/3-16/w11.mp3"
     },
     {
       "id": "en-3-16-w12",
       "text": "last night",
       "ru": "вчера вечером",
+      "kk": "кеше кешке",
       "audio": "en/3-16/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Что было: расскажите о событиях в прошлом:",
+          "prompt_kk": "Не болды: өткендегі оқиғалар туралы айтыңыз:",
           "target_text": "Yesterday I worked. Last week I visited my uncle. Two years ago I lived in another city.",
           "translation_ru": "Вчера я работал. На прошлой неделе я навещал своего дядю. Два года назад я жил в другом городе.",
+          "translation_kk": "Кеше мен жұмыс істедім. Өткен аптада ағамның үйіне бардым. Екі жыл бұрын басқа қалада тұрдым.",
           "explain_ru": "Yesterday — вчера, last week — на прошлой неделе, two years ago — два года назад.",
+          "explain_kk": "Yesterday — кеше, last week — өткен аптада, two years ago — екі жыл бұрын.",
           "audio": "en/3-16/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вчера вечером вы смотрели фильм, а на прошлой неделе ходили в театр:",
+          "prompt_kk": "Кеше кешке фильм көргеніңізді, ал өткен аптада театрға барғаныңызды айтыңыз:",
           "target_text": "Last night I watched a movie, and last week I went to the theater.",
           "translation_ru": "Вчера вечером я смотрел фильм, а на прошлой неделе ходил в театр.",
+          "translation_kk": "Кеше кешке мен фильм көрдім, ал өткен аптада театрға бардым.",
           "explain_ru": "Last night — вчера вечером; last week — на прошлой неделе.",
+          "explain_kk": "Last night — кеше кешке; last week — өткен аптада.",
           "audio": "en/3-16/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в прошлом году вы ездили в горы, а давным-давно жили у моря:",
+          "prompt_kk": "Өткен жылы тауға барғаныңызды, ал баяғыда теңіз жағасында тұрғаныңызды айтыңыз:",
           "target_text": "Last year we went to the mountains. Long ago we lived near the sea.",
           "translation_ru": "В прошлом году мы ездили в горы. Давным-давно мы жили у моря.",
+          "translation_kk": "Өткен жылы біз тауға бардық. Баяғыда теңіз жағасында тұрдық.",
           "explain_ru": "Last year — в прошлом году; long ago — давным-давно.",
+          "explain_kk": "Last year — өткен жылы; long ago — баяғыда.",
           "audio": "en/3-16/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в прошлом жизнь была тише и тогда здесь не было небоскрёбов:",
+          "prompt_kk": "Бұрын өмір тынышырақ болғанын және сол кезде мұнда зәулім ғимараттар болмағанын айтыңыз:",
           "target_text": "In the past, this street was quiet. Then there were no skyscrapers.",
           "translation_ru": "В прошлом эта улица была тихой. Тогда здесь не было небоскрёбов.",
+          "translation_kk": "Өткенде бұл көше тыныш болды. Сол кезде мұнда зәулім ғимараттар болмады.",
           "explain_ru": "In the past — в прошлом; then — тогда.",
+          "explain_kk": "In the past — өткенде; then — сол кезде.",
           "audio": "en/3-16/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что раньше вы не говорили по-английски:",
+          "prompt_kk": "Бұрын ағылшынша сөйлемегеніңізді айтыңыз:",
           "target_text": "Before, I did not speak English.",
           "translation_ru": "Раньше я не говорил по-английски.",
+          "translation_kk": "Бұрын мен ағылшынша сөйлемедім.",
           "explain_ru": "Before — раньше, прежде; отрицание в Past Simple строится с did not.",
+          "explain_kk": "Before — бұрын; Past Simple-де болымсыз түр did not арқылы жасалады.",
           "audio": "en/3-16/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы помните этот день и никогда его не забудете:",
+          "prompt_kk": "Сол күнді есте сақтайтыныңызды және ешқашан ұмытпайтыныңызды айтыңыз:",
           "target_text": "I remember that day, and I will never forget it.",
           "translation_ru": "Я помню тот день и никогда его не забуду.",
+          "translation_kk": "Мен сол күнді есімде сақтаймын және оны ешқашан ұмытпаймын.",
           "explain_ru": "Remember — помнить, forget — забывать.",
+          "explain_kk": "Remember — есте сақтау, forget — ұмыту.",
           "audio": "en/3-16/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что однажды вы встретили известного актёра в кафе:",
+          "prompt_kk": "Бірде кафеде атақты актёрді кездестіргеніңізді айтыңыз:",
           "target_text": "Once I met a famous actor in a cafe.",
           "translation_ru": "Однажды я встретил известного актёра в кафе.",
+          "translation_kk": "Бірде мен кафеде атақты актёрді кездестірдім.",
           "explain_ru": "Once — однажды; met — прошедшая форма от meet.",
+          "explain_kk": "Once — бірде; met — meet етістігінің өткен шағы.",
           "audio": "en/3-16/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите друга не забыть ключи и паспорт:",
+          "prompt_kk": "Досыңыздан кілттері мен төлқұжатын ұмытпауды өтініңіз:",
           "target_text": "Do not forget your keys and your passport!",
           "translation_ru": "Не забудь свои ключи и паспорт!",
+          "translation_kk": "Кілттерің мен төлқұжатыңды ұмытпа!",
           "explain_ru": "Do not forget — не забудь / не забывай.",
+          "explain_kk": "Do not forget — ұмытпа / ұмытпаңыз.",
           "audio": "en/3-16/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Замок (1/2): прослушайте скрипт и ответьте, что было здесь давным-давно:",
+          "prompt_kk": "Қамал (1/2): аудионы тыңдап, баяғыда мұнда не болғанын таңдаңыз:",
           "transcript": "Long ago, there was a small castle here. Last year it was a museum. Now it is a hotel.",
-          "options": ["маленький замок", "большой отель", "старый музей", "тихий парк"],
+          "options": [
+            "маленький замок",
+            "большой отель",
+            "старый музей",
+            "тихий парк"
+          ],
+          "options_kk": [
+            "шағын қамал",
+            "үлкен қонақүй",
+            "ескі мұражай",
+            "тыныш саябақ"
+          ],
           "correct_index": 0,
           "explain_ru": "Long ago, there was a small castle here — Давным-давно здесь был маленький замок.",
+          "explain_kk": "Long ago, there was a small castle here — Баяғыда мұнда шағын қамал болған.",
           "audio": "en/3-16/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Замок (2/2): что находится здесь сейчас?",
+          "prompt_kk": "Қамал (2/2): қазір мұнда не орналасқан?",
           "transcript": "Long ago, there was a small castle here. Last year it was a museum. Now it is a hotel.",
-          "options": ["отель", "замок", "музей", "ресторан"],
+          "options": [
+            "отель",
+            "замок",
+            "музей",
+            "ресторан"
+          ],
+          "options_kk": [
+            "қонақүй",
+            "қамал",
+            "мұражай",
+            "мейрамхана"
+          ],
           "correct_index": 0,
           "explain_ru": "Now it is a hotel — Сейчас это отель.",
+          "explain_kk": "Now it is a hotel — Қазір бұл — қонақүй.",
           "audio": "en/3-16/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна делала вчера и вчера вечером?",
+          "prompt_kk": "Анна кеше және кеше кешке не істеді?",
           "transcript": "Yesterday Anna worked in the office. Last night she cooked dinner at home.",
           "options": [
             "работала в офисе, а вечером готовила ужин дома",
@@ -202,8 +266,15 @@
             "училась в библиотеке, а вечером спала",
             "ездила на поезде, а вечером была в отеле"
           ],
+          "options_kk": [
+            "кеңседе жұмыс істеп, кешке үйде кешкі ас дайындады",
+            "киноға барып, кешке саябақта серуендеді",
+            "кітапханада оқып, кешке ұйықтады",
+            "пойызбен жүріп, кешке қонақүйде болды"
+          ],
           "correct_index": 0,
           "explain_ru": "Yesterday — вчера; last night — вчера вечером.",
+          "explain_kk": "Yesterday — кеше; last night — кеше кешке.",
           "audio": "en/3-16/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Когда Том посетил старый театр?",
+          "prompt_kk": "Том ескі театрға қашан барды?",
           "transcript": "Tom went to that old theater once, last week, with his cousin.",
           "options": [
             "на прошлой неделе",
@@ -218,8 +290,15 @@
             "вчера вечером",
             "два года назад"
           ],
+          "options_kk": [
+            "өткен аптада",
+            "өткен жылы",
+            "кеше кешке",
+            "екі жыл бұрын"
+          ],
           "correct_index": 0,
           "explain_ru": "Once, last week — однажды, на прошлой неделе.",
+          "explain_kk": "Once, last week — бірде, өткен аптада.",
           "audio": "en/3-16/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Каким был город в прошлом?",
+          "prompt_kk": "Қала бұрын қандай болған?",
           "transcript": "In the past, our city was small. Then there was very little traffic.",
           "options": [
             "маленьким и почти без пробок",
@@ -234,8 +314,15 @@
             "полным небоскрёбов и туристов",
             "холодным и туманным"
           ],
+          "options_kk": [
+            "шағын және кептеліссіз дерлік",
+            "орасан зор және өте шулы",
+            "зәулім ғимараттар мен туристерге толы",
+            "суық және тұманды"
+          ],
           "correct_index": 0,
           "explain_ru": "In the past — в прошлом; then — тогда.",
+          "explain_kk": "In the past — өткенде; then — сол кезде.",
           "audio": "en/3-16/ls-05.mp3"
         },
         {
@@ -243,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где Кейт жила раньше?",
+          "prompt_kk": "Кейт бұрын қайда тұрған?",
           "transcript": "Before, Kate lived in Germany. Three years ago she moved to England.",
-          "options": ["в Германии", "в Англии", "в Турции", "в России"],
+          "options": [
+            "в Германии",
+            "в Англии",
+            "в Турции",
+            "в России"
+          ],
+          "options_kk": [
+            "Германияда",
+            "Англияда",
+            "Түркияда",
+            "Ресейде"
+          ],
           "correct_index": 0,
           "explain_ru": "Before, Kate lived in Germany — Раньше Кейт жила в Германии.",
+          "explain_kk": "Before, Kate lived in Germany — Бұрын Кейт Германияда тұрған.",
           "audio": "en/3-16/ls-06.mp3"
         },
         {
@@ -254,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что случилось с Сэмом?",
+          "prompt_kk": "Сэммен не болды?",
           "transcript": "Sam says, I remember the address, so I will not forget the way to the house.",
           "options": [
             "он помнит адрес и не забудет дорогу",
@@ -261,8 +362,15 @@
             "он потерял карту города",
             "он не помнит имя соседа"
           ],
+          "options_kk": [
+            "ол мекенжайды есінде сақтап, жолды ұмытпайды",
+            "ол кілттерін кеңседе ұмытып кетті",
+            "ол қала картасын жоғалтып алды",
+            "ол көршісінің атын ұмытып қалды"
+          ],
           "correct_index": 0,
           "explain_ru": "Remember — помнить; will not forget — не забуду.",
+          "explain_kk": "Remember — есте сақтау; will not forget — ұмытпаймын.",
           "audio": "en/3-16/ls-07.mp3"
         },
         {
@@ -270,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "We moved two years ago.",
-          "accepted": ["We moved two years ago."],
+          "accepted": [
+            "We moved two years ago."
+          ],
           "explain_ru": "We moved two years ago — Мы переехали два года назад.",
+          "explain_kk": "We moved two years ago — Біз екі жыл бұрын көштік.",
           "audio": "en/3-16/ls-08.mp3"
         }
       ]
@@ -284,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши слово «назад» (Я встретил его три года назад):",
+          "prompt_kk": "«Бұрын» сөзін жазыңыз (Мен оны үш жыл бұрын кездестірдім):",
           "source_text": "I met him three years ___.",
-          "accepted": ["ago"],
+          "accepted": [
+            "ago"
+          ],
           "explain_ru": "Слово ago («назад») ставится после указания периода времени: three years ago.",
+          "explain_kk": "ago («бұрын») сөзі уақыт аралығынан кейін қойылады: three years ago.",
           "audio": null
         },
         {
@@ -294,10 +410,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Мы переехали два года назад»:",
+          "prompt_kk": "Текшелер: «Біз екі жыл бұрын көштік» сөйлемін құрастырыңыз:",
           "source_text": "Мы переехали два года назад.",
-          "bank": ["ago", "moved", "we", "years", "two"],
-          "accepted": ["We moved two years ago"],
+          "source_text_kk": "Біз екі жыл бұрын көштік.",
+          "bank": [
+            "ago",
+            "moved",
+            "we",
+            "years",
+            "two"
+          ],
+          "accepted": [
+            "We moved two years ago"
+          ],
           "explain_ru": "We moved + two years ago (два года назад).",
+          "explain_kk": "We moved + two years ago (екі жыл бұрын).",
           "audio": null
         },
         {
@@ -305,12 +432,14 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: поставьте слово yesterday в правильное место предложения:",
+          "prompt_kk": "Қатені түзетіңіз: yesterday сөзін сөйлемдегі дұрыс орнына қойыңыз:",
           "buggy_text": "I forgot yesterday my keys.",
           "accepted": [
             "Yesterday I forgot my keys.",
             "I forgot my keys yesterday."
           ],
           "explain_ru": "В английском наречие времени (yesterday) ставится в начале или в конце предложения, но не между глаголом и дополнением.",
+          "explain_kk": "Ағылшын тілінде мезгіл үстеуі (yesterday) сөйлемнің басында немесе соңында тұрады, бірақ етістік пен толықтауыштың ортасына қойылмайды.",
           "audio": null
         },
         {
@@ -318,13 +447,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините выражения времени с переводом:",
+          "prompt_kk": "Уақыт тіркестерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "last week", "right": "на прошлой неделе" },
-            { "left": "last year", "right": "в прошлом году" },
-            { "left": "in the past", "right": "в прошлом" },
-            { "left": "long ago", "right": "давным-давно" }
+            {
+              "left": "last week",
+              "right": "на прошлой неделе"
+            },
+            {
+              "left": "last year",
+              "right": "в прошлом году"
+            },
+            {
+              "left": "in the past",
+              "right": "в прошлом"
+            },
+            {
+              "left": "long ago",
+              "right": "давным-давно"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "last week",
+              "right": "өткен аптада"
+            },
+            {
+              "left": "last year",
+              "right": "өткен жылы"
+            },
+            {
+              "left": "in the past",
+              "right": "өткенде, бұрынғы кезде"
+            },
+            {
+              "left": "long ago",
+              "right": "баяғыда, ертеде"
+            }
           ],
           "explain_ru": "Last week — на прошлой неделе, last year — в прошлом году, in the past — в прошлом, long ago — давным-давно.",
+          "explain_kk": "Last week — өткен аптада, last year — өткен жылы, in the past — өткенде, long ago — баяғыда.",
           "audio": null
         },
         {
@@ -332,13 +493,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "then", "right": "тогда" },
-            { "left": "before", "right": "раньше" },
-            { "left": "once", "right": "однажды" },
-            { "left": "yesterday", "right": "вчера" }
+            {
+              "left": "then",
+              "right": "тогда"
+            },
+            {
+              "left": "before",
+              "right": "раньше"
+            },
+            {
+              "left": "once",
+              "right": "однажды"
+            },
+            {
+              "left": "yesterday",
+              "right": "вчера"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "then",
+              "right": "сол кезде, сонда"
+            },
+            {
+              "left": "before",
+              "right": "бұрын"
+            },
+            {
+              "left": "once",
+              "right": "бірде"
+            },
+            {
+              "left": "yesterday",
+              "right": "кеше"
+            }
           ],
           "explain_ru": "Then — тогда, before — раньше, once — однажды, yesterday — вчера.",
+          "explain_kk": "Then — сол кезде, before — бұрын, once — бірде, yesterday — кеше.",
           "audio": null
         },
         {
@@ -346,13 +539,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы и выражения с переводом:",
+          "prompt_kk": "Етістіктер мен тіркестерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "remember", "right": "помнить" },
-            { "left": "forget", "right": "забывать" },
-            { "left": "last night", "right": "вчера вечером" },
-            { "left": "ago", "right": "назад" }
+            {
+              "left": "remember",
+              "right": "помнить"
+            },
+            {
+              "left": "forget",
+              "right": "забывать"
+            },
+            {
+              "left": "last night",
+              "right": "вчера вечером"
+            },
+            {
+              "left": "ago",
+              "right": "назад"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "remember",
+              "right": "есте сақтау"
+            },
+            {
+              "left": "forget",
+              "right": "ұмыту"
+            },
+            {
+              "left": "last night",
+              "right": "кеше кешке"
+            },
+            {
+              "left": "ago",
+              "right": "бұрын"
+            }
           ],
           "explain_ru": "Remember — помнить, forget — забывать, last night — вчера вечером, ago — назад.",
+          "explain_kk": "Remember — есте сақтау, forget — ұмыту, last night — кеше кешке, ago — бұрын.",
           "audio": null
         },
         {
@@ -360,9 +585,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в отрицании в Past Simple:",
+          "prompt_kk": "Past Simple болымсыз сөйлеміндегі қатені түзетіңіз:",
           "buggy_text": "I did not forgot my ticket.",
-          "accepted": ["I did not forget my ticket."],
+          "accepted": [
+            "I did not forget my ticket."
+          ],
           "explain_ru": "После вспомогательного глагола did используется начальная форма глагола: forget, а не forgot.",
+          "explain_kk": "did көмекші етістігінен кейін етістіктің бастапқы түрі қолданылады: forget (forgot емес).",
           "audio": null
         },
         {
@@ -370,9 +599,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски выражение «вчера вечером»:",
+          "prompt_kk": "«Кеше кешке» тіркесін ағылшынша жазыңыз:",
           "source_text": "вчера вечером",
-          "accepted": ["last night"],
+          "source_text_kk": "кеше кешке",
+          "accepted": [
+            "last night"
+          ],
           "explain_ru": "Last night — вчера вечером / прошлой ночью.",
+          "explain_kk": "Last night — кеше кешке / өткен түні.",
           "audio": null
         }
       ]
@@ -384,27 +618,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Дедушка: прочитайте текст (factory — «завод») и ответьте на вопросы:",
+          "prompt_kk": "Ата: мәтінді оқып (factory — «зауыт»), сұрақтарға жауап беріңіз:",
           "passage": "In the past, my grandfather worked in a factory. Long ago he lived in a village. He remembers everything.",
           "questions": [
             {
               "question_ru": "Где работал дедушка в прошлом?",
-              "options": ["на заводе", "в больнице", "в школе", "в банке"],
+              "question_kk": "Ата бұрын қайда жұмыс істеген?",
+              "options": [
+                "на заводе",
+                "в больнице",
+                "в школе",
+                "в банке"
+              ],
+              "options_kk": [
+                "зауытта",
+                "ауруханада",
+                "мектепте",
+                "банкте"
+              ],
               "correct_index": 0,
-              "accepted": ["на заводе", "in a factory"]
+              "accepted": [
+                "на заводе",
+                "in a factory"
+              ],
+              "accepted_kk": [
+                "зауытта",
+                "in a factory"
+              ]
             },
             {
               "question_ru": "Что помнит дедушка?",
+              "question_kk": "Атаның не есінде?",
               "options": [
                 "всё",
                 "только название деревни",
                 "только свою работу",
                 "почти ничего"
               ],
+              "options_kk": [
+                "бәрі",
+                "тек ауылдың атауы",
+                "тек өз жұмысы",
+                "ештеңе дерлік"
+              ],
               "correct_index": 0,
-              "accepted": ["всё", "everything"]
+              "accepted": [
+                "всё",
+                "everything"
+              ],
+              "accepted_kk": [
+                "бәрі",
+                "everything"
+              ]
             }
           ],
           "explain_ru": "Worked in a factory — работал на заводе; He remembers everything — Он помнит всё.",
+          "explain_kk": "Worked in a factory — зауытта жұмыс істеді; He remembers everything — Оның бәрі есінде.",
           "audio": null
         },
         {
@@ -412,10 +681,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «yesterday»:",
+          "prompt_kk": "«yesterday» сөзінің аудармасын таңдаңыз:",
           "question_text": "yesterday",
-          "options": ["вчера", "сегодня вечером", "на прошлой неделе", "в прошлом году"],
+          "options": [
+            "вчера",
+            "сегодня вечером",
+            "на прошлой неделе",
+            "в прошлом году"
+          ],
+          "options_kk": [
+            "кеше",
+            "бүгін кешке",
+            "өткен аптада",
+            "өткен жылы"
+          ],
           "correct_index": 0,
           "explain_ru": "Yesterday — вчера.",
+          "explain_kk": "Yesterday — кеше.",
           "audio": null
         },
         {
@@ -423,10 +705,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «last week»:",
+          "prompt_kk": "«last week» тіркесінің аудармасын таңдаңыз:",
           "question_text": "last week",
-          "options": ["на прошлой неделе", "вчера вечером", "в прошлом году", "давным-давно"],
+          "options": [
+            "на прошлой неделе",
+            "вчера вечером",
+            "в прошлом году",
+            "давным-давно"
+          ],
+          "options_kk": [
+            "өткен аптада",
+            "кеше кешке",
+            "өткен жылы",
+            "баяғыда"
+          ],
           "correct_index": 0,
           "explain_ru": "Last week — на прошлой неделе.",
+          "explain_kk": "Last week — өткен аптада.",
           "audio": null
         },
         {
@@ -434,10 +729,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «then»:",
+          "prompt_kk": "«then» сөзінің аудармасын таңдаңыз:",
           "question_text": "then",
-          "options": ["тогда", "раньше", "однажды", "назад"],
+          "options": [
+            "тогда",
+            "раньше",
+            "однажды",
+            "назад"
+          ],
+          "options_kk": [
+            "сол кезде, сонда",
+            "бұрын",
+            "бірде",
+            "артқа"
+          ],
           "correct_index": 0,
           "explain_ru": "Then — тогда (или «затем»).",
+          "explain_kk": "Then — сол кезде (немесе «содан кейін»).",
           "audio": null
         },
         {
@@ -445,10 +753,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «before»:",
+          "prompt_kk": "«before» сөзінің аудармасын таңдаңыз:",
           "question_text": "before",
-          "options": ["раньше", "вчера", "тогда", "наконец"],
+          "options": [
+            "раньше",
+            "вчера",
+            "тогда",
+            "наконец"
+          ],
+          "options_kk": [
+            "бұрын",
+            "кеше",
+            "сол кезде",
+            "ақыры"
+          ],
           "correct_index": 0,
           "explain_ru": "Before — раньше.",
+          "explain_kk": "Before — бұрын.",
           "audio": null
         },
         {
@@ -456,10 +777,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод глагола «forget»:",
+          "prompt_kk": "«forget» етістігінің аудармасын таңдаңыз:",
           "question_text": "forget",
-          "options": ["забывать", "помнить", "рассказывать", "вставать"],
+          "options": [
+            "забывать",
+            "помнить",
+            "рассказывать",
+            "вставать"
+          ],
+          "options_kk": [
+            "ұмыту",
+            "есте сақтау",
+            "айтып беру",
+            "орнынан тұру"
+          ],
           "correct_index": 0,
           "explain_ru": "Forget — забывать.",
+          "explain_kk": "Forget — ұмыту.",
           "audio": null
         },
         {
@@ -467,9 +801,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее выражение (не указывает на время в прошлом):",
-          "items": ["yesterday", "last week", "long ago", "balcony"],
+          "prompt_kk": "Артық сөзді табыңыз (өткен уақытты білдірмейді):",
+          "items": [
+            "yesterday",
+            "last week",
+            "long ago",
+            "balcony"
+          ],
           "odd_index": 3,
           "explain_ru": "Balcony — «балкон», а остальные слова и фразы обозначают время в прошлом.",
+          "explain_kk": "Balcony — «балкон», ал қалған сөздер мен тіркестер өткен уақытты білдіреді.",
           "audio": null
         },
         {
@@ -477,21 +818,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте запись из дневника и ответьте на вопрос:",
+          "prompt_kk": "Күнделіктегі жазбаны оқып, сұраққа жауап беріңіз:",
           "passage": "Last year I visited Turkey once with my parents. Last night I looked at our old photos. I still remember the sunny beach and the blue sea!",
           "questions": [
             {
               "question_ru": "Что автор делал вчера вечером?",
+              "question_kk": "Автор кеше кешке не істеді?",
               "options": [
                 "смотрел старые фотографии",
                 "летел в Турцию",
                 "плавал в море",
                 "звонил родителям"
               ],
+              "options_kk": [
+                "ескі суреттерді қарады",
+                "Түркияға ұшты",
+                "теңізде жүзді",
+                "ата-анасына қоңырау шалды"
+              ],
               "correct_index": 0,
-              "accepted": ["смотрел старые фотографии", "looked at old photos"]
+              "accepted": [
+                "смотрел старые фотографии",
+                "looked at old photos"
+              ],
+              "accepted_kk": [
+                "ескі суреттерді қарады",
+                "looked at old photos"
+              ]
             }
           ],
           "explain_ru": "Last night I looked at our old photos — Вчера вечером я смотрел наши старые фотографии.",
+          "explain_kk": "Last night I looked at our old photos — Кеше кешке мен ескі суреттерімізді қарадым.",
           "audio": null
         }
       ]

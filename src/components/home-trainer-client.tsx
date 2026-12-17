@@ -4,6 +4,7 @@ import { Loader2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CourseId, Unit } from '@/lib/content/schema';
 import type { LocalUnitProgressRecord, SkillKey } from '@/lib/db/dexie';
+import { useI18n } from '@/lib/i18n/use-i18n';
 import { LessonPlayerClient } from './lesson-player-client';
 import { useAppState } from './providers/app-provider';
 
@@ -26,6 +27,7 @@ export function HomeTrainerClient({
   courseUnitOrder: Record<CourseId, string[]>;
 }) {
   const { ready, profile, unitProgressMap, getCachedUnit, cacheUnitOffline } = useAppState();
+  const { pick } = useI18n();
   const activeCourse: CourseId = profile.preferredCourse === 'en' ? 'en' : 'tr';
 
   const [loadedUnits, setLoadedUnits] = useState<Record<string, Unit>>(() => ({
@@ -98,7 +100,7 @@ export function HomeTrainerClient({
             className="h-4 w-4 animate-spin text-[#0D7C7B] dark:text-[#4DD0CE]"
             strokeWidth={2.4}
           />
-          <span>Подготавливаем урок…</span>
+          <span>{pick('Подготавливаем урок…', 'Сабақ дайындалуда…')}</span>
         </div>
       </main>
     );

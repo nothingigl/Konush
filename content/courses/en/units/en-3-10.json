@@ -5,6 +5,7 @@
   "order": 10,
   "slug": "3-10-talk-about-food-part-2",
   "title_ru": "Еда (часть 2): вкус",
+  "title_kk": "Тамақ (2-бөлім): дәмі",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-10-w01",
       "text": "spicy",
       "ru": "острый",
+      "kk": "ащы (бұрышты)",
       "audio": "en/3-10/w01.mp3"
     },
     {
       "id": "en-3-10-w02",
       "text": "sweet",
       "ru": "сладкий",
+      "kk": "тәтті",
       "audio": "en/3-10/w02.mp3"
     },
     {
       "id": "en-3-10-w03",
       "text": "salty",
       "ru": "солёный",
+      "kk": "тұзды",
       "audio": "en/3-10/w03.mp3"
     },
     {
       "id": "en-3-10-w04",
       "text": "sour",
       "ru": "кислый",
+      "kk": "қышқыл",
       "audio": "en/3-10/w04.mp3"
     },
     {
       "id": "en-3-10-w05",
       "text": "bitter",
       "ru": "горький",
+      "kk": "кермек, ащы",
       "audio": "en/3-10/w05.mp3"
     },
     {
       "id": "en-3-10-w06",
       "text": "tasty",
       "ru": "вкусный",
+      "kk": "дәмді",
       "audio": "en/3-10/w06.mp3"
     },
     {
       "id": "en-3-10-w07",
       "text": "raw",
       "ru": "сырой",
+      "kk": "шикі",
       "audio": "en/3-10/w07.mp3"
     },
     {
       "id": "en-3-10-w08",
       "text": "fried",
       "ru": "жареный",
+      "kk": "қуырылған",
       "audio": "en/3-10/w08.mp3"
     },
     {
       "id": "en-3-10-w09",
       "text": "baked",
       "ru": "запечённый",
+      "kk": "пеште пісірілген",
       "audio": "en/3-10/w09.mp3"
     },
     {
       "id": "en-3-10-w10",
       "text": "boiled",
       "ru": "варёный",
+      "kk": "қайнатылған, пісірілген",
       "audio": "en/3-10/w10.mp3"
     },
     {
       "id": "en-3-10-w11",
       "text": "grilled",
       "ru": "на гриле",
+      "kk": "грильде пісірілген",
       "audio": "en/3-10/w11.mp3"
     },
     {
       "id": "en-3-10-w12",
       "text": "taste",
       "ru": "вкус",
+      "kk": "дәм",
       "audio": "en/3-10/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Вкусы: повторите фразы о разных вкусах еды:",
+          "prompt_kk": "Дәмдер: тағамдардың әртүрлі дәмі туралы сөйлемдерді қайталаңыз:",
           "target_text": "This soup is too salty. The cake is sweet. I like spicy food, but I do not like bitter coffee.",
           "translation_ru": "Этот суп слишком солёный. Торт сладкий. Я люблю острую еду, но не люблю горький кофе.",
+          "translation_kk": "Бұл сорпа тым тұзды. Торт тәтті. Мен ащы тамақты жақсы көремін, бірақ кермек кофені ұнатпаймын.",
           "explain_ru": "Too перед прилагательным означает «слишком»: too salty — слишком солёный.",
+          "explain_kk": "Сын есімнің алдындағы too «тым» деген мағына береді: too salty — тым тұзды.",
           "audio": "en/3-10/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Похвалите вкусную рыбу на гриле:",
+          "prompt_kk": "Грильде пісірілген дәмді балықты мақтаңыз:",
           "target_text": "The grilled fish is very tasty.",
           "translation_ru": "Рыба на гриле очень вкусная.",
+          "translation_kk": "Грильде пісірілген балық өте дәмді.",
           "explain_ru": "Grilled — приготовленный на гриле; tasty — вкусный.",
+          "explain_kk": "Grilled — грильде пісірілген; tasty — дәмді.",
           "audio": "en/3-10/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о завтраке из варёных яиц и сырых овощей:",
+          "prompt_kk": "Қайнатылған жұмыртқа мен шикі көкөністен тұратын таңғы ас туралы айтыңыз:",
           "target_text": "I eat boiled eggs and raw vegetables for breakfast.",
           "translation_ru": "Я ем варёные яйца и сырые овощи на завтрак.",
+          "translation_kk": "Мен таңғы асқа қайнатылған жұмыртқа мен шикі көкөніс жеймін.",
           "explain_ru": "Boiled — варёный, raw — сырой.",
+          "explain_kk": "Boiled — қайнатылған, raw — шикі.",
           "audio": "en/3-10/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у запечённого картофеля отличный вкус:",
+          "prompt_kk": "Пеште пісірілген картоптың дәмі керемет екенін айтыңыз:",
           "target_text": "The baked potatoes have a great taste.",
           "translation_ru": "У запечённого картофеля отличный вкус.",
+          "translation_kk": "Пеште пісірілген картоптың дәмі керемет.",
           "explain_ru": "Baked — запечённый; taste — вкус.",
+          "explain_kk": "Baked — пеште пісірілген; taste — дәм.",
           "audio": "en/3-10/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что лимон кислый, поэтому вы добавляете сахар:",
+          "prompt_kk": "Лимон қышқыл болғандықтан қант қосатыныңызды айтыңыз:",
           "target_text": "This lemon is sour, so I add sugar to my tea.",
           "translation_ru": "Этот лимон кислый, поэтому я добавляю сахар в чай.",
+          "translation_kk": "Бұл лимон қышқыл, сондықтан мен шайға қант қосамын.",
           "explain_ru": "Sour — кислый; so связывает причину и следствие («поэтому»).",
+          "explain_kk": "Sour — қышқыл; so себеп пен салдарды байланыстырады («сондықтан»).",
           "audio": "en/3-10/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что ваш брат любит жареную курицу и острый рис:",
+          "prompt_kk": "Ағаңыз қуырылған тауық пен ащы күрішті жақсы көретінін айтыңыз:",
           "target_text": "My brother likes fried chicken and spicy rice.",
           "translation_ru": "Мой брат любит жареную курицу и острый рис.",
+          "translation_kk": "Менің ағам қуырылған тауық пен ащы күрішті жақсы көреді.",
           "explain_ru": "Fried — жареный, spicy — острый.",
+          "explain_kk": "Fried — қуырылған, spicy — ащы (бұрышты).",
           "audio": "en/3-10/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, нравится ли собеседнику вкус горького кофе:",
+          "prompt_kk": "Сұхбаттасыңыздан кермек кофенің дәмі ұнай ма деп сұраңыз:",
           "target_text": "Do you like the taste of bitter coffee?",
           "translation_ru": "Тебе нравится вкус горького кофе?",
+          "translation_kk": "Саған кермек кофенің дәмі ұнай ма?",
           "explain_ru": "The taste of — вкус чего-либо; bitter — горький.",
+          "explain_kk": "The taste of — бір нәрсенің дәмі; bitter — кермек, ащы.",
           "audio": "en/3-10/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что сырое яблоко сладкое и вкусное:",
+          "prompt_kk": "Шикі алманың тәтті әрі дәмді екенін айтыңыз:",
           "target_text": "The raw apple is sweet and tasty.",
           "translation_ru": "Сырое яблоко сладкое и вкусное.",
+          "translation_kk": "Шикі алма тәтті әрі дәмді.",
           "explain_ru": "Raw — сырой, sweet — сладкий, tasty — вкусный.",
+          "explain_kk": "Raw — шикі, sweet — тәтті, tasty — дәмді.",
           "audio": "en/3-10/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ужин (1/2): прослушайте скрипт и ответьте, как приготовлена рыба:",
+          "prompt_kk": "Кешкі ас (1/2): аудионы тыңдап, балықтың қалай пісірілгенін таңдаңыз:",
           "transcript": "The fish is grilled. The potatoes are baked. The lemon is sour.",
-          "options": ["на гриле", "варёная", "жареная", "сырая"],
+          "options": [
+            "на гриле",
+            "варёная",
+            "жареная",
+            "сырая"
+          ],
+          "options_kk": [
+            "грильде пісірілген",
+            "қайнатылған",
+            "қуырылған",
+            "шикі"
+          ],
           "correct_index": 0,
           "explain_ru": "The fish is grilled — Рыба приготовлена на гриле.",
+          "explain_kk": "The fish is grilled — Балық грильде пісірілген.",
           "audio": "en/3-10/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ужин (2/2): какой лимон?",
+          "prompt_kk": "Кешкі ас (2/2): лимон қандай?",
           "transcript": "The fish is grilled. The potatoes are baked. The lemon is sour.",
-          "options": ["кислый", "сладкий", "солёный", "острый"],
+          "options": [
+            "кислый",
+            "сладкий",
+            "солёный",
+            "острый"
+          ],
+          "options_kk": [
+            "қышқыл",
+            "тәтті",
+            "тұзды",
+            "ащы"
+          ],
           "correct_index": 0,
           "explain_ru": "The lemon is sour — Лимон кислый.",
+          "explain_kk": "The lemon is sour — Лимон қышқыл.",
           "audio": "en/3-10/ls-02.mp3"
         },
         {
@@ -195,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что заказал говорящий на обед?",
+          "prompt_kk": "Сөйлеуші түскі асқа не тапсырыс берді?",
           "transcript": "I want fried fish and boiled potatoes for lunch. The food here is tasty.",
           "options": [
             "жареную рыбу и варёный картофель",
@@ -202,8 +266,15 @@
             "запечённое мясо и горький кофе",
             "острый суп и солёный сыр"
           ],
+          "options_kk": [
+            "қуырылған балық пен қайнатылған картоп",
+            "шикі көкөніс пен тәтті торт",
+            "пеште пісірілген ет пен кермек кофе",
+            "ащы сорпа мен тұзды ірімшік"
+          ],
           "correct_index": 0,
           "explain_ru": "Fried fish — жареная рыба, boiled potatoes — варёный картофель.",
+          "explain_kk": "Fried fish — қуырылған балық, boiled potatoes — қайнатылған картоп.",
           "audio": "en/3-10/ls-03.mp3"
         },
         {
@@ -211,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что не так с супом и чаем?",
+          "prompt_kk": "Сорпа мен шайда не дұрыс емес?",
           "transcript": "This soup is too salty, and the tea is bitter. I want sweet juice.",
           "options": [
             "суп слишком солёный, а чай горький",
@@ -218,8 +290,15 @@
             "суп сырой, а чай острый",
             "суп вкусный, а чай сладкий"
           ],
+          "options_kk": [
+            "сорпа тым тұзды, ал шай кермек",
+            "сорпа тәтті, ал шай қышқыл",
+            "сорпа шикі, ал шай ащы",
+            "сорпа дәмді, ал шай тәтті"
+          ],
           "correct_index": 0,
           "explain_ru": "Too salty — слишком солёный; bitter — горький.",
+          "explain_kk": "Too salty — тым тұзды; bitter — кермек, ащы.",
           "audio": "en/3-10/ls-04.mp3"
         },
         {
@@ -227,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любят Анна и Том?",
+          "prompt_kk": "Анна мен Том нені жақсы көреді?",
           "transcript": "Anna likes raw vegetables, and Tom likes grilled meat.",
           "options": [
             "Анна — сырые овощи, Том — мясо на гриле",
@@ -234,8 +314,15 @@
             "Анна — сладкий торт, Том — запечённый картофель",
             "Анна — кислый лимон, Том — горький кофе"
           ],
+          "options_kk": [
+            "Анна — шикі көкөністерді, Том — грильде пісірілген етті",
+            "Анна — қайнатылған күрішті, Том — қуырылған балықты",
+            "Анна — тәтті тортты, Том — пеште пісірілген картопты",
+            "Анна — қышқыл лимонды, Том — кермек кофені"
+          ],
           "correct_index": 0,
           "explain_ru": "Raw vegetables — сырые овощи; grilled meat — мясо на гриле.",
+          "explain_kk": "Raw vegetables — шикі көкөністер; grilled meat — грильде пісірілген ет.",
           "audio": "en/3-10/ls-05.mp3"
         },
         {
@@ -243,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что говорящий говорит об остром супе?",
+          "prompt_kk": "Сөйлеуші ащы сорпа туралы не айтады?",
           "transcript": "The spicy soup has a wonderful taste. I really like it.",
           "options": [
             "у него чудесный вкус",
@@ -250,8 +338,15 @@
             "он сырой и невкусный",
             "он горький и холодный"
           ],
+          "options_kk": [
+            "оның дәмі ғажайып",
+            "ол тым тұзды",
+            "ол шикі және дәмсіз",
+            "ол кермек және суық"
+          ],
           "correct_index": 0,
           "explain_ru": "Has a wonderful taste — имеет чудесный вкус.",
+          "explain_kk": "Has a wonderful taste — дәмі ғажайып.",
           "audio": "en/3-10/ls-06.mp3"
         },
         {
@@ -259,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Кейт готовит на ужин?",
+          "prompt_kk": "Кейт кешкі асқа не дайындап жатыр?",
           "transcript": "Kate cooks boiled rice and fried eggs for dinner.",
           "options": [
             "варёный рис и жареные яйца",
@@ -266,8 +362,15 @@
             "сладкий торт и салат",
             "сырые овощи и острый суп"
           ],
+          "options_kk": [
+            "қайнатылған күріш пен қуырылған жұмыртқа",
+            "пеште пісірілген картоп пен грильдегі балық",
+            "тәтті торт пен салат",
+            "шикі көкөніс пен ащы сорпа"
+          ],
           "correct_index": 0,
           "explain_ru": "Boiled rice — варёный рис, fried eggs — жареные яйца.",
+          "explain_kk": "Boiled rice — қайнатылған күріш, fried eggs — қуырылған жұмыртқа.",
           "audio": "en/3-10/ls-07.mp3"
         },
         {
@@ -275,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "The soup is too salty.",
-          "accepted": ["The soup is too salty."],
+          "accepted": [
+            "The soup is too salty."
+          ],
           "explain_ru": "The soup is too salty — Суп слишком солёный.",
+          "explain_kk": "The soup is too salty — Сорпа тым тұзды.",
           "audio": "en/3-10/ls-08.mp3"
         }
       ]
@@ -289,13 +396,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Подбери вкус к каждому продукту (lemon — лимон, sugar — сахар, pepper — перец, salt — соль):",
+          "prompt_kk": "Әр өнімге дәмін сәйкестендіріңіз (lemon — лимон, sugar — қант, pepper — бұрыш, salt — тұз):",
           "pairs": [
-            { "left": "lemon", "right": "sour" },
-            { "left": "sugar", "right": "sweet" },
-            { "left": "pepper", "right": "spicy" },
-            { "left": "salt", "right": "salty" }
+            {
+              "left": "lemon",
+              "right": "sour"
+            },
+            {
+              "left": "sugar",
+              "right": "sweet"
+            },
+            {
+              "left": "pepper",
+              "right": "spicy"
+            },
+            {
+              "left": "salt",
+              "right": "salty"
+            }
           ],
           "explain_ru": "Lemon — sour (кислый), sugar — sweet (сладкий), pepper — spicy (острый), salt — salty (солёный).",
+          "explain_kk": "Lemon — sour (қышқыл), sugar — sweet (тәтті), pepper — spicy (ащы), salt — salty (тұзды).",
           "audio": null
         },
         {
@@ -303,10 +424,21 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Суп слишком солёный»:",
+          "prompt_kk": "Текшелер: «Сорпа тым тұзды» сөйлемін құрастырыңыз:",
           "source_text": "Суп слишком солёный.",
-          "bank": ["too", "is", "soup", "the", "salty"],
-          "accepted": ["The soup is too salty"],
+          "source_text_kk": "Сорпа тым тұзды.",
+          "bank": [
+            "too",
+            "is",
+            "soup",
+            "the",
+            "salty"
+          ],
+          "accepted": [
+            "The soup is too salty"
+          ],
           "explain_ru": "Порядок слов: подлежащее (The soup) + глагол (is) + too salty.",
+          "explain_kk": "Сөз тәртібі: бастауыш (The soup) + етістік (is) + too salty.",
           "audio": null
         },
         {
@@ -314,9 +446,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в предложении с прилагательным:",
+          "prompt_kk": "Сын есімі бар сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "The cake is sweets.",
-          "accepted": ["The cake is sweet."],
+          "accepted": [
+            "The cake is sweet."
+          ],
           "explain_ru": "Английские прилагательные не имеют окончания -s: правильно sweet, а не sweets.",
+          "explain_kk": "Ағылшын тіліндегі сын есімдерге -s жалғанбайды: дұрысы sweet (sweets емес).",
           "audio": null
         },
         {
@@ -324,13 +460,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините способы приготовления еды с переводом:",
+          "prompt_kk": "Тамақ пісіру тәсілдерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "fried", "right": "жареный" },
-            { "left": "baked", "right": "запечённый" },
-            { "left": "boiled", "right": "варёный" },
-            { "left": "grilled", "right": "на гриле" }
+            {
+              "left": "fried",
+              "right": "жареный"
+            },
+            {
+              "left": "baked",
+              "right": "запечённый"
+            },
+            {
+              "left": "boiled",
+              "right": "варёный"
+            },
+            {
+              "left": "grilled",
+              "right": "на гриле"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "fried",
+              "right": "қуырылған"
+            },
+            {
+              "left": "baked",
+              "right": "пеште пісірілген"
+            },
+            {
+              "left": "boiled",
+              "right": "қайнатылған"
+            },
+            {
+              "left": "grilled",
+              "right": "грильде пісірілген"
+            }
           ],
           "explain_ru": "Fried — жареный, baked — запечённый, boiled — варёный, grilled — на гриле.",
+          "explain_kk": "Fried — қуырылған, baked — пеште пісірілген, boiled — қайнатылған, grilled — грильде пісірілген.",
           "audio": null
         },
         {
@@ -338,13 +506,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о вкусе и продуктах с переводом:",
+          "prompt_kk": "Дәм мен өнімдерге қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "bitter", "right": "горький" },
-            { "left": "tasty", "right": "вкусный" },
-            { "left": "raw", "right": "сырой" },
-            { "left": "taste", "right": "вкус" }
+            {
+              "left": "bitter",
+              "right": "горький"
+            },
+            {
+              "left": "tasty",
+              "right": "вкусный"
+            },
+            {
+              "left": "raw",
+              "right": "сырой"
+            },
+            {
+              "left": "taste",
+              "right": "вкус"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bitter",
+              "right": "кермек, ащы"
+            },
+            {
+              "left": "tasty",
+              "right": "дәмді"
+            },
+            {
+              "left": "raw",
+              "right": "шикі"
+            },
+            {
+              "left": "taste",
+              "right": "дәм"
+            }
           ],
           "explain_ru": "Bitter — горький, tasty — вкусный, raw — сырой, taste — вкус.",
+          "explain_kk": "Bitter — кермек, ащы, tasty — дәмді, raw — шикі, taste — дәм.",
           "audio": null
         },
         {
@@ -352,10 +552,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Рыба на гриле вкусная»:",
+          "prompt_kk": "«Грильде пісірілген балық дәмді» сөйлемін құрастырыңыз:",
           "source_text": "Рыба на гриле вкусная.",
-          "bank": ["fish", "grilled", "tasty", "the", "is"],
-          "accepted": ["The grilled fish is tasty"],
+          "source_text_kk": "Грильде пісірілген балық дәмді.",
+          "bank": [
+            "fish",
+            "grilled",
+            "tasty",
+            "the",
+            "is"
+          ],
+          "accepted": [
+            "The grilled fish is tasty"
+          ],
           "explain_ru": "Определение grilled ставится перед существительным fish: The grilled fish is tasty.",
+          "explain_kk": "grilled анықтауышы fish зат есімінің алдында тұрады: The grilled fish is tasty.",
           "audio": null
         },
         {
@@ -363,9 +574,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку с глаголом во множественном числе:",
+          "prompt_kk": "Көпше түрдегі етістіктегі қатені түзетіңіз:",
           "buggy_text": "The potatoes is baked.",
-          "accepted": ["The potatoes are baked."],
+          "accepted": [
+            "The potatoes are baked."
+          ],
           "explain_ru": "С существительным во множественном числе (potatoes) нужен глагол are.",
+          "explain_kk": "Көпше түрдегі зат есіммен (potatoes) are етістігі керек.",
           "audio": null
         },
         {
@@ -373,9 +588,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «кислый»:",
+          "prompt_kk": "«Қышқыл» сөзін ағылшынша жазыңыз:",
           "source_text": "кислый",
-          "accepted": ["sour"],
+          "source_text_kk": "қышқыл",
+          "accepted": [
+            "sour"
+          ],
           "explain_ru": "Sour — кислый.",
+          "explain_kk": "Sour — қышқыл.",
           "audio": null
         }
       ]
@@ -387,32 +607,66 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Специальный ужин: прочитайте текст (chicken — «курица») и ответьте на вопросы:",
+          "prompt_kk": "Арнайы кешкі ас: мәтінді оқып (chicken — «тауық еті»), сұрақтарға жауап беріңіз:",
           "passage": "The restaurant has a special dinner: fried chicken, boiled rice and a sweet cake. The chicken is spicy, but the cake is sweet and tasty.",
           "questions": [
             {
               "question_ru": "Какая курица на ужин?",
+              "question_kk": "Кешкі асқа берілген тауық еті қандай?",
               "options": [
                 "острая и жареная",
                 "варёная и солёная",
                 "сладкая и запечённая",
                 "кислая и сырая"
               ],
+              "options_kk": [
+                "ащы және қуырылған",
+                "қайнатылған және тұзды",
+                "тәтті және пеште пісірілген",
+                "қышқыл және шикі"
+              ],
               "correct_index": 0,
-              "accepted": ["острая и жареная", "острая, жареная", "fried and spicy"]
+              "accepted": [
+                "острая и жареная",
+                "острая, жареная",
+                "fried and spicy"
+              ],
+              "accepted_kk": [
+                "ащы және қуырылған",
+                "ащы, қуырылған",
+                "fried and spicy"
+              ]
             },
             {
               "question_ru": "Какой торт подают на десерт?",
+              "question_kk": "Десертке қандай торт беріледі?",
               "options": [
                 "сладкий и вкусный",
                 "горький и солёный",
                 "острый и кислый",
                 "сырой и солёный"
               ],
+              "options_kk": [
+                "тәтті және дәмді",
+                "кермек және тұзды",
+                "ащы және қышқыл",
+                "шикі және тұзды"
+              ],
               "correct_index": 0,
-              "accepted": ["сладкий и вкусный", "сладкий", "sweet and tasty"]
+              "accepted": [
+                "сладкий и вкусный",
+                "сладкий",
+                "sweet and tasty"
+              ],
+              "accepted_kk": [
+                "тәтті және дәмді",
+                "тәтті",
+                "sweet and tasty"
+              ]
             }
           ],
           "explain_ru": "Fried chicken — жареная курица, spicy — острая; the cake is sweet and tasty — торт сладкий и вкусный.",
+          "explain_kk": "Fried chicken — қуырылған тауық еті, spicy — ащы; the cake is sweet and tasty — торт тәтті әрі дәмді.",
           "audio": null
         },
         {
@@ -420,10 +674,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bitter»:",
+          "prompt_kk": "«bitter» сөзінің аудармасын таңдаңыз:",
           "question_text": "bitter",
-          "options": ["горький", "сладкий", "солёный", "варёный"],
+          "options": [
+            "горький",
+            "сладкий",
+            "солёный",
+            "варёный"
+          ],
+          "options_kk": [
+            "кермек, ащы",
+            "тәтті",
+            "тұзды",
+            "қайнатылған"
+          ],
           "correct_index": 0,
           "explain_ru": "Bitter — горький.",
+          "explain_kk": "Bitter — кермек, ащы.",
           "audio": null
         },
         {
@@ -431,10 +698,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «raw»:",
+          "prompt_kk": "«raw» сөзінің аудармасын таңдаңыз:",
           "question_text": "raw",
-          "options": ["сырой", "жареный", "запечённый", "на гриле"],
+          "options": [
+            "сырой",
+            "жареный",
+            "запечённый",
+            "на гриле"
+          ],
+          "options_kk": [
+            "шикі",
+            "қуырылған",
+            "пеште пісірілген",
+            "грильде пісірілген"
+          ],
           "correct_index": 0,
           "explain_ru": "Raw — сырой.",
+          "explain_kk": "Raw — шикі.",
           "audio": null
         },
         {
@@ -442,10 +722,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «baked»:",
+          "prompt_kk": "«baked» сөзінің аудармасын таңдаңыз:",
           "question_text": "baked",
-          "options": ["запечённый", "варёный", "жареный", "кислый"],
+          "options": [
+            "запечённый",
+            "варёный",
+            "жареный",
+            "кислый"
+          ],
+          "options_kk": [
+            "пеште пісірілген",
+            "қайнатылған",
+            "қуырылған",
+            "қышқыл"
+          ],
           "correct_index": 0,
           "explain_ru": "Baked — запечённый.",
+          "explain_kk": "Baked — пеште пісірілген.",
           "audio": null
         },
         {
@@ -453,10 +746,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «taste»:",
+          "prompt_kk": "«taste» сөзінің аудармасын таңдаңыз:",
           "question_text": "taste",
-          "options": ["вкус", "ужин", "суп", "овощи"],
+          "options": [
+            "вкус",
+            "ужин",
+            "суп",
+            "овощи"
+          ],
+          "options_kk": [
+            "дәм",
+            "кешкі ас",
+            "сорпа",
+            "көкөністер"
+          ],
           "correct_index": 0,
           "explain_ru": "Taste — вкус.",
+          "explain_kk": "Taste — дәм.",
           "audio": null
         },
         {
@@ -464,10 +770,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «boiled»:",
+          "prompt_kk": "«boiled» сөзінің аудармасын таңдаңыз:",
           "question_text": "boiled",
-          "options": ["варёный", "острый", "горький", "сырой"],
+          "options": [
+            "варёный",
+            "острый",
+            "горький",
+            "сырой"
+          ],
+          "options_kk": [
+            "қайнатылған",
+            "ащы",
+            "кермек",
+            "шикі"
+          ],
           "correct_index": 0,
           "explain_ru": "Boiled — варёный.",
+          "explain_kk": "Boiled — қайнатылған.",
           "audio": null
         },
         {
@@ -475,9 +794,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не описывает вкус):",
-          "items": ["spicy", "sweet", "sour", "kitchen"],
+          "prompt_kk": "Артық сөзді табыңыз (дәмді сипаттамайды):",
+          "items": [
+            "spicy",
+            "sweet",
+            "sour",
+            "kitchen"
+          ],
           "odd_index": 3,
           "explain_ru": "Kitchen — «кухня» (место), а остальные слова описывают вкус еды.",
+          "explain_kk": "Kitchen — «асүй» (орын), ал қалған сөздер тамақтың дәмін сипаттайды.",
           "audio": null
         },
         {
@@ -485,21 +811,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий отзыв о кафе и ответьте на вопрос:",
+          "prompt_kk": "Кафе туралы қысқа пікірді оқып, сұраққа жауап беріңіз:",
           "passage": "At the cafe, Ben drinks bitter coffee and eats a sour lemon cake. Sara has grilled meat and raw vegetables. She says the taste is wonderful.",
           "questions": [
             {
               "question_ru": "Что заказала Сара?",
+              "question_kk": "Сара не тапсырыс берді?",
               "options": [
                 "мясо на гриле и сырые овощи",
                 "горький кофе и лимонный торт",
                 "варёный рис и жареную курицу",
                 "острый суп и запечённый картофель"
               ],
+              "options_kk": [
+                "грильде пісірілген ет пен шикі көкөніс",
+                "кермек кофе мен лимон тортын",
+                "қайнатылған күріш пен қуырылған тауықты",
+                "ащы сорпа мен пеште пісірілген картопты"
+              ],
               "correct_index": 0,
-              "accepted": ["мясо на гриле и сырые овощи", "grilled meat and raw vegetables"]
+              "accepted": [
+                "мясо на гриле и сырые овощи",
+                "grilled meat and raw vegetables"
+              ],
+              "accepted_kk": [
+                "грильде пісірілген ет пен шикі көкөніс",
+                "grilled meat and raw vegetables"
+              ]
             }
           ],
           "explain_ru": "Sara has grilled meat and raw vegetables — У Сары мясо на гриле и сырые овощи.",
+          "explain_kk": "Sara has grilled meat and raw vegetables — Сарада грильде пісірілген ет пен шикі көкөніс бар.",
           "audio": null
         }
       ]

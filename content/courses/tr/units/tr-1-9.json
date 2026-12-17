@@ -5,6 +5,7 @@
   "order": 9,
   "slug": "1-9-possession",
   "title_ru": "Принадлежность",
+  "title_kk": "Тәуелдік (меншіктілік)",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-9-w01",
       "text": "benim",
       "ru": "мой",
+      "kk": "менің",
       "audio": "tr/1-9/w01.mp3"
     },
     {
       "id": "tr-1-9-w02",
       "text": "senin",
       "ru": "твой",
+      "kk": "сенің",
       "audio": "tr/1-9/w02.mp3"
     },
     {
       "id": "tr-1-9-w03",
       "text": "onun",
       "ru": "его/её",
+      "kk": "оның",
       "audio": "tr/1-9/w03.mp3"
     },
     {
       "id": "tr-1-9-w04",
       "text": "bizim",
       "ru": "наш",
+      "kk": "біздің",
       "audio": "tr/1-9/w04.mp3"
     },
     {
       "id": "tr-1-9-w05",
       "text": "sizin",
       "ru": "ваш",
+      "kk": "сіздің",
       "audio": "tr/1-9/w05.mp3"
     },
     {
       "id": "tr-1-9-w06",
       "text": "onların",
       "ru": "их",
+      "kk": "олардың",
       "audio": "tr/1-9/w06.mp3"
     },
     {
       "id": "tr-1-9-w07",
       "text": "kimin",
       "ru": "чей",
+      "kk": "кімнің",
       "audio": "tr/1-9/w07.mp3"
     },
     {
       "id": "tr-1-9-w08",
       "text": "arkadaş",
       "ru": "друг",
+      "kk": "дос",
       "audio": "tr/1-9/w08.mp3"
     },
     {
       "id": "tr-1-9-w09",
       "text": "oda",
       "ru": "комната",
+      "kk": "бөлме",
       "audio": "tr/1-9/w09.mp3"
     },
     {
       "id": "tr-1-9-w10",
       "text": "gözlük",
       "ru": "очки",
+      "kk": "көзілдірік",
       "audio": "tr/1-9/w10.mp3"
     },
     {
       "id": "tr-1-9-w11",
       "text": "cüzdan",
       "ru": "кошелёк",
+      "kk": "әмиян",
       "audio": "tr/1-9/w11.mp3"
     },
     {
       "id": "tr-1-9-w12",
       "text": "saat",
       "ru": "часы",
+      "kk": "сағат",
       "audio": "tr/1-9/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Чьё это? (1/2): покажите на 3 вещи и скажите с benim, senin, onun:",
+          "prompt_kk": "Бұл кімдікі? (1/2): 3 затты көрсетіп, benim, senin, onun сөздерімен айтыңыз:",
           "target_text": "Bu benim cüzdanım. Bu senin gözlüğün. Bu onun saati.",
           "translation_ru": "Это мой кошелёк. Это твои очки. Это его/её часы.",
+          "translation_kk": "Бұл менің әмияным. Бұл сенің көзілдірігің. Бұл оның сағаты.",
           "explain_ru": "В турецком притяжательность выражается дважды: местоимением (benim) и личным аффиксом у предмета (cüzdan-ım).",
+          "explain_kk": "Түрік тілінде де, қазақ тіліндегідей, тәуелдік екі рет беріледі: ілік септігіндегі есімдік (benim) және затқа жалғанатын тәуелдік жалғауы (cüzdan-ım — менің әмияным).",
           "audio": "tr/1-9/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Чьё это? (2/2): поменяйте владельцев на bizim, sizin, onların:",
+          "prompt_kk": "Бұл кімдікі? (2/2): иелерін bizim, sizin, onların етіп өзгертіңіз:",
           "target_text": "Bu bizim odamız. Bu sizin arkadaşınız. Bu onların arabası.",
           "translation_ru": "Это наша комната. Это ваш друг. Это их машина.",
+          "translation_kk": "Бұл біздің бөлмеміз. Бұл сіздің досыңыз. Бұл олардың көлігі.",
           "explain_ru": "Bizim odamız (наша комната), sizin arkadaşınız (ваш друг), onların arabası (их машина).",
+          "explain_kk": "Bizim odamız (біздің бөлмеміз), sizin arkadaşınız (сіздің досыңыз), onların arabası (олардың көлігі).",
           "audio": "tr/1-9/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вопросительное слово «чей» и вопрос о часах и кошельке:",
+          "prompt_kk": "«Кімнің» сұрау есімдігін және сағат пен әмиян туралы сұрақты айтыңыз:",
           "target_text": "Bu kimin saati? Bu kimin cüzdanı?",
           "translation_ru": "Чьи это часы? Чей это кошелёк?",
+          "translation_kk": "Бұл кімнің сағаты? Бұл кімнің әмияны?",
           "explain_ru": "Kimin — чей/чья/чьё.",
+          "explain_kk": "Kimin — кімнің / кімдікі.",
           "audio": "tr/1-9/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите пять существительных этого юнита в начальной форме:",
+          "prompt_kk": "Осы юниттегі бес зат есімді атау септігінде атаңыз:",
           "target_text": "arkadaş, oda, gözlük, cüzdan, saat",
           "translation_ru": "друг, комната, очки, кошелёк, часы",
+          "translation_kk": "дос, бөлме, көзілдірік, әмиян, сағат",
           "explain_ru": "В слове gözlük перед гласной k переходит в ğ: gözlüğüm (мои очки).",
+          "explain_kk": "gözlük сөзінде дауысты алдында k дыбысы ğ-ға айналады: gözlüğüm (қазақша көзілдірік → көзілдірігім сияқты).",
           "audio": "tr/1-9/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите все шесть притяжательных местоимений подряд:",
+          "prompt_kk": "Барлық алты тәуелдік есімдігін қатарынан айтыңыз:",
           "target_text": "benim, senin, onun, bizim, sizin, onların",
           "translation_ru": "мой, твой, его/её, наш, ваш, их",
+          "translation_kk": "менің, сенің, оның, біздің, сіздің, олардың",
           "explain_ru": "Запомните ритм: benim — senin — onun, bizim — sizin — onların.",
+          "explain_kk": "Ырғағын есте сақтаңыз: benim — senin — onun, bizim — sizin — onların.",
           "audio": "tr/1-9/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мой друг и наша чистая комната»:",
+          "prompt_kk": "Айтыңыз: «Менің досым және біздің таза бөлмеміз»:",
           "target_text": "Benim arkadaşım ve bizim temiz odamız.",
           "translation_ru": "Мой друг и наша чистая комната.",
+          "translation_kk": "Менің досым және біздің таза бөлмеміз.",
           "explain_ru": "Arkadaş → arkadaşım, oda → odamız.",
+          "explain_kk": "Arkadaş → arkadaşım, oda → odamız.",
           "audio": "tr/1-9/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Твои очки новые, а его часы старые»:",
+          "prompt_kk": "Айтыңыз: «Сенің көзілдірігің жаңа, ал оның сағаты ескі»:",
           "target_text": "Senin gözlüğün yeni ama onun saati eski.",
           "translation_ru": "Твои очки новые, но его часы старые.",
+          "translation_kk": "Сенің көзілдірігің жаңа, бірақ оның сағаты ескі.",
           "explain_ru": "Слово saat (часы) является исключением из гармонии гласных и принимает мягкий аффикс -i: saati.",
+          "explain_kk": "saat (сағат) сөзі үндестік заңынан тыс ерекшелік болып табылады және жіңішке -i жалғауын алады: saati.",
           "audio": "tr/1-9/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Это ваш ключ, а то их телефон»",
+          "prompt_kk": "Айтыңыз: «Бұл сіздің кілтіңіз, ал анау олардың телефоны»",
           "target_text": "Bu sizin anahtarınız, şu onların telefonu.",
           "translation_ru": "Это ваш ключ, а то их телефон.",
+          "translation_kk": "Бұл сіздің кілтіңіз, анау олардың телефоны.",
           "explain_ru": "Sizin anahtarınız — ваш ключ, onların telefonu — их телефон.",
+          "explain_kk": "Sizin anahtarınız — сіздің кілтіңіз, onların telefonu — олардың телефоны.",
           "audio": "tr/1-9/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Чей кошелёк? Прослушайте аудио и выберите ответ:",
+          "prompt_kk": "Кімнің әмияны? Аудионы тыңдап, жауапты таңдаңыз:",
           "transcript": "Bu kimin cüzdanı? Bu benim cüzdanım.",
           "options": [
             "говорящего («мой кошелёк» — benim cüzdanım)",
@@ -180,8 +218,15 @@
             "его кошелёк (onun)",
             "их кошелёк (onların)"
           ],
+          "options_kk": [
+            "сөйлеушінікі («менің әмияным» — benim cüzdanım)",
+            "сенің әмияның (senin)",
+            "оның әмияны (onun)",
+            "олардың әмияны (onların)"
+          ],
           "correct_index": 0,
           "explain_ru": "Bu benim cüzdanım — Это мой кошелёк.",
+          "explain_kk": "Bu benim cüzdanım — Бұл менің әмияным.",
           "audio": "tr/1-9/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «очки»:",
+          "prompt_kk": "Тыңдап, «көзілдірік» сөзін түрікше жазыңыз:",
           "transcript": "gözlük",
-          "accepted": ["gözlük"],
+          "accepted": [
+            "gözlük"
+          ],
           "explain_ru": "Gözlük — очки (от слова göz — глаз).",
+          "explain_kk": "Gözlük — көзілдірік (göz — көз сөзінен).",
           "audio": "tr/1-9/w10.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «кошелёк»:",
+          "prompt_kk": "Тыңдап, «әмиян» сөзін түрікше жазыңыз:",
           "transcript": "cüzdan",
-          "accepted": ["cüzdan"],
+          "accepted": [
+            "cüzdan"
+          ],
           "explain_ru": "Cüzdan — кошелёк.",
+          "explain_kk": "Cüzdan — әмиян.",
           "audio": "tr/1-9/w11.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано про очки и часы?",
+          "prompt_kk": "Көзілдірік пен сағат туралы не айтылды?",
           "transcript": "Senin gözlüğün yeni ama onun saati eski.",
           "options": [
             "Твои очки новые, но его часы старые",
@@ -216,8 +270,15 @@
             "Наша комната большая и чистая",
             "Это ваш кошелёк"
           ],
+          "options_kk": [
+            "Сенің көзілдірігің жаңа, бірақ оның сағаты ескі",
+            "Менің көзілдірігім ескі, ал сенің сағатың жаңа",
+            "Біздің бөлмеміз үлкен және таза",
+            "Бұл сіздің әмияныңыз"
+          ],
           "correct_index": 0,
           "explain_ru": "Senin gözlüğün (твои очки) yeni (новые), onun saati (его часы) eski (старые).",
+          "explain_kk": "Senin gözlüğün (сенің көзілдірігің) yeni (жаңа), onun saati (оның сағаты) eski (ескі).",
           "audio": "tr/1-9/sp-07.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «друг»:",
+          "prompt_kk": "Тыңдап, «дос» сөзін түрікше жазыңыз:",
           "transcript": "arkadaş",
-          "accepted": ["arkadaş"],
+          "accepted": [
+            "arkadaş"
+          ],
           "explain_ru": "Arkadaş — друг.",
+          "explain_kk": "Arkadaş — дос.",
           "audio": "tr/1-9/w08.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки вопросительное слово «чей»:",
+          "prompt_kk": "Тыңдап, «кімнің» сұрау есімдігін түрікше жазыңыз:",
           "transcript": "kimin",
-          "accepted": ["kimin"],
+          "accepted": [
+            "kimin"
+          ],
           "explain_ru": "Kimin — чей.",
+          "explain_kk": "Kimin — кімнің.",
           "audio": "tr/1-9/w07.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Чьи это комната, друг и машина?",
+          "prompt_kk": "Бұл кімдердің бөлмесі, досы және көлігі?",
           "transcript": "Bu bizim odamız. Bu sizin arkadaşınız. Bu onların arabası.",
           "options": [
             "наша комната, ваш друг, их машина",
@@ -252,8 +322,15 @@
             "ваш кошелёк, их часы, мои очки",
             "наша машина и ваш дом"
           ],
+          "options_kk": [
+            "біздің бөлмеміз, сіздің досыңыз, олардың көлігі",
+            "менің бөлмем, сенің досың, оның көлігі",
+            "сіздің әмияныңыз, олардың сағаты, менің көзілдірігім",
+            "біздің көлігіміз және сіздің үйіңіз"
+          ],
           "correct_index": 0,
           "explain_ru": "Bizim — наш, sizin — ваш, onların — их.",
+          "explain_kk": "Bizim — біздің, sizin — сіздің, onların — олардың.",
           "audio": "tr/1-9/sp-02.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «часы»:",
+          "prompt_kk": "Тыңдап, «сағат» сөзін түрікше жазыңыз:",
           "transcript": "saat",
-          "accepted": ["saat"],
+          "accepted": [
+            "saat"
+          ],
           "explain_ru": "Saat — часы (и час).",
+          "explain_kk": "Saat — сағат.",
           "audio": "tr/1-9/w12.mp3"
         }
       ]
@@ -275,10 +356,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Это наша комната»",
+          "prompt_kk": "Текшелер: «Бұл біздің бөлмеміз» сөйлемін құрастырыңыз",
           "source_text": "Это наша комната.",
-          "bank": ["odamız", "bizim", "bu"],
-          "accepted": ["Bu bizim odamız"],
+          "source_text_kk": "Бұл біздің бөлмеміз.",
+          "bank": [
+            "odamız",
+            "bizim",
+            "bu"
+          ],
+          "accepted": [
+            "Bu bizim odamız"
+          ],
           "explain_ru": "Bu bizim odamız — Это наша комната.",
+          "explain_kk": "Bu bizim odamız — Бұл біздің бөлмеміз.",
           "audio": null
         },
         {
@@ -286,9 +376,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: добавьте пропущенный притяжательный аффикс к слову «arkadaş» («Это мой друг»):",
+          "prompt_kk": "Қатені түзет: «arkadaş» сөзіне түсіп қалған тәуелдік жалғауын қосыңыз («Бұл менің досым»):",
           "buggy_text": "Bu benim arkadaş",
-          "accepted": ["Bu benim arkadaşım."],
+          "accepted": [
+            "Bu benim arkadaşım."
+          ],
           "explain_ru": "С местоимением benim существительное обязательно получает аффикс -ım/-im/-um/-üm: benim arkadaşım.",
+          "explain_kk": "benim есімдігімен зат есім міндетті түрде -ım/-im/-um/-üm тәуелдік жалғауын алады: benim arkadaşım.",
           "audio": null
         },
         {
@@ -296,13 +390,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините притяжательные местоимения единственного числа и вопрос:",
+          "prompt_kk": "Жекеше түрдегі ілік есімдіктері мен сұрақты сәйкестендіріңіз:",
           "pairs": [
-            { "left": "benim", "right": "мой" },
-            { "left": "senin", "right": "твой" },
-            { "left": "onun", "right": "его / её" },
-            { "left": "kimin", "right": "чей" }
+            {
+              "left": "benim",
+              "right": "мой"
+            },
+            {
+              "left": "senin",
+              "right": "твой"
+            },
+            {
+              "left": "onun",
+              "right": "его / её"
+            },
+            {
+              "left": "kimin",
+              "right": "чей"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "benim",
+              "right": "менің"
+            },
+            {
+              "left": "senin",
+              "right": "сенің"
+            },
+            {
+              "left": "onun",
+              "right": "оның"
+            },
+            {
+              "left": "kimin",
+              "right": "кімнің"
+            }
           ],
           "explain_ru": "Benim — мой, senin — твой, onun — его/её, kimin — чей.",
+          "explain_kk": "Benim — менің, senin — сенің, onun — оның, kimin — кімнің.",
           "audio": null
         },
         {
@@ -310,13 +436,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините местоимения и слово с переводом",
+          "prompt_kk": "Есімдіктер мен сөзді аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "bizim", "right": "наш" },
-            { "left": "sizin", "right": "ваш" },
-            { "left": "onların", "right": "их" },
-            { "left": "cüzdan", "right": "кошелёк" }
+            {
+              "left": "bizim",
+              "right": "наш"
+            },
+            {
+              "left": "sizin",
+              "right": "ваш"
+            },
+            {
+              "left": "onların",
+              "right": "их"
+            },
+            {
+              "left": "cüzdan",
+              "right": "кошелёк"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "bizim",
+              "right": "біздің"
+            },
+            {
+              "left": "sizin",
+              "right": "сіздің"
+            },
+            {
+              "left": "onların",
+              "right": "олардың"
+            },
+            {
+              "left": "cüzdan",
+              "right": "әмиян"
+            }
           ],
           "explain_ru": "Bizim — наш, sizin — ваш, onların — их.",
+          "explain_kk": "Bizim — біздің, sizin — сіздің, onların — олардың.",
           "audio": null
         },
         {
@@ -324,13 +482,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы с переводом:",
+          "prompt_kk": "Заттарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "arkadaş", "right": "друг" },
-            { "left": "oda", "right": "комната" },
-            { "left": "gözlük", "right": "очки" },
-            { "left": "saat", "right": "часы" }
+            {
+              "left": "arkadaş",
+              "right": "друг"
+            },
+            {
+              "left": "oda",
+              "right": "комната"
+            },
+            {
+              "left": "gözlük",
+              "right": "очки"
+            },
+            {
+              "left": "saat",
+              "right": "часы"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "arkadaş",
+              "right": "дос"
+            },
+            {
+              "left": "oda",
+              "right": "бөлме"
+            },
+            {
+              "left": "gözlük",
+              "right": "көзілдірік"
+            },
+            {
+              "left": "saat",
+              "right": "сағат"
+            }
           ],
           "explain_ru": "Arkadaş, oda, gözlük, saat.",
+          "explain_kk": "Arkadaş, oda, gözlük, saat.",
           "audio": null
         },
         {
@@ -338,9 +528,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «мой кошелёк»",
+          "prompt_kk": "Түрікше жазыңыз: «менің әмияным»",
           "source_text": "мой кошелёк",
-          "accepted": ["benim cüzdanım", "cüzdanım"],
+          "source_text_kk": "менің әмияным",
+          "accepted": [
+            "benim cüzdanım",
+            "cüzdanım"
+          ],
           "explain_ru": "Benim cüzdanım — мой кошелёк.",
+          "explain_kk": "Benim cüzdanım — менің әмияным.",
           "audio": null
         },
         {
@@ -348,10 +544,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите вопрос: «Чьи это часы?»",
+          "prompt_kk": "Сұрақты құрастырыңыз: «Бұл кімнің сағаты?»",
           "source_text": "Чьи это часы?",
-          "bank": ["saati", "bu", "kimin"],
-          "accepted": ["Bu kimin saati"],
+          "source_text_kk": "Бұл кімнің сағаты?",
+          "bank": [
+            "saati",
+            "bu",
+            "kimin"
+          ],
+          "accepted": [
+            "Bu kimin saati"
+          ],
           "explain_ru": "Bu kimin saati? — Чьи это часы?",
+          "explain_kk": "Bu kimin saati? — Бұл кімнің сағаты?",
           "audio": null
         },
         {
@@ -359,9 +564,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не притяжательное местоимение):",
-          "items": ["benim", "senin", "bizim", "gözlük"],
+          "prompt_kk": "Артығын табыңыз (тәуелдік есімдігі емес):",
+          "items": [
+            "benim",
+            "senin",
+            "bizim",
+            "gözlük"
+          ],
           "odd_index": 3,
           "explain_ru": "Gözlük — очки (существительное), остальные три слова — притяжательные местоимения.",
+          "explain_kk": "Gözlük — көзілдірік (зат есім), қалған үш сөз — ілік септігіндегі есімдіктер.",
           "audio": null
         }
       ]
@@ -373,21 +585,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Чьи очки? Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Кімнің көзілдірігі? Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Bu kimin gözlüğü? Benim değil, senin de değil. Bu arkadaşımın gözlüğü.",
           "questions": [
             {
               "question_ru": "Чьи это очки (gözlüğü)?",
+              "question_kk": "Бұл кімнің көзілдірігі (gözlüğü)?",
               "options": [
                 "моего друга (arkadaşımın)",
                 "мои (benim)",
                 "твои (senin)",
                 "ничьи"
               ],
+              "options_kk": [
+                "менің досымның (arkadaşımın)",
+                "менікі (benim)",
+                "сенікі (senin)",
+                "ешкімдікі емес"
+              ],
               "correct_index": 0,
-              "accepted": ["друга", "моего друга", "arkadaşımın"]
+              "accepted": [
+                "друга",
+                "моего друга",
+                "arkadaşımın"
+              ],
+              "accepted_kk": [
+                "досымның",
+                "менің досымның",
+                "arkadaşımın"
+              ]
             }
           ],
           "explain_ru": "Bu arkadaşımın gözlüğü — Это очки моего друга.",
+          "explain_kk": "Bu arkadaşımın gözlüğü — Бұл менің досымның көзілдірігі.",
           "audio": null
         },
         {
@@ -395,10 +625,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «sizin odanız»?",
+          "prompt_kk": "«sizin odanız» нені білдіреді?",
           "question_text": "sizin odanız",
-          "options": ["ваша комната", "наша комната", "их комната", "моя комната"],
+          "options": [
+            "ваша комната",
+            "наша комната",
+            "их комната",
+            "моя комната"
+          ],
+          "options_kk": [
+            "сіздің бөлмеңіз",
+            "біздің бөлмеміз",
+            "олардың бөлмесі",
+            "менің бөлмем"
+          ],
           "correct_index": 0,
           "explain_ru": "Sizin — ваш/ваша, odanız — ваша комната.",
+          "explain_kk": "Sizin — сіздің, odanız — бөлмеңіз.",
           "audio": null
         },
         {
@@ -406,10 +649,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод местоимения «onların»:",
+          "prompt_kk": "«onların» есімдігінің аудармасын таңдаңыз:",
           "question_text": "onların",
-          "options": ["их", "его/её", "наш", "твой"],
+          "options": [
+            "их",
+            "его/её",
+            "наш",
+            "твой"
+          ],
+          "options_kk": [
+            "олардың",
+            "оның",
+            "біздің",
+            "сенің"
+          ],
           "correct_index": 0,
           "explain_ru": "Onların — их (от onlar — они).",
+          "explain_kk": "Onların — олардың (onlar — олар сөзінен).",
           "audio": "tr/1-9/w06.mp3"
         },
         {
@@ -417,21 +673,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание комнаты и вещей:",
+          "prompt_kk": "Бөлме мен заттардың сипаттамасын оқыңыз:",
           "passage": "Bizim odamız büyük ve temiz. Benim saatim yeni. Onların cüzdanı dolu ama senin cüzdanın boş.",
           "questions": [
             {
               "question_ru": "Чей кошелёк пустой (boş)?",
+              "question_kk": "Кімнің әмияны бос (boş)?",
               "options": [
                 "твой (senin cüzdanın)",
                 "их (onların cüzdanı)",
                 "мой",
                 "наш"
               ],
+              "options_kk": [
+                "сенің (senin cüzdanın)",
+                "олардың (onların cüzdanı)",
+                "менің",
+                "біздің"
+              ],
               "correct_index": 0,
-              "accepted": ["твой", "senin"]
+              "accepted": [
+                "твой",
+                "senin"
+              ],
+              "accepted_kk": [
+                "сенің",
+                "сенікі",
+                "senin"
+              ]
             }
           ],
           "explain_ru": "Ama senin cüzdanın boş — Но твой кошелёк пустой.",
+          "explain_kk": "Ama senin cüzdanın boş — Бірақ сенің әмияның бос.",
           "audio": null
         },
         {
@@ -439,11 +712,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните вопросительное слово «чей»:",
+          "prompt_kk": "«Кімнің» сұрау есімдігін есте сақтаңыз:",
           "target_text": "kimin",
           "translation_ru": "чей / чья / чьё",
+          "translation_kk": "кімнің / кімдікі",
           "example_text": "Bu kimin kedisi?",
           "example_ru": "Чья это кошка?",
+          "example_kk": "Бұл кімнің мысығы?",
           "explain_ru": "Kimin образовано от kim (кто) + родительный падеж -in.",
+          "explain_kk": "Kimin сөзі kim (кім) + ілік септігінің -in жалғауынан жасалған.",
           "audio": "tr/1-9/w07.mp3"
         },
         {
@@ -451,6 +728,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Почему в «senin gözlüğün» буква k превратилась в ğ?",
+          "prompt_kk": "Неліктен «senin gözlüğün» тіркесінде k әрпі ğ-ға айналды?",
           "question_text": "gözlük → gözlüğün",
           "options": [
             "Перед гласной глухая k на конце многосложного слова озвончается в ğ",
@@ -458,8 +736,15 @@
             "Это опечатка",
             "Это отрицательная форма"
           ],
+          "options_kk": [
+            "Көп буынды сөз соңындағы қатаң k дауысты дыбыс алдында ğ-ға ұяңдайды",
+            "Бұл көпше түр",
+            "Бұл қате жазылған",
+            "Бұл болымсыз түр"
+          ],
           "correct_index": 0,
           "explain_ru": "По закону чередования согласных (k → ğ) перед гласным аффиксом -ün получается gözlüğün.",
+          "explain_kk": "Дауыссыздардың ұяңдау заңы бойынша (k → ğ) дауысты -ün жалғауының алдында gözlüğün болады (қазақша көзілдірік → көзілдірігің сияқты).",
           "audio": null
         },
         {
@@ -467,6 +752,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Onun saati pahalı»?",
+          "prompt_kk": "«Onun saati pahalı» нені білдіреді?",
           "question_text": "Onun saati pahalı.",
           "options": [
             "Его/её часы дорогие.",
@@ -474,8 +760,15 @@
             "Твой кошелёк новый.",
             "Наша комната маленькая."
           ],
+          "options_kk": [
+            "Оның сағаты қымбат.",
+            "Менің көзілдірігім арзан.",
+            "Сенің әмияның жаңа.",
+            "Біздің бөлмеміз кішкентай."
+          ],
           "correct_index": 0,
           "explain_ru": "Onun — его/её, saati — часы, pahalı — дорогие.",
+          "explain_kk": "Onun — оның, saati — сағаты, pahalı — қымбат.",
           "audio": null
         },
         {
@@ -483,9 +776,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте притяжательные местоимения в порядке 1-го, 2-го и 3-го лица («мой → твой → его/её»):",
-          "items_shuffled": ["onun", "benim", "senin"],
-          "correct_order": ["benim", "senin", "onun"],
+          "prompt_kk": "Есімдіктерді 1-ші, 2-ші және 3-ші жақ ретімен орналастырыңыз («менің → сенің → оның»):",
+          "items_shuffled": [
+            "onun",
+            "benim",
+            "senin"
+          ],
+          "correct_order": [
+            "benim",
+            "senin",
+            "onun"
+          ],
           "explain_ru": "Benim (мой) → senin (твой) → onun (его/её).",
+          "explain_kk": "Benim (менің) → senin (сенің) → onun (оның).",
           "audio": null
         }
       ]

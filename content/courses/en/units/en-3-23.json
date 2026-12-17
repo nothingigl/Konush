@@ -5,6 +5,7 @@
   "order": 23,
   "slug": "3-23-describe-a-summer-camp",
   "title_ru": "Летний лагерь",
+  "title_kk": "Жазғы лагерь",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-23-w01",
       "text": "camp",
       "ru": "лагерь",
+      "kk": "лагерь",
       "audio": "en/3-23/w01.mp3"
     },
     {
       "id": "en-3-23-w02",
       "text": "tent",
       "ru": "палатка",
+      "kk": "шатыр (палатка)",
       "audio": "en/3-23/w02.mp3"
     },
     {
       "id": "en-3-23-w03",
       "text": "campfire",
       "ru": "костёр",
+      "kk": "алау, от",
       "audio": "en/3-23/w03.mp3"
     },
     {
       "id": "en-3-23-w04",
       "text": "counselor",
       "ru": "вожатый",
+      "kk": "тәлімгер (вожатый)",
       "audio": "en/3-23/w04.mp3"
     },
     {
       "id": "en-3-23-w05",
       "text": "canoe",
       "ru": "каноэ",
+      "kk": "каноэ (қайық)",
       "audio": "en/3-23/w05.mp3"
     },
     {
       "id": "en-3-23-w06",
       "text": "cabin",
       "ru": "домик",
+      "kk": "үйшік",
       "audio": "en/3-23/w06.mp3"
     },
     {
       "id": "en-3-23-w07",
       "text": "flashlight",
       "ru": "фонарик",
+      "kk": "қолшам",
       "audio": "en/3-23/w07.mp3"
     },
     {
       "id": "en-3-23-w08",
       "text": "sleeping bag",
       "ru": "спальный мешок",
+      "kk": "ұйықтау қабы",
       "audio": "en/3-23/w08.mp3"
     },
     {
       "id": "en-3-23-w09",
       "text": "hiking",
       "ru": "поход",
+      "kk": "жорық",
       "audio": "en/3-23/w09.mp3"
     },
     {
       "id": "en-3-23-w10",
       "text": "marshmallow",
       "ru": "зефир",
+      "kk": "маршмеллоу, зефир",
       "audio": "en/3-23/w10.mp3"
     },
     {
       "id": "en-3-23-w11",
       "text": "backpack",
       "ru": "рюкзак",
+      "kk": "арқа сөмке (рюкзак)",
       "audio": "en/3-23/w11.mp3"
     },
     {
       "id": "en-3-23-w12",
       "text": "forest",
       "ru": "лес",
+      "kk": "орман",
       "audio": "en/3-23/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Лагерь: расскажите о поездке в летний лагерь в прошедшем времени:",
+          "prompt_kk": "Лагерь: өткен шақта жазғы лагерьге сапарыңыз туралы айтыңыз:",
           "target_text": "Last summer I went to a camp. We slept in cabins. In the evening we sat around the campfire and ate marshmallows.",
           "translation_ru": "Прошлым летом я ездил в лагерь. Мы спали в домиках. Вечером мы сидели у костра и ели зефир.",
+          "translation_kk": "Өткен жазда мен лагерьге бардым. Біз үйшіктерде ұйықтадық. Кешке алау басында отырып, зефир жедік.",
           "explain_ru": "Неправильные глаголы в Past Simple: go → went, sleep → slept, sit → sat, eat → ate.",
+          "explain_kk": "Past Simple-дегі бұрыс етістіктер: go → went, sleep → slept, sit → sat, eat → ate.",
           "audio": "en/3-23/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите, что вы упаковали в рюкзак:",
+          "prompt_kk": "Арқа сөмкеңізге не салғаныңызды айтыңыз:",
           "target_text": "I packed my backpack, a flashlight and a warm sleeping bag.",
           "translation_ru": "Я собрал свой рюкзак, фонарик и тёплый спальный мешок.",
+          "translation_kk": "Мен арқа сөмкемді, қолшамымды және жылы ұйықтау қабымды жинадым.",
           "explain_ru": "Backpack — рюкзак, flashlight — фонарик, sleeping bag — спальный мешок.",
+          "explain_kk": "Backpack — арқа сөмке, flashlight — қолшам, sleeping bag — ұйықтау қабы.",
           "audio": "en/3-23/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вожатый повёл вас в поход в лес:",
+          "prompt_kk": "Тәлімгер сіздерді орманға жорыққа апарғанын айтыңыз:",
           "target_text": "Our counselor took us hiking in the green forest.",
           "translation_ru": "Наш вожатый повёл нас в поход в зелёный лес.",
+          "translation_kk": "Біздің тәлімгеріміз бізді жасыл орманға жорыққа апарды.",
           "explain_ru": "Counselor — вожатый, hiking — поход, forest — лес.",
+          "explain_kk": "Counselor — тәлімгер, hiking — жорық, forest — орман.",
           "audio": "en/3-23/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите про палатку и каноэ:",
+          "prompt_kk": "Шатыр мен каноэ туралы айтыңыз:",
           "target_text": "We slept in a tent near the lake and went in a canoe.",
           "translation_ru": "Мы спали в палатке у озера и катались на каноэ.",
+          "translation_kk": "Біз көл жағасындағы шатырда ұйықтап, каноэде жүздік.",
           "explain_ru": "Tent — палатка, canoe — каноэ.",
+          "explain_kk": "Tent — шатыр (палатка), canoe — каноэ.",
           "audio": "en/3-23/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что каждый вечер вы сидели у костра и ели сладкий зефир:",
+          "prompt_kk": "Күн сайын кешке алау басында отырып, тәтті зефир жегеніңізді айтыңыз:",
           "target_text": "Every evening we sat by the campfire and ate a sweet marshmallow.",
           "translation_ru": "Каждый вечер мы сидели у костра и ели сладкий зефир.",
+          "translation_kk": "Күн сайын кешке біз алау басында отырып, тәтті зефир жедік.",
           "explain_ru": "Campfire — костёр, marshmallow — зефир.",
+          "explain_kk": "Campfire — алау, marshmallow — зефир.",
           "audio": "en/3-23/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите уютный домик рядом с лесом:",
+          "prompt_kk": "Орманның жанындағы жайлы үйшікті сипаттаңыз:",
           "target_text": "Our cabin is small and cozy, right next to the forest.",
           "translation_ru": "Наш домик маленький и уютный, прямо рядом с лесом.",
+          "translation_kk": "Біздің үйшігіміз дәл орманның жанында, кішкентай әрі жайлы.",
           "explain_ru": "Cabin — домик, forest — лес.",
+          "explain_kk": "Cabin — үйшік, forest — орман.",
           "audio": "en/3-23/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Напомните другу взять фонарик и спальный мешок:",
+          "prompt_kk": "Досыңызға қолшам мен ұйықтау қабын алуды еске салыңыз:",
           "target_text": "Do not forget your flashlight and your sleeping bag for the tent.",
           "translation_ru": "Не забудь свой фонарик и спальный мешок для палатки.",
+          "translation_kk": "Шатыр үшін қолшамың мен ұйықтау қабыңды ұмытпа.",
           "explain_ru": "Flashlight — фонарик, sleeping bag — спальный мешок, tent — палатка.",
+          "explain_kk": "Flashlight — қолшам, sleeping bag — ұйықтау қабы, tent — шатыр.",
           "audio": "en/3-23/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вам нравится летний лагерь и походы:",
+          "prompt_kk": "Жазғы лагерь мен жорықтарды жақсы көретініңізді айтыңыз:",
           "target_text": "I love summer camp, hiking and riding a canoe on the lake.",
           "translation_ru": "Я люблю летний лагерь, походы и катание на каноэ по озеру.",
+          "translation_kk": "Мен жазғы лагерьді, жорықтарды және көлде каноэмен жүзуді жақсы көремін.",
           "explain_ru": "Camp — лагерь, hiking — поход, canoe — каноэ.",
+          "explain_kk": "Camp — лагерь, hiking — жорық, canoe — каноэ.",
           "audio": "en/3-23/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Инструкция (1/2): прослушайте слова вожатого и ответьте, что нужно взять с собой:",
+          "prompt_kk": "Нұсқаулық (1/2): тәлімгердің сөзін тыңдап, өзіңізбен бірге не алу керектігін таңдаңыз:",
           "transcript": "The counselor says: Take your flashlight and sleeping bag. Tomorrow we go hiking and canoeing.",
           "options": [
             "фонарик и спальный мешок",
@@ -180,8 +218,15 @@
             "книгу и словарь",
             "веник и губку"
           ],
+          "options_kk": [
+            "қолшам мен ұйықтау қабын",
+            "қолшатыр мен шабаданды",
+            "кітап пен сөздікті",
+            "сыпырғыш пен ысқышты"
+          ],
           "correct_index": 0,
           "explain_ru": "Take your flashlight and sleeping bag — Возьми фонарик и спальный мешок.",
+          "explain_kk": "Take your flashlight and sleeping bag — Қолшамың мен ұйықтау қабыңды ал.",
           "audio": "en/3-23/ls-01.mp3"
         },
         {
@@ -189,6 +234,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Инструкция (2/2): какие планы на завтра?",
+          "prompt_kk": "Нұсқаулық (2/2): ертеңге қандай жоспар бар?",
           "transcript": "The counselor says: Take your flashlight and sleeping bag. Tomorrow we go hiking and canoeing.",
           "options": [
             "поход и каноэ",
@@ -196,8 +242,15 @@
             "кино и ужин",
             "поездка на поезде"
           ],
+          "options_kk": [
+            "жорық және каноэ",
+            "үй жинау және кір жуу",
+            "кино және кешкі ас",
+            "пойызбен сапар"
+          ],
           "correct_index": 0,
           "explain_ru": "Tomorrow we go hiking and canoeing — Завтра мы идём в поход и катаемся на каноэ.",
+          "explain_kk": "Tomorrow we go hiking and canoeing — Ертең біз жорыққа шығып, каноэмен жүземіз.",
           "audio": "en/3-23/ls-02.mp3"
         },
         {
@@ -205,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Анна положила в рюкзак перед походом?",
+          "prompt_kk": "Анна жорық алдында арқа сөмкесіне не салды?",
           "transcript": "Anna put a flashlight and a warm sweater in her backpack before hiking in the forest.",
           "options": [
             "фонарик и тёплый свитер",
@@ -212,8 +266,15 @@
             "журнал и фото",
             "карту и билет"
           ],
+          "options_kk": [
+            "қолшам мен жылы жемпір",
+            "зефир мен қасық",
+            "журнал мен фото",
+            "карта мен билет"
+          ],
           "correct_index": 0,
           "explain_ru": "A flashlight and a warm sweater in her backpack — фонарик и тёплый свитер в рюкзак.",
+          "explain_kk": "A flashlight and a warm sweater in her backpack — арқа сөмкесіне қолшам мен жылы жемпір салды.",
           "audio": "en/3-23/ls-03.mp3"
         },
         {
@@ -221,6 +282,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где спали ребята в лагере?",
+          "prompt_kk": "Балалар лагерьде қайда ұйықтады?",
           "transcript": "We did not sleep in a cabin. We slept in a big tent inside our warm sleeping bags.",
           "options": [
             "в большой палатке в спальных мешках",
@@ -228,8 +290,15 @@
             "в отеле у моря",
             "у дяди в деревне"
           ],
+          "options_kk": [
+            "үлкен шатырда ұйықтау қаптарында",
+            "шағын үйшікте",
+            "теңіз жағасындағы қонақүйде",
+            "ауылдағы ағасының үйінде"
+          ],
           "correct_index": 0,
           "explain_ru": "In a big tent inside our warm sleeping bags — в большой палатке в тёплых спальных мешках.",
+          "explain_kk": "In a big tent inside our warm sleeping bags — үлкен шатырда жылы ұйықтау қаптарында.",
           "audio": "en/3-23/ls-04.mp3"
         },
         {
@@ -237,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "С кем Том катался на каноэ утром?",
+          "prompt_kk": "Том таңертең кіммен каноэде жүзді?",
           "transcript": "In the morning Tom took a canoe on the quiet lake with his friendly counselor.",
           "options": [
             "со своим дружелюбным вожатым",
@@ -244,8 +314,15 @@
             "со старым соседом",
             "один"
           ],
+          "options_kk": [
+            "ақжарқын тәлімгерімен бірге",
+            "кіші қарындасымен бірге",
+            "ескі көршісімен бірге",
+            "жалғыз өзі"
+          ],
           "correct_index": 0,
           "explain_ru": "With his friendly counselor — со своим дружелюбным вожатым.",
+          "explain_kk": "With his friendly counselor — ақжарқын тәлімгерімен бірге.",
           "audio": "en/3-23/ls-05.mp3"
         },
         {
@@ -253,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что все делали после ужина у костра?",
+          "prompt_kk": "Кешкі астан кейін алау басында бәрі не істеді?",
           "transcript": "After dinner everyone sat around the campfire, told stories and ate sweet marshmallows.",
           "options": [
             "рассказывали истории и ели сладкий зефир",
@@ -260,8 +338,15 @@
             "смотрели мультфильмы",
             "собирали рюкзаки"
           ],
+          "options_kk": [
+            "әңгімелер айтып, тәтті зефир жеді",
+            "көлде жүзіп, ұйықтады",
+            "мультфильмдер көрді",
+            "арқа сөмкелерін жинады"
+          ],
           "correct_index": 0,
           "explain_ru": "Told stories and ate sweet marshmallows — рассказывали истории и ели сладкий зефир.",
+          "explain_kk": "Told stories and ate sweet marshmallows — әңгімелер айтып, тәтті зефир жеді.",
           "audio": "en/3-23/ls-06.mp3"
         },
         {
@@ -269,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что больше всего понравилось Марии в летнем лагере?",
+          "prompt_kk": "Марияға жазғы лагерьде бәрінен бұрын не ұнады?",
           "transcript": "Last summer Maria went to a camp near the mountains. She loved hiking in the forest every day.",
           "options": [
             "походы в лес",
@@ -276,8 +362,15 @@
             "жизнь в городе",
             "игры на пляже"
           ],
+          "options_kk": [
+            "орманға жорықтар",
+            "велосипед тебу",
+            "қаладағы өмір",
+            "жағажайдағы ойындар"
+          ],
           "correct_index": 0,
           "explain_ru": "Loved hiking in the forest — полюбила походы в лес.",
+          "explain_kk": "Loved hiking in the forest — орманға жорыққа шығуды ұнатты.",
           "audio": "en/3-23/ls-07.mp3"
         },
         {
@@ -285,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите предложение по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "We went to camp.",
-          "accepted": ["We went to camp."],
+          "accepted": [
+            "We went to camp."
+          ],
           "explain_ru": "We went to camp — Мы ездили в лагерь.",
+          "explain_kk": "We went to camp — Біз лагерьге бардық.",
           "audio": "en/3-23/ls-08.mp3"
         }
       ]
@@ -299,13 +396,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Прошедшее время: соедините глаголы с их формой в Past Simple:",
+          "prompt_kk": "Өткен шақ: етістіктерді Past Simple түрімен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "sleep", "right": "slept" },
-            { "left": "eat", "right": "ate" },
-            { "left": "sit", "right": "sat" },
-            { "left": "go", "right": "went" }
+            {
+              "left": "sleep",
+              "right": "slept"
+            },
+            {
+              "left": "eat",
+              "right": "ate"
+            },
+            {
+              "left": "sit",
+              "right": "sat"
+            },
+            {
+              "left": "go",
+              "right": "went"
+            }
           ],
           "explain_ru": "Неправильные глаголы: sleep → slept, eat → ate, sit → sat, go → went.",
+          "explain_kk": "Бұрыс етістіктер: sleep → slept, eat → ate, sit → sat, go → went.",
           "audio": null
         },
         {
@@ -313,10 +424,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Мы ездили в лагерь»:",
+          "prompt_kk": "Текшелер: «Біз лагерьге бардық» сөйлемін құрастырыңыз:",
           "source_text": "Мы ездили в лагерь.",
-          "bank": ["went", "camp", "we", "to"],
-          "accepted": ["We went to camp"],
+          "source_text_kk": "Біз лагерьге бардық.",
+          "bank": [
+            "went",
+            "camp",
+            "we",
+            "to"
+          ],
+          "accepted": [
+            "We went to camp"
+          ],
           "explain_ru": "Went — форма прошедшего времени от go.",
+          "explain_kk": "Went — go етістігінің өткен шақ түрі.",
           "audio": null
         },
         {
@@ -324,9 +445,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг в прошедшем времени неправильного глагола:",
+          "prompt_kk": "Бұрыс етістіктің өткен шағындағы қатені түзетіңіз:",
           "buggy_text": "We eated marshmallows.",
-          "accepted": ["We ate marshmallows."],
+          "accepted": [
+            "We ate marshmallows."
+          ],
           "explain_ru": "Глагол eat — неправильный, его форма в Past Simple: ate (не eated).",
+          "explain_kk": "eat — бұрыс етістік, оның Past Simple түрі: ate (eated емес).",
           "audio": null
         },
         {
@@ -334,13 +459,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о лагере с переводом:",
+          "prompt_kk": "Лагерьге қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "tent", "right": "палатка" },
-            { "left": "campfire", "right": "костёр" },
-            { "left": "counselor", "right": "вожатый" },
-            { "left": "canoe", "right": "каноэ" }
+            {
+              "left": "tent",
+              "right": "палатка"
+            },
+            {
+              "left": "campfire",
+              "right": "костёр"
+            },
+            {
+              "left": "counselor",
+              "right": "вожатый"
+            },
+            {
+              "left": "canoe",
+              "right": "каноэ"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "tent",
+              "right": "шатыр (палатка)"
+            },
+            {
+              "left": "campfire",
+              "right": "алау, от"
+            },
+            {
+              "left": "counselor",
+              "right": "тәлімгер (вожатый)"
+            },
+            {
+              "left": "canoe",
+              "right": "каноэ (қайық)"
+            }
           ],
           "explain_ru": "Tent — палатка, campfire — костёр, counselor — вожатый, canoe — каноэ.",
+          "explain_kk": "Tent — шатыр (палатка), campfire — алау, counselor — тәлімгер, canoe — каноэ.",
           "audio": null
         },
         {
@@ -348,13 +505,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините вещи для похода с переводом:",
+          "prompt_kk": "Жорыққа арналған заттарды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "cabin", "right": "домик" },
-            { "left": "flashlight", "right": "фонарик" },
-            { "left": "sleeping bag", "right": "спальный мешок" },
-            { "left": "backpack", "right": "рюкзак" }
+            {
+              "left": "cabin",
+              "right": "домик"
+            },
+            {
+              "left": "flashlight",
+              "right": "фонарик"
+            },
+            {
+              "left": "sleeping bag",
+              "right": "спальный мешок"
+            },
+            {
+              "left": "backpack",
+              "right": "рюкзак"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "cabin",
+              "right": "үйшік"
+            },
+            {
+              "left": "flashlight",
+              "right": "қолшам"
+            },
+            {
+              "left": "sleeping bag",
+              "right": "ұйықтау қабы"
+            },
+            {
+              "left": "backpack",
+              "right": "арқа сөмке (рюкзак)"
+            }
           ],
           "explain_ru": "Cabin — домик, flashlight — фонарик, sleeping bag — спальный мешок, backpack — рюкзак.",
+          "explain_kk": "Cabin — үйшік, flashlight — қолшам, sleeping bag — ұйықтау қабы, backpack — арқа сөмке.",
           "audio": null
         },
         {
@@ -362,10 +551,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Мы спали в палатке»:",
+          "prompt_kk": "«Біз шатырда ұйықтадық» сөйлемін құрастырыңыз:",
           "source_text": "Мы спали в палатке.",
-          "bank": ["slept", "a", "in", "we", "tent"],
-          "accepted": ["We slept in a tent"],
+          "source_text_kk": "Біз шатырда ұйықтадық.",
+          "bank": [
+            "slept",
+            "a",
+            "in",
+            "we",
+            "tent"
+          ],
+          "accepted": [
+            "We slept in a tent"
+          ],
           "explain_ru": "Slept — прошедшее время от sleep.",
+          "explain_kk": "Slept — sleep етістігінің өткен шағы.",
           "audio": null
         },
         {
@@ -373,9 +573,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте форму глагола sleep в прошедшем времени:",
+          "prompt_kk": "sleep етістігінің өткен шақ түрін түзетіңіз:",
           "buggy_text": "I sleeped in my sleeping bag.",
-          "accepted": ["I slept in my sleeping bag."],
+          "accepted": [
+            "I slept in my sleeping bag."
+          ],
           "explain_ru": "Sleep — неправильный глагол: в Past Simple правильно slept.",
+          "explain_kk": "Sleep — бұрыс етістік: Past Simple-де дұрысы slept.",
           "audio": null
         },
         {
@@ -383,9 +587,15 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите «спальный мешок» на английский:",
+          "prompt_kk": "«Ұйықтау қабы» тіркесін ағылшыншаға аударыңыз:",
           "source_text": "спальный мешок",
-          "accepted": ["sleeping bag", "a sleeping bag"],
+          "source_text_kk": "ұйықтау қабы",
+          "accepted": [
+            "sleeping bag",
+            "a sleeping bag"
+          ],
           "explain_ru": "Sleeping bag — спальный мешок.",
+          "explain_kk": "Sleeping bag — ұйықтау қабы.",
           "audio": null
         }
       ]
@@ -397,32 +607,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Лагерь у озера: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Көл жағасындағы лагерь: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "The camp is near a lake and a forest. Kids live in cabins and make a campfire every evening. The counselor tells stories.",
           "questions": [
             {
               "question_ru": "Где находится лагерь?",
+              "question_kk": "Лагерь қайда орналасқан?",
               "options": [
                 "у озера и леса",
                 "в центре старого города",
                 "рядом с аэропортом",
                 "на шумной улице"
               ],
+              "options_kk": [
+                "көл мен орманның жанында",
+                "ескі қаланың орталығында",
+                "әуежайдың жанында",
+                "шулы көшеде"
+              ],
               "correct_index": 0,
-              "accepted": ["у озера и леса", "near a lake and a forest"]
+              "accepted": [
+                "у озера и леса",
+                "near a lake and a forest"
+              ],
+              "accepted_kk": [
+                "көл мен орманның жанында",
+                "near a lake and a forest"
+              ]
             },
             {
               "question_ru": "Что дети делают каждый вечер?",
+              "question_kk": "Балалар күн сайын кешке не істейді?",
               "options": [
                 "разводят костёр",
                 "стирают одежду",
                 "ходят в кино",
                 "пекут торт"
               ],
+              "options_kk": [
+                "алау жағады",
+                "киім жуады",
+                "киноға барады",
+                "торт пісіреді"
+              ],
               "correct_index": 0,
-              "accepted": ["разводят костёр", "make a campfire"]
+              "accepted": [
+                "разводят костёр",
+                "make a campfire"
+              ],
+              "accepted_kk": [
+                "алау жағады",
+                "make a campfire"
+              ]
             }
           ],
           "explain_ru": "Near a lake and a forest — у озера и леса; make a campfire — разводят костёр.",
+          "explain_kk": "Near a lake and a forest — көл мен орманның жанында; make a campfire — алау жағады.",
           "audio": null
         },
         {
@@ -430,10 +670,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «counselor»:",
+          "prompt_kk": "«counselor» сөзінің аудармасын таңдаңыз:",
           "question_text": "counselor",
-          "options": ["вожатый", "режиссёр", "пилот", "поклонник"],
+          "options": [
+            "вожатый",
+            "режиссёр",
+            "пилот",
+            "поклонник"
+          ],
+          "options_kk": [
+            "тәлімгер (вожатый)",
+            "режиссёр",
+            "ұшқыш",
+            "жанкүйер"
+          ],
           "correct_index": 0,
           "explain_ru": "Counselor — вожатый в лагере.",
+          "explain_kk": "Counselor — лагерьдегі тәлімгер (вожатый).",
           "audio": null
         },
         {
@@ -441,10 +694,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «flashlight»:",
+          "prompt_kk": "«flashlight» сөзінің аудармасын таңдаңыз:",
           "question_text": "flashlight",
-          "options": ["фонарик", "костёр", "лампа", "салют"],
+          "options": [
+            "фонарик",
+            "костёр",
+            "лампа",
+            "салют"
+          ],
+          "options_kk": [
+            "қолшам",
+            "алау",
+            "шам",
+            "отшашу"
+          ],
           "correct_index": 0,
           "explain_ru": "Flashlight — фонарик.",
+          "explain_kk": "Flashlight — қолшам.",
           "audio": null
         },
         {
@@ -452,10 +718,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «marshmallow»:",
+          "prompt_kk": "«marshmallow» сөзінің аудармасын таңдаңыз:",
           "question_text": "marshmallow",
-          "options": ["зефир", "конфета", "торт", "сыр"],
+          "options": [
+            "зефир",
+            "конфета",
+            "торт",
+            "сыр"
+          ],
+          "options_kk": [
+            "зефир, маршмеллоу",
+            "кәмпит",
+            "торт",
+            "ірімшік"
+          ],
           "correct_index": 0,
           "explain_ru": "Marshmallow — зефир (маршмеллоу).",
+          "explain_kk": "Marshmallow — зефир (маршмеллоу).",
           "audio": null
         },
         {
@@ -463,10 +742,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «hiking»:",
+          "prompt_kk": "«hiking» сөзінің аудармасын таңдаңыз:",
           "question_text": "hiking",
-          "options": ["поход", "лагерь", "лес", "каноэ"],
+          "options": [
+            "поход",
+            "лагерь",
+            "лес",
+            "каноэ"
+          ],
+          "options_kk": [
+            "жорық",
+            "лагерь",
+            "орман",
+            "каноэ"
+          ],
           "correct_index": 0,
           "explain_ru": "Hiking — пеший поход.",
+          "explain_kk": "Hiking — жаяу жорық.",
           "audio": null
         },
         {
@@ -474,10 +766,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «backpack»:",
+          "prompt_kk": "«backpack» сөзінің аудармасын таңдаңыз:",
           "question_text": "backpack",
-          "options": ["рюкзак", "палатка", "домик", "спальный мешок"],
+          "options": [
+            "рюкзак",
+            "палатка",
+            "домик",
+            "спальный мешок"
+          ],
+          "options_kk": [
+            "арқа сөмке (рюкзак)",
+            "шатыр (палатка)",
+            "үйшік",
+            "ұйықтау қабы"
+          ],
           "correct_index": 0,
           "explain_ru": "Backpack — рюкзак.",
+          "explain_kk": "Backpack — арқа сөмке (рюкзак).",
           "audio": null
         },
         {
@@ -485,9 +790,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (еда, а не ночлег):",
-          "items": ["tent", "cabin", "sleeping bag", "marshmallow"],
+          "prompt_kk": "Артық сөзді табыңыз (қонуға емес, тамаққа қатысты):",
+          "items": [
+            "tent",
+            "cabin",
+            "sleeping bag",
+            "marshmallow"
+          ],
           "odd_index": 3,
           "explain_ru": "Marshmallow — зефир (сладость), а tent, cabin и sleeping bag связаны с ночлегом.",
+          "explain_kk": "Marshmallow — зефир (тәтті), ал tent, cabin және sleeping bag түнеуге қатысты.",
           "audio": null
         },
         {
@@ -495,21 +807,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте открытку от Бена из лагеря и ответьте на вопрос:",
+          "prompt_kk": "Беннің лагерьден жіберген ашықхатын оқып, сұраққа жауап беріңіз:",
           "passage": "Hi Mom! Summer camp is amazing. Today we went hiking in the forest with our backpacks and rode a canoe on the lake. Tonight we sleep in a tent.",
           "questions": [
             {
               "question_ru": "Где Бен будет спать сегодня ночью?",
+              "question_kk": "Бен бүгін түнде қайда ұйықтайды?",
               "options": [
                 "в палатке",
                 "в домике",
                 "в отеле",
                 "дома"
               ],
+              "options_kk": [
+                "шатырда",
+                "үйшікте",
+                "қонақүйде",
+                "үйде"
+              ],
               "correct_index": 0,
-              "accepted": ["в палатке", "in a tent", "tent"]
+              "accepted": [
+                "в палатке",
+                "in a tent",
+                "tent"
+              ],
+              "accepted_kk": [
+                "шатырда",
+                "in a tent",
+                "tent"
+              ]
             }
           ],
           "explain_ru": "Tonight we sleep in a tent — Сегодня ночью мы спим в палатке.",
+          "explain_kk": "Tonight we sleep in a tent — Бүгін түнде біз шатырда ұйықтаймыз.",
           "audio": null
         }
       ]

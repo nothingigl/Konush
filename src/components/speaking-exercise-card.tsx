@@ -5,6 +5,8 @@ import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore }
 import { evaluateSpokenAttempt, type SpeakingEvaluation } from '@/lib/audio/speaking-evaluator';
 import { playReferenceAudio, stopReferenceAudio, useAudioPlaybackState } from '@/lib/audio/speech';
 import type { CourseId } from '@/lib/content/schema';
+import type { UiLang } from '@/lib/i18n';
+import { useI18n } from '@/lib/i18n/use-i18n';
 
 interface SpeechRecognitionAlternativeLike {
   transcript: string;
@@ -83,21 +85,33 @@ function getServerSpeechSupported(): boolean | null {
   return null;
 }
 
-function mapSpeechErrorRu(errorCode: string): string {
+function mapSpeechError(errorCode: string, lang: UiLang): string {
   switch (errorCode) {
     case 'no-speech':
-      return 'Не слышно голоса — поднеси микрофон ближе и произнеси фразу вслух.';
+      return lang === 'kk'
+        ? 'Дауыс естілмейді — микрофонды жақындатып, сөйлемді дауыстап айтыңыз.'
+        : 'Не слышно голоса — поднеси микрофон ближе и произнеси фразу вслух.';
     case 'not-allowed':
     case 'service-not-allowed':
-      return 'Доступ к микрофону запрещён. Разреши микрофон в настройках браузера или пропусти это упражнение.';
+      return lang === 'kk'
+        ? 'Микрофонға рұқсат жоқ. Браузер баптауларында микрофонға рұқсат беріңіз немесе бұл жаттығуды өткізіп жіберіңіз.'
+        : 'Доступ к микрофону запрещён. Разреши микрофон в настройках браузера или пропусти это упражнение.';
     case 'network':
-      return 'Ошибка сети при распознавании речи. Проверь интернет или пропусти упражнение.';
+      return lang === 'kk'
+        ? 'Сөйлеуді тану кезінде желі қатесі шықты. Интернетті тексеріңіз немесе жаттығуды өткізіп жіберіңіз.'
+        : 'Ошибка сети при распознавании речи. Проверь интернет или пропусти упражнение.';
     case 'audio-capture':
-      return 'Микрофон не найден или занят другим приложением. Проверь микрофон или пропусти упражнение.';
+      return lang === 'kk'
+        ? 'Микрофон табылмады немесе басқа қосымша пайдаланып жатыр. Микрофонды тексеріңіз немесе жаттығуды өткізіп жіберіңіз.'
+        : 'Микрофон не найден или занят другим приложением. Проверь микрофон или пропусти упражнение.';
     case 'aborted':
-      return 'Запись остановлена. Попробуй ещё раз.';
+      return lang === 'kk'
+        ? 'Жазу тоқтатылды. Тағы бір рет көріңіз.'
+        : 'Запись остановлена. Попробуй ещё раз.';
     default:
-      return 'Не удалось распознать речь, попробуй ещё раз.';
+      return lang === 'kk'
+        ? 'Сөйлеуді тану мүмкін болмады, тағы бір рет көріңіз.'
+        : 'Не удалось распознать речь, попробуй ещё раз.';
   }
 }
 
@@ -124,6 +138,7 @@ export function SpeakingExerciseCard({
   onPassedChange,
   onSkip,
 }: SpeakingExerciseCardProps) {
+  const { lang, pick } = useI18n();
   // Hydration-safe browser & PWA support check
   const speechSupported = useSyncExternalStore(
     noopSubscribe,
@@ -222,7 +237,7 @@ export function SpeakingExerciseCard({
         speechErr === 'network' ||
         speechErr === 'audio-capture')
     ) {
-      setErrorMessage(mapSpeechErrorRu(speechErr));
+      setErrorMessage(mapSpeechError(speechErr, lang));
       setCanSoftSkip(true);
       setEvaluation(null);
       onPassedChange(false, null);
@@ -240,7 +255,12 @@ export function SpeakingExerciseCard({
         setCanSoftSkip(false);
         onPassedChange(true, result);
       } else {
-        setErrorMessage('Почти! Попробуй произнести фразу ещё раз чётче.');
+        setErrorMessage(
+          pick(
+            'Почти! Попробуй произнести фразу ещё раз чётче.',
+            'Сәл қалды! Сөйлемді тағы бір рет анығырақ айтып көріңіз.',
+          ),
+        );
         onPassedChange(false, result);
       }
       return;
@@ -248,7 +268,7 @@ export function SpeakingExerciseCard({
 
     // 3. No transcript captured
     if (speechErr) {
-      setErrorMessage(mapSpeechErrorRu(speechErr));
+      setErrorMessage(mapSpeechError(speechErr, lang));
       if (speechErr === 'no-speech') {
         setCanSoftSkip(true);
       }
@@ -258,12 +278,17 @@ export function SpeakingExerciseCard({
     }
 
     if (wasNoMatch || alternatives.length === 0) {
-      setErrorMessage('Не слышно голоса — попробуй сказать чуть громче и чётче.');
+      setErrorMessage(
+        pick(
+          'Не слышно голоса — попробуй сказать чуть громче и чётче.',
+          'Дауыс естілмейді — сәл қаттырақ әрі анығырақ айтып көріңіз.',
+        ),
+      );
       setCanSoftSkip(true);
       setEvaluation(null);
       onPassedChange(false, null);
     }
-  }, [clearTimers, course, onPassedChange, targetText]);
+  }, [clearTimers, course, lang, onPassedChange, pick, targetText]);
 
   const handleStopSpeaking = useCallback(() => {
     if (listenPhase === 'idle') return;
@@ -421,7 +446,12 @@ export function SpeakingExerciseCard({
       clearTimers();
       if (!isMountedRef.current) return;
       setListenPhase('idle');
-      setErrorMessage('Не удалось запустить распознавание речи. Попробуй ещё раз.');
+      setErrorMessage(
+        pick(
+          'Не удалось запустить распознавание речи. Попробуй ещё раз.',
+          'Сөйлеуді тануды іске қосу мүмкін болмады. Тағы бір рет көріңіз.',
+        ),
+      );
       setCanSoftSkip(true);
       onPassedChange(false, null);
     }
@@ -489,7 +519,13 @@ export function SpeakingExerciseCard({
                 strokeWidth={2.3}
               />
             )}
-            <span>{isAudioLoading ? 'Загрузка…' : isAudioPlaying ? 'Звучит…' : 'Слушать'}</span>
+            <span>
+              {isAudioLoading
+                ? pick('Загрузка…', 'Жүктелуде…')
+                : isAudioPlaying
+                  ? pick('Звучит…', 'Ойнатылуда…')
+                  : pick('Слушать', 'Тыңдау')}
+            </span>
           </button>
 
           {speechSupported !== false && (
@@ -512,12 +548,12 @@ export function SpeakingExerciseCard({
               )}
               <span>
                 {listenPhase === 'starting'
-                  ? 'Запуск…'
+                  ? pick('Запуск…', 'Іске қосылуда…')
                   : isListening
-                    ? 'Стоп'
+                    ? pick('Стоп', 'Тоқтату')
                     : evaluation
-                      ? 'Повторить'
-                      : 'Говорить'}
+                      ? pick('Повторить', 'Қайталау')
+                      : pick('Говорить', 'Сөйлеу')}
               </span>
             </button>
           )}
@@ -542,16 +578,19 @@ export function SpeakingExerciseCard({
               />
               <span>
                 {listenPhase === 'starting'
-                  ? 'Подключаем микрофон…'
+                  ? pick('Подключаем микрофон…', 'Микрофон қосылуда…')
                   : listenPhase === 'hearing'
-                    ? 'Слышу вас — продолжайте…'
-                    : 'Микрофон слушает — произнесите фразу вслух'}
+                    ? pick('Слышу вас — продолжайте…', 'Сізді естіп тұрмын — жалғастырыңыз…')
+                    : pick(
+                        'Микрофон слушает — произнесите фразу вслух',
+                        'Микрофон тыңдап тұр — сөйлемді дауыстап айтыңыз',
+                      )}
               </span>
             </div>
 
             {interimTranscript && (
               <div className="text-xs font-bold text-[var(--text-primary)]">
-                Распознаю: <span lang={course}>«{interimTranscript}»</span>
+                {pick('Распознаю:', 'Танылуда:')} <span lang={course}>«{interimTranscript}»</span>
               </div>
             )}
           </div>
@@ -561,7 +600,7 @@ export function SpeakingExerciseCard({
         {!isListening && evaluation && (
           <div className="mt-4 space-y-1 rounded-xl border border-[var(--border-default)] bg-[var(--bg-surface)] px-3.5 py-2.5 text-xs font-bold">
             <div className="text-[var(--text-secondary)]">
-              Распознано:{' '}
+              {pick('Распознано:', 'Танылды:')}{' '}
               <span lang={course} className="font-extrabold text-[var(--text-primary)]">
                 «{evaluation.bestTranscript}»
               </span>
@@ -575,8 +614,10 @@ export function SpeakingExerciseCard({
             >
               {evaluation.passed && <CheckCircle2 className="h-3.5 w-3.5" strokeWidth={2.5} />}
               <span>
-                Совпадение: {Math.round(evaluation.matchRatio * 100)}% ({evaluation.matchedWords} из{' '}
-                {evaluation.totalWords}){evaluation.passed ? ' — Отлично! Нажми «Проверить»' : ''}
+                {pick(
+                  `Совпадение: ${Math.round(evaluation.matchRatio * 100)}% (${evaluation.matchedWords} из ${evaluation.totalWords})${evaluation.passed ? ' — Отлично! Нажми «Проверить»' : ''}`,
+                  `Сәйкестік: ${Math.round(evaluation.matchRatio * 100)}% (${evaluation.matchedWords} / ${evaluation.totalWords})${evaluation.passed ? ' — Тамаша! «Тексеру» батырмасын басыңыз' : ''}`,
+                )}
               </span>
             </div>
           </div>
@@ -600,7 +641,7 @@ export function SpeakingExerciseCard({
                 onClick={onSkip}
                 className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[var(--accent-terracotta)]/45 bg-[var(--bg-surface)] px-4 py-2 text-xs font-extrabold text-[var(--accent-terracotta-text)] hover:bg-[var(--bg-elevated)]"
               >
-                <span>Пропустить устное задание</span>
+                <span>{pick('Пропустить устное задание', 'Ауызша тапсырманы өткізу')}</span>
                 <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
               </button>
             )}
@@ -615,8 +656,10 @@ export function SpeakingExerciseCard({
           className="space-y-3 rounded-2xl border border-[var(--accent-terracotta)]/40 bg-[var(--accent-terracotta-soft)] p-4 text-center"
         >
           <p className="text-xs font-bold leading-relaxed text-[var(--accent-terracotta-text)]">
-            Распознавание речи не поддерживается в этом браузере/режиме PWA, откройте в Chrome или
-            Safari
+            {pick(
+              'Распознавание речи не поддерживается в этом браузере/режиме PWA, откройте в Chrome или Safari',
+              'Бұл браузерде немесе PWA режимінде сөйлеуді тану қолдау көрсетпейді, Chrome немесе Safari арқылы ашыңыз',
+            )}
           </p>
           <button
             type="button"
@@ -624,7 +667,7 @@ export function SpeakingExerciseCard({
             onClick={onSkip}
             className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-3 border-[var(--accent-terracotta)]/45 bg-[var(--bg-surface)] px-4 py-2 text-xs font-extrabold text-[var(--accent-terracotta-text)] hover:bg-[var(--bg-elevated)]"
           >
-            <span>Пропустить упражнение</span>
+            <span>{pick('Пропустить упражнение', 'Жаттығуды өткізу')}</span>
             <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.3} />
           </button>
         </div>

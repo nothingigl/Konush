@@ -5,6 +5,7 @@
   "order": 6,
   "slug": "2-6-clothes",
   "title_ru": "Одежда",
+  "title_kk": "Киім-кешек",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-6-w01",
       "text": "gömlek",
       "ru": "рубашка",
+      "kk": "көйлек (жейде)",
       "audio": "tr/2-6/w01.mp3"
     },
     {
       "id": "tr-2-6-w02",
       "text": "pantolon",
       "ru": "брюки",
+      "kk": "шалбар",
       "audio": "tr/2-6/w02.mp3"
     },
     {
       "id": "tr-2-6-w03",
       "text": "ceket",
       "ru": "пиджак/куртка",
+      "kk": "пиджак / күртеше",
       "audio": "tr/2-6/w03.mp3"
     },
     {
       "id": "tr-2-6-w04",
       "text": "elbise",
       "ru": "платье",
+      "kk": "көйлек (әйелдер)",
       "audio": "tr/2-6/w04.mp3"
     },
     {
       "id": "tr-2-6-w05",
       "text": "etek",
       "ru": "юбка",
+      "kk": "белдемше",
       "audio": "tr/2-6/w05.mp3"
     },
     {
       "id": "tr-2-6-w06",
       "text": "ayakkabı",
       "ru": "обувь",
+      "kk": "аяқкиім",
       "audio": "tr/2-6/w06.mp3"
     },
     {
       "id": "tr-2-6-w07",
       "text": "çorap",
       "ru": "носки",
+      "kk": "шұлық",
       "audio": "tr/2-6/w07.mp3"
     },
     {
       "id": "tr-2-6-w08",
       "text": "kazak",
       "ru": "свитер",
+      "kk": "жемпір",
       "audio": "tr/2-6/w08.mp3"
     },
     {
       "id": "tr-2-6-w09",
       "text": "mont",
       "ru": "пальто",
+      "kk": "пальто / күрте",
       "audio": "tr/2-6/w09.mp3"
     },
     {
       "id": "tr-2-6-w10",
       "text": "kravat",
       "ru": "галстук",
+      "kk": "галстук",
       "audio": "tr/2-6/w10.mp3"
     },
     {
       "id": "tr-2-6-w11",
       "text": "eldiven",
       "ru": "перчатки",
+      "kk": "қолғап",
       "audio": "tr/2-6/w11.mp3"
     },
     {
       "id": "tr-2-6-w12",
       "text": "kemer",
       "ru": "ремень",
+      "kk": "белдік",
       "audio": "tr/2-6/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Образ дня (1/3): скажите, во что вы одеты:",
+          "prompt_kk": "Күннің киім үлгісі (1/3): не кигеніңізді айтыңыз:",
           "target_text": "Pantolon ve kazak giyiyorum.",
           "translation_ru": "Я ношу (надеваю) брюки и свитер.",
+          "translation_kk": "Мен шалбар және жемпір киемін.",
           "explain_ru": "Giyiyorum — ношу/надеваю одежду (от giymek). Pantolon — брюки, kazak — свитер.",
+          "explain_kk": "Giyiyorum — киемін (giymek етістігінен). Pantolon — шалбар, kazak — жемпір.",
           "audio": "tr/2-6/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Образ дня (2/3): опишите вслух «образ для офиса»:",
+          "prompt_kk": "Күннің киім үлгісі (2/3): «кеңсе үлгісін» дауыстап сипаттаңыз:",
           "target_text": "Gömlek, pantolon ve ceket giyiyorum. Kravat ve kemer takıyorum.",
           "translation_ru": "Я надеваю рубашку, брюки и пиджак. Я ношу галстук и ремень.",
+          "translation_kk": "Мен жейде, шалбар және пиджак киемін. Галстук пен белдік тағамын.",
           "explain_ru": "Для одежды используется глагол giymek (giyiyorum), а для аксессуаров (kravat, kemer, gözlük, saat) — takmak (takıyorum).",
+          "explain_kk": "Киім үшін giymek (giyiyorum), ал аксессуарлар үшін (kravat, kemer, gözlük, saat) — takmak (takıyorum, «тағамын») етістігі қолданылады.",
           "audio": "tr/2-6/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Образ дня (3/3): опишите вслух «образ для зимы»:",
+          "prompt_kk": "Күннің киім үлгісі (3/3): «қысқы үлгіні» дауыстап сипаттаңыз:",
           "target_text": "Kış geldi. Mont, kazak ve çorap giyiyorum. Eldiven takıyorum.",
           "translation_ru": "Пришла зима. Я надеваю пальто, свитер и носки. Надеваю перчатки.",
+          "translation_kk": "Қыс келді. Мен пальто, жемпір және шұлық киемін. Қолғап киемін.",
           "explain_ru": "Kış geldi — пришла зима. Mont — пальто/куртка, eldiven — перчатки.",
+          "explain_kk": "Kış geldi — қыс келді. Mont — пальто/күрте, eldiven — қолғап.",
           "audio": "tr/2-6/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про новое платье и красивую юбку:",
+          "prompt_kk": "Жаңа көйлек пен әдемі белдемше туралы айтыңыз:",
           "target_text": "Yeni elbise giyiyorum. Bu etek çok güzel.",
           "translation_ru": "Я надеваю новое платье. Эта юбка очень красивая.",
+          "translation_kk": "Мен жаңа көйлек киемін. Бұл белдемше өте әдемі.",
           "explain_ru": "Elbise — платье, etek — юбка.",
+          "explain_kk": "Elbise — көйлек, etek — белдемше.",
           "audio": "tr/2-6/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите обувь и носки:",
+          "prompt_kk": "Аяқкиім мен шұлықты сипаттаңыз:",
           "target_text": "Bu ayakkabı temiz ama şu çorap kirli.",
           "translation_ru": "Эта обувь чистая, но те носки грязные.",
+          "translation_kk": "Бұл аяқкиім таза, бірақ ана шұлық кір.",
           "explain_ru": "Ayakkabı — обувь, çorap — носки (в турецком часто в единственном числе).",
+          "explain_kk": "Ayakkabı — аяқкиім, çorap — шұлық (түрікшеде көбіне жекеше түрде).",
           "audio": "tr/2-6/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите цену рубашки и пиджака:",
+          "prompt_kk": "Жейде мен пиджактың бағасын сұраңыз:",
           "target_text": "Bu gömlek ne kadar? Şu ceket çok pahalı.",
           "translation_ru": "Сколько стоит эта рубашка? Тот пиджак очень дорогой.",
+          "translation_kk": "Бұл жейде қанша тұрады? Ана пиджак өте қымбат.",
           "explain_ru": "Gömlek — рубашка, ceket — пиджак/куртка.",
+          "explain_kk": "Gömlek — жейде, ceket — пиджак/күртеше.",
           "audio": "tr/2-6/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про ремень и галстук директора:",
+          "prompt_kk": "Директордың белдігі мен галстугі туралы айтыңыз:",
           "target_text": "Müdürün kravatı yeni, kemeri eski.",
           "translation_ru": "Галстук директора новый, ремень старый.",
+          "translation_kk": "Директордың галстугі жаңа, белдігі ескі.",
           "explain_ru": "Kravat → kravatı (его галстук), kemer → kemeri (его ремень).",
+          "explain_kk": "Kravat → kravatı (оның галстугі), kemer → kemeri (оның белдігі).",
           "audio": "tr/2-6/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите шесть тёплых и повседневных вещей подряд:",
+          "prompt_kk": "Алты жылы және күнделікті киімді қатарынан атаңыз:",
           "target_text": "kazak, mont, eldiven, etek, elbise, ayakkabı",
           "translation_ru": "свитер, пальто, перчатки, юбка, платье, обувь",
+          "translation_kk": "жемпір, пальто, қолғап, белдемше, көйлек, аяқкиім",
           "explain_ru": "Обратите внимание на ı без точки в конце ayakkabı.",
+          "explain_kk": "ayakkabı сөзінің соңындағы нүктесіз ı әрпіне назар аударыңыз.",
           "audio": "tr/2-6/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Зимний сбор: прослушайте скрипт и выберите, какие три вещи нужны:",
+          "prompt_kk": "Қысқа дайындық: аудионы тыңдап, қандай үш зат керек екенін таңдаңыз:",
           "transcript": "Kış geldi. Mont, eldiven ve kazak lazım.",
           "options": [
             "пальто, перчатки и свитер (mont, eldiven, kazak)",
@@ -180,8 +218,15 @@
             "платье, юбка и обувь",
             "брюки, носки и пиджак"
           ],
+          "options_kk": [
+            "пальто, қолғап және жемпір (mont, eldiven, kazak)",
+            "жейде, галстук және белдік",
+            "көйлек, белдемше және аяқкиім",
+            "шалбар, шұлық және пиджак"
+          ],
           "correct_index": 0,
           "explain_ru": "Kış geldi (пришла зима). Mont (пальто), eldiven (перчатки) ve kazak (свитер) lazım (нужны).",
+          "explain_kk": "Kış geldi (қыс келді). Mont (пальто), eldiven (қолғап) ve kazak (жемпір) lazım (керек).",
           "audio": "tr/2-6/ls-01.mp3"
         },
         {
@@ -189,11 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «рубашка»:",
+          "prompt_kk": "Тыңдап, «жейде» сөзін түрікше жазыңыз:",
           "transcript": "gömlek",
           "accepted": [
             "gömlek"
           ],
           "explain_ru": "Gömlek — рубашка.",
+          "explain_kk": "Gömlek — жейде.",
           "audio": "tr/2-6/ls-02.mp3"
         },
         {
@@ -201,11 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «юбка»:",
+          "prompt_kk": "Тыңдап, «белдемше» сөзін түрікше жазыңыз:",
           "transcript": "etek",
           "accepted": [
             "etek"
           ],
           "explain_ru": "Etek — юбка.",
+          "explain_kk": "Etek — белдемше.",
           "audio": "tr/2-6/ls-03.mp3"
         },
         {
@@ -213,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что покупает Айше в магазине?",
+          "prompt_kk": "Айше дүкеннен не сатып алып жатыр?",
           "transcript": "Ayşe uzun bir elbise ve ucuz bir kemer alıyor.",
           "options": [
             "Длинное платье и дешёвый ремень",
@@ -220,8 +270,15 @@
             "Новую обувь и носки",
             "Тёплое пальто и перчатки"
           ],
+          "options_kk": [
+            "Ұзын көйлек және арзан белдік",
+            "Қысқа белдемше және қымбат пиджак",
+            "Жаңа аяқкиім және шұлық",
+            "Жылы пальто және қолғап"
+          ],
           "correct_index": 0,
           "explain_ru": "Uzun bir elbise (длинное платье) ve ucuz bir kemer (дешёвый ремень).",
+          "explain_kk": "Uzun bir elbise (ұзын көйлек) ve ucuz bir kemer (арзан белдік).",
           "audio": "tr/2-6/ls-04.mp3"
         },
         {
@@ -229,11 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «галстук»:",
+          "prompt_kk": "Тыңдап, «галстук» сөзін түрікше жазыңыз:",
           "transcript": "kravat",
           "accepted": [
             "kravat"
           ],
           "explain_ru": "Kravat — галстук.",
+          "explain_kk": "Kravat — галстук.",
           "audio": "tr/2-6/ls-05.mp3"
         },
         {
@@ -241,11 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «перчатки»:",
+          "prompt_kk": "Тыңдап, «қолғап» сөзін түрікше жазыңыз:",
           "transcript": "eldiven",
           "accepted": [
             "eldiven"
           ],
           "explain_ru": "Eldiven — перчатки (от el — рука).",
+          "explain_kk": "Eldiven — қолғап (el — қол сөзінен).",
           "audio": "tr/2-6/ls-06.mp3"
         },
         {
@@ -253,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько стоит куртка/пиджак в записи?",
+          "prompt_kk": "Жазбада пиджак/күртеше қанша тұрады?",
           "transcript": "Bu ceket çok güzel ve sadece yüz lira.",
           "options": [
             "100 лир (yüz lira)",
@@ -260,8 +322,15 @@
             "80 лир (seksen lira)",
             "1000 лир (bin lira)"
           ],
+          "options_kk": [
+            "100 лира (yüz lira)",
+            "50 лира (elli lira)",
+            "80 лира (seksen lira)",
+            "1000 лира (bin lira)"
+          ],
           "correct_index": 0,
           "explain_ru": "Ceket — пиджак/куртка, yüz lira — сто лир.",
+          "explain_kk": "Ceket — пиджак/күртеше, yüz lira — жүз лира.",
           "audio": "tr/2-6/ls-07.mp3"
         },
         {
@@ -269,11 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «ремень»:",
+          "prompt_kk": "Тыңдап, «белдік» сөзін түрікше жазыңыз:",
           "transcript": "kemer",
           "accepted": [
             "kemer"
           ],
           "explain_ru": "Kemer — ремень.",
+          "explain_kk": "Kemer — белдік.",
           "audio": "tr/2-6/ls-08.mp3"
         }
       ]
@@ -285,11 +356,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите пропущенную букву («рубашка»): g_mlek",
+          "prompt_kk": "Түсіп қалған әріпті жазыңыз («жейде»): g_mlek",
           "source_text": "g_mlek",
           "accepted": [
             "gömlek"
           ],
           "explain_ru": "Gömlek — рубашка (пишется с буквой ö).",
+          "explain_kk": "Gömlek — жейде (ö әрпімен жазылады).",
           "audio": null
         },
         {
@@ -297,11 +370,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите пропущенную букву («брюки»): pan_olon",
+          "prompt_kk": "Түсіп қалған әріпті жазыңыз («шалбар»): pan_olon",
           "source_text": "pan_olon",
           "accepted": [
             "pantolon"
           ],
           "explain_ru": "Pantolon — брюки.",
+          "explain_kk": "Pantolon — шалбар.",
           "audio": null
         },
         {
@@ -309,11 +384,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите пропущенную букву («носки»): çor_p",
+          "prompt_kk": "Түсіп қалған әріпті жазыңыз («шұлық»): çor_p",
           "source_text": "çor_p",
           "accepted": [
             "çorap"
           ],
           "explain_ru": "Çorap — носки.",
+          "explain_kk": "Çorap — шұлық.",
           "audio": null
         },
         {
@@ -321,11 +398,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите пропущенные буквы («обувь»): ay_kkab_",
+          "prompt_kk": "Түсіп қалған әріптерді жазыңыз («аяқкиім»): ay_kkab_",
           "source_text": "ay_kkab_",
           "accepted": [
             "ayakkabı"
           ],
           "explain_ru": "Ayakkabı — обувь (от ayak — нога + kap — футляр).",
+          "explain_kk": "Ayakkabı — аяқкиім (ayak — аяқ + kap — қап).",
           "audio": null
         },
         {
@@ -333,7 +412,9 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я надеваю новое платье»:",
+          "prompt_kk": "Текшелер: «Мен жаңа көйлек киемін» сөйлемін құрастырыңыз:",
           "source_text": "Я надеваю новое платье.",
+          "source_text_kk": "Мен жаңа көйлек киемін.",
           "bank": [
             "giyiyorum",
             "elbise",
@@ -343,6 +424,7 @@
             "Yeni elbise giyiyorum"
           ],
           "explain_ru": "Yeni elbise giyiyorum — Я надеваю новое платье.",
+          "explain_kk": "Yeni elbise giyiyorum — Мен жаңа көйлек киемін.",
           "audio": null
         },
         {
@@ -350,6 +432,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините предметы одежды с переводом (1/2):",
+          "prompt_kk": "Киімдерді аудармасымен сәйкестендіріңіз (1/2):",
           "pairs": [
             {
               "left": "ceket",
@@ -368,7 +451,26 @@
               "right": "пальто"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "ceket",
+              "right": "пиджак / күртеше"
+            },
+            {
+              "left": "etek",
+              "right": "белдемше"
+            },
+            {
+              "left": "kazak",
+              "right": "жемпір"
+            },
+            {
+              "left": "mont",
+              "right": "пальто"
+            }
+          ],
           "explain_ru": "Ceket, etek, kazak, mont.",
+          "explain_kk": "Ceket, etek, kazak, mont.",
           "audio": null
         },
         {
@@ -376,6 +478,7 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините одежду и аксессуары с переводом (2/2):",
+          "prompt_kk": "Киім мен аксессуарларды аудармасымен сәйкестендіріңіз (2/2):",
           "pairs": [
             {
               "left": "kravat",
@@ -394,7 +497,26 @@
               "right": "брюки"
             }
           ],
+          "pairs_kk": [
+            {
+              "left": "kravat",
+              "right": "галстук"
+            },
+            {
+              "left": "eldiven",
+              "right": "қолғап"
+            },
+            {
+              "left": "kemer",
+              "right": "белдік"
+            },
+            {
+              "left": "pantolon",
+              "right": "шалбар"
+            }
+          ],
           "explain_ru": "Kravat, eldiven, kemer, pantolon.",
+          "explain_kk": "Kravat, eldiven, kemer, pantolon.",
           "audio": null
         },
         {
@@ -402,6 +524,7 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не одежда и не аксессуар):",
+          "prompt_kk": "Артығын табыңыз (киім де, аксессуар да емес):",
           "items": [
             "gömlek",
             "mont",
@@ -410,6 +533,7 @@
           ],
           "odd_index": 3,
           "explain_ru": "İstasyon — вокзал (место), а gömlek, mont и eldiven — одежда.",
+          "explain_kk": "İstasyon — вокзал (орын), ал gömlek, mont және eldiven — киім.",
           "audio": null
         }
       ]
@@ -421,25 +545,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Новая куртка. Прочитайте текст и ответьте на вопрос:",
+          "prompt_kk": "Жаңа күртеше. Мәтінді оқып, сұраққа жауап беріңіз:",
           "passage": "Ali'nin yeni bir ceketi var. Ceket siyah (чёрная). Pantolonu da siyah. Ayakkabısı beyaz (белая).",
+          "passage_kk": "Ali'nin yeni bir ceketi var. Ceket siyah (қара). Pantolonu da siyah. Ayakkabısı beyaz (ақ).",
           "questions": [
             {
               "question_ru": "Какого цвета обувь (ayakkabısı) у Али?",
+              "question_kk": "Алидің аяқкиімі (ayakkabısı) қандай түсті?",
               "options": [
                 "белая (beyaz)",
                 "чёрная (siyah)",
                 "старая",
                 "в тексте не сказано"
               ],
+              "options_kk": [
+                "ақ (beyaz)",
+                "қара (siyah)",
+                "ескі",
+                "мәтінде айтылмаған"
+              ],
               "correct_index": 0,
               "accepted": [
                 "белая",
                 "белого",
                 "beyaz"
+              ],
+              "accepted_kk": [
+                "ақ",
+                "beyaz"
               ]
             }
           ],
           "explain_ru": "Ayakkabısı beyaz — Его обувь белая.",
+          "explain_kk": "Ayakkabısı beyaz — Оның аяқкиімі ақ.",
           "audio": null
         },
         {
@@ -447,6 +585,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «mont»:",
+          "prompt_kk": "«mont» сөзінің аудармасын таңдаңыз:",
           "question_text": "mont",
           "options": [
             "пальто",
@@ -454,8 +593,15 @@
             "юбка",
             "носки"
           ],
+          "options_kk": [
+            "пальто",
+            "жемпір",
+            "белдемше",
+            "шұлық"
+          ],
           "correct_index": 0,
           "explain_ru": "Mont — пальто, зимняя куртка.",
+          "explain_kk": "Mont — пальто, қысқы күрте.",
           "audio": "tr/2-6/w09.mp3"
         },
         {
@@ -463,7 +609,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что обычно надевают на ноги?",
+          "prompt_kk": "Әдетте аяққа не киеді?",
           "question_text": "Ayak (нога) için:",
+          "question_text_kk": "Ayak (аяқ) için:",
           "options": [
             "çorap ve ayakkabı",
             "kravat ve kemer",
@@ -472,6 +620,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Çorap (носки) и ayakkabı (обувь) носят на ногах.",
+          "explain_kk": "Çorap (шұлық) пен ayakkabı (аяқкиім) аяққа киіледі.",
           "audio": null
         },
         {
@@ -479,25 +628,40 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткое описание и ответьте на вопрос:",
+          "prompt_kk": "Қысқа сипаттаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Ayşe'nin yeni eteği kısa. Kazağı çok sıcak. Gömleği temiz ama montu eski.",
           "questions": [
             {
               "question_ru": "Какая вещь у Айше старая (eski)?",
+              "question_kk": "Айшенің қай киімі ескі (eski)?",
               "options": [
                 "пальто (montu)",
                 "свитер (kazağı)",
                 "юбка (eteği)",
                 "рубашка (gömleği)"
               ],
+              "options_kk": [
+                "пальтосы (montu)",
+                "жемпірі (kazağı)",
+                "белдемшесі (eteği)",
+                "жейдесі (gömleği)"
+              ],
               "correct_index": 0,
               "accepted": [
                 "пальто",
+                "mont",
+                "montu"
+              ],
+              "accepted_kk": [
+                "пальто",
+                "пальтосы",
                 "mont",
                 "montu"
               ]
             }
           ],
           "explain_ru": "Ama montu eski — Но её пальто старое. Обратите внимание на чередование k → ğ: etek → eteği, kazak → kazağı, gömlek → gömleği.",
+          "explain_kk": "Ama montu eski — Бірақ оның пальтосы ескі. k → ğ ауысуына назар аударыңыз: etek → eteği, kazak → kazağı, gömlek → gömleği.",
           "audio": null
         },
         {
@@ -505,11 +669,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «обувь»:",
+          "prompt_kk": "«Аяқкиім» сөзін есте сақтаңыз:",
           "target_text": "ayakkabı",
           "translation_ru": "обувь",
+          "translation_kk": "аяқкиім",
           "example_text": "Bu ayakkabı çok hafif.",
           "example_ru": "Эта обувь очень лёгкая.",
+          "example_kk": "Бұл аяқкиім өте жеңіл.",
           "explain_ru": "Ayakkabı — обувь (пишется с удвоенной k и ı без точки на конце).",
+          "explain_kk": "Ayakkabı — аяқкиім (қос k және соңында нүктесіз ı әрпімен жазылады).",
           "audio": "tr/2-6/w06.mp3"
         },
         {
@@ -517,6 +685,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как изменится слово «çorap» (носки) с притяжательным аффиксом «мои носки»?",
+          "prompt_kk": "«çorap» (шұлық) сөзі «менің шұлығым» тәуелдік жалғауымен қалай өзгереді?",
           "question_text": "benim çorap + -ım → ?",
           "options": [
             "çorabım",
@@ -526,6 +695,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "По закону озвончения согласных перед гласной p переходит в b: çorap → çorabım.",
+          "explain_kk": "Дауысты дыбыс алдында қатаң p ұяң b-ға айналады: çorap → çorabım.",
           "audio": null
         },
         {
@@ -533,6 +703,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразы «kısa etek ve yeni elbise»:",
+          "prompt_kk": "«kısa etek ve yeni elbise» тіркесінің аудармасын таңдаңыз:",
           "question_text": "kısa etek ve yeni elbise",
           "options": [
             "короткая юбка и новое платье",
@@ -540,8 +711,15 @@
             "тёплое пальто и перчатки",
             "чистая рубашка и галстук"
           ],
+          "options_kk": [
+            "қысқа белдемше және жаңа көйлек",
+            "ұзын шалбар және ескі жемпір",
+            "жылы пальто және қолғап",
+            "таза жейде және галстук"
+          ],
           "correct_index": 0,
           "explain_ru": "Kısa etek — короткая юбка, yeni elbise — новое платье.",
+          "explain_kk": "Kısa etek — қысқа белдемше, yeni elbise — жаңа көйлек.",
           "audio": null
         },
         {
@@ -549,7 +727,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая вещь нужна для рук в холодную погоду?",
+          "prompt_kk": "Суық ауа райында қолға не керек?",
           "question_text": "Soğuk hava (холодная погода) için:",
+          "question_text_kk": "Soğuk hava (суық ауа райы) için:",
           "options": [
             "eldiven",
             "kravat",
@@ -558,6 +738,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Eldiven — перчатки.",
+          "explain_kk": "Eldiven — қолғап.",
           "audio": null
         }
       ]

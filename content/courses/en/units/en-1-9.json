@@ -5,6 +5,7 @@
   "order": 9,
   "slug": "1-9-talk-about-pets",
   "title_ru": "Питомцы",
+  "title_kk": "Үй жануарлары",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-9-w01",
       "text": "pet",
       "ru": "домашнее животное",
+      "kk": "үй жануары",
       "audio": "en/1-9/w01.mp3"
     },
     {
       "id": "en-1-9-w02",
       "text": "cat",
       "ru": "кошка",
+      "kk": "мысық",
       "audio": "en/1-9/w02.mp3"
     },
     {
       "id": "en-1-9-w03",
       "text": "dog",
       "ru": "собака",
+      "kk": "ит",
       "audio": "en/1-9/w03.mp3"
     },
     {
       "id": "en-1-9-w04",
       "text": "bird",
       "ru": "птица",
+      "kk": "құс",
       "audio": "en/1-9/w04.mp3"
     },
     {
       "id": "en-1-9-w05",
       "text": "fish",
       "ru": "рыба",
+      "kk": "балық",
       "audio": "en/1-9/w05.mp3"
     },
     {
       "id": "en-1-9-w06",
       "text": "rabbit",
       "ru": "кролик",
+      "kk": "қоян",
       "audio": "en/1-9/w06.mp3"
     },
     {
       "id": "en-1-9-w07",
       "text": "horse",
       "ru": "лошадь",
+      "kk": "жылқы, ат",
       "audio": "en/1-9/w07.mp3"
     },
     {
       "id": "en-1-9-w08",
       "text": "hamster",
       "ru": "хомяк",
+      "kk": "аламан (хомяк)",
       "audio": "en/1-9/w08.mp3"
     },
     {
       "id": "en-1-9-w09",
       "text": "puppy",
       "ru": "щенок",
+      "kk": "күшік",
       "audio": "en/1-9/w09.mp3"
     },
     {
       "id": "en-1-9-w10",
       "text": "kitten",
       "ru": "котёнок",
+      "kk": "марғау",
       "audio": "en/1-9/w10.mp3"
     },
     {
       "id": "en-1-9-w11",
       "text": "feed",
       "ru": "кормить",
+      "kk": "тамақтандыру",
       "audio": "en/1-9/w11.mp3"
     },
     {
       "id": "en-1-9-w12",
       "text": "walk",
       "ru": "гулять",
+      "kk": "серуендеу",
       "audio": "en/1-9/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой питомец (1/2): расскажите про кота Макса:",
+          "prompt_kk": "Менің үй жануарым (1/2): Макс атты мысық туралы айтыңыз:",
           "target_text": "I have a cat. Its name is Max. I feed it every day.",
           "translation_ru": "У меня есть кот. Его зовут Макс. Я кормлю его каждый день.",
+          "translation_kk": "Менің мысығым бар. Оның аты Макс. Мен оны күн сайын тамақтандырамын.",
           "explain_ru": "Для животных часто используют местоимение it / its; feed — кормить.",
+          "explain_kk": "Жануарлар үшін көбіне it / its есімдігі қолданылады; feed — тамақтандыру.",
           "audio": "en/1-9/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Мой питомец (2/2): расскажите про воображаемого щенка:",
+          "prompt_kk": "Менің үй жануарым (2/2): ойдан шығарылған күшік туралы айтыңыз:",
           "target_text": "I have a puppy. Its name is Rex. I walk my puppy in the park.",
           "translation_ru": "У меня есть щенок. Его зовут Рекс. Я выгуливаю щенка в парке.",
+          "translation_kk": "Менің күшігім бар. Оның аты Рекс. Мен күшікті саябақта серуендетемін.",
           "explain_ru": "Walk — гулять, а walk my dog/puppy — выгуливать собаку/щенка.",
+          "explain_kk": "Walk — серуендеу, ал walk my dog/puppy — итті/күшікті серуендету.",
           "audio": "en/1-9/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите о своём домашнем животном:",
+          "prompt_kk": "Үй жануарыңыз туралы айтыңыз:",
           "target_text": "My pet is small and nice.",
           "translation_ru": "Мой питомец маленький и приятный.",
+          "translation_kk": "Менің үй жануарым кішкентай әрі сүйкімді.",
           "explain_ru": "Pet — домашнее животное, питомец.",
+          "explain_kk": "Pet — үй жануары.",
           "audio": "en/1-9/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы гуляете с собакой:",
+          "prompt_kk": "Итіңізбен серуендейтініңізді айтыңыз:",
           "target_text": "I walk my dog every day.",
           "translation_ru": "Я выгуливаю свою собаку каждый день.",
+          "translation_kk": "Мен итімді күн сайын серуендетемін.",
           "explain_ru": "В слове walk буква l не читается: [wɔːk].",
+          "explain_kk": "walk сөзінде l әрпі оқылмайды: [wɔːk].",
           "audio": "en/1-9/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про птицу и рыбу:",
+          "prompt_kk": "Құс пен балық туралы айтыңыз:",
           "target_text": "She has a bird and a fish.",
           "translation_ru": "У неё есть птица и рыба.",
+          "translation_kk": "Оның құсы және балығы бар.",
           "explain_ru": "С she глагол have меняется на has: she has.",
+          "explain_kk": "she есімдігімен have етістігі has болып өзгереді: she has.",
           "audio": "en/1-9/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про кролика и лошадь:",
+          "prompt_kk": "Қоян мен жылқы туралы айтыңыз:",
           "target_text": "The rabbit is small. The horse is big.",
           "translation_ru": "Кролик маленький. Лошадь большая.",
+          "translation_kk": "Қоян кішкентай. Жылқы үлкен.",
           "explain_ru": "Rabbit — кролик, horse — лошадь.",
+          "explain_kk": "Rabbit — қоян, horse — жылқы.",
           "audio": "en/1-9/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про хомяка и котёнка:",
+          "prompt_kk": "Аламан мен марғау туралы айтыңыз:",
           "target_text": "My sister has a hamster and a kitten.",
           "translation_ru": "У моей сестры есть хомяк и котёнок.",
+          "translation_kk": "Менің әпкемнің аламаны мен марғауы бар.",
           "explain_ru": "Hamster — хомяк, kitten — котёнок.",
+          "explain_kk": "Hamster — аламан (хомяк), kitten — марғау.",
           "audio": "en/1-9/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы кормите питомца каждый день:",
+          "prompt_kk": "Үй жануарыңызды күн сайын тамақтандыратыныңызды айтыңыз:",
           "target_text": "I feed my pet every day.",
           "translation_ru": "Я кормлю своего питомца каждый день.",
+          "translation_kk": "Мен үй жануарымды күн сайын тамақтандырамын.",
           "explain_ru": "Feed — кормить (ee читается как долгое [iː]).",
+          "explain_kk": "Feed — тамақтандыру (ee созылыңқы [iː] болып оқылады).",
           "audio": "en/1-9/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто у кого? (1/2): прослушайте скрипт и ответьте, у кого собака:",
+          "prompt_kk": "Кімде не бар? (1/2): жазбаны тыңдап, ит кімде екенін айтыңыз:",
           "transcript": "Anna has a dog. Tom has two cats. Kate has a fish.",
-          "options": ["у Анны", "у Тома", "у Кейт", "ни у кого"],
+          "options": [
+            "у Анны",
+            "у Тома",
+            "у Кейт",
+            "ни у кого"
+          ],
+          "options_kk": [
+            "Аннада",
+            "Томда",
+            "Кейтте",
+            "ешкімде"
+          ],
           "correct_index": 0,
           "explain_ru": "Anna has a dog — У Анны есть собака.",
+          "explain_kk": "Anna has a dog — Аннаның иті бар.",
           "audio": "en/1-9/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто у кого? (2/2): сколько кошек у Тома?",
+          "prompt_kk": "Кімде не бар? (2/2): Томның неше мысығы бар?",
           "transcript": "Anna has a dog. Tom has two cats. Kate has a fish.",
-          "options": ["две", "одна", "три", "ни одной"],
+          "options": [
+            "две",
+            "одна",
+            "три",
+            "ни одной"
+          ],
+          "options_kk": [
+            "екеу",
+            "біреу",
+            "үшеу",
+            "бірде-біреу"
+          ],
           "correct_index": 0,
           "explain_ru": "Tom has two cats — У Тома две кошки.",
+          "explain_kk": "Tom has two cats — Томның екі мысығы бар.",
           "audio": "en/1-9/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какой питомец у мальчика?",
+          "prompt_kk": "Ұл баланың қандай үй жануары бар?",
           "transcript": "This boy has a nice pet. It is a small rabbit.",
-          "options": ["маленький кролик", "большая лошадь", "птица", "щенок"],
+          "options": [
+            "маленький кролик",
+            "большая лошадь",
+            "птица",
+            "щенок"
+          ],
+          "options_kk": [
+            "кішкентай қоян",
+            "үлкен жылқы",
+            "құс",
+            "күшік"
+          ],
           "correct_index": 0,
           "explain_ru": "It is a small rabbit — Это маленький кролик.",
+          "explain_kk": "It is a small rabbit — Бұл кішкентай қоян.",
           "audio": "en/1-9/ls-03.mp3"
         },
         {
@@ -206,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое животное умеет петь в истории?",
+          "prompt_kk": "Оқиғада қай жануар ән айта алады?",
           "transcript": "My grandmother has a bird. It likes to sing.",
-          "options": ["птица", "рыба", "хомяк", "кролик"],
+          "options": [
+            "птица",
+            "рыба",
+            "хомяк",
+            "кролик"
+          ],
+          "options_kk": [
+            "құс",
+            "балық",
+            "аламан",
+            "қоян"
+          ],
           "correct_index": 0,
           "explain_ru": "Bird — птица; sing — петь.",
+          "explain_kk": "Bird — құс; sing — ән айту.",
           "audio": "en/1-9/ls-04.mp3"
         },
         {
@@ -217,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие два питомца живут в комнате у девочки?",
+          "prompt_kk": "Қыз баланың бөлмесінде қай екі үй жануары тұрады?",
           "transcript": "She has a hamster and a rabbit in her room.",
           "options": [
             "хомяк и кролик",
@@ -224,8 +314,15 @@
             "щенок и котёнок",
             "птица и рыба"
           ],
+          "options_kk": [
+            "аламан мен қоян",
+            "мысық пен ит",
+            "күшік пен марғау",
+            "құс пен балық"
+          ],
           "correct_index": 0,
           "explain_ru": "Hamster — хомяк, rabbit — кролик.",
+          "explain_kk": "Hamster — аламан, rabbit — қоян.",
           "audio": "en/1-9/ls-05.mp3"
         },
         {
@@ -233,10 +330,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какое животное есть у дедушки?",
+          "prompt_kk": "Атасының қандай жануары бар?",
           "transcript": "My grandfather has a big horse.",
-          "options": ["большая лошадь", "маленький котёнок", "хомяк", "птица"],
+          "options": [
+            "большая лошадь",
+            "маленький котёнок",
+            "хомяк",
+            "птица"
+          ],
+          "options_kk": [
+            "үлкен жылқы",
+            "кішкентай марғау",
+            "аламан",
+            "құс"
+          ],
           "correct_index": 0,
           "explain_ru": "A big horse — большая лошадь.",
+          "explain_kk": "A big horse — үлкен жылқы.",
           "audio": "en/1-9/ls-06.mp3"
         },
         {
@@ -244,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кого любит семья?",
+          "prompt_kk": "Отбасы кімдерді жақсы көреді?",
           "transcript": "We have a puppy and a kitten. They are very nice.",
           "options": [
             "щенка и котёнка",
@@ -251,8 +362,15 @@
             "двух рыб",
             "кролика и хомяка"
           ],
+          "options_kk": [
+            "күшік пен марғауды",
+            "жылқы мен құсты",
+            "екі балықты",
+            "қоян мен аламанды"
+          ],
           "correct_index": 0,
           "explain_ru": "Puppy — щенок, kitten — котёнок.",
+          "explain_kk": "Puppy — күшік, kitten — марғау.",
           "audio": "en/1-9/ls-07.mp3"
         },
         {
@@ -260,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, тіркесті ағылшынша жазыңыз:",
           "transcript": "I feed my dog.",
-          "accepted": ["I feed my dog."],
+          "accepted": [
+            "I feed my dog."
+          ],
           "explain_ru": "I feed my dog — Я кормлю свою собаку.",
+          "explain_kk": "I feed my dog — Мен итімді тамақтандырамын.",
           "audio": "en/1-9/ls-08.mp3"
         }
       ]
@@ -274,9 +396,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Множественное число (исключение): напишите множественное число слова fish (одна рыба — fish, две рыбы — ___):",
+          "prompt_kk": "Көпше түр (ерекшелік): fish сөзінің көпше түрін жазыңыз (бір балық — fish, екі балық — ___):",
           "source_text": "two ___ (fish)",
-          "accepted": ["fish"],
+          "accepted": [
+            "fish"
+          ],
           "explain_ru": "Слово fish во множественном числе форму не меняет: one fish, two fish.",
+          "explain_kk": "fish сөзі көпше түрде өзгермейді: one fish, two fish.",
           "audio": null
         },
         {
@@ -284,13 +410,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Множественное число: соедините слово в единственном числе с формой множественного числа:",
+          "prompt_kk": "Көпше түр: жекеше түрдегі сөзді көпше түрдегі формасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "cat", "right": "cats" },
-            { "left": "dog", "right": "dogs" },
-            { "left": "bird", "right": "birds" },
-            { "left": "horse", "right": "horses" }
+            {
+              "left": "cat",
+              "right": "cats"
+            },
+            {
+              "left": "dog",
+              "right": "dogs"
+            },
+            {
+              "left": "bird",
+              "right": "birds"
+            },
+            {
+              "left": "horse",
+              "right": "horses"
+            }
           ],
           "explain_ru": "К большинству существительных во множественном числе просто добавляется -s.",
+          "explain_kk": "Көптеген зат есімдердің көпше түрінде жай ғана -s жалғанады.",
           "audio": null
         },
         {
@@ -298,10 +438,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «У неё есть кролик»:",
+          "prompt_kk": "Текшелер: «Оның қояны бар» сөйлемін құрастырыңыз:",
           "source_text": "У неё есть кролик.",
-          "bank": ["a", "has", "she", "rabbit"],
-          "accepted": ["She has a rabbit"],
+          "source_text_kk": "Оның қояны бар.",
+          "bank": [
+            "a",
+            "has",
+            "she",
+            "rabbit"
+          ],
+          "accepted": [
+            "She has a rabbit"
+          ],
           "explain_ru": "С she используется has: She has a rabbit.",
+          "explain_kk": "she есімдігімен has қолданылады: She has a rabbit.",
           "audio": null
         },
         {
@@ -309,13 +459,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "pet", "right": "домашнее животное" },
-            { "left": "hamster", "right": "хомяк" },
-            { "left": "rabbit", "right": "кролик" },
-            { "left": "fish", "right": "рыба" }
+            {
+              "left": "pet",
+              "right": "домашнее животное"
+            },
+            {
+              "left": "hamster",
+              "right": "хомяк"
+            },
+            {
+              "left": "rabbit",
+              "right": "кролик"
+            },
+            {
+              "left": "fish",
+              "right": "рыба"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "pet",
+              "right": "үй жануары"
+            },
+            {
+              "left": "hamster",
+              "right": "аламан (хомяк)"
+            },
+            {
+              "left": "rabbit",
+              "right": "қоян"
+            },
+            {
+              "left": "fish",
+              "right": "балық"
+            }
           ],
           "explain_ru": "Pet — домашнее животное, hamster — хомяк, rabbit — кролик, fish — рыба.",
+          "explain_kk": "Pet — үй жануары, hamster — аламан, rabbit — қоян, fish — балық.",
           "audio": null
         },
         {
@@ -323,13 +505,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините детёнышей и действия с переводом:",
+          "prompt_kk": "Төлдер мен іс-әрекеттерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "puppy", "right": "щенок" },
-            { "left": "kitten", "right": "котёнок" },
-            { "left": "feed", "right": "кормить" },
-            { "left": "walk", "right": "гулять" }
+            {
+              "left": "puppy",
+              "right": "щенок"
+            },
+            {
+              "left": "kitten",
+              "right": "котёнок"
+            },
+            {
+              "left": "feed",
+              "right": "кормить"
+            },
+            {
+              "left": "walk",
+              "right": "гулять"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "puppy",
+              "right": "күшік"
+            },
+            {
+              "left": "kitten",
+              "right": "марғау"
+            },
+            {
+              "left": "feed",
+              "right": "тамақтандыру"
+            },
+            {
+              "left": "walk",
+              "right": "серуендеу"
+            }
           ],
           "explain_ru": "Puppy — щенок, kitten — котёнок, feed — кормить, walk — гулять.",
+          "explain_kk": "Puppy — күшік, kitten — марғау, feed — тамақтандыру, walk — серуендеу.",
           "audio": null
         },
         {
@@ -337,9 +551,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "He feed his cat every day.",
-          "accepted": ["He feeds his cat every day."],
+          "accepted": [
+            "He feeds his cat every day."
+          ],
           "explain_ru": "После he к глаголу добавляется -s: He feeds his cat every day.",
+          "explain_kk": "he есімдігінен кейін етістікке -s жалғанады: He feeds his cat every day.",
           "audio": null
         },
         {
@@ -347,10 +565,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я выгуливаю свою собаку»:",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Мен итімді серуендетемін»:",
           "source_text": "Я выгуливаю свою собаку.",
-          "bank": ["dog", "walk", "my", "I"],
-          "accepted": ["I walk my dog"],
+          "source_text_kk": "Мен итімді серуендетемін.",
+          "bank": [
+            "dog",
+            "walk",
+            "my",
+            "I"
+          ],
+          "accepted": [
+            "I walk my dog"
+          ],
           "explain_ru": "I walk my dog — Я выгуливаю свою собаку.",
+          "explain_kk": "I walk my dog — Мен итімді серуендетемін.",
           "audio": null
         },
         {
@@ -358,9 +586,13 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите глагол have или has: Anna ___ a kitten.",
+          "prompt_kk": "have немесе has етістігін жазыңыз: Anna ___ a kitten.",
           "source_text": "Anna ___ a kitten.",
-          "accepted": ["has"],
+          "accepted": [
+            "has"
+          ],
           "explain_ru": "Anna = she, поэтому нужна форма has.",
+          "explain_kk": "Anna = she, сондықтан has формасы керек.",
           "audio": null
         }
       ]
@@ -372,27 +604,63 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Прогулка: прочитайте текст и ответьте на вопросы:",
+          "prompt_kk": "Серуен: мәтінді оқып, сұрақтарға жауап беріңіз:",
           "passage": "Every morning I walk my dog. He is a big puppy. He likes the park.",
           "questions": [
             {
               "question_ru": "Что делает автор утром?",
+              "question_kk": "Автор таңертең не істейді?",
               "options": [
                 "гуляет с собакой",
                 "кормит кошку",
                 "ходит в школу",
                 "играет в футбол"
               ],
+              "options_kk": [
+                "итімен серуендейді",
+                "мысықты тамақтандырады",
+                "мектепке барады",
+                "футбол ойнайды"
+              ],
               "correct_index": 0,
-              "accepted": ["гуляет с собакой"]
+              "accepted": [
+                "гуляет с собакой"
+              ],
+              "accepted_kk": [
+                "итімен серуендейді"
+              ]
             },
             {
               "question_ru": "Что любит пёс?",
-              "options": ["парк", "кухню", "магазин", "офис"],
+              "question_kk": "Ит нені жақсы көреді?",
+              "options": [
+                "парк",
+                "кухню",
+                "магазин",
+                "офис"
+              ],
+              "options_kk": [
+                "саябақты",
+                "асүйді",
+                "дүкенді",
+                "кеңсені"
+              ],
               "correct_index": 0,
-              "accepted": ["парк", "the park", "park"]
+              "accepted": [
+                "парк",
+                "the park",
+                "park"
+              ],
+              "accepted_kk": [
+                "саябақ",
+                "саябақты",
+                "the park",
+                "park"
+              ]
             }
           ],
           "explain_ru": "Every morning I walk my dog — Каждое утро я гуляю с собакой; He likes the park — Он любит парк.",
+          "explain_kk": "Every morning I walk my dog — Күн сайын таңертең мен итімді серуендетемін; He likes the park — Ол саябақты жақсы көреді.",
           "audio": null
         },
         {
@@ -400,10 +668,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «pet»:",
+          "prompt_kk": "«pet» сөзінің аудармасын таңдаңыз:",
           "question_text": "pet",
-          "options": ["домашнее животное", "парк", "друг", "сосед"],
+          "options": [
+            "домашнее животное",
+            "парк",
+            "друг",
+            "сосед"
+          ],
+          "options_kk": [
+            "үй жануары",
+            "саябақ",
+            "дос",
+            "көрші"
+          ],
           "correct_index": 0,
           "explain_ru": "Pet — домашнее животное, питомец.",
+          "explain_kk": "Pet — үй жануары.",
           "audio": null
         },
         {
@@ -411,10 +692,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «bird»:",
+          "prompt_kk": "«bird» сөзінің аудармасын таңдаңыз:",
           "question_text": "bird",
-          "options": ["птица", "рыба", "кролик", "лошадь"],
+          "options": [
+            "птица",
+            "рыба",
+            "кролик",
+            "лошадь"
+          ],
+          "options_kk": [
+            "құс",
+            "балық",
+            "қоян",
+            "жылқы"
+          ],
           "correct_index": 0,
           "explain_ru": "Bird — птица.",
+          "explain_kk": "Bird — құс.",
           "audio": null
         },
         {
@@ -422,10 +716,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «fish»:",
+          "prompt_kk": "«fish» сөзінің аудармасын таңдаңыз:",
           "question_text": "fish",
-          "options": ["рыба", "птица", "хомяк", "щенок"],
+          "options": [
+            "рыба",
+            "птица",
+            "хомяк",
+            "щенок"
+          ],
+          "options_kk": [
+            "балық",
+            "құс",
+            "аламан",
+            "күшік"
+          ],
           "correct_index": 0,
           "explain_ru": "Fish — рыба.",
+          "explain_kk": "Fish — балық.",
           "audio": null
         },
         {
@@ -433,10 +740,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «rabbit»:",
+          "prompt_kk": "«rabbit» сөзінің аудармасын таңдаңыз:",
           "question_text": "rabbit",
-          "options": ["кролик", "хомяк", "котёнок", "кошка"],
+          "options": [
+            "кролик",
+            "хомяк",
+            "котёнок",
+            "кошка"
+          ],
+          "options_kk": [
+            "қоян",
+            "аламан",
+            "марғау",
+            "мысық"
+          ],
           "correct_index": 0,
           "explain_ru": "Rabbit — кролик.",
+          "explain_kk": "Rabbit — қоян.",
           "audio": null
         },
         {
@@ -444,10 +764,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «horse»:",
+          "prompt_kk": "«horse» сөзінің аудармасын таңдаңыз:",
           "question_text": "horse",
-          "options": ["лошадь", "собака", "птица", "кролик"],
+          "options": [
+            "лошадь",
+            "собака",
+            "птица",
+            "кролик"
+          ],
+          "options_kk": [
+            "жылқы",
+            "ит",
+            "құс",
+            "қоян"
+          ],
           "correct_index": 0,
           "explain_ru": "Horse — лошадь.",
+          "explain_kk": "Horse — жылқы.",
           "audio": null
         },
         {
@@ -455,10 +788,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «hamster»:",
+          "prompt_kk": "«hamster» сөзінің аудармасын таңдаңыз:",
           "question_text": "hamster",
-          "options": ["хомяк", "котёнок", "щенок", "кролик"],
+          "options": [
+            "хомяк",
+            "котёнок",
+            "щенок",
+            "кролик"
+          ],
+          "options_kk": [
+            "аламан (хомяк)",
+            "марғау",
+            "күшік",
+            "қоян"
+          ],
           "correct_index": 0,
           "explain_ru": "Hamster — хомяк.",
+          "explain_kk": "Hamster — аламан (хомяк).",
           "audio": null
         },
         {
@@ -466,16 +812,35 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ о питомцах и ответьте на вопрос:",
+          "prompt_kk": "Үй жануарлары туралы қысқа әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "My friend Kate has a cat and a small kitten. Every morning she feeds them milk in the kitchen.",
           "questions": [
             {
               "question_ru": "Где Кейт кормит кошку и котёнка?",
-              "options": ["на кухне", "в парке", "в школе", "в магазине"],
+              "question_kk": "Кейт мысық пен марғауды қайда тамақтандырады?",
+              "options": [
+                "на кухне",
+                "в парке",
+                "в школе",
+                "в магазине"
+              ],
+              "options_kk": [
+                "асүйде",
+                "саябақта",
+                "мектепте",
+                "дүкенде"
+              ],
               "correct_index": 0,
-              "accepted": ["на кухне"]
+              "accepted": [
+                "на кухне"
+              ],
+              "accepted_kk": [
+                "асүйде"
+              ]
             }
           ],
           "explain_ru": "In the kitchen — на кухне.",
+          "explain_kk": "In the kitchen — асүйде.",
           "audio": null
         }
       ]

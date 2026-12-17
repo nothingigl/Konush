@@ -5,6 +5,7 @@
   "order": 4,
   "slug": "1-4-talk-about-your-family",
   "title_ru": "Семья",
+  "title_kk": "Отбасы",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-4-w01",
       "text": "mother",
       "ru": "мама",
+      "kk": "ана, мама",
       "audio": "en/1-4/w01.mp3"
     },
     {
       "id": "en-1-4-w02",
       "text": "father",
       "ru": "папа",
+      "kk": "әке, папа",
       "audio": "en/1-4/w02.mp3"
     },
     {
       "id": "en-1-4-w03",
       "text": "sister",
       "ru": "сестра",
+      "kk": "әпке, сіңлі, қарындас",
       "audio": "en/1-4/w03.mp3"
     },
     {
       "id": "en-1-4-w04",
       "text": "brother",
       "ru": "брат",
+      "kk": "аға, іні",
       "audio": "en/1-4/w04.mp3"
     },
     {
       "id": "en-1-4-w05",
       "text": "parents",
       "ru": "родители",
+      "kk": "ата-ана",
       "audio": "en/1-4/w05.mp3"
     },
     {
       "id": "en-1-4-w06",
       "text": "grandmother",
       "ru": "бабушка",
+      "kk": "әже",
       "audio": "en/1-4/w06.mp3"
     },
     {
       "id": "en-1-4-w07",
       "text": "grandfather",
       "ru": "дедушка",
+      "kk": "ата",
       "audio": "en/1-4/w07.mp3"
     },
     {
       "id": "en-1-4-w08",
       "text": "son",
       "ru": "сын",
+      "kk": "ұл",
       "audio": "en/1-4/w08.mp3"
     },
     {
       "id": "en-1-4-w09",
       "text": "daughter",
       "ru": "дочь",
+      "kk": "қыз",
       "audio": "en/1-4/w09.mp3"
     },
     {
       "id": "en-1-4-w10",
       "text": "husband",
       "ru": "муж",
+      "kk": "күйеу",
       "audio": "en/1-4/w10.mp3"
     },
     {
       "id": "en-1-4-w11",
       "text": "wife",
       "ru": "жена",
+      "kk": "әйел (жұбайы)",
       "audio": "en/1-4/w11.mp3"
     },
     {
       "id": "en-1-4-w12",
       "text": "family",
       "ru": "семья",
+      "kk": "отбасы",
       "audio": "en/1-4/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Моё древо (1/2): представьте родителей, сестру и брата:",
+          "prompt_kk": "Менің шежірем (1/2): ата-анаңызды, әпкеңізді және ағаңызды таныстырыңыз:",
           "target_text": "This is my mother. This is my father. I have a sister and a brother.",
           "translation_ru": "Это моя мама. Это мой папа. У меня есть сестра и брат.",
+          "translation_kk": "Бұл менің анам. Бұл менің әкем. Менің әпкем және ағам бар.",
           "explain_ru": "I have — «у меня есть».",
+          "explain_kk": "I have — «менің ... бар».",
           "audio": "en/1-4/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Моё древо (2/2): представьте бабушку, дедушку и родителей:",
+          "prompt_kk": "Менің шежірем (2/2): әжеңізді, атаңызды және ата-анаңызды таныстырыңыз:",
           "target_text": "This is my grandmother. This is my grandfather. They are my parents.",
           "translation_ru": "Это моя бабушка. Это мой дедушка. Они мои родители.",
+          "translation_kk": "Бұл менің әжем. Бұл менің атам. Олар менің ата-анам.",
           "explain_ru": "Grandmother — бабушка, grandfather — дедушка, parents — родители.",
+          "explain_kk": "Grandmother — әже, grandfather — ата, parents — ата-ана.",
           "audio": "en/1-4/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про сына и дочь:",
+          "prompt_kk": "Ұлыңыз бен қызыңыз туралы айтыңыз:",
           "target_text": "I have a son and a daughter.",
           "translation_ru": "У меня есть сын и дочь.",
+          "translation_kk": "Менің ұлым және қызым бар.",
           "explain_ru": "Son — сын, daughter — дочь (буквы gh в daughter не читаются).",
+          "explain_kk": "Son — ұл, daughter — қыз (daughter сөзіндегі gh әріптері оқылмайды).",
           "audio": "en/1-4/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Представьте мужа и жену:",
+          "prompt_kk": "Күйеуі мен әйелін таныстырыңыз:",
           "target_text": "He is my husband. She is my wife.",
           "translation_ru": "Он мой муж. Она моя жена.",
+          "translation_kk": "Ол менің күйеуім. Ол менің әйелім.",
           "explain_ru": "Husband — муж, wife — жена.",
+          "explain_kk": "Husband — күйеу, wife — әйел (жұбайы).",
           "audio": "en/1-4/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о своей семье:",
+          "prompt_kk": "Отбасыңыз туралы айтыңыз:",
           "target_text": "This is my family. My family is from Kazakhstan.",
           "translation_ru": "Это моя семья. Моя семья из Казахстана.",
+          "translation_kk": "Бұл менің отбасым. Менің отбасым Қазақстаннан.",
           "explain_ru": "Family — семья.",
+          "explain_kk": "Family — отбасы.",
           "audio": "en/1-4/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, кто ваша мама и кто ваш брат:",
+          "prompt_kk": "Анаңыз бен ағаңыздың кім екенін айтыңыз:",
           "target_text": "My mother is a teacher. My brother is a student.",
           "translation_ru": "Моя мама учитель. Мой брат студент.",
+          "translation_kk": "Менің анам мұғалім. Менің ағам студент.",
           "explain_ru": "Повторяем профессии teacher и student из юнита 1.3.",
+          "explain_kk": "1.3 бөліміндегі teacher және student мамандықтарын қайталаймыз.",
           "audio": "en/1-4/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, где живут ваши родители:",
+          "prompt_kk": "Ата-анаңыздың қайда тұратынын айтыңыз:",
           "target_text": "My parents live in Turkey.",
           "translation_ru": "Мои родители живут в Турции.",
+          "translation_kk": "Менің ата-анам Түркияда тұрады.",
           "explain_ru": "Parents — множественное число, поэтому глагол live без -s.",
+          "explain_kk": "Parents — көпше түр, сондықтан live етістігі -s жалғауынсыз жазылады.",
           "audio": "en/1-4/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите пары родственников вслух:",
+          "prompt_kk": "Туыстар жұбын дауыстап атаңыз:",
           "target_text": "mother and father, sister and brother, grandmother and grandfather",
           "translation_ru": "мама и папа, сестра и брат, бабушка и дедушка",
+          "translation_kk": "ана мен әке, әпке мен аға, әже мен ата",
           "explain_ru": "В словах mother, father, brother сочетание th даёт звонкий межзубный звук.",
+          "explain_kk": "mother, father, brother сөздеріндегі th тіркесі ұяң тісаралық дыбыс береді.",
           "audio": "en/1-4/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто это? (1/2). Прослушайте аудио: как зовут сестру?",
+          "prompt_kk": "Бұл кім? (1/2). Аудионы тыңдаңыз: әпкесінің аты кім?",
           "transcript": "My brother is Tom. My sister is Kate. My parents are Anna and Paul.",
-          "options": ["Кейт (Kate)", "Том (Tom)", "Анна (Anna)", "Пол (Paul)"],
+          "options": [
+            "Кейт (Kate)",
+            "Том (Tom)",
+            "Анна (Anna)",
+            "Пол (Paul)"
+          ],
+          "options_kk": [
+            "Кейт (Kate)",
+            "Том (Tom)",
+            "Анна (Anna)",
+            "Пол (Paul)"
+          ],
           "correct_index": 0,
           "explain_ru": "My sister is Kate — Мою сестру зовут Кейт.",
+          "explain_kk": "My sister is Kate — Менің әпкемнің аты Кейт.",
           "audio": "en/1-4/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Кто это? (2/2). Прослушайте тот же скрипт: кто родители?",
+          "prompt_kk": "Бұл кім? (2/2). Сол жазбаны тыңдаңыз: ата-анасы кім?",
           "transcript": "My brother is Tom. My sister is Kate. My parents are Anna and Paul.",
-          "options": ["Анна и Пол (Anna and Paul)", "Том и Кейт", "Майк и Анна", "Том и Пол"],
+          "options": [
+            "Анна и Пол (Anna and Paul)",
+            "Том и Кейт",
+            "Майк и Анна",
+            "Том и Пол"
+          ],
+          "options_kk": [
+            "Анна мен Пол (Anna and Paul)",
+            "Том мен Кейт",
+            "Майк мен Анна",
+            "Том мен Пол"
+          ],
           "correct_index": 0,
           "explain_ru": "My parents are Anna and Paul — Мои родители Анна и Пол.",
+          "explain_kk": "My parents are Anna and Paul — Менің ата-анам Анна мен Пол.",
           "audio": "en/1-4/ls-01.mp3"
         },
         {
@@ -195,9 +258,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «семья»:",
+          "prompt_kk": "Тыңдап, «отбасы» сөзін ағылшынша жазыңыз:",
           "transcript": "family",
-          "accepted": ["family"],
+          "accepted": [
+            "family"
+          ],
           "explain_ru": "Family — семья.",
+          "explain_kk": "Family — отбасы.",
           "audio": "en/1-4/w12.mp3"
         },
         {
@@ -205,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «дочь»:",
+          "prompt_kk": "Тыңдап, «қыз» (перзент) сөзін ағылшынша жазыңыз:",
           "transcript": "daughter",
-          "accepted": ["daughter"],
+          "accepted": [
+            "daughter"
+          ],
           "explain_ru": "Daughter — дочь.",
+          "explain_kk": "Daughter — қыз.",
           "audio": "en/1-4/w09.mp3"
         },
         {
@@ -215,10 +286,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О каких родственниках идёт речь?",
+          "prompt_kk": "Қай туыстар туралы айтылып жатыр?",
           "transcript": "He is my husband. She is my wife.",
-          "options": ["муж и жена", "брат и сестра", "сын и дочь", "дедушка и бабушка"],
+          "options": [
+            "муж и жена",
+            "брат и сестра",
+            "сын и дочь",
+            "дедушка и бабушка"
+          ],
+          "options_kk": [
+            "күйеуі мен әйелі",
+            "ағасы мен қарындасы",
+            "ұлы мен қызы",
+            "атасы мен әжесі"
+          ],
           "correct_index": 0,
           "explain_ru": "Husband — муж, wife — жена.",
+          "explain_kk": "Husband — күйеу, wife — әйел.",
           "audio": "en/1-4/sp-04.mp3"
         },
         {
@@ -226,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «родители»:",
+          "prompt_kk": "Тыңдап, «ата-ана» сөзін ағылшынша жазыңыз:",
           "transcript": "parents",
-          "accepted": ["parents"],
+          "accepted": [
+            "parents"
+          ],
           "explain_ru": "Parents — родители.",
+          "explain_kk": "Parents — ата-ана.",
           "audio": "en/1-4/w05.mp3"
         },
         {
@@ -236,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «сын»:",
+          "prompt_kk": "Тыңдап, «ұл» сөзін ағылшынша жазыңыз:",
           "transcript": "son",
-          "accepted": ["son"],
+          "accepted": [
+            "son"
+          ],
           "explain_ru": "Son — сын.",
+          "explain_kk": "Son — ұл.",
           "audio": "en/1-4/w08.mp3"
         },
         {
@@ -246,10 +338,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто учитель в этой семье?",
+          "prompt_kk": "Бұл отбасында кім мұғалім?",
           "transcript": "My mother is a teacher. My brother is a student.",
-          "options": ["мама (mother)", "брат (brother)", "папа (father)", "сестра (sister)"],
+          "options": [
+            "мама (mother)",
+            "брат (brother)",
+            "папа (father)",
+            "сестра (sister)"
+          ],
+          "options_kk": [
+            "анасы (mother)",
+            "ағасы (brother)",
+            "әкесі (father)",
+            "әпкесі (sister)"
+          ],
           "correct_index": 0,
           "explain_ru": "My mother is a teacher — Моя мама учитель.",
+          "explain_kk": "My mother is a teacher — Менің анам мұғалім.",
           "audio": "en/1-4/sp-06.mp3"
         }
       ]
@@ -261,13 +366,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Пары: соедините родственников парами (женский ↔ мужской)",
+          "prompt_kk": "Жұптар: туыстарды жұптап сәйкестендіріңіз (әйел ↔ ер)",
           "pairs": [
-            { "left": "mother", "right": "father" },
-            { "left": "daughter", "right": "son" },
-            { "left": "wife", "right": "husband" },
-            { "left": "grandmother", "right": "grandfather" }
+            {
+              "left": "mother",
+              "right": "father"
+            },
+            {
+              "left": "daughter",
+              "right": "son"
+            },
+            {
+              "left": "wife",
+              "right": "husband"
+            },
+            {
+              "left": "grandmother",
+              "right": "grandfather"
+            }
           ],
           "explain_ru": "Mother↔father, daughter↔son, wife↔husband, grandmother↔grandfather.",
+          "explain_kk": "Mother↔father, daughter↔son, wife↔husband, grandmother↔grandfather.",
           "audio": null
         },
         {
@@ -275,10 +394,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «У меня есть брат»",
+          "prompt_kk": "Текшелер: «Менің ағам (інім) бар» сөйлемін құрастырыңыз",
           "source_text": "У меня есть брат.",
-          "bank": ["have", "I", "a", "brother"],
-          "accepted": ["I have a brother"],
+          "source_text_kk": "Менің ағам бар.",
+          "bank": [
+            "have",
+            "I",
+            "a",
+            "brother"
+          ],
+          "accepted": [
+            "I have a brother"
+          ],
           "explain_ru": "I have a brother — У меня есть брат.",
+          "explain_kk": "I have a brother — Менің ағам (інім) бар.",
           "audio": null
         },
         {
@@ -286,9 +415,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: поставьте правильную форму глагола to be («Она моя сестра»)",
+          "prompt_kk": "Қатені түзетіңіз: to be етістігінің дұрыс формасын қойыңыз («Ол менің әпкем»)",
           "buggy_text": "She are my sister",
-          "accepted": ["She is my sister."],
+          "accepted": [
+            "She is my sister."
+          ],
           "explain_ru": "С местоимением she используется форма is, а не are: She is my sister.",
+          "explain_kk": "she есімдігімен are емес, is формасы қолданылады: She is my sister.",
           "audio": null
         },
         {
@@ -296,13 +429,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "sister", "right": "сестра" },
-            { "left": "brother", "right": "брат" },
-            { "left": "parents", "right": "родители" },
-            { "left": "family", "right": "семья" }
+            {
+              "left": "sister",
+              "right": "сестра"
+            },
+            {
+              "left": "brother",
+              "right": "брат"
+            },
+            {
+              "left": "parents",
+              "right": "родители"
+            },
+            {
+              "left": "family",
+              "right": "семья"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "sister",
+              "right": "әпке, сіңлі"
+            },
+            {
+              "left": "brother",
+              "right": "аға, іні"
+            },
+            {
+              "left": "parents",
+              "right": "ата-ана"
+            },
+            {
+              "left": "family",
+              "right": "отбасы"
+            }
           ],
           "explain_ru": "Sister — сестра, brother — брат, parents — родители, family — семья.",
+          "explain_kk": "Sister — әпке/сіңлі, brother — аға/іні, parents — ата-ана, family — отбасы.",
           "audio": null
         },
         {
@@ -310,9 +475,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски: «муж и жена»",
+          "prompt_kk": "Ағылшынша жазыңыз: «күйеуі мен әйелі»",
           "source_text": "муж и жена",
-          "accepted": ["husband and wife"],
+          "source_text_kk": "күйеуі мен әйелі",
+          "accepted": [
+            "husband and wife"
+          ],
           "explain_ru": "Husband — муж, wife — жена.",
+          "explain_kk": "Husband — күйеу, wife — әйел.",
           "audio": null
         },
         {
@@ -320,9 +490,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски: «бабушка»",
+          "prompt_kk": "Ағылшынша жазыңыз: «әже»",
           "source_text": "бабушка",
-          "accepted": ["grandmother"],
+          "source_text_kk": "әже",
+          "accepted": [
+            "grandmother"
+          ],
           "explain_ru": "Grandmother — бабушка.",
+          "explain_kk": "Grandmother — әже.",
           "audio": null
         },
         {
@@ -330,10 +505,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Это мой дедушка»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Бұл менің атам»",
           "source_text": "Это мой дедушка.",
-          "bank": ["grandfather", "is", "this", "my"],
-          "accepted": ["This is my grandfather"],
+          "source_text_kk": "Бұл менің атам.",
+          "bank": [
+            "grandfather",
+            "is",
+            "this",
+            "my"
+          ],
+          "accepted": [
+            "This is my grandfather"
+          ],
           "explain_ru": "This is my grandfather — Это мой дедушка.",
+          "explain_kk": "This is my grandfather — Бұл менің атам.",
           "audio": null
         },
         {
@@ -341,9 +526,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не член семьи):",
-          "items": ["mother", "son", "daughter", "city"],
+          "prompt_kk": "Артық сөзді табыңыз (отбасы мүшесі емес):",
+          "items": [
+            "mother",
+            "son",
+            "daughter",
+            "city"
+          ],
           "odd_index": 3,
           "explain_ru": "City — «город» (из юнита 1.2), остальные три слова — члены семьи.",
+          "explain_kk": "City — «қала» (1.2 бөлімінен), қалған үш сөз — отбасы мүшелері.",
           "audio": null
         }
       ]
@@ -355,22 +547,65 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Семья Майка. Прочитайте текст и ответьте на два вопроса (small — маленькая, driver — водитель):",
+          "prompt_kk": "Майктың отбасы. Мәтінді оқып, екі сұраққа жауап беріңіз (small — кішкентай, driver — жүргізуші):",
           "passage": "Mike has a small family. His mother is a teacher. His father is a driver. He has one sister.",
           "questions": [
             {
               "question_ru": "Кто мама Майка по профессии?",
-              "options": ["учитель (a teacher)", "водитель (a driver)", "студентка", "врач"],
+              "question_kk": "Майктың анасы мамандығы бойынша кім?",
+              "options": [
+                "учитель (a teacher)",
+                "водитель (a driver)",
+                "студентка",
+                "врач"
+              ],
+              "options_kk": [
+                "мұғалім (a teacher)",
+                "жүргізуші (a driver)",
+                "студент",
+                "дәрігер"
+              ],
               "correct_index": 0,
-              "accepted": ["учитель", "teacher"]
+              "accepted": [
+                "учитель",
+                "teacher"
+              ],
+              "accepted_kk": [
+                "мұғалім",
+                "teacher"
+              ]
             },
             {
               "question_ru": "Сколько у Майка сестёр?",
-              "options": ["одна (one)", "две", "три", "ни одной"],
+              "question_kk": "Майктың неше әпке-қарындасы бар?",
+              "options": [
+                "одна (one)",
+                "две",
+                "три",
+                "ни одной"
+              ],
+              "options_kk": [
+                "біреу (one)",
+                "екеу",
+                "үшеу",
+                "бірде-біреу"
+              ],
               "correct_index": 0,
-              "accepted": ["одна", "one", "1"]
+              "accepted": [
+                "одна",
+                "one",
+                "1"
+              ],
+              "accepted_kk": [
+                "біреу",
+                "бір",
+                "one",
+                "1"
+              ]
             }
           ],
           "explain_ru": "His mother is a teacher (Его мама учитель). He has one sister (У него есть одна сестра).",
+          "explain_kk": "His mother is a teacher (Оның анасы мұғалім). He has one sister (Оның бір қарындасы бар).",
           "audio": null
         },
         {
@@ -378,10 +613,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «husband»?",
+          "prompt_kk": "«husband» сөзі нені білдіреді?",
           "question_text": "husband",
-          "options": ["муж", "жена", "брат", "дедушка"],
+          "options": [
+            "муж",
+            "жена",
+            "брат",
+            "дедушка"
+          ],
+          "options_kk": [
+            "күйеу",
+            "әйел",
+            "аға",
+            "ата"
+          ],
           "correct_index": 0,
           "explain_ru": "Husband — муж.",
+          "explain_kk": "Husband — күйеу.",
           "audio": "en/1-4/w10.mp3"
         },
         {
@@ -389,10 +637,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «daughter»:",
+          "prompt_kk": "«daughter» сөзінің аудармасын таңдаңыз:",
           "question_text": "daughter",
-          "options": ["дочь", "сын", "сестра", "мама"],
+          "options": [
+            "дочь",
+            "сын",
+            "сестра",
+            "мама"
+          ],
+          "options_kk": [
+            "қыз",
+            "ұл",
+            "әпке",
+            "ана"
+          ],
           "correct_index": 0,
           "explain_ru": "Daughter — дочь.",
+          "explain_kk": "Daughter — қыз.",
           "audio": "en/1-4/w09.mp3"
         },
         {
@@ -400,16 +661,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте рассказ и ответьте на вопрос:",
+          "prompt_kk": "Әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Hello! My name is Anna. My husband is Tom. We have a son and a daughter. My grandmother and grandfather live in England.",
           "questions": [
             {
               "question_ru": "Где живут бабушка и дедушка Анны?",
-              "options": ["в Англии (in England)", "в России", "в Германии", "в США"],
+              "question_kk": "Аннаның атасы мен әжесі қайда тұрады?",
+              "options": [
+                "в Англии (in England)",
+                "в России",
+                "в Германии",
+                "в США"
+              ],
+              "options_kk": [
+                "Англияда (in England)",
+                "Ресейде",
+                "Германияда",
+                "АҚШ-та"
+              ],
               "correct_index": 0,
-              "accepted": ["в Англии", "England"]
+              "accepted": [
+                "в Англии",
+                "England"
+              ],
+              "accepted_kk": [
+                "Англияда",
+                "England"
+              ]
             }
           ],
           "explain_ru": "My grandmother and grandfather live in England.",
+          "explain_kk": "My grandmother and grandfather live in England.",
           "audio": null
         },
         {
@@ -417,11 +699,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «родители»:",
+          "prompt_kk": "«ата-ана» сөзін есте сақтаңыз:",
           "target_text": "parents",
           "translation_ru": "родители",
+          "translation_kk": "ата-ана",
           "example_text": "My parents are Anna and Paul.",
           "example_ru": "Мои родители — Анна и Пол.",
+          "example_kk": "Менің ата-анам — Анна мен Пол.",
           "explain_ru": "Parents — мама и папа вместе (всегда с are во множественном числе).",
+          "explain_kk": "Parents — ана мен әке бірге (көпше түрде әрқашан are-мен қолданылады).",
           "audio": "en/1-4/w05.mp3"
         },
         {
@@ -429,10 +715,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «жена» по-английски?",
+          "prompt_kk": "Ағылшынша «әйел (жұбайы)» деп қалай айтады?",
           "question_text": "жена",
-          "options": ["wife", "sister", "mother", "daughter"],
+          "question_text_kk": "әйел (жұбайы)",
+          "options": [
+            "wife",
+            "sister",
+            "mother",
+            "daughter"
+          ],
           "correct_index": 0,
           "explain_ru": "Wife — жена.",
+          "explain_kk": "Wife — әйел (жұбайы).",
           "audio": null
         },
         {
@@ -440,6 +734,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «I have a big family»?",
+          "prompt_kk": "«I have a big family» нені білдіреді?",
           "question_text": "I have a big family.",
           "options": [
             "У меня большая семья.",
@@ -447,8 +742,15 @@
             "У меня есть старший брат.",
             "Мои родители из Англии."
           ],
+          "options_kk": [
+            "Менің үлкен отбасым бар.",
+            "Мен үлкен қалада тұрамын.",
+            "Менің үлкен ағам бар.",
+            "Менің ата-анам Англиядан."
+          ],
           "correct_index": 0,
           "explain_ru": "I have — у меня есть, a big family — большая семья.",
+          "explain_kk": "I have — менде бар, a big family — үлкен отбасы.",
           "audio": null
         },
         {
@@ -456,9 +758,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте поколения от старшего к младшему («дедушка → папа → сын»):",
-          "items_shuffled": ["son", "grandfather", "father"],
-          "correct_order": ["grandfather", "father", "son"],
+          "prompt_kk": "Ұрпақтарды үлкеннен кішіге қарай орналастырыңыз («ата → әке → ұл»):",
+          "items_shuffled": [
+            "son",
+            "grandfather",
+            "father"
+          ],
+          "correct_order": [
+            "grandfather",
+            "father",
+            "son"
+          ],
           "explain_ru": "Grandfather (дедушка) → father (папа) → son (сын).",
+          "explain_kk": "Grandfather (ата) → father (әке) → son (ұл).",
           "audio": null
         }
       ]

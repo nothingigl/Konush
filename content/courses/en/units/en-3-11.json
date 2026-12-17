@@ -5,6 +5,7 @@
   "order": 11,
   "slug": "3-11-talk-about-childhood",
   "title_ru": "Детство",
+  "title_kk": "Балалық шақ",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-3-11-w01",
       "text": "child",
       "ru": "ребёнок",
+      "kk": "бала",
       "audio": "en/3-11/w01.mp3"
     },
     {
       "id": "en-3-11-w02",
       "text": "toy",
       "ru": "игрушка",
+      "kk": "ойыншық",
       "audio": "en/3-11/w02.mp3"
     },
     {
       "id": "en-3-11-w03",
       "text": "kindergarten",
       "ru": "детский сад",
+      "kk": "балабақша",
       "audio": "en/3-11/w03.mp3"
     },
     {
       "id": "en-3-11-w04",
       "text": "cartoon",
       "ru": "мультфильм",
+      "kk": "мультфильм",
       "audio": "en/3-11/w04.mp3"
     },
     {
       "id": "en-3-11-w05",
       "text": "candy",
       "ru": "конфета",
+      "kk": "кәмпит",
       "audio": "en/3-11/w05.mp3"
     },
     {
       "id": "en-3-11-w06",
       "text": "ride a bike",
       "ru": "ездить на велосипеде",
+      "kk": "велосипед тебу",
       "audio": "en/3-11/w06.mp3"
     },
     {
       "id": "en-3-11-w07",
       "text": "swing",
       "ru": "качели",
+      "kk": "әткеншек",
       "audio": "en/3-11/w07.mp3"
     },
     {
       "id": "en-3-11-w08",
       "text": "school bag",
       "ru": "школьный портфель",
+      "kk": "мектеп сөмкесі",
       "audio": "en/3-11/w08.mp3"
     },
     {
       "id": "en-3-11-w09",
       "text": "nickname",
       "ru": "прозвище",
+      "kk": "лақап ат",
       "audio": "en/3-11/w09.mp3"
     },
     {
       "id": "en-3-11-w10",
       "text": "grow up",
       "ru": "вырасти",
+      "kk": "есею, өсу",
       "audio": "en/3-11/w10.mp3"
     },
     {
       "id": "en-3-11-w11",
       "text": "used to",
       "ru": "раньше (делал)",
+      "kk": "бұрын (істейтін едім)",
       "audio": "en/3-11/w11.mp3"
     },
     {
       "id": "en-3-11-w12",
       "text": "as a kid",
       "ru": "в детстве",
+      "kk": "бала кезімде",
       "audio": "en/3-11/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Когда я был ребёнком: расскажите о своём детстве:",
+          "prompt_kk": "Мен бала болғанда: балалық шағыңыз туралы айтыңыз:",
           "target_text": "When I was a child, I lived in a small town. I used to ride a bike and play on the swing. I liked cartoons.",
           "translation_ru": "Когда я был ребёнком, я жил в маленьком городке. Раньше я катался на велосипеде и играл на качелях. Я любил мультфильмы.",
+          "translation_kk": "Мен бала болғанда шағын қалашықта тұрдым. Бұрын велосипед теуіп, әткеншекте ойнайтынмын. Мультфильмдерді жақсы көрдім.",
           "explain_ru": "Конструкция used to + глагол описывает регулярные привычки в прошлом: used to ride a bike.",
+          "explain_kk": "used to + етістік құрылымы өткен шақтағы тұрақты әдеттерді білдіреді: used to ride a bike.",
           "audio": "en/3-11/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в детстве вы любили конфеты и свою любимую игрушку:",
+          "prompt_kk": "Бала кезіңізде кәмпит пен сүйікті ойыншығыңызды жақсы көргеніңізді айтыңыз:",
           "target_text": "As a kid, I loved candy and my favorite toy.",
           "translation_ru": "В детстве я любил конфеты и свою любимую игрушку.",
+          "translation_kk": "Бала кезімде мен кәмпит пен сүйікті ойыншығымды жақсы көрдім.",
           "explain_ru": "As a kid — в детстве; candy — конфета, конфеты; toy — игрушка.",
+          "explain_kk": "As a kid — бала кезде; candy — кәмпит; toy — ойыншық.",
           "audio": "en/3-11/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы ходили в детский сад с сестрой:",
+          "prompt_kk": "Қарындасыңызбен (әпкеңізбен) балабақшаға барғаныңызды айтыңыз:",
           "target_text": "I went to kindergarten with my sister.",
           "translation_ru": "Я ходил в детский сад со своей сестрой.",
+          "translation_kk": "Мен әпкеммен бірге балабақшаға бардым.",
           "explain_ru": "Went — прошедшая форма от go; kindergarten — детский сад.",
+          "explain_kk": "Went — go етістігінің өткен шағы; kindergarten — балабақша.",
           "audio": "en/3-11/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите свой школьный портфель:",
+          "prompt_kk": "Мектеп сөмкеңізді сипаттаңыз:",
           "target_text": "My school bag was blue and very big.",
           "translation_ru": "Мой школьный портфель был синим и очень большим.",
+          "translation_kk": "Менің мектеп сөмкем көк және өте үлкен болды.",
           "explain_ru": "School bag — школьный портфель; was — прошедшее время от is.",
+          "explain_kk": "School bag — мектеп сөмкесі; was — is етістігінің өткен шағы.",
           "audio": "en/3-11/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что у вас было смешное прозвище:",
+          "prompt_kk": "Күлкілі лақап атыңыз болғанын айтыңыз:",
           "target_text": "When I was a child, I had a funny nickname.",
           "translation_ru": "Когда я был ребёнком, у меня было смешное прозвище.",
+          "translation_kk": "Бала болғанда менің күлкілі лақап атым болды.",
           "explain_ru": "Had — прошедшее время от have; nickname — прозвище.",
+          "explain_kk": "Had — have етістігінің өткен шағы; nickname — лақап ат.",
           "audio": "en/3-11/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите собеседника, где он вырос:",
+          "prompt_kk": "Сұхбаттасыңыздан қайда өскенін сұраңыз:",
           "target_text": "Where did you grow up?",
           "translation_ru": "Где ты вырос?",
+          "translation_kk": "Сен қайда өстің?",
           "explain_ru": "В вопросе в Past Simple после did используется начальная форма глагола: did you grow up.",
+          "explain_kk": "Past Simple сұрағында did-тен кейін етістіктің бастапқы түрі қолданылады: did you grow up.",
           "audio": "en/3-11/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что раньше вы смотрели мультфильм каждое утро:",
+          "prompt_kk": "Бұрын күн сайын таңертең мультфильм көргеніңізді айтыңыз:",
           "target_text": "I used to watch a cartoon every morning.",
           "translation_ru": "Раньше я смотрел мультфильм каждое утро.",
+          "translation_kk": "Бұрын мен күн сайын таңертең мультфильм көретінмін.",
           "explain_ru": "Used to watch — раньше смотрел; cartoon — мультфильм.",
+          "explain_kk": "Used to watch — бұрын көретінмін; cartoon — мультфильм.",
           "audio": "en/3-11/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в детстве вы хотели быстро вырасти:",
+          "prompt_kk": "Бала кезіңізде тезірек өскіңіз келгенін айтыңыз:",
           "target_text": "As a kid, I wanted to grow up fast.",
           "translation_ru": "В детстве я хотел быстро вырасти.",
+          "translation_kk": "Бала кезімде мен тезірек өскім келді.",
           "explain_ru": "Grow up — вырасти; as a kid — в детстве.",
+          "explain_kk": "Grow up — өсу, есею; as a kid — бала кезде.",
           "audio": "en/3-11/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Маленький Том (1/2): прослушайте скрипт и ответьте, что любил Том:",
+          "prompt_kk": "Кішкентай Том (1/2): аудионы тыңдап, Томның нені жақсы көргенін таңдаңыз:",
           "transcript": "As a kid, Tom loved candy. He had a big toy car. His nickname was Little Tom.",
-          "options": ["конфеты", "рыбу", "суп", "овощи"],
+          "options": [
+            "конфеты",
+            "рыбу",
+            "суп",
+            "овощи"
+          ],
+          "options_kk": [
+            "кәмпитті",
+            "балықты",
+            "сорпаны",
+            "көкөністерді"
+          ],
           "correct_index": 0,
           "explain_ru": "Tom loved candy — Том любил конфеты.",
+          "explain_kk": "Tom loved candy — Том кәмпитті жақсы көрді.",
           "audio": "en/3-11/ls-01.mp3"
         },
         {
@@ -184,10 +234,17 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Маленький Том (2/2): какое прозвище было у Тома?",
+          "prompt_kk": "Кішкентай Том (2/2): Томның лақап аты қандай болды?",
           "transcript": "As a kid, Tom loved candy. He had a big toy car. His nickname was Little Tom.",
-          "options": ["Little Tom", "Big Tom", "Happy Tom", "Fast Tom"],
+          "options": [
+            "Little Tom",
+            "Big Tom",
+            "Happy Tom",
+            "Fast Tom"
+          ],
           "correct_index": 0,
           "explain_ru": "His nickname was Little Tom — Его прозвище было Маленький Том.",
+          "explain_kk": "His nickname was Little Tom — Оның лақап аты Little Tom (Кішкентай Том) болды.",
           "audio": "en/3-11/ls-02.mp3"
         },
         {
@@ -195,6 +252,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда ребёнок шёл каждое утро со школьным портфелем?",
+          "prompt_kk": "Бала күн сайын таңертең мектеп сөмкесімен қайда барды?",
           "transcript": "Every morning the child took his school bag and walked to kindergarten.",
           "options": [
             "в детский сад",
@@ -202,8 +260,15 @@
             "на пляж",
             "в ресторан"
           ],
+          "options_kk": [
+            "балабақшаға",
+            "әуежайға",
+            "жағажайға",
+            "мейрамханаға"
+          ],
           "correct_index": 0,
           "explain_ru": "Walked to kindergarten — шёл пешком в детский сад.",
+          "explain_kk": "Walked to kindergarten — балабақшаға жаяу барды.",
           "audio": "en/3-11/ls-03.mp3"
         },
         {
@@ -211,6 +276,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Эмма раньше делала в парке?",
+          "prompt_kk": "Эмма бұрын саябақта не істейтін еді?",
           "transcript": "Emma used to ride a bike in the park and play on the swing.",
           "options": [
             "каталась на велосипеде и качалась на качелях",
@@ -218,8 +284,15 @@
             "пела песни и танцевала",
             "смотрела мультфильмы и ела конфеты"
           ],
+          "options_kk": [
+            "велосипед теуіп, әткеншек тепті",
+            "көлде жүзіп, кітап оқыды",
+            "ән айтып, би биледі",
+            "мультфильм көріп, кәмпит жеді"
+          ],
           "correct_index": 0,
           "explain_ru": "Used to ride a bike and play on the swing — раньше каталась на велосипеде и играла на качелях.",
+          "explain_kk": "Used to ride a bike and play on the swing — бұрын велосипед теуіп, әткеншекте ойнайтын еді.",
           "audio": "en/3-11/ls-04.mp3"
         },
         {
@@ -227,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О чём спрашивают собеседника?",
+          "prompt_kk": "Сұхбаттастан не туралы сұрап тұр?",
           "transcript": "Did you grow up in this city? Yes, I lived here as a kid.",
           "options": [
             "вырос ли он в этом городе",
@@ -234,8 +308,15 @@
             "есть ли у него велосипед",
             "ходит ли он в кино"
           ],
+          "options_kk": [
+            "осы қалада өсті ме",
+            "кәмпитті жақсы көре ме",
+            "велосипеді бар ма",
+            "киноға бара ма"
+          ],
           "correct_index": 0,
           "explain_ru": "Did you grow up in this city? — Ты вырос в этом городе?",
+          "explain_kk": "Did you grow up in this city? — Сен осы қалада өстің бе?",
           "audio": "en/3-11/ls-05.mp3"
         },
         {
@@ -243,6 +324,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что делает младший брат?",
+          "prompt_kk": "Кіші інісі не істеп жатыр?",
           "transcript": "My little brother loves this funny cartoon and eats sweet candy.",
           "options": [
             "смотрит смешной мультфильм и ест сладкие конфеты",
@@ -250,8 +332,15 @@
             "катается на велосипеде в парке",
             "играет с новой игрушкой в комнате"
           ],
+          "options_kk": [
+            "күлкілі мультфильм көріп, тәтті кәмпит жеп отыр",
+            "мектеп сөмкесін жинап, балабақшаға бара жатыр",
+            "саябақта велосипед теуіп жүр",
+            "бөлмеде жаңа ойыншықпен ойнап отыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Funny cartoon — смешной мультфильм; sweet candy — сладкие конфеты.",
+          "explain_kk": "Funny cartoon — күлкілі мультфильм; sweet candy — тәтті кәмпит.",
           "audio": "en/3-11/ls-06.mp3"
         },
         {
@@ -259,6 +348,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что Кейт положила в школьный портфель?",
+          "prompt_kk": "Кейт мектеп сөмкесіне не салды?",
           "transcript": "Kate put her favorite toy and a notebook in her school bag.",
           "options": [
             "любимую игрушку и тетрадь",
@@ -266,8 +356,15 @@
             "яблоко и карту",
             "шапку и носки"
           ],
+          "options_kk": [
+            "сүйікті ойыншығы мен дәптерін",
+            "кәмпит пен бутербродты",
+            "алма мен картаны",
+            "бас киім мен шұлықты"
+          ],
           "correct_index": 0,
           "explain_ru": "Favorite toy and a notebook in her school bag — любимую игрушку и тетрадь в школьный портфель.",
+          "explain_kk": "Favorite toy and a notebook in her school bag — сүйікті ойыншығы мен дәптерін мектеп сөмкесіне салды.",
           "audio": "en/3-11/ls-07.mp3"
         },
         {
@@ -275,9 +372,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөз тіркесін ағылшынша жазыңыз:",
           "transcript": "I used to ride a bike.",
-          "accepted": ["I used to ride a bike."],
+          "accepted": [
+            "I used to ride a bike."
+          ],
           "explain_ru": "I used to ride a bike — Раньше я ездил на велосипеде.",
+          "explain_kk": "I used to ride a bike — Бұрын мен велосипед тебетінмін.",
           "audio": "en/3-11/ls-08.mp3"
         }
       ]
@@ -289,13 +390,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Прошедшее время: соедините глаголы с их формой в Past Simple:",
+          "prompt_kk": "Өткен шақ: етістіктерді Past Simple түрімен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "have", "right": "had" },
-            { "left": "live", "right": "lived" },
-            { "left": "love", "right": "loved" },
-            { "left": "play", "right": "played" }
+            {
+              "left": "have",
+              "right": "had"
+            },
+            {
+              "left": "live",
+              "right": "lived"
+            },
+            {
+              "left": "love",
+              "right": "loved"
+            },
+            {
+              "left": "play",
+              "right": "played"
+            }
           ],
           "explain_ru": "Have — неправильный глагол (had), а live, love и play образуют форму на -ed.",
+          "explain_kk": "Have — бұрыс етістік (had), ал live, love және play етістіктері -ed арқылы жасалады.",
           "audio": null
         },
         {
@@ -303,10 +418,22 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Раньше я ездил на велосипеде»:",
+          "prompt_kk": "Текшелер: «Бұрын мен велосипед тебетінмін» сөйлемін құрастырыңыз:",
           "source_text": "Раньше я ездил на велосипеде.",
-          "bank": ["used", "I", "bike", "to", "ride", "a"],
-          "accepted": ["I used to ride a bike"],
+          "source_text_kk": "Бұрын мен велосипед тебетінмін.",
+          "bank": [
+            "used",
+            "I",
+            "bike",
+            "to",
+            "ride",
+            "a"
+          ],
+          "accepted": [
+            "I used to ride a bike"
+          ],
           "explain_ru": "После I ставится used to, затем фраза ride a bike.",
+          "explain_kk": "I-дан кейін used to, содан соң ride a bike тіркесі қойылады.",
           "audio": null
         },
         {
@@ -314,9 +441,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: поставьте оба глагола в прошедшее время:",
+          "prompt_kk": "Қатені түзетіңіз: екі етістікті де өткен шаққа қойыңыз:",
           "buggy_text": "I like cartoons when I am a child.",
-          "accepted": ["I liked cartoons when I was a child."],
+          "accepted": [
+            "I liked cartoons when I was a child."
+          ],
           "explain_ru": "Рассказывая о детстве, используем Past Simple: like → liked, am → was.",
+          "explain_kk": "Балалық шақ туралы айтқанда Past Simple қолданамыз: like → liked, am → was.",
           "audio": null
         },
         {
@@ -324,13 +455,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова о детстве с переводом:",
+          "prompt_kk": "Балалық шаққа қатысты сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "kindergarten", "right": "детский сад" },
-            { "left": "school bag", "right": "школьный портфель" },
-            { "left": "nickname", "right": "прозвище" },
-            { "left": "swing", "right": "качели" }
+            {
+              "left": "kindergarten",
+              "right": "детский сад"
+            },
+            {
+              "left": "school bag",
+              "right": "школьный портфель"
+            },
+            {
+              "left": "nickname",
+              "right": "прозвище"
+            },
+            {
+              "left": "swing",
+              "right": "качели"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "kindergarten",
+              "right": "балабақша"
+            },
+            {
+              "left": "school bag",
+              "right": "мектеп сөмкесі"
+            },
+            {
+              "left": "nickname",
+              "right": "лақап ат"
+            },
+            {
+              "left": "swing",
+              "right": "әткеншек"
+            }
           ],
           "explain_ru": "Kindergarten — детский сад, school bag — школьный портфель, nickname — прозвище, swing — качели.",
+          "explain_kk": "Kindergarten — балабақша, school bag — мектеп сөмкесі, nickname — лақап ат, swing — әткеншек.",
           "audio": null
         },
         {
@@ -338,13 +501,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините фразы и слова с переводом:",
+          "prompt_kk": "Тіркестер мен сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "grow up", "right": "вырасти" },
-            { "left": "as a kid", "right": "в детстве" },
-            { "left": "candy", "right": "конфета" },
-            { "left": "toy", "right": "игрушка" }
+            {
+              "left": "grow up",
+              "right": "вырасти"
+            },
+            {
+              "left": "as a kid",
+              "right": "в детстве"
+            },
+            {
+              "left": "candy",
+              "right": "конфета"
+            },
+            {
+              "left": "toy",
+              "right": "игрушка"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "grow up",
+              "right": "есею, өсу"
+            },
+            {
+              "left": "as a kid",
+              "right": "бала кезімде"
+            },
+            {
+              "left": "candy",
+              "right": "кәмпит"
+            },
+            {
+              "left": "toy",
+              "right": "ойыншық"
+            }
           ],
           "explain_ru": "Grow up — вырасти, as a kid — в детстве, candy — конфета, toy — игрушка.",
+          "explain_kk": "Grow up — өсу, есею, as a kid — бала кезде, candy — кәмпит, toy — ойыншық.",
           "audio": null
         },
         {
@@ -352,10 +547,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите вопрос «Где ты вырос?»:",
+          "prompt_kk": "«Сен қайда өстің?» сұрағын құрастырыңыз:",
           "source_text": "Где ты вырос?",
-          "bank": ["did", "grow", "where", "up", "you"],
-          "accepted": ["Where did you grow up"],
+          "source_text_kk": "Сен қайда өстің?",
+          "bank": [
+            "did",
+            "grow",
+            "where",
+            "up",
+            "you"
+          ],
+          "accepted": [
+            "Where did you grow up"
+          ],
           "explain_ru": "Вопросительное слово (Where) + did + подлежащее (you) + grow up.",
+          "explain_kk": "Сұраулы сөз (Where) + did + бастауыш (you) + grow up.",
           "audio": null
         },
         {
@@ -363,9 +569,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку после конструкции used to:",
+          "prompt_kk": "used to құрылымынан кейінгі қатені түзетіңіз:",
           "buggy_text": "He used to rode a bike.",
-          "accepted": ["He used to ride a bike."],
+          "accepted": [
+            "He used to ride a bike."
+          ],
           "explain_ru": "После used to всегда идёт начальная форма глагола: ride, а не rode.",
+          "explain_kk": "used to-дан кейін әрқашан етістіктің бастапқы түрі келеді: ride (rode емес).",
           "audio": null
         },
         {
@@ -373,9 +583,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски слово «ребёнок»:",
+          "prompt_kk": "«Бала» сөзін ағылшынша жазыңыз:",
           "source_text": "ребёнок",
-          "accepted": ["child"],
+          "source_text_kk": "бала",
+          "accepted": [
+            "child"
+          ],
           "explain_ru": "Child — ребёнок.",
+          "explain_kk": "Child — бала.",
           "audio": null
         }
       ]
@@ -387,27 +602,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Анна выросла в деревне: прочитайте текст (village — «деревня», grew up — «выросла») и ответьте на вопросы:",
+          "prompt_kk": "Анна ауылда өсті: мәтінді оқып (village — «ауыл», grew up — «өсті»), сұрақтарға жауап беріңіз:",
           "passage": "Anna grew up in a village. As a kid, she had a small garden and a swing. She went to kindergarten with her best friend.",
           "questions": [
             {
               "question_ru": "Где выросла Анна?",
-              "options": ["в деревне", "в большом городе", "на острове", "в горах"],
+              "question_kk": "Анна қайда өсті?",
+              "options": [
+                "в деревне",
+                "в большом городе",
+                "на острове",
+                "в горах"
+              ],
+              "options_kk": [
+                "ауылда",
+                "үлкен қалада",
+                "аралда",
+                "тауда"
+              ],
               "correct_index": 0,
-              "accepted": ["в деревне", "in a village"]
+              "accepted": [
+                "в деревне",
+                "in a village"
+              ],
+              "accepted_kk": [
+                "ауылда",
+                "in a village"
+              ]
             },
             {
               "question_ru": "Что у неё было в детстве?",
+              "question_kk": "Оның бала кезінде несі болды?",
               "options": [
                 "маленький сад и качели",
                 "большая машина и велосипед",
                 "школьный портфель и конфеты",
                 "собака и кошка"
               ],
+              "options_kk": [
+                "шағын бақ пен әткеншек",
+                "үлкен көлік пен велосипед",
+                "мектеп сөмкесі мен кәмпит",
+                "ит пен мысық"
+              ],
               "correct_index": 0,
-              "accepted": ["маленький сад и качели", "a small garden and a swing"]
+              "accepted": [
+                "маленький сад и качели",
+                "a small garden and a swing"
+              ],
+              "accepted_kk": [
+                "шағын бақ пен әткеншек",
+                "a small garden and a swing"
+              ]
             }
           ],
           "explain_ru": "In a village — в деревне; a small garden and a swing — маленький сад и качели.",
+          "explain_kk": "In a village — ауылда; a small garden and a swing — шағын бақ пен әткеншек.",
           "audio": null
         },
         {
@@ -415,10 +665,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод выражения «school bag»:",
+          "prompt_kk": "«school bag» тіркесінің аудармасын таңдаңыз:",
           "question_text": "school bag",
-          "options": ["школьный портфель", "детский сад", "игрушка", "качели"],
+          "options": [
+            "школьный портфель",
+            "детский сад",
+            "игрушка",
+            "качели"
+          ],
+          "options_kk": [
+            "мектеп сөмкесі",
+            "балабақша",
+            "ойыншық",
+            "әткеншек"
+          ],
           "correct_index": 0,
           "explain_ru": "School bag — школьный портфель.",
+          "explain_kk": "School bag — мектеп сөмкесі.",
           "audio": null
         },
         {
@@ -426,10 +689,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «nickname»:",
+          "prompt_kk": "«nickname» сөзінің аудармасын таңдаңыз:",
           "question_text": "nickname",
-          "options": ["прозвище", "фамилия", "адрес", "мультфильм"],
+          "options": [
+            "прозвище",
+            "фамилия",
+            "адрес",
+            "мультфильм"
+          ],
+          "options_kk": [
+            "лақап ат",
+            "тегі",
+            "мекенжай",
+            "мультфильм"
+          ],
           "correct_index": 0,
           "explain_ru": "Nickname — прозвище.",
+          "explain_kk": "Nickname — лақап ат.",
           "audio": null
         },
         {
@@ -437,10 +713,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод фразового глагола «grow up»:",
+          "prompt_kk": "«grow up» фразалық етістігінің аудармасын таңдаңыз:",
           "question_text": "grow up",
-          "options": ["вырасти", "просыпаться", "ездить на велосипеде", "переезжать"],
+          "options": [
+            "вырасти",
+            "просыпаться",
+            "ездить на велосипеде",
+            "переезжать"
+          ],
+          "options_kk": [
+            "есею, өсу",
+            "ояну",
+            "велосипед тебу",
+            "көшу"
+          ],
           "correct_index": 0,
           "explain_ru": "Grow up — вырасти.",
+          "explain_kk": "Grow up — өсу, есею.",
           "audio": null
         },
         {
@@ -448,10 +737,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «cartoon»:",
+          "prompt_kk": "«cartoon» сөзінің аудармасын таңдаңыз:",
           "question_text": "cartoon",
-          "options": ["мультфильм", "конфета", "игрушка", "ребёнок"],
+          "options": [
+            "мультфильм",
+            "конфета",
+            "игрушка",
+            "ребёнок"
+          ],
+          "options_kk": [
+            "мультфильм",
+            "кәмпит",
+            "ойыншық",
+            "бала"
+          ],
           "correct_index": 0,
           "explain_ru": "Cartoon — мультфильм.",
+          "explain_kk": "Cartoon — мультфильм.",
           "audio": null
         },
         {
@@ -459,10 +761,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «candy»:",
+          "prompt_kk": "«candy» сөзінің аудармасын таңдаңыз:",
           "question_text": "candy",
-          "options": ["конфета", "торт", "бутерброд", "качели"],
+          "options": [
+            "конфета",
+            "торт",
+            "бутерброд",
+            "качели"
+          ],
+          "options_kk": [
+            "кәмпит",
+            "торт",
+            "бутерброд",
+            "әткеншек"
+          ],
           "correct_index": 0,
           "explain_ru": "Candy — конфета.",
+          "explain_kk": "Candy — кәмпит.",
           "audio": null
         },
         {
@@ -470,9 +785,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не относится к детским играм и развлечениям):",
-          "items": ["toy", "swing", "cartoon", "passport"],
+          "prompt_kk": "Артық сөзді табыңыз (балалар ойындары мен ермектеріне қатысы жоқ):",
+          "items": [
+            "toy",
+            "swing",
+            "cartoon",
+            "passport"
+          ],
           "odd_index": 3,
           "explain_ru": "Passport — «паспорт» (документ для поездок), а toy, swing и cartoon связаны с детством.",
+          "explain_kk": "Passport — «төлқұжат» (саяхат құжаты), ал toy, swing және cartoon балалық шаққа қатысты.",
           "audio": null
         },
         {
@@ -480,24 +802,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ о Максе и ответьте на вопрос:",
+          "prompt_kk": "Макс туралы қысқа әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Max was a happy child. He had a funny nickname at kindergarten. After class he took his toy car from his school bag and went outside to ride a bike.",
           "questions": [
             {
               "question_ru": "Что Макс делал после занятий?",
+              "question_kk": "Макс сабақтан кейін не істеді?",
               "options": [
                 "доставал игрушечную машину и шёл кататься на велосипеде",
                 "ел конфеты и смотрел мультфильмы дома",
                 "гулял с собакой у озера",
                 "делал домашнее задание в библиотеке"
               ],
+              "options_kk": [
+                "ойыншық көлігін алып, велосипед тебуге шықты",
+                "үйде кәмпит жеп, мультфильм көрді",
+                "көл жағасында итпен серуендеді",
+                "кітапханада үй тапсырмасын орындады"
+              ],
               "correct_index": 0,
               "accepted": [
                 "доставал игрушечную машину и шёл кататься на велосипеде",
+                "ride a bike"
+              ],
+              "accepted_kk": [
+                "ойыншық көлігін алып, велосипед тебуге шықты",
                 "ride a bike"
               ]
             }
           ],
           "explain_ru": "Took his toy car from his school bag and went outside to ride a bike — достал игрушечную машину из портфеля и пошёл на улицу кататься на велосипеде.",
+          "explain_kk": "Took his toy car from his school bag and went outside to ride a bike — мектеп сөмкесінен ойыншық көлігін алып, далаға велосипед тебуге шықты.",
           "audio": null
         }
       ]

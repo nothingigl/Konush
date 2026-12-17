@@ -5,6 +5,7 @@
   "order": 2,
   "slug": "1-2-say-where-you-are-from",
   "title_ru": "Откуда вы",
+  "title_kk": "Қайдан екеніңізді айтыңыз",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-1-2-w01",
       "text": "I am",
       "ru": "я (есть)",
+      "kk": "мен (боламын)",
       "audio": "en/1-2/w01.mp3"
     },
     {
       "id": "en-1-2-w02",
       "text": "from",
       "ru": "из, от",
+      "kk": "-дан/-ден (қайдан)",
       "audio": "en/1-2/w02.mp3"
     },
     {
       "id": "en-1-2-w03",
       "text": "country",
       "ru": "страна",
+      "kk": "ел",
       "audio": "en/1-2/w03.mp3"
     },
     {
       "id": "en-1-2-w04",
       "text": "city",
       "ru": "город",
+      "kk": "қала",
       "audio": "en/1-2/w04.mp3"
     },
     {
       "id": "en-1-2-w05",
       "text": "Russia",
       "ru": "Россия",
+      "kk": "Ресей",
       "audio": "en/1-2/w05.mp3"
     },
     {
       "id": "en-1-2-w06",
       "text": "Kazakhstan",
       "ru": "Казахстан",
+      "kk": "Қазақстан",
       "audio": "en/1-2/w06.mp3"
     },
     {
       "id": "en-1-2-w07",
       "text": "Turkey",
       "ru": "Турция",
+      "kk": "Түркия",
       "audio": "en/1-2/w07.mp3"
     },
     {
       "id": "en-1-2-w08",
       "text": "Germany",
       "ru": "Германия",
+      "kk": "Германия",
       "audio": "en/1-2/w08.mp3"
     },
     {
       "id": "en-1-2-w09",
       "text": "England",
       "ru": "Англия",
+      "kk": "Англия",
       "audio": "en/1-2/w09.mp3"
     },
     {
       "id": "en-1-2-w10",
       "text": "the USA",
       "ru": "США",
+      "kk": "АҚШ",
       "audio": "en/1-2/w10.mp3"
     },
     {
       "id": "en-1-2-w11",
       "text": "live",
       "ru": "жить",
+      "kk": "тұру, өмір сүру",
       "audio": "en/1-2/w11.mp3"
     },
     {
       "id": "en-1-2-w12",
       "text": "where",
       "ru": "где, откуда",
+      "kk": "қайда, қайдан",
       "audio": "en/1-2/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Паспортный контроль (1/3): ответьте вслух на вопрос «Откуда вы?»:",
+          "prompt_kk": "Паспорттық бақылау (1/3): «Қайдансыз?» сұрағына дауыстап жауап беріңіз:",
           "target_text": "Where are you from? — I am from Kazakhstan.",
           "translation_ru": "Откуда вы? — Я из Казахстана.",
+          "translation_kk": "Қайдансыз? — Мен Қазақстаннанмын.",
           "explain_ru": "В английском нельзя опускать глагол-связку am: I am from Kazakhstan.",
+          "explain_kk": "Ағылшын тілінде am көмекші етістігін түсіріп тастауға болмайды: I am from Kazakhstan.",
           "audio": "en/1-2/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Паспортный контроль (2/3): повторите с тремя другими странами:",
+          "prompt_kk": "Паспорттық бақылау (2/3): басқа үш елмен қайталаңыз:",
           "target_text": "I am from Russia. I am from Turkey. I am from Germany.",
           "translation_ru": "Я из России. Я из Турции. Я из Германии.",
+          "translation_kk": "Мен Ресейденмін. Мен Түркияданмын. Мен Германияданмын.",
           "explain_ru": "Названия стран в английском всегда пишутся с заглавной буквы.",
+          "explain_kk": "Ағылшын тілінде ел атаулары әрқашан бас әріппен жазылады.",
           "audio": "en/1-2/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Паспортный контроль (3/3): повторите с Англией и США:",
+          "prompt_kk": "Паспорттық бақылау (3/3): Англия және АҚШ-пен қайталаңыз:",
           "target_text": "I am from England. I am from the USA.",
           "translation_ru": "Я из Англии. Я из США.",
+          "translation_kk": "Мен Англияданмын. Мен АҚШ-танмын.",
           "explain_ru": "С аббревиатурой the USA всегда ставится определённый артикль the.",
+          "explain_kk": "the USA аббревиатурасымен әрқашан the белгілі артиклі қойылады.",
           "audio": "en/1-2/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, где вы живёте:",
+          "prompt_kk": "Қайда тұратыныңызды айтыңыз:",
           "target_text": "I live in a big city.",
           "translation_ru": "Я живу в большом городе.",
+          "translation_kk": "Мен үлкен қалада тұрамын.",
           "explain_ru": "Live — жить, city — город (big — большой).",
+          "explain_kk": "Live — тұру, city — қала (big — үлкен).",
           "audio": "en/1-2/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух фразу про страну и город:",
+          "prompt_kk": "Ел мен қала туралы сөйлемді дауыстап айтыңыз:",
           "target_text": "Turkey is a country. Istanbul is a city.",
           "translation_ru": "Турция — это страна. Стамбул — это город.",
+          "translation_kk": "Түркия — ел. Ыстанбұл — қала.",
           "explain_ru": "Country — страна, city — город.",
+          "explain_kk": "Country — ел, city — қала.",
           "audio": "en/1-2/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите, откуда собеседник, и скажите, где живёте:",
+          "prompt_kk": "Әңгімелесушінің қайдан екенін сұрап, өзіңіздің қайда тұратыныңызды айтыңыз:",
           "target_text": "Hello! Where are you from? I live in Kazakhstan.",
           "translation_ru": "Привет! Откуда вы? Я живу в Казахстане.",
+          "translation_kk": "Сәлем! Қайдансыз? Мен Қазақстанда тұрамын.",
           "explain_ru": "Where — где / откуда, live in — жить в.",
+          "explain_kk": "Where — қайда / қайдан, live in — ...-да/-де тұру.",
           "audio": "en/1-2/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите вслух, что вы из Германии, но живёте в России:",
+          "prompt_kk": "Германиядан екеніңізді, бірақ Ресейде тұратыныңызды дауыстап айтыңыз:",
           "target_text": "I am from Germany. I live in Russia.",
           "translation_ru": "Я из Германии. Я живу в России.",
+          "translation_kk": "Мен Германияданмын. Мен Ресейде тұрамын.",
           "explain_ru": "Предлог from означает «из» (откуда родом), in — «в» (где живёте).",
+          "explain_kk": "from предлогы «қайдан» (туған жер), ал in — «қайда» (тұратын жер) мағынасын білдіреді.",
           "audio": "en/1-2/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите прощание после знакомства:",
+          "prompt_kk": "Танысқаннан кейінгі қоштасуды айтыңыз:",
           "target_text": "I am from the USA. Thank you! Goodbye!",
           "translation_ru": "Я из США. Спасибо! До свидания!",
+          "translation_kk": "Мен АҚШ-танмын. Рахмет! Сау болыңыз!",
           "explain_ru": "Повторяем вежливые слова из юнита 1.1.",
+          "explain_kk": "1.1 бөліміндегі сыпайы сөздерді қайталаймыз.",
           "audio": "en/1-2/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Откуда они? (1/2). Прослушайте аудио: кто из Турции?",
+          "prompt_kk": "Олар қайдан? (1/2). Аудионы тыңдаңыз: кім Түркиядан?",
           "transcript": "Anna is from Germany. Ali is from Turkey. I live in Russia.",
-          "options": ["Али (Ali)", "Анна (Anna)", "Говорящий", "Том"],
+          "options": [
+            "Али (Ali)",
+            "Анна (Anna)",
+            "Говорящий",
+            "Том"
+          ],
+          "options_kk": [
+            "Әли (Ali)",
+            "Анна (Anna)",
+            "Сөйлеуші",
+            "Том"
+          ],
           "correct_index": 0,
           "explain_ru": "Ali is from Turkey — Али из Турции.",
+          "explain_kk": "Ali is from Turkey — Әли Түркиядан.",
           "audio": "en/1-2/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Откуда они? (2/2). Прослушайте тот же скрипт: где живёт говорящий?",
+          "prompt_kk": "Олар қайдан? (2/2). Сол жазбаны тыңдаңыз: сөйлеуші қайда тұрады?",
           "transcript": "Anna is from Germany. Ali is from Turkey. I live in Russia.",
-          "options": ["в России (in Russia)", "в Германии", "в Турции", "в Англии"],
+          "options": [
+            "в России (in Russia)",
+            "в Германии",
+            "в Турции",
+            "в Англии"
+          ],
+          "options_kk": [
+            "Ресейде (in Russia)",
+            "Германияда",
+            "Түркияда",
+            "Англияда"
+          ],
           "correct_index": 0,
           "explain_ru": "I live in Russia — Я живу в России.",
+          "explain_kk": "I live in Russia — Мен Ресейде тұрамын.",
           "audio": "en/1-2/ls-01.mp3"
         },
         {
@@ -195,9 +258,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «страна»:",
+          "prompt_kk": "Тыңдап, «ел» сөзін ағылшынша жазыңыз:",
           "transcript": "country",
-          "accepted": ["country"],
+          "accepted": [
+            "country"
+          ],
           "explain_ru": "Country — страна.",
+          "explain_kk": "Country — ел.",
           "audio": "en/1-2/w03.mp3"
         },
         {
@@ -205,9 +272,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «город»:",
+          "prompt_kk": "Тыңдап, «қала» сөзін ағылшынша жазыңыз:",
           "transcript": "city",
-          "accepted": ["city"],
+          "accepted": [
+            "city"
+          ],
           "explain_ru": "City — город.",
+          "explain_kk": "City — қала.",
           "audio": "en/1-2/w04.mp3"
         },
         {
@@ -215,10 +286,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Откуда говорящий в этой записи?",
+          "prompt_kk": "Бұл жазбадағы сөйлеуші қайдан?",
           "transcript": "Where are you from? — I am from Kazakhstan.",
-          "options": ["из Казахстана", "из США", "из Англии", "из Германии"],
+          "options": [
+            "из Казахстана",
+            "из США",
+            "из Англии",
+            "из Германии"
+          ],
+          "options_kk": [
+            "Қазақстаннан",
+            "АҚШ-тан",
+            "Англиядан",
+            "Германиядан"
+          ],
           "correct_index": 0,
           "explain_ru": "I am from Kazakhstan — Я из Казахстана.",
+          "explain_kk": "I am from Kazakhstan — Мен Қазақстаннанмын.",
           "audio": "en/1-2/sp-01.mp3"
         },
         {
@@ -226,9 +310,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски глагол «жить»:",
+          "prompt_kk": "Тыңдап, «тұру» етістігін ағылшынша жазыңыз:",
           "transcript": "live",
-          "accepted": ["live"],
+          "accepted": [
+            "live"
+          ],
           "explain_ru": "Live — жить.",
+          "explain_kk": "Live — тұру.",
           "audio": "en/1-2/w11.mp3"
         },
         {
@@ -236,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите по-английски слово «где / откуда»:",
+          "prompt_kk": "Тыңдап, «қайда / қайдан» сөзін ағылшынша жазыңыз:",
           "transcript": "where",
-          "accepted": ["where"],
+          "accepted": [
+            "where"
+          ],
           "explain_ru": "Where — где / откуда.",
+          "explain_kk": "Where — қайда / қайдан.",
           "audio": "en/1-2/w12.mp3"
         },
         {
@@ -246,6 +338,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие две страны назвал диктор?",
+          "prompt_kk": "Диктор қай екі елді атады?",
           "transcript": "I am from England. I am from the USA.",
           "options": [
             "Англия и США",
@@ -253,8 +346,15 @@
             "Турция и Германия",
             "Англия и Россия"
           ],
+          "options_kk": [
+            "Англия және АҚШ",
+            "Ресей және Қазақстан",
+            "Түркия және Германия",
+            "Англия және Ресей"
+          ],
           "correct_index": 0,
           "explain_ru": "England — Англия, the USA — США.",
+          "explain_kk": "England — Англия, the USA — АҚШ.",
           "audio": "en/1-2/sp-03.mp3"
         }
       ]
@@ -266,10 +366,20 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Я из Турции»",
+          "prompt_kk": "Текшелер: «Мен Түркияданмын» сөйлемін құрастырыңыз",
           "source_text": "Я из Турции.",
-          "bank": ["from", "I", "am", "Turkey"],
-          "accepted": ["I am from Turkey"],
+          "source_text_kk": "Мен Түркияданмын.",
+          "bank": [
+            "from",
+            "I",
+            "am",
+            "Turkey"
+          ],
+          "accepted": [
+            "I am from Turkey"
+          ],
           "explain_ru": "Порядок слов: подлежащее (I) + глагол (am) + предлог (from) + страна (Turkey).",
+          "explain_kk": "Сөз тәртібі: бастауыш (I) + етістік (am) + предлог (from) + ел (Turkey).",
           "audio": null
         },
         {
@@ -277,9 +387,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: добавьте пропущенный глагол-связку в предложении «Я из Англии»",
+          "prompt_kk": "Қатені түзетіңіз: «Мен Англияданмын» сөйлеміне түсіп қалған көмекші етістікті қосыңыз",
           "buggy_text": "I from England",
-          "accepted": ["I am from England."],
+          "accepted": [
+            "I am from England."
+          ],
           "explain_ru": "В английском предложении обязательно нужен глагол am после I: I am from England.",
+          "explain_kk": "Ағылшын сөйлемінде I-дан кейін міндетті түрде am етістігі керек: I am from England.",
           "audio": null
         },
         {
@@ -287,9 +401,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши пропущенный глагол: «Where ___ you from?» («Откуда вы?»)",
+          "prompt_kk": "Түсіп қалған етістікті жазыңыз: «Where ___ you from?» («Қайдансыз?»)",
           "source_text": "Where ___ you from?",
-          "accepted": ["are"],
+          "accepted": [
+            "are"
+          ],
           "explain_ru": "С местоимением you используется форма глагола to be — are: Where are you from?",
+          "explain_kk": "you есімдігімен to be етістігінің are формасы қолданылады: Where are you from?",
           "audio": null
         },
         {
@@ -297,13 +415,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините названия стран с переводом",
+          "prompt_kk": "Ел атауларын аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "Russia", "right": "Россия" },
-            { "left": "Kazakhstan", "right": "Казахстан" },
-            { "left": "Turkey", "right": "Турция" },
-            { "left": "Germany", "right": "Германия" }
+            {
+              "left": "Russia",
+              "right": "Россия"
+            },
+            {
+              "left": "Kazakhstan",
+              "right": "Казахстан"
+            },
+            {
+              "left": "Turkey",
+              "right": "Турция"
+            },
+            {
+              "left": "Germany",
+              "right": "Германия"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "Russia",
+              "right": "Ресей"
+            },
+            {
+              "left": "Kazakhstan",
+              "right": "Қазақстан"
+            },
+            {
+              "left": "Turkey",
+              "right": "Түркия"
+            },
+            {
+              "left": "Germany",
+              "right": "Германия"
+            }
           ],
           "explain_ru": "Russia, Kazakhstan, Turkey, Germany.",
+          "explain_kk": "Russia, Kazakhstan, Turkey, Germany.",
           "audio": null
         },
         {
@@ -311,13 +461,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз",
           "pairs": [
-            { "left": "country", "right": "страна" },
-            { "left": "city", "right": "город" },
-            { "left": "live", "right": "жить" },
-            { "left": "where", "right": "где, откуда" }
+            {
+              "left": "country",
+              "right": "страна"
+            },
+            {
+              "left": "city",
+              "right": "город"
+            },
+            {
+              "left": "live",
+              "right": "жить"
+            },
+            {
+              "left": "where",
+              "right": "где, откуда"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "country",
+              "right": "ел"
+            },
+            {
+              "left": "city",
+              "right": "қала"
+            },
+            {
+              "left": "live",
+              "right": "тұру"
+            },
+            {
+              "left": "where",
+              "right": "қайда, қайдан"
+            }
           ],
           "explain_ru": "Country — страна, city — город, live — жить, where — где/откуда.",
+          "explain_kk": "Country — ел, city — қала, live — тұру, where — қайда/қайдан.",
           "audio": null
         },
         {
@@ -325,9 +507,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-английски: «Я из США» (не забудьте артикль the)",
+          "prompt_kk": "Ағылшынша жазыңыз: «Мен АҚШ-танмын» (the артиклін ұмытпаңыз)",
           "source_text": "Я из США.",
-          "accepted": ["I am from the USA."],
+          "source_text_kk": "Мен АҚШ-танмын.",
+          "accepted": [
+            "I am from the USA."
+          ],
           "explain_ru": "Перед USA ставится артикль the: I am from the USA.",
+          "explain_kk": "USA алдында the артиклі қойылады: I am from the USA.",
           "audio": null
         },
         {
@@ -335,10 +522,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я живу в Германии»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Мен Германияда тұрамын»",
           "source_text": "Я живу в Германии.",
-          "bank": ["in", "live", "I", "Germany"],
-          "accepted": ["I live in Germany"],
+          "source_text_kk": "Мен Германияда тұрамын.",
+          "bank": [
+            "in",
+            "live",
+            "I",
+            "Germany"
+          ],
+          "accepted": [
+            "I live in Germany"
+          ],
           "explain_ru": "I live in Germany — Я живу в Германии.",
+          "explain_kk": "I live in Germany — Мен Германияда тұрамын.",
           "audio": null
         },
         {
@@ -346,9 +543,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не название страны):",
-          "items": ["Russia", "England", "Turkey", "city"],
+          "prompt_kk": "Артық сөзді табыңыз (ел атауы емес):",
+          "items": [
+            "Russia",
+            "England",
+            "Turkey",
+            "city"
+          ],
           "odd_index": 3,
           "explain_ru": "City — «город», а Russia, England и Turkey — названия стран.",
+          "explain_kk": "City — «қала», ал Russia, England және Turkey — ел атаулары.",
           "audio": null
         }
       ]
@@ -360,22 +564,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Карточка. Прочитайте текст и ответьте на два вопроса (big — большой):",
+          "prompt_kk": "Карточка. Мәтінді оқып, екі сұраққа жауап беріңіз (big — үлкен):",
           "passage": "Hello! My name is Tom. I am from England. I live in a big city.",
           "questions": [
             {
               "question_ru": "Откуда Том?",
-              "options": ["из Англии (England)", "из Турции", "из Германии", "из США"],
+              "question_kk": "Том қайдан?",
+              "options": [
+                "из Англии (England)",
+                "из Турции",
+                "из Германии",
+                "из США"
+              ],
+              "options_kk": [
+                "Англиядан (England)",
+                "Түркиядан",
+                "Германиядан",
+                "АҚШ-тан"
+              ],
               "correct_index": 0,
-              "accepted": ["из Англии", "England"]
+              "accepted": [
+                "из Англии",
+                "England"
+              ],
+              "accepted_kk": [
+                "Англиядан",
+                "England"
+              ]
             },
             {
               "question_ru": "Где он живёт?",
-              "options": ["в большом городе (in a big city)", "в деревне", "в Казахстане", "в России"],
+              "question_kk": "Ол қайда тұрады?",
+              "options": [
+                "в большом городе (in a big city)",
+                "в деревне",
+                "в Казахстане",
+                "в России"
+              ],
+              "options_kk": [
+                "үлкен қалада (in a big city)",
+                "ауылда",
+                "Қазақстанда",
+                "Ресейде"
+              ],
               "correct_index": 0,
-              "accepted": ["в большом городе", "in a big city"]
+              "accepted": [
+                "в большом городе",
+                "in a big city"
+              ],
+              "accepted_kk": [
+                "үлкен қалада",
+                "in a big city"
+              ]
             }
           ],
           "explain_ru": "I am from England (Я из Англии). I live in a big city (Я живу в большом городе).",
+          "explain_kk": "I am from England (Мен Англияданмын). I live in a big city (Мен үлкен қалада тұрамын).",
           "audio": null
         },
         {
@@ -383,10 +627,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какая страна пишется с артиклем «the»?",
+          "prompt_kk": "Қай ел атауы «the» артиклімен жазылады?",
           "question_text": "I am from ___.",
-          "options": ["the USA", "the Russia", "the Turkey", "the Germany"],
+          "options": [
+            "the USA",
+            "the Russia",
+            "the Turkey",
+            "the Germany"
+          ],
           "correct_index": 0,
           "explain_ru": "Обычные названия стран идут без артикля, но с the USA артикль обязателен.",
+          "explain_kk": "Қарапайым ел атаулары артикльсіз келеді, бірақ the USA үшін артикль міндетті.",
           "audio": null
         },
         {
@@ -394,10 +645,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «from»:",
+          "prompt_kk": "«from» сөзінің аудармасын таңдаңыз:",
           "question_text": "from",
-          "options": ["из, от", "жить", "город", "страна"],
+          "options": [
+            "из, от",
+            "жить",
+            "город",
+            "страна"
+          ],
+          "options_kk": [
+            "-дан, -ден (қайдан)",
+            "тұру",
+            "қала",
+            "ел"
+          ],
           "correct_index": 0,
           "explain_ru": "From — предлог «из, от» (I am from Kazakhstan).",
+          "explain_kk": "From — «қайдан» мағынасындағы предлог (I am from Kazakhstan).",
           "audio": "en/1-2/w02.mp3"
         },
         {
@@ -405,16 +669,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте анкету и ответьте на вопрос:",
+          "prompt_kk": "Сауалнаманы оқып, сұраққа жауап беріңіз:",
           "passage": "Good morning! I am from Kazakhstan. Kazakhstan is a big country. Now I live in Turkey.",
           "questions": [
             {
               "question_ru": "Где сейчас живёт автор?",
-              "options": ["в Турции (in Turkey)", "в Казахстане", "в Англии", "в Германии"],
+              "question_kk": "Автор қазір қайда тұрады?",
+              "options": [
+                "в Турции (in Turkey)",
+                "в Казахстане",
+                "в Англии",
+                "в Германии"
+              ],
+              "options_kk": [
+                "Түркияда (in Turkey)",
+                "Қазақстанда",
+                "Англияда",
+                "Германияда"
+              ],
               "correct_index": 0,
-              "accepted": ["в Турции", "Turkey"]
+              "accepted": [
+                "в Турции",
+                "Turkey"
+              ],
+              "accepted_kk": [
+                "Түркияда",
+                "Turkey"
+              ]
             }
           ],
           "explain_ru": "I am from Kazakhstan (Я родом из Казахстана), Now I live in Turkey (Сейчас я живу в Турции).",
+          "explain_kk": "I am from Kazakhstan (Мен Қазақстаннанмын), Now I live in Turkey (Қазір Түркияда тұрамын).",
           "audio": null
         },
         {
@@ -422,11 +707,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните связку «I am»:",
+          "prompt_kk": "«I am» байланысын есте сақтаңыз:",
           "target_text": "I am",
           "translation_ru": "я (есть)",
+          "translation_kk": "мен (боламын)",
           "example_text": "I am from Russia.",
           "example_ru": "Я из России.",
+          "example_kk": "Мен Ресейденмін.",
           "explain_ru": "В английском глагол-связка am обязателен там, где в русском его опускают.",
+          "explain_kk": "Ағылшын тілінде қазақшада жіктік жалғаумен берілетін жерде am көмекші етістігі міндетті.",
           "audio": "en/1-2/w01.mp3"
         },
         {
@@ -434,7 +723,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как спросить «Откуда ты / вы?» по-английски?",
+          "prompt_kk": "Ағылшынша «Қайдансың / Қайдансыз?» деп қалай сұрайды?",
           "question_text": "Откуда вы?",
+          "question_text_kk": "Қайдансыз?",
           "options": [
             "Where are you from?",
             "Good morning from you?",
@@ -443,6 +734,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Стандартный вопрос о происхождении: Where are you from?",
+          "explain_kk": "Шығу тегі туралы стандартты сұрақ: Where are you from?",
           "audio": null
         },
         {
@@ -450,10 +742,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «England»:",
+          "prompt_kk": "«England» сөзінің аудармасын таңдаңыз:",
           "question_text": "England",
-          "options": ["Англия", "Германия", "США", "Казахстан"],
+          "options": [
+            "Англия",
+            "Германия",
+            "США",
+            "Казахстан"
+          ],
+          "options_kk": [
+            "Англия",
+            "Германия",
+            "АҚШ",
+            "Қазақстан"
+          ],
           "correct_index": 0,
           "explain_ru": "England — Англия.",
+          "explain_kk": "England — Англия.",
           "audio": "en/1-2/w09.mp3"
         },
         {
@@ -461,9 +766,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте реплики мини-диалога в правильном порядке:",
-          "items_shuffled": ["I am from Turkey.", "Hello! Where are you from?", "Nice! Welcome!"],
-          "correct_order": ["Hello! Where are you from?", "I am from Turkey.", "Nice! Welcome!"],
+          "prompt_kk": "Шағын диалог репликаларын дұрыс ретпен орналастырыңыз:",
+          "items_shuffled": [
+            "I am from Turkey.",
+            "Hello! Where are you from?",
+            "Nice! Welcome!"
+          ],
+          "correct_order": [
+            "Hello! Where are you from?",
+            "I am from Turkey.",
+            "Nice! Welcome!"
+          ],
           "explain_ru": "Сначала приветствие и вопрос, затем ответ о стране, затем реакция собеседника.",
+          "explain_kk": "Алдымен сәлемдесу мен сұрақ, содан кейін ел туралы жауап, одан кейін әңгімелесушінің реакциясы.",
           "audio": null
         }
       ]

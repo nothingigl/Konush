@@ -5,6 +5,7 @@
   "order": 23,
   "slug": "2-23-describe-animals",
   "title_ru": "Животные",
+  "title_kk": "Жануарлар",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "en-2-23-w01",
       "text": "elephant",
       "ru": "слон",
+      "kk": "піл",
       "audio": "en/2-23/w01.mp3"
     },
     {
       "id": "en-2-23-w02",
       "text": "lion",
       "ru": "лев",
+      "kk": "арыстан",
       "audio": "en/2-23/w02.mp3"
     },
     {
       "id": "en-2-23-w03",
       "text": "monkey",
       "ru": "обезьяна",
+      "kk": "маймыл",
       "audio": "en/2-23/w03.mp3"
     },
     {
       "id": "en-2-23-w04",
       "text": "snake",
       "ru": "змея",
+      "kk": "жылан",
       "audio": "en/2-23/w04.mp3"
     },
     {
       "id": "en-2-23-w05",
       "text": "bear",
       "ru": "медведь",
+      "kk": "аю",
       "audio": "en/2-23/w05.mp3"
     },
     {
       "id": "en-2-23-w06",
       "text": "wolf",
       "ru": "волк",
+      "kk": "қасқыр",
       "audio": "en/2-23/w06.mp3"
     },
     {
       "id": "en-2-23-w07",
       "text": "tiger",
       "ru": "тигр",
+      "kk": "жолбарыс",
       "audio": "en/2-23/w07.mp3"
     },
     {
       "id": "en-2-23-w08",
       "text": "giraffe",
       "ru": "жираф",
+      "kk": "керік",
       "audio": "en/2-23/w08.mp3"
     },
     {
       "id": "en-2-23-w09",
       "text": "wild",
       "ru": "дикий",
+      "kk": "жабайы",
       "audio": "en/2-23/w09.mp3"
     },
     {
       "id": "en-2-23-w10",
       "text": "zoo",
       "ru": "зоопарк",
+      "kk": "хайуанаттар бағы",
       "audio": "en/2-23/w10.mp3"
     },
     {
       "id": "en-2-23-w11",
       "text": "tail",
       "ru": "хвост",
+      "kk": "құйрық",
       "audio": "en/2-23/w11.mp3"
     },
     {
       "id": "en-2-23-w12",
       "text": "strong",
       "ru": "сильный",
+      "kk": "күшті",
       "audio": "en/2-23/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В зоопарке (1/2): расскажите, каких животных вы видите (see — видеть):",
+          "prompt_kk": "Хайуанаттар бағында (1/2): қандай жануарларды көріп тұрғаныңызды айтып беріңіз (see — көру):",
           "target_text": "At the zoo I see a lion and a monkey. The elephant is big. The giraffe is tall.",
           "translation_ru": "В зоопарке я вижу льва и обезьяну. Слон большой. Жираф высокий.",
+          "translation_kk": "Хайуанаттар бағында мен арыстан мен маймылды көремін. Піл үлкен. Керік биік.",
           "explain_ru": "At the zoo — в зоопарке; tall — высокий.",
+          "explain_kk": "At the zoo — хайуанаттар бағында; tall — биік.",
           "audio": "en/2-23/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "В зоопарке (2/2): опишите ещё трёх животных (long — длинный):",
+          "prompt_kk": "Хайуанаттар бағында (2/2): тағы үш жануарды сипаттаңыз (long — ұзын):",
           "target_text": "The bear is strong. The wolf is wild. The tiger has a long tail.",
           "translation_ru": "Медведь сильный. Волк дикий. У тигра длинный хвост.",
+          "translation_kk": "Аю күшті. Қасқыр жабайы. Жолбарыстың құйрығы ұзын.",
           "explain_ru": "Bear — медведь, wolf — волк, tiger — тигр, tail — хвост.",
+          "explain_kk": "Bear — аю, wolf — қасқыр, tiger — жолбарыс, tail — құйрық.",
           "audio": "en/2-23/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Сравните хвосты слона и обезьяны (long — длинный):",
+          "prompt_kk": "Піл мен маймылдың құйрықтарын салыстырыңыз (long — ұзын):",
           "target_text": "The elephant has a small tail, and the monkey has a long tail.",
           "translation_ru": "У слона маленький хвост, а у обезьяны длинный хвост.",
+          "translation_kk": "Пілдің құйрығы кішкентай, ал маймылдың құйрығы ұзын.",
           "explain_ru": "Tail — хвост; has — имеет.",
+          "explain_kk": "Tail — құйрық; has — бар (ие).",
           "audio": "en/2-23/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите змею (long — длинная, quiet — тихая):",
+          "prompt_kk": "Жыланды сипаттаңыз (long — ұзын, quiet — тыныш):",
           "target_text": "The snake is long and quiet.",
           "translation_ru": "Змея длинная и тихая.",
+          "translation_kk": "Жылан ұзын әрі тыныш.",
           "explain_ru": "Snake — змея.",
+          "explain_kk": "Snake — жылан.",
           "audio": "en/2-23/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что волк и медведь — дикие животные (animals — животные):",
+          "prompt_kk": "Қасқыр мен аю жабайы жануарлар екенін айтыңыз (animals — жануарлар):",
           "target_text": "A wolf and a bear are wild animals.",
           "translation_ru": "Волк и медведь — дикие животные.",
+          "translation_kk": "Қасқыр мен аю — жабайы жануарлар.",
           "explain_ru": "Wild — дикий; для двух животных используется глагол are.",
+          "explain_kk": "Wild — жабайы; екі жануар үшін are етістігі қолданылады.",
           "audio": "en/2-23/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите тигра:",
+          "prompt_kk": "Жолбарысты сипаттаңыз:",
           "target_text": "The tiger is big and strong.",
           "translation_ru": "Тигр большой и сильный.",
+          "translation_kk": "Жолбарыс үлкен әрі күшті.",
           "explain_ru": "Tiger — тигр; strong — сильный.",
+          "explain_kk": "Tiger — жолбарыс; strong — күшті.",
           "audio": "en/2-23/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вашей сестре нравится жираф в зоопарке:",
+          "prompt_kk": "Қарындасыңызға хайуанаттар бағындағы керік ұнайтынын айтыңыз:",
           "target_text": "My sister likes the giraffe at the zoo.",
           "translation_ru": "Моей сестре нравится жираф в зоопарке.",
+          "translation_kk": "Қарындасыма хайуанаттар бағындағы керік ұнайды.",
           "explain_ru": "Giraffe — жираф; at the zoo — в зоопарке.",
+          "explain_kk": "Giraffe — керік; at the zoo — хайуанаттар бағында.",
           "audio": "en/2-23/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что лев — сильное дикое животное (animal — животное):",
+          "prompt_kk": "Арыстан күшті жабайы жануар екенін айтыңыз (animal — жануар):",
           "target_text": "The lion is a strong wild animal.",
           "translation_ru": "Лев — сильное дикое животное.",
+          "translation_kk": "Арыстан — күшті жабайы жануар.",
           "explain_ru": "Lion — лев; strong wild animal — сильное дикое животное.",
+          "explain_kk": "Lion — арыстан; strong wild animal — күшті жабайы жануар.",
           "audio": "en/2-23/sp-08.mp3"
         }
       ]
@@ -173,10 +210,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Какое какое? (1/2): прослушайте запись и ответьте, какое животное смешное (funny — смешной, long — длинный):",
+          "prompt_kk": "Қайсысы қандай? (1/2): жазбаны тыңдап, қай жануар күлкілі екеніне жауап беріңіз (funny — күлкілі, long — ұзын):",
           "transcript": "The tiger is strong. The monkey is funny. The snake is long.",
-          "options": ["обезьяна", "тигр", "змея", "лев"],
+          "options": [
+            "обезьяна",
+            "тигр",
+            "змея",
+            "лев"
+          ],
+          "options_kk": [
+            "маймыл",
+            "жолбарыс",
+            "жылан",
+            "арыстан"
+          ],
           "correct_index": 0,
           "explain_ru": "The monkey is funny — Обезьяна смешная.",
+          "explain_kk": "The monkey is funny — Маймыл күлкілі.",
           "audio": "en/2-23/ls-01.mp3"
         },
         {
@@ -184,10 +234,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Какое какое? (2/2): какое животное длинное?",
+          "prompt_kk": "Қайсысы қандай? (2/2): қай жануар ұзын?",
           "transcript": "The tiger is strong. The monkey is funny. The snake is long.",
-          "options": ["змея", "тигр", "обезьяна", "медведь"],
+          "options": [
+            "змея",
+            "тигр",
+            "обезьяна",
+            "медведь"
+          ],
+          "options_kk": [
+            "жылан",
+            "жолбарыс",
+            "маймыл",
+            "аю"
+          ],
           "correct_index": 0,
           "explain_ru": "The snake is long — Змея длинная.",
+          "explain_kk": "The snake is long — Жылан ұзын.",
           "audio": "en/2-23/ls-02.mp3"
         },
         {
@@ -195,10 +258,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что ест жираф в зоопарке?",
+          "prompt_kk": "Хайуанаттар бағында керік не жейді?",
           "transcript": "At the zoo, the giraffe eats fruit from a tall tree.",
-          "options": ["фрукты", "мясо", "хлеб", "сыр"],
+          "options": [
+            "фрукты",
+            "мясо",
+            "хлеб",
+            "сыр"
+          ],
+          "options_kk": [
+            "жемістер",
+            "ет",
+            "нан",
+            "ірімшік"
+          ],
           "correct_index": 0,
           "explain_ru": "The giraffe eats fruit — Жираф ест фрукты.",
+          "explain_kk": "The giraffe eats fruit — Керік жемістер жейді.",
           "audio": "en/2-23/ls-03.mp3"
         },
         {
@@ -206,10 +282,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любит слон?",
+          "prompt_kk": "Піл нені жақсы көреді?",
           "transcript": "The elephant is big and strong. It likes water.",
-          "options": ["воду", "молоко", "сок", "яйца"],
+          "options": [
+            "воду",
+            "молоко",
+            "сок",
+            "яйца"
+          ],
+          "options_kk": [
+            "суды",
+            "сүтті",
+            "шырынды",
+            "жұмыртқаны"
+          ],
           "correct_index": 0,
           "explain_ru": "It likes water — Он любит воду.",
+          "explain_kk": "It likes water — Ол суды жақсы көреді.",
           "audio": "en/2-23/ls-04.mp3"
         },
         {
@@ -217,10 +306,23 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "О каком диком животном с большим хвостом говорится в записи?",
+          "prompt_kk": "Жазбада құйрығы үлкен қай жабайы жануар туралы айтылады?",
           "transcript": "A wolf is a wild animal. It has a big tail.",
-          "options": ["о волке", "о слоне", "о змее", "о медведе"],
+          "options": [
+            "о волке",
+            "о слоне",
+            "о змее",
+            "о медведе"
+          ],
+          "options_kk": [
+            "қасқыр туралы",
+            "піл туралы",
+            "жылан туралы",
+            "аю туралы"
+          ],
           "correct_index": 0,
           "explain_ru": "A wolf is a wild animal — Волк — дикое животное.",
+          "explain_kk": "A wolf is a wild animal — Қасқыр — жабайы жануар.",
           "audio": "en/2-23/ls-05.mp3"
         },
         {
@@ -228,6 +330,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что любит медведь?",
+          "prompt_kk": "Аю нені жақсы көреді?",
           "transcript": "The bear is big. It likes fish and fruit.",
           "options": [
             "рыбу и фрукты",
@@ -235,8 +338,15 @@
             "сыр и хлеб",
             "рис и овощи"
           ],
+          "options_kk": [
+            "балық пен жемістерді",
+            "сорпа мен салатты",
+            "ірімшік пен нанды",
+            "күріш пен көкөністерді"
+          ],
           "correct_index": 0,
           "explain_ru": "It likes fish and fruit — Он любит рыбу и фрукты.",
+          "explain_kk": "It likes fish and fruit — Ол балық пен жемістерді жақсы көреді.",
           "audio": "en/2-23/ls-06.mp3"
         },
         {
@@ -244,6 +354,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кого семья хочет увидеть в зоопарке в воскресенье?",
+          "prompt_kk": "Жексенбіде отбасы хайуанаттар бағында қай жануарларды көргісі келеді?",
           "transcript": "On Sunday our family goes to the zoo to see the lion and the tiger.",
           "options": [
             "льва и тигра",
@@ -251,8 +362,15 @@
             "змею и обезьяну",
             "слона и жирафа"
           ],
+          "options_kk": [
+            "арыстан мен жолбарысты",
+            "қасқыр мен аюды",
+            "жылан мен маймылды",
+            "піл мен керікті"
+          ],
           "correct_index": 0,
           "explain_ru": "To see the lion and the tiger — увидеть льва и тигра.",
+          "explain_kk": "To see the lion and the tiger — арыстан мен жолбарысты көру.",
           "audio": "en/2-23/ls-07.mp3"
         },
         {
@@ -260,9 +378,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите фразу по-английски:",
+          "prompt_kk": "Тыңдап, сөйлемді ағылшынша жазыңыз:",
           "transcript": "The giraffe is tall.",
-          "accepted": ["The giraffe is tall."],
+          "accepted": [
+            "The giraffe is tall."
+          ],
           "explain_ru": "The giraffe is tall — Жираф высокий.",
+          "explain_kk": "The giraffe is tall — Керік биік.",
           "audio": "en/2-23/ls-08.mp3"
         }
       ]
@@ -274,13 +396,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Эмодзи → слово (1/2): соедините животных с их названиями на английском:",
+          "prompt_kk": "Эмодзи → сөз (1/2): жануарларды ағылшынша атауларымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "🐘", "right": "elephant" },
-            { "left": "🦁", "right": "lion" },
-            { "left": "🐒", "right": "monkey" },
-            { "left": "🐍", "right": "snake" }
+            {
+              "left": "🐘",
+              "right": "elephant"
+            },
+            {
+              "left": "🦁",
+              "right": "lion"
+            },
+            {
+              "left": "🐒",
+              "right": "monkey"
+            },
+            {
+              "left": "🐍",
+              "right": "snake"
+            }
           ],
           "explain_ru": "Elephant — слон, lion — лев, monkey — обезьяна, snake — змея.",
+          "explain_kk": "Elephant — піл, lion — арыстан, monkey — маймыл, snake — жылан.",
           "audio": null
         },
         {
@@ -288,13 +424,27 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Эмодзи → слово (2/2): соедините животных с их названиями на английском:",
+          "prompt_kk": "Эмодзи → сөз (2/2): жануарларды ағылшынша атауларымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "🐻", "right": "bear" },
-            { "left": "🐺", "right": "wolf" },
-            { "left": "🐯", "right": "tiger" },
-            { "left": "🦒", "right": "giraffe" }
+            {
+              "left": "🐻",
+              "right": "bear"
+            },
+            {
+              "left": "🐺",
+              "right": "wolf"
+            },
+            {
+              "left": "🐯",
+              "right": "tiger"
+            },
+            {
+              "left": "🦒",
+              "right": "giraffe"
+            }
           ],
           "explain_ru": "Bear — медведь, wolf — волк, tiger — тигр, giraffe — жираф.",
+          "explain_kk": "Bear — аю, wolf — қасқыр, tiger — жолбарыс, giraffe — керік.",
           "audio": null
         },
         {
@@ -302,9 +452,13 @@
           "type": "fix_bug",
           "origin": "source",
           "prompt_ru": "Исправь баг: найдите ошибку в глаголе be и напишите верное предложение:",
+          "prompt_kk": "Қатені түзет: be етістігіндегі қатені тауып, дұрыс сөйлемді жазыңыз:",
           "buggy_text": "The lions is strong.",
-          "accepted": ["The lions are strong."],
+          "accepted": [
+            "The lions are strong."
+          ],
           "explain_ru": "Lions — множественное число, поэтому нужен глагол are: The lions are strong.",
+          "explain_kk": "Lions — көпше түр, сондықтан are етістігі қажет: The lions are strong.",
           "audio": null
         },
         {
@@ -312,13 +466,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом:",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "wild", "right": "дикий" },
-            { "left": "zoo", "right": "зоопарк" },
-            { "left": "tail", "right": "хвост" },
-            { "left": "strong", "right": "сильный" }
+            {
+              "left": "wild",
+              "right": "дикий"
+            },
+            {
+              "left": "zoo",
+              "right": "зоопарк"
+            },
+            {
+              "left": "tail",
+              "right": "хвост"
+            },
+            {
+              "left": "strong",
+              "right": "сильный"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "wild",
+              "right": "жабайы"
+            },
+            {
+              "left": "zoo",
+              "right": "хайуанаттар бағы"
+            },
+            {
+              "left": "tail",
+              "right": "құйрық"
+            },
+            {
+              "left": "strong",
+              "right": "күшті"
+            }
           ],
           "explain_ru": "Wild — дикий, zoo — зоопарк, tail — хвост, strong — сильный.",
+          "explain_kk": "Wild — жабайы, zoo — хайуанаттар бағы, tail — құйрық, strong — күшті.",
           "audio": null
         },
         {
@@ -326,10 +512,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Слон сильный»:",
+          "prompt_kk": "«Піл күшті» сөйлемін құрастырыңыз:",
           "source_text": "Слон сильный.",
-          "bank": ["is", "elephant", "the", "strong"],
-          "accepted": ["The elephant is strong"],
+          "source_text_kk": "Піл күшті.",
+          "bank": [
+            "is",
+            "elephant",
+            "the",
+            "strong"
+          ],
+          "accepted": [
+            "The elephant is strong"
+          ],
           "explain_ru": "The elephant is strong — Слон сильный.",
+          "explain_kk": "The elephant is strong — Піл күшті.",
           "audio": null
         },
         {
@@ -337,10 +533,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «У обезьяны есть хвост»:",
+          "prompt_kk": "«Маймылдың құйрығы бар» сөйлемін құрастырыңыз:",
           "source_text": "У обезьяны есть хвост.",
-          "bank": ["has", "tail", "a", "monkey", "the"],
-          "accepted": ["The monkey has a tail"],
+          "source_text_kk": "Маймылдың құйрығы бар.",
+          "bank": [
+            "has",
+            "tail",
+            "a",
+            "monkey",
+            "the"
+          ],
+          "accepted": [
+            "The monkey has a tail"
+          ],
           "explain_ru": "The monkey has a tail — У обезьяны есть хвост.",
+          "explain_kk": "The monkey has a tail — Маймылдың құйрығы бар.",
           "audio": null
         },
         {
@@ -348,9 +555,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "The bear eat fish.",
-          "accepted": ["The bear eats fish."],
+          "accepted": [
+            "The bear eats fish."
+          ],
           "explain_ru": "The bear = it, поэтому к глаголу добавляется -s: The bear eats fish.",
+          "explain_kk": "The bear = it, сондықтан етістікке -s жалғанады: The bear eats fish.",
           "audio": null
         },
         {
@@ -358,9 +569,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Допишите слово «дикий» по-английски (animal — животное):",
+          "prompt_kk": "«Жабайы» сөзін ағылшынша толықтырыңыз (animal — жануар):",
           "source_text": "A lion is a ___ animal. (дикий)",
-          "accepted": ["wild"],
+          "source_text_kk": "A lion is a ___ animal. (жабайы)",
+          "accepted": [
+            "wild"
+          ],
           "explain_ru": "Wild — дикий.",
+          "explain_kk": "Wild — жабайы.",
           "audio": null
         }
       ]
@@ -372,22 +588,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Зоопарк: прочитайте текст и ответьте на вопросы (animals — животные, forest — лес, sleeps — спит):",
+          "prompt_kk": "Хайуанаттар бағы: мәтінді оқып, сұрақтарға жауап беріңіз (animals — жануарлар, forest — орман, sleeps — ұйықтайды):",
           "passage": "The zoo is big. Wild animals live in the forest, but here they live in houses with trees. The bear sleeps, the monkeys play.",
           "questions": [
             {
               "question_ru": "Что делает медведь?",
-              "options": ["спит", "играет", "бегает", "ест"],
+              "question_kk": "Аю не істейді?",
+              "options": [
+                "спит",
+                "играет",
+                "бегает",
+                "ест"
+              ],
+              "options_kk": [
+                "ұйықтайды",
+                "ойнайды",
+                "жүгіреді",
+                "тамақ жейді"
+              ],
               "correct_index": 0,
-              "accepted": ["спит", "sleeps"]
+              "accepted": [
+                "спит",
+                "sleeps"
+              ],
+              "accepted_kk": [
+                "ұйықтайды",
+                "sleeps"
+              ]
             },
             {
               "question_ru": "Что делают обезьяны?",
-              "options": ["играют", "спят", "плавают", "поют"],
+              "question_kk": "Маймылдар не істейді?",
+              "options": [
+                "играют",
+                "спят",
+                "плавают",
+                "поют"
+              ],
+              "options_kk": [
+                "ойнайды",
+                "ұйықтайды",
+                "жүзеді",
+                "ән айтады"
+              ],
               "correct_index": 0,
-              "accepted": ["играют", "play"]
+              "accepted": [
+                "играют",
+                "play"
+              ],
+              "accepted_kk": [
+                "ойнайды",
+                "play"
+              ]
             }
           ],
           "explain_ru": "The bear sleeps — Медведь спит; the monkeys play — обезьяны играют.",
+          "explain_kk": "The bear sleeps — Аю ұйықтайды; the monkeys play — маймылдар ойнайды.",
           "audio": null
         },
         {
@@ -395,10 +651,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «elephant»:",
+          "prompt_kk": "«elephant» сөзінің аудармасын таңдаңыз:",
           "question_text": "elephant",
-          "options": ["слон", "жираф", "медведь", "лев"],
+          "options": [
+            "слон",
+            "жираф",
+            "медведь",
+            "лев"
+          ],
+          "options_kk": [
+            "піл",
+            "керік",
+            "аю",
+            "арыстан"
+          ],
           "correct_index": 0,
           "explain_ru": "Elephant — слон.",
+          "explain_kk": "Elephant — піл.",
           "audio": null
         },
         {
@@ -406,10 +675,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «wolf»:",
+          "prompt_kk": "«wolf» сөзінің аудармасын таңдаңыз:",
           "question_text": "wolf",
-          "options": ["волк", "тигр", "медведь", "змея"],
+          "options": [
+            "волк",
+            "тигр",
+            "медведь",
+            "змея"
+          ],
+          "options_kk": [
+            "қасқыр",
+            "жолбарыс",
+            "аю",
+            "жылан"
+          ],
           "correct_index": 0,
           "explain_ru": "Wolf — волк.",
+          "explain_kk": "Wolf — қасқыр.",
           "audio": null
         },
         {
@@ -417,10 +699,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «snake»:",
+          "prompt_kk": "«snake» сөзінің аудармасын таңдаңыз:",
           "question_text": "snake",
-          "options": ["змея", "обезьяна", "волк", "рыба"],
+          "options": [
+            "змея",
+            "обезьяна",
+            "волк",
+            "рыба"
+          ],
+          "options_kk": [
+            "жылан",
+            "маймыл",
+            "қасқыр",
+            "балық"
+          ],
           "correct_index": 0,
           "explain_ru": "Snake — змея.",
+          "explain_kk": "Snake — жылан.",
           "audio": null
         },
         {
@@ -428,10 +723,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «giraffe»:",
+          "prompt_kk": "«giraffe» сөзінің аудармасын таңдаңыз:",
           "question_text": "giraffe",
-          "options": ["жираф", "слон", "тигр", "лошадь"],
+          "options": [
+            "жираф",
+            "слон",
+            "тигр",
+            "лошадь"
+          ],
+          "options_kk": [
+            "керік",
+            "піл",
+            "жолбарыс",
+            "жылқы"
+          ],
           "correct_index": 0,
           "explain_ru": "Giraffe — жираф.",
+          "explain_kk": "Giraffe — керік.",
           "audio": null
         },
         {
@@ -439,10 +747,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «tail»:",
+          "prompt_kk": "«tail» сөзінің аудармасын таңдаңыз:",
           "question_text": "tail",
-          "options": ["хвост", "зоопарк", "дерево", "трава"],
+          "options": [
+            "хвост",
+            "зоопарк",
+            "дерево",
+            "трава"
+          ],
+          "options_kk": [
+            "құйрық",
+            "хайуанаттар бағы",
+            "ағаш",
+            "шөп"
+          ],
           "correct_index": 0,
           "explain_ru": "Tail — хвост.",
+          "explain_kk": "Tail — құйрық.",
           "audio": null
         },
         {
@@ -450,10 +771,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «strong»:",
+          "prompt_kk": "«strong» сөзінің аудармасын таңдаңыз:",
           "question_text": "strong",
-          "options": ["сильный", "дикий", "высокий", "большой"],
+          "options": [
+            "сильный",
+            "дикий",
+            "высокий",
+            "большой"
+          ],
+          "options_kk": [
+            "күшті",
+            "жабайы",
+            "биік",
+            "үлкен"
+          ],
           "correct_index": 0,
           "explain_ru": "Strong — сильный.",
+          "explain_kk": "Strong — күшті.",
           "audio": null
         },
         {
@@ -461,16 +795,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте короткий рассказ о походе в зоопарк и ответьте на вопрос (long — длинный):",
+          "prompt_kk": "Хайуанаттар бағына бару туралы қысқа әңгімені оқып, сұраққа жауап беріңіз (long — ұзын):",
           "passage": "Today Anna and her brother are at the zoo. They see a tall giraffe and a strong tiger. The monkey has a long tail and eats a banana.",
           "questions": [
             {
               "question_ru": "Что ест обезьяна?",
-              "options": ["банан", "яблоко", "сыр", "бутерброд"],
+              "question_kk": "Маймыл не жейді?",
+              "options": [
+                "банан",
+                "яблоко",
+                "сыр",
+                "бутерброд"
+              ],
+              "options_kk": [
+                "банан",
+                "алма",
+                "ірімшік",
+                "бутерброд"
+              ],
               "correct_index": 0,
-              "accepted": ["банан", "banana"]
+              "accepted": [
+                "банан",
+                "banana"
+              ],
+              "accepted_kk": [
+                "банан",
+                "banana"
+              ]
             }
           ],
           "explain_ru": "The monkey... eats a banana — Обезьяна ест банан.",
+          "explain_kk": "The monkey... eats a banana — Маймыл банан жейді.",
           "audio": null
         }
       ]

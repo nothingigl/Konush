@@ -5,6 +5,7 @@
   "order": 3,
   "slug": "1-3-describing-objects",
   "title_ru": "Описание предметов",
+  "title_kk": "Заттарды сипаттау",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-1-3-w01",
       "text": "büyük",
       "ru": "большой",
+      "kk": "үлкен",
       "audio": "tr/1-3/w01.mp3"
     },
     {
       "id": "tr-1-3-w02",
       "text": "küçük",
       "ru": "маленький",
+      "kk": "кішкентай",
       "audio": "tr/1-3/w02.mp3"
     },
     {
       "id": "tr-1-3-w03",
       "text": "yeni",
       "ru": "новый",
+      "kk": "жаңа",
       "audio": "tr/1-3/w03.mp3"
     },
     {
       "id": "tr-1-3-w04",
       "text": "eski",
       "ru": "старый (о вещи)",
+      "kk": "ескі (зат туралы)",
       "audio": "tr/1-3/w04.mp3"
     },
     {
       "id": "tr-1-3-w05",
       "text": "güzel",
       "ru": "красивый",
+      "kk": "әдемі",
       "audio": "tr/1-3/w05.mp3"
     },
     {
       "id": "tr-1-3-w06",
       "text": "çirkin",
       "ru": "некрасивый",
+      "kk": "ұсқынсыз / көріксіз",
       "audio": "tr/1-3/w06.mp3"
     },
     {
       "id": "tr-1-3-w07",
       "text": "uzun",
       "ru": "длинный",
+      "kk": "ұзын",
       "audio": "tr/1-3/w07.mp3"
     },
     {
       "id": "tr-1-3-w08",
       "text": "kısa",
       "ru": "короткий",
+      "kk": "қысқа",
       "audio": "tr/1-3/w08.mp3"
     },
     {
       "id": "tr-1-3-w09",
       "text": "ağır",
       "ru": "тяжёлый",
+      "kk": "ауыр",
       "audio": "tr/1-3/w09.mp3"
     },
     {
       "id": "tr-1-3-w10",
       "text": "hafif",
       "ru": "лёгкий",
+      "kk": "жеңіл",
       "audio": "tr/1-3/w10.mp3"
     },
     {
       "id": "tr-1-3-w11",
       "text": "pahalı",
       "ru": "дорогой",
+      "kk": "қымбат",
       "audio": "tr/1-3/w11.mp3"
     },
     {
       "id": "tr-1-3-w12",
       "text": "ucuz",
       "ru": "дешёвый",
+      "kk": "арзан",
       "audio": "tr/1-3/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Антонимы-пинг-понг (1/3): произнесите пары противоположностей вслух:",
+          "prompt_kk": "Антонимдер-пинг-понг (1/3): қарама-қарсы жұптарды дауыстап айтыңыз:",
           "target_text": "büyük — küçük, yeni — eski",
           "translation_ru": "большой — маленький, новый — старый",
+          "translation_kk": "үлкен — кішкентай, жаңа — ескі",
           "explain_ru": "Eski используется для неодушевлённых предметов («старая вещь»).",
+          "explain_kk": "Eski жансыз заттарға қатысты қолданылады («ескі зат»).",
           "audio": "tr/1-3/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Антонимы-пинг-понг (2/3): произнесите пары по длине и красоте:",
+          "prompt_kk": "Антонимдер-пинг-понг (2/3): ұзындық пен сұлулық бойынша жұптарды айтыңыз:",
           "target_text": "güzel — çirkin, uzun — kısa",
           "translation_ru": "красивый — некрасивый, длинный — короткий",
+          "translation_kk": "әдемі — ұсқынсыз, ұзын — қысқа",
           "explain_ru": "В слове kısa буква ı читается как русское «ы».",
+          "explain_kk": "kısa сөзіндегі ı әрпі қазақша «ы» сияқты оқылады.",
           "audio": "tr/1-3/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Антонимы-пинг-понг (3/3): произнесите пары по весу и цене:",
+          "prompt_kk": "Антонимдер-пинг-понг (3/3): салмақ пен баға бойынша жұптарды айтыңыз:",
           "target_text": "ağır — hafif, pahalı — ucuz",
           "translation_ru": "тяжёлый — лёгкий, дорогой — дешёвый",
+          "translation_kk": "ауыр — жеңіл, қымбат — арзан",
           "explain_ru": "В слове ağır буква ğ (yumuşak ge) не читается как «г», а удлиняет гласный.",
+          "explain_kk": "ağır сөзіндегі ğ (yumuşak ge) «г» болып оқылмайды, алдындағы дауыстыны созады.",
           "audio": "tr/1-3/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите большой и красивый предмет:",
+          "prompt_kk": "Үлкен әрі әдемі затты сипаттаңыз:",
           "target_text": "Bu elma büyük ve güzel.",
           "translation_ru": "Это яблоко большое и красивое.",
+          "translation_kk": "Бұл алма үлкен және әдемі.",
           "explain_ru": "Bu — этот/эта/это.",
+          "explain_kk": "Bu — бұл / мына.",
           "audio": "tr/1-3/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что кофе дорогой, а чай дешёвый:",
+          "prompt_kk": "Кофе қымбат, ал шай арзан деп айтыңыз:",
           "target_text": "Kahve pahalı ama çay ucuz.",
           "translation_ru": "Кофе дорогой, но чай дешёвый.",
+          "translation_kk": "Кофе қымбат, бірақ шай арзан.",
           "explain_ru": "Союз ama означает «но».",
+          "explain_kk": "ama жалғаулығы «бірақ» дегенді білдіреді.",
           "audio": "tr/1-3/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу про новую и лёгкую сумку:",
+          "prompt_kk": "Жаңа және жеңіл сөмке туралы сөйлемді айтыңыз:",
           "target_text": "Bu çanta yeni ve hafif.",
           "translation_ru": "Эта сумка новая и лёгкая.",
+          "translation_kk": "Бұл сөмке жаңа және жеңіл.",
           "explain_ru": "Çanta — сумка, yeni — новый, hafif — лёгкий.",
+          "explain_kk": "Çanta — сөмке, yeni — жаңа, hafif — жеңіл.",
           "audio": "tr/1-3/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу про старый и тяжёлый предмет:",
+          "prompt_kk": "Ескі және ауыр зат туралы сөйлемді айтыңыз:",
           "target_text": "Şu çanta eski ve ağır.",
           "translation_ru": "Та сумка старая и тяжёлая.",
+          "translation_kk": "Ана сөмке ескі және ауыр.",
           "explain_ru": "Şu — тот/та (предмет чуть дальше).",
+          "explain_kk": "Şu — ана / сол (сәл алысырақ тұрған зат).",
           "audio": "tr/1-3/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Произнесите фразу с антонимами küçük, çirkin, uzun, kısa:",
+          "prompt_kk": "küçük, çirkin, uzun, kısa антонимдерімен сөйлемді айтыңыз:",
           "target_text": "Küçük değil, büyük. Çirkin değil, güzel. Kısa değil, uzun.",
           "translation_ru": "Не маленький, а большой. Не некрасивый, а красивый. Не короткий, а длинный.",
+          "translation_kk": "Кішкентай емес, үлкен. Ұсқынсыз емес, әдемі. Қысқа емес, ұзын.",
           "explain_ru": "Слово değil ставится после прилагательного для отрицания («не»).",
+          "explain_kk": "değil сөзі сын есімнен кейін келіп, болымсыздық («емес») мағынасын береді — қазақшадағыдай.",
           "audio": "tr/1-3/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Ловец слов. Прослушайте аудио: какие три свойства прозвучали?",
+          "prompt_kk": "Сөз аулаушы. Аудионы тыңдаңыз: қандай үш қасиет аталды?",
           "transcript": "Bu ev büyük. Bu çanta ağır. Bu telefon pahalı.",
           "options": [
             "большой, тяжёлый, дорогой",
@@ -180,8 +218,15 @@
             "новый, красивый, длинный",
             "старый, некрасивый, короткий"
           ],
+          "options_kk": [
+            "үлкен, ауыр, қымбат",
+            "кішкентай, жеңіл, арзан",
+            "жаңа, әдемі, ұзын",
+            "ескі, ұсқынсыз, қысқа"
+          ],
           "correct_index": 0,
           "explain_ru": "Büyük — большой, ağır — тяжёлый, pahalı — дорогой (ev — дом, çanta — сумка, telefon — телефон).",
+          "explain_kk": "Büyük — үлкен, ağır — ауыр, pahalı — қымбат (ev — үй, çanta — сөмке, telefon — телефон).",
           "audio": "tr/1-3/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «маленький»:",
+          "prompt_kk": "Тыңдап, «кішкентай» сөзін түрікше жазыңыз:",
           "transcript": "küçük",
-          "accepted": ["küçük"],
+          "accepted": [
+            "küçük"
+          ],
           "explain_ru": "Küçük — маленький.",
+          "explain_kk": "Küçük — кішкентай.",
           "audio": "tr/1-3/w02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «красивый»:",
+          "prompt_kk": "Тыңдап, «әдемі» сөзін түрікше жазыңыз:",
           "transcript": "güzel",
-          "accepted": ["güzel"],
+          "accepted": [
+            "güzel"
+          ],
           "explain_ru": "Güzel — красивый / хороший.",
+          "explain_kk": "Güzel — әдемі / жақсы.",
           "audio": "tr/1-3/w05.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая эта сумка по описанию?",
+          "prompt_kk": "Сипаттама бойынша бұл сөмке қандай?",
           "transcript": "Bu çanta yeni ve hafif.",
           "options": [
             "новая и лёгкая",
@@ -216,8 +270,15 @@
             "дорогая и маленькая",
             "дешёвая и некрасивая"
           ],
+          "options_kk": [
+            "жаңа және жеңіл",
+            "ескі және ауыр",
+            "қымбат және кішкентай",
+            "арзан және ұсқынсыз"
+          ],
           "correct_index": 0,
           "explain_ru": "Yeni — новая, hafif — лёгкая.",
+          "explain_kk": "Yeni — жаңа, hafif — жеңіл.",
           "audio": "tr/1-3/sp-06.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «дешёвый»:",
+          "prompt_kk": "Тыңдап, «арзан» сөзін түрікше жазыңыз:",
           "transcript": "ucuz",
-          "accepted": ["ucuz"],
+          "accepted": [
+            "ucuz"
+          ],
           "explain_ru": "Ucuz — дешёвый.",
+          "explain_kk": "Ucuz — арзан.",
           "audio": "tr/1-3/w12.mp3"
         },
         {
@@ -235,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано про кофе и чай?",
+          "prompt_kk": "Кофе мен шай туралы не айтылды?",
           "transcript": "Kahve pahalı ama çay ucuz.",
           "options": [
             "Кофе дорогой, но чай дешёвый",
@@ -242,8 +308,15 @@
             "Кофе и чай новые",
             "Чай тяжёлый"
           ],
+          "options_kk": [
+            "Кофе қымбат, бірақ шай арзан",
+            "Кофе арзан, ал шай қымбат",
+            "Кофе мен шай жаңа",
+            "Шай ауыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Pahalı — дорогой, ucuz — дешёвый.",
+          "explain_kk": "Pahalı — қымбат, ucuz — арзан.",
           "audio": "tr/1-3/sp-05.mp3"
         },
         {
@@ -251,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «длинный»:",
+          "prompt_kk": "Тыңдап, «ұзын» сөзін түрікше жазыңыз:",
           "transcript": "uzun",
-          "accepted": ["uzun"],
+          "accepted": [
+            "uzun"
+          ],
           "explain_ru": "Uzun — длинный.",
+          "explain_kk": "Uzun — ұзын.",
           "audio": "tr/1-3/w07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «короткий»:",
+          "prompt_kk": "Тыңдап, «қысқа» сөзін түрікше жазыңыз:",
           "transcript": "kısa",
-          "accepted": ["kısa"],
+          "accepted": [
+            "kısa"
+          ],
           "explain_ru": "Kısa — короткий.",
+          "explain_kk": "Kısa — қысқа.",
           "audio": "tr/1-3/w08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши антоним (1/2): «Bu çanta hafif değil, ___.» («Эта сумка не лёгкая, а тяжёлая»)",
+          "prompt_kk": "Антонимін жаз (1/2): «Bu çanta hafif değil, ___.» («Бұл сөмке жеңіл емес, ауыр»)",
           "source_text": "Bu çanta hafif değil, ___.",
-          "accepted": ["ağır", "Bu çanta hafif değil, ağır."],
+          "accepted": [
+            "ağır",
+            "Bu çanta hafif değil, ağır."
+          ],
           "explain_ru": "Антоним к слову hafif (лёгкий) — ağır (тяжёлый).",
+          "explain_kk": "hafif (жеңіл) сөзінің антонимі — ağır (ауыр).",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допиши антоним (2/2): «Bu ev eski değil, ___.» («Этот дом не старый, а новый»)",
+          "prompt_kk": "Антонимін жаз (2/2): «Bu ev eski değil, ___.» («Бұл үй ескі емес, жаңа»)",
           "source_text": "Bu ev eski değil, ___.",
-          "accepted": ["yeni", "Bu ev eski değil, yeni."],
+          "accepted": [
+            "yeni",
+            "Bu ev eski değil, yeni."
+          ],
           "explain_ru": "Антоним к слову eski (старый) — yeni (новый).",
+          "explain_kk": "eski (ескі) сөзінің антонимі — yeni (жаңа).",
           "audio": null
         },
         {
@@ -295,10 +386,19 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Эта книга новая»",
+          "prompt_kk": "Текшелер: «Бұл кітап жаңа» сөйлемін құрастырыңыз",
           "source_text": "Эта книга новая.",
-          "bank": ["kitap", "yeni", "bu"],
-          "accepted": ["Bu kitap yeni"],
+          "source_text_kk": "Бұл кітап жаңа.",
+          "bank": [
+            "kitap",
+            "yeni",
+            "bu"
+          ],
+          "accepted": [
+            "Bu kitap yeni"
+          ],
           "explain_ru": "Bu kitap yeni — Эта книга новая (kitap — книга).",
+          "explain_kk": "Bu kitap yeni — Бұл кітап жаңа (kitap — кітап).",
           "audio": null
         },
         {
@@ -306,13 +406,27 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините пары антонимов:",
+          "prompt_kk": "Антоним жұптарын сәйкестендіріңіз:",
           "pairs": [
-            { "left": "büyük", "right": "küçük" },
-            { "left": "güzel", "right": "çirkin" },
-            { "left": "uzun", "right": "kısa" },
-            { "left": "pahalı", "right": "ucuz" }
+            {
+              "left": "büyük",
+              "right": "küçük"
+            },
+            {
+              "left": "güzel",
+              "right": "çirkin"
+            },
+            {
+              "left": "uzun",
+              "right": "kısa"
+            },
+            {
+              "left": "pahalı",
+              "right": "ucuz"
+            }
           ],
           "explain_ru": "Büyük↔küçük, güzel↔çirkin, uzun↔kısa, pahalı↔ucuz.",
+          "explain_kk": "Büyük↔küçük, güzel↔çirkin, uzun↔kısa, pahalı↔ucuz.",
           "audio": null
         },
         {
@@ -320,13 +434,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините турецкие прилагательные с переводом:",
+          "prompt_kk": "Түрікше сын есімдерді аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "yeni", "right": "новый" },
-            { "left": "eski", "right": "старый (о вещи)" },
-            { "left": "ağır", "right": "тяжёлый" },
-            { "left": "hafif", "right": "лёгкий" }
+            {
+              "left": "yeni",
+              "right": "новый"
+            },
+            {
+              "left": "eski",
+              "right": "старый (о вещи)"
+            },
+            {
+              "left": "ağır",
+              "right": "тяжёлый"
+            },
+            {
+              "left": "hafif",
+              "right": "лёгкий"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yeni",
+              "right": "жаңа"
+            },
+            {
+              "left": "eski",
+              "right": "ескі (зат туралы)"
+            },
+            {
+              "left": "ağır",
+              "right": "ауыр"
+            },
+            {
+              "left": "hafif",
+              "right": "жеңіл"
+            }
           ],
           "explain_ru": "Yeni — новый, eski — старый, ağır — тяжёлый, hafif — лёгкий.",
+          "explain_kk": "Yeni — жаңа, eski — ескі, ağır — ауыр, hafif — жеңіл.",
           "audio": null
         },
         {
@@ -334,9 +480,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки антоним к слову «güzel» (некрасивый):",
+          "prompt_kk": "«güzel» сөзінің антонимін түрікше жазыңыз (ұсқынсыз):",
           "source_text": "некрасивый",
-          "accepted": ["çirkin"],
+          "source_text_kk": "ұсқынсыз",
+          "accepted": [
+            "çirkin"
+          ],
           "explain_ru": "Çirkin — некрасивый.",
+          "explain_kk": "Çirkin — ұсқынсыз / көріксіз.",
           "audio": null
         },
         {
@@ -344,10 +495,21 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Это яблоко маленькое, но красивое»",
+          "prompt_kk": "Сөйлемді құрастырыңыз: «Бұл алма кішкентай, бірақ әдемі»",
           "source_text": "Это яблоко маленькое, но красивое.",
-          "bank": ["güzel", "bu", "elma", "küçük", "ama"],
-          "accepted": ["Bu elma küçük ama güzel."],
+          "source_text_kk": "Бұл алма кішкентай, бірақ әдемі.",
+          "bank": [
+            "güzel",
+            "bu",
+            "elma",
+            "küçük",
+            "ama"
+          ],
+          "accepted": [
+            "Bu elma küçük ama güzel."
+          ],
           "explain_ru": "Bu elma küçük ama güzel.",
+          "explain_kk": "Bu elma küçük ama güzel.",
           "audio": null
         },
         {
@@ -355,9 +517,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее слово (не прилагательное):",
-          "items": ["uzun", "kısa", "pahalı", "peynir"],
+          "prompt_kk": "Артық сөзді табыңыз (сын есім емес):",
+          "items": [
+            "uzun",
+            "kısa",
+            "pahalı",
+            "peynir"
+          ],
           "odd_index": 3,
           "explain_ru": "Peynir — сыр (существительное из юнита 1.1), остальные слова — прилагательные.",
+          "explain_kk": "Peynir — ірімшік (1.1-юниттегі зат есім), қалған сөздер — сын есімдер.",
           "audio": null
         }
       ]
@@ -369,21 +538,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "В магазине. Прочитайте текст и ответьте на вопрос (ama — но, şu — та):",
+          "prompt_kk": "Дүкенде. Мәтінді оқып, сұраққа жауап беріңіз (ama — бірақ, şu — ана):",
           "passage": "Bu çanta pahalı ama çok güzel. Şu çanta ucuz ama eski.",
           "questions": [
             {
               "question_ru": "Какая сумка дешёвая (ucuz)?",
+              "question_kk": "Қай сөмке арзан (ucuz)?",
               "options": [
                 "та, которая старая (eski)",
                 "эта, которая очень красивая",
                 "обе сумки дорогие",
                 "новая и тяжёлая"
               ],
+              "options_kk": [
+                "ана ескі сөмке (eski)",
+                "мына өте әдемі сөмке",
+                "екі сөмке де қымбат",
+                "жаңа және ауыр сөмке"
+              ],
               "correct_index": 0,
-              "accepted": ["та, которая старая", "старая", "eski"]
+              "accepted": [
+                "та, которая старая",
+                "старая",
+                "eski"
+              ],
+              "accepted_kk": [
+                "ана ескі сөмке",
+                "ескі",
+                "eski"
+              ]
             }
           ],
           "explain_ru": "Şu çanta ucuz ama eski — Та сумка дешёвая, но старая.",
+          "explain_kk": "Şu çanta ucuz ama eski — Ана сөмке арзан, бірақ ескі.",
           "audio": null
         },
         {
@@ -391,10 +578,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «çirkin»?",
+          "prompt_kk": "«çirkin» сөзі нені білдіреді?",
           "question_text": "çirkin",
-          "options": ["некрасивый", "красивый", "короткий", "лёгкий"],
+          "options": [
+            "некрасивый",
+            "красивый",
+            "короткий",
+            "лёгкий"
+          ],
+          "options_kk": [
+            "ұсқынсыз",
+            "әдемі",
+            "қысқа",
+            "жеңіл"
+          ],
           "correct_index": 0,
           "explain_ru": "Çirkin — некрасивый (антоним к güzel).",
+          "explain_kk": "Çirkin — ұсқынсыз (güzel сөзінің антонимі).",
           "audio": "tr/1-3/w06.mp3"
         },
         {
@@ -402,10 +602,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «hafif»:",
+          "prompt_kk": "«hafif» сөзінің аудармасын таңдаңыз:",
           "question_text": "hafif",
-          "options": ["лёгкий (по весу)", "тяжёлый", "длинный", "дорогой"],
+          "options": [
+            "лёгкий (по весу)",
+            "тяжёлый",
+            "длинный",
+            "дорогой"
+          ],
+          "options_kk": [
+            "жеңіл (салмағы)",
+            "ауыр",
+            "ұзын",
+            "қымбат"
+          ],
           "correct_index": 0,
           "explain_ru": "Hafif — лёгкий по весу (антоним к ağır).",
+          "explain_kk": "Hafif — салмағы жеңіл (ağır сөзінің антонимі).",
           "audio": "tr/1-3/w10.mp3"
         },
         {
@@ -413,16 +626,37 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание предметов и ответьте на вопрос:",
+          "prompt_kk": "Заттардың сипаттамасын оқып, сұраққа жауап беріңіз:",
           "passage": "Bu ekmek büyük ve ucuz. Şu peynir küçük ama pahalı.",
           "questions": [
             {
               "question_ru": "Что маленькое, но дорогое?",
-              "options": ["сыр (peynir)", "хлеб (ekmek)", "вода (su)", "яблоко (elma)"],
+              "question_kk": "Кішкентай, бірақ қымбат нәрсе не?",
+              "options": [
+                "сыр (peynir)",
+                "хлеб (ekmek)",
+                "вода (su)",
+                "яблоко (elma)"
+              ],
+              "options_kk": [
+                "ірімшік (peynir)",
+                "нан (ekmek)",
+                "су (su)",
+                "алма (elma)"
+              ],
               "correct_index": 0,
-              "accepted": ["сыр", "peynir"]
+              "accepted": [
+                "сыр",
+                "peynir"
+              ],
+              "accepted_kk": [
+                "ірімшік",
+                "peynir"
+              ]
             }
           ],
           "explain_ru": "Şu peynir küçük ama pahalı — Тот сыр маленький, но дорогой.",
+          "explain_kk": "Şu peynir küçük ama pahalı — Ана ірімшік кішкентай, бірақ қымбат.",
           "audio": null
         },
         {
@@ -430,11 +664,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните пару по длине:",
+          "prompt_kk": "Ұзындық бойынша жұпты есте сақтаңыз:",
           "target_text": "uzun — kısa",
           "translation_ru": "длинный — короткий",
+          "translation_kk": "ұзын — қысқа",
           "example_text": "Bu kısa değil, uzun.",
           "example_ru": "Это не короткое, а длинное.",
+          "example_kk": "Бұл қысқа емес, ұзын.",
           "explain_ru": "Uzun — длинный, kısa — короткий.",
+          "explain_kk": "Uzun — ұзын, kısa — қысқа.",
           "audio": "tr/1-3/w07.mp3"
         },
         {
@@ -442,10 +680,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово является антонимом к «büyük»?",
+          "prompt_kk": "«büyük» сөзінің антонимі қайсысы?",
           "question_text": "büyük ↔ ?",
-          "options": ["küçük", "eski", "ağır", "ucuz"],
+          "options": [
+            "küçük",
+            "eski",
+            "ağır",
+            "ucuz"
+          ],
           "correct_index": 0,
           "explain_ru": "Büyük (большой) ↔ küçük (маленький).",
+          "explain_kk": "Büyük (үлкен) ↔ küçük (кішкентай).",
           "audio": null
         },
         {
@@ -453,6 +698,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает фраза «Bu telefon yeni ve pahalı»?",
+          "prompt_kk": "«Bu telefon yeni ve pahalı» сөйлемі нені білдіреді?",
           "question_text": "Bu telefon yeni ve pahalı.",
           "options": [
             "Этот телефон новый и дорогой.",
@@ -460,8 +706,15 @@
             "Эта сумка лёгкая и маленькая.",
             "Этот дом большой и старый."
           ],
+          "options_kk": [
+            "Бұл телефон жаңа және қымбат.",
+            "Бұл телефон ескі және арзан.",
+            "Бұл сөмке жеңіл және кішкентай.",
+            "Бұл үй үлкен және ескі."
+          ],
           "correct_index": 0,
           "explain_ru": "Yeni — новый, pahalı — дорогой.",
+          "explain_kk": "Yeni — жаңа, pahalı — қымбат.",
           "audio": null
         },
         {
@@ -469,9 +722,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте свойства в том же порядке, что и в переводе «большой, новый, красивый»:",
-          "items_shuffled": ["güzel", "büyük", "yeni"],
-          "correct_order": ["büyük", "yeni", "güzel"],
+          "prompt_kk": "Қасиеттерді «үлкен, жаңа, әдемі» аудармасындағы ретпен орналастырыңыз:",
+          "items_shuffled": [
+            "güzel",
+            "büyük",
+            "yeni"
+          ],
+          "correct_order": [
+            "büyük",
+            "yeni",
+            "güzel"
+          ],
           "explain_ru": "Büyük (большой) → yeni (новый) → güzel (красивый).",
+          "explain_kk": "Büyük (үлкен) → yeni (жаңа) → güzel (әдемі).",
           "audio": null
         }
       ]

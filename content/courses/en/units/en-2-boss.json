@@ -5,6 +5,7 @@
   "order": 27,
   "slug": "2-boss-big-trip",
   "title_ru": "Босс: «Спланируйте поездку»",
+  "title_kk": "Босс: «Сапарды жоспарлаңыз»",
   "character": "elif",
   "boss": true,
   "words": [],
@@ -16,9 +17,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "За 60 секунд спланируйте поездку (1/2): расскажите про отпуск, отель и чемодан:",
+          "prompt_kk": "60 секунд ішінде сапарды жоспарлаңыз (1/2): демалыс, қонақүй және чемодан туралы айтып беріңіз:",
           "target_text": "I want to go on vacation. I book a hotel. I pack my suitcase.",
           "translation_ru": "Я хочу поехать в отпуск. Я бронирую отель. Я упаковываю свой чемодан.",
+          "translation_kk": "Мен демалысқа барғым келеді. Мен қонақүй брондаймын. Мен чемоданымды буып-түйемін.",
           "explain_ru": "Соединяет лексику юнитов 2.15 (pack), 2.19 (vacation, suitcase) и 2.26 (book).",
+          "explain_kk": "2.15 (pack), 2.19 (vacation, suitcase) және 2.26 (book) бөлімдерінің лексикасын біріктіреді.",
           "audio": "en/2-boss/sp-01.mp3"
         },
         {
@@ -26,9 +30,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "За 60 секунд спланируйте поездку (2/2): скажите о погоде и попросите помочь с картой:",
+          "prompt_kk": "60 секунд ішінде сапарды жоспарлаңыз (2/2): ауа райы туралы айтып, картамен көмектесуді сұраңыз:",
           "target_text": "The weather is warm. Could you help me with the map?",
           "translation_ru": "Погода тёплая. Не могли бы вы помочь мне с картой?",
+          "translation_kk": "Ауа райы жылы. Маған картамен көмектесе аласыз ба?",
           "explain_ru": "Объединяет юниты 2.25 (weather, warm), 2.3 (Could you help me?) и 2.7 (map).",
+          "explain_kk": "2.25 (weather, warm), 2.3 (Could you help me?) және 2.7 (map) бөлімдерін біріктіреді.",
           "audio": "en/2-boss/sp-02.mp3"
         },
         {
@@ -36,9 +43,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Заселитесь в отель на стойке регистрации:",
+          "prompt_kk": "Тіркеу орнында қонақүйге орналасыңыз:",
           "target_text": "Hello, I have a reservation. I would like a single room for two nights.",
           "translation_ru": "Здравствуйте, у меня бронь. Я бы хотел одноместный номер на две ночи.",
+          "translation_kk": "Сәлеметсіз бе, менде бронь бар. Екі түнге бір орындық бөлме алғым келеді.",
           "explain_ru": "Повторяем юнит 2.8 (бронь отеля): reservation, single room, nights.",
+          "explain_kk": "2.8 бөлімін (қонақүй брондау) қайталаймыз: reservation, single room, nights.",
           "audio": "en/2-boss/sp-03.mp3"
         },
         {
@@ -46,9 +56,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Попросите о помощи в незнакомом городе (station — вокзал):",
+          "prompt_kk": "Бейтаныс қалада көмек сұраңыз (station — вокзал):",
           "target_text": "Excuse me, can you help me? Where is the train station? Could you speak slowly, please?",
           "translation_ru": "Простите, вы можете мне помочь? Где железнодорожный вокзал? Не могли бы вы говорить медленно, пожалуйста?",
+          "translation_kk": "Кешіріңіз, маған көмектесе аласыз ба? Теміржол вокзалы қайда? Баяу сөйлей аласыз ба, өтінемін?",
           "explain_ru": "Повторяем вежливые просьбы из юнита 2.3 и транспорт из юнита 2.7.",
+          "explain_kk": "2.3 бөліміндегі сыпайы өтініштерді және 2.7 бөліміндегі көлікті қайталаймыз.",
           "audio": "en/2-boss/sp-04.mp3"
         }
       ]
@@ -60,10 +73,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Прослушайте объявление о поездке (1/2): во сколько отправляется поезд?",
+          "prompt_kk": "Сапар туралы хабарландыруды тыңдаңыз (1/2): пойыз сағат нешеде жүреді?",
           "transcript": "The train leaves at eight. The hotel room is on the third floor. Breakfast is at seven. The weather is sunny.",
-          "options": ["в 8 часов", "в 7 часов", "в 9 часов", "в 10 часов"],
+          "options": [
+            "в 8 часов",
+            "в 7 часов",
+            "в 9 часов",
+            "в 10 часов"
+          ],
+          "options_kk": [
+            "сағат 8-де",
+            "сағат 7-де",
+            "сағат 9-да",
+            "сағат 10-да"
+          ],
           "correct_index": 0,
           "explain_ru": "The train leaves at eight — Поезд отправляется в восемь.",
+          "explain_kk": "The train leaves at eight — Пойыз сағат сегізде жүреді.",
           "audio": "en/2-boss/ls-01.mp3"
         },
         {
@@ -71,10 +97,23 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Прослушайте объявление о поездке (2/2): на каком этаже номер в отеле?",
+          "prompt_kk": "Сапар туралы хабарландыруды тыңдаңыз (2/2): қонақүйдегі бөлме нешінші қабатта?",
           "transcript": "The train leaves at eight. The hotel room is on the third floor. Breakfast is at seven. The weather is sunny.",
-          "options": ["на 3-м этаже", "на 1-м этаже", "на 2-м этаже", "на 4-м этаже"],
+          "options": [
+            "на 3-м этаже",
+            "на 1-м этаже",
+            "на 2-м этаже",
+            "на 4-м этаже"
+          ],
+          "options_kk": [
+            "3-қабатта",
+            "1-қабатта",
+            "2-қабатта",
+            "4-қабатта"
+          ],
           "correct_index": 0,
           "explain_ru": "On the third floor — на третьем этаже.",
+          "explain_kk": "On the third floor — үшінші қабатта.",
           "audio": "en/2-boss/ls-02.mp3"
         },
         {
@@ -82,9 +121,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и напишите вопрос по-английски:",
+          "prompt_kk": "Тыңдап, сұрақты ағылшынша жазыңыз:",
           "transcript": "How much is the ticket?",
-          "accepted": ["How much is the ticket?"],
+          "accepted": [
+            "How much is the ticket?"
+          ],
           "explain_ru": "How much is the ticket? — Сколько стоит билет?",
+          "explain_kk": "How much is the ticket? — Билет қанша тұрады?",
           "audio": "en/2-boss/ls-03.mp3"
         },
         {
@@ -92,6 +135,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какие документы уже есть у путешественников?",
+          "prompt_kk": "Саяхатшыларда қандай құжаттар бар?",
           "transcript": "Our destination is a small island. We depart on Monday morning. We have our passports, a visa and insurance.",
           "options": [
             "паспорта, виза и страховка",
@@ -99,8 +143,15 @@
             "ключ, полотенце и чемодан",
             "тетрадь, книга и меню"
           ],
+          "options_kk": [
+            "төлқұжаттар, виза және сақтандыру",
+            "билеттер, түбіртек және карта",
+            "кілт, сүлгі және чемодан",
+            "дәптер, кітап және мәзір"
+          ],
           "correct_index": 0,
           "explain_ru": "Passports (паспорта), a visa (виза), insurance (страховка).",
+          "explain_kk": "Passports (төлқұжаттар), a visa (виза), insurance (сақтандыру).",
           "audio": "en/2-boss/ls-04.mp3"
         }
       ]
@@ -112,9 +163,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (1/3): «Я бы хотел одноместный номер на две ночи.»",
+          "prompt_kk": "Ағылшынша аударыңыз (1/3): «Екі түнге бір орындық бөлме алғым келеді.»",
           "source_text": "Я бы хотел одноместный номер на две ночи.",
-          "accepted": ["I would like a single room for two nights."],
+          "source_text_kk": "Екі түнге бір орындық бөлме алғым келеді.",
+          "accepted": [
+            "I would like a single room for two nights."
+          ],
           "explain_ru": "I would like a single room (юнит 2.8) + for two nights (на две ночи).",
+          "explain_kk": "I would like a single room (2.8 бөлім) + for two nights (екі түнге).",
           "audio": null
         },
         {
@@ -122,9 +178,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (2/3): «Сколько стоит билет?»",
+          "prompt_kk": "Ағылшынша аударыңыз (2/3): «Билет қанша тұрады?»",
           "source_text": "Сколько стоит билет?",
-          "accepted": ["How much is the ticket?"],
+          "source_text_kk": "Билет қанша тұрады?",
+          "accepted": [
+            "How much is the ticket?"
+          ],
           "explain_ru": "How much is... (юнит 2.13) + the ticket (юнит 2.7).",
+          "explain_kk": "How much is... (2.13 бөлім) + the ticket (2.7 бөлім).",
           "audio": null
         },
         {
@@ -132,9 +193,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Переведите на английский (3/3): «Не могли бы вы повторить?»",
+          "prompt_kk": "Ағылшынша аударыңыз (3/3): «Қайталап айта аласыз ба?»",
           "source_text": "Не могли бы вы повторить?",
-          "accepted": ["Could you repeat that, please?", "Could you repeat that?"],
+          "source_text_kk": "Қайталап айта аласыз ба?",
+          "accepted": [
+            "Could you repeat that, please?",
+            "Could you repeat that?"
+          ],
           "explain_ru": "Could you repeat that, please? — вежливая просьба из юнита 2.3.",
+          "explain_kk": "Could you repeat that, please? — 2.3 бөліміндегі сыпайы өтініш.",
           "audio": null
         },
         {
@@ -142,9 +209,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправьте ошибку в предложении:",
+          "prompt_kk": "Сөйлемдегі қатені түзетіңіз:",
           "buggy_text": "The train arrive at ten o'clock.",
-          "accepted": ["The train arrives at ten o'clock."],
+          "accepted": [
+            "The train arrives at ten o'clock."
+          ],
           "explain_ru": "The train = it, поэтому к глаголу добавляется окончание -s: arrives.",
+          "explain_kk": "The train = it, сондықтан етістікке -s жалғанады: arrives.",
           "audio": null
         }
       ]
@@ -156,16 +227,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Прочитайте рассказ о поездке Анны и ответьте на вопрос:",
+          "prompt_kk": "Аннаның сапары туралы әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Anna plans a trip. She books the tickets, packs a suitcase and buys souvenirs. The weather is cold, so she takes a coat.",
           "questions": [
             {
               "question_ru": "Что Анна берёт с собой из-за погоды?",
-              "options": ["пальто", "купальник", "крем от загара", "плед"],
+              "question_kk": "Ауа райына байланысты Анна өзімен бірге не алады?",
+              "options": [
+                "пальто",
+                "купальник",
+                "крем от загара",
+                "плед"
+              ],
+              "options_kk": [
+                "пальто",
+                "шомылу киімін",
+                "күннен қорғайтын крем",
+                "плед"
+              ],
               "correct_index": 0,
-              "accepted": ["пальто", "coat", "a coat"]
+              "accepted": [
+                "пальто",
+                "coat",
+                "a coat"
+              ],
+              "accepted_kk": [
+                "пальто",
+                "coat",
+                "a coat"
+              ]
             }
           ],
           "explain_ru": "The weather is cold, so she takes a coat — Погода холодная, поэтому она берёт пальто.",
+          "explain_kk": "The weather is cold, so she takes a coat — Ауа райы суық, сондықтан ол пальто алады.",
           "audio": null
         },
         {
@@ -173,21 +267,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте рассказ об отпуске Тома и ответьте на вопрос:",
+          "prompt_kk": "Томның демалысы туралы әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Tom has a vacation next week. On Monday he departs from the airport and arrives at a resort near the sea. The weather is sunny and warm. In the evening he goes to a concert and pays by card.",
           "questions": [
             {
               "question_ru": "Какая погода на курорте?",
+              "question_kk": "Курортта ауа райы қандай?",
               "options": [
                 "солнечная и тёплая",
                 "холодная и туманная",
                 "дождливая и ветреная",
                 "облачная и прохладная"
               ],
+              "options_kk": [
+                "шуақты және жылы",
+                "суық және тұманды",
+                "жаңбырлы және желді",
+                "бұлтты және салқын"
+              ],
               "correct_index": 0,
-              "accepted": ["солнечная и тёплая", "солнечно и тепло", "sunny and warm"]
+              "accepted": [
+                "солнечная и тёплая",
+                "солнечно и тепло",
+                "sunny and warm"
+              ],
+              "accepted_kk": [
+                "шуақты және жылы",
+                "шуақты әрі жылы",
+                "sunny and warm"
+              ]
             }
           ],
           "explain_ru": "The weather is sunny and warm — Погода солнечная и тёплая.",
+          "explain_kk": "The weather is sunny and warm — Ауа райы шуақты әрі жылы.",
           "audio": null
         },
         {
@@ -195,7 +307,9 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Финальный вопрос босса Модуля 2: выберите правильный вопрос о погоде:",
+          "prompt_kk": "2-модуль боссының соңғы сұрағы: ауа райы туралы дұрыс сұрақты таңдаңыз:",
           "question_text": "Какая погода?",
+          "question_text_kk": "Ауа райы қандай?",
           "options": [
             "What is the weather like?",
             "How much is the weather?",
@@ -204,6 +318,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "What is the weather like? — правильный вопрос о погоде (юнит 2.25).",
+          "explain_kk": "What is the weather like? — ауа райы туралы дұрыс сұрақ (2.25 бөлім).",
           "audio": null
         }
       ]

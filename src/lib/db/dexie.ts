@@ -1,5 +1,6 @@
 import Dexie, { type EntityTable } from 'dexie';
 import type { CourseId, Unit } from '../content/schema';
+import type { UiLang } from '../i18n/types';
 
 export type DailyGoalXp = 10 | 20 | 30;
 export type SkillKey = 'speaking' | 'listening' | 'writing' | 'reading';
@@ -13,7 +14,7 @@ export interface LocalProfileRecord {
   email: string | null;
   displayName: string;
   avatarKey: string;
-  uiLang: 'ru';
+  uiLang: UiLang;
   preferredCourse: CourseId;
   dailyGoalXp: DailyGoalXp;
   theme?: ThemePreference;

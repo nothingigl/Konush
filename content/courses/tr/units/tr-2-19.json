@@ -5,6 +5,7 @@
   "order": 19,
   "slug": "2-19-adverbs",
   "title_ru": "Наречия",
+  "title_kk": "Үстеулер",
   "character": "elif",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-19-w01",
       "text": "çok",
       "ru": "очень/много",
+      "kk": "өте / көп",
       "audio": "tr/2-19/w01.mp3"
     },
     {
       "id": "tr-2-19-w02",
       "text": "az",
       "ru": "мало",
+      "kk": "аз",
       "audio": "tr/2-19/w02.mp3"
     },
     {
       "id": "tr-2-19-w03",
       "text": "biraz",
       "ru": "немного",
+      "kk": "аздап, біраз",
       "audio": "tr/2-19/w03.mp3"
     },
     {
       "id": "tr-2-19-w04",
       "text": "her zaman",
       "ru": "всегда",
+      "kk": "әрқашан, әрдайым",
       "audio": "tr/2-19/w04.mp3"
     },
     {
       "id": "tr-2-19-w05",
       "text": "bazen",
       "ru": "иногда",
+      "kk": "кейде",
       "audio": "tr/2-19/w05.mp3"
     },
     {
       "id": "tr-2-19-w06",
       "text": "hiç",
       "ru": "никогда/совсем",
+      "kk": "ешқашан / мүлде",
       "audio": "tr/2-19/w06.mp3"
     },
     {
       "id": "tr-2-19-w07",
       "text": "genellikle",
       "ru": "обычно",
+      "kk": "әдетте",
       "audio": "tr/2-19/w07.mp3"
     },
     {
       "id": "tr-2-19-w08",
       "text": "hemen",
       "ru": "сразу",
+      "kk": "бірден, дереу",
       "audio": "tr/2-19/w08.mp3"
     },
     {
       "id": "tr-2-19-w09",
       "text": "yine",
       "ru": "снова",
+      "kk": "тағы, қайтадан",
       "audio": "tr/2-19/w09.mp3"
     },
     {
       "id": "tr-2-19-w10",
       "text": "artık",
       "ru": "уже/больше",
+      "kk": "енді / бұдан былай",
       "audio": "tr/2-19/w10.mp3"
     },
     {
       "id": "tr-2-19-w11",
       "text": "henüz",
       "ru": "ещё (не)",
+      "kk": "әлі (емес)",
       "audio": "tr/2-19/w11.mp3"
     },
     {
       "id": "tr-2-19-w12",
       "text": "sık sık",
       "ru": "часто",
+      "kk": "жиі",
       "audio": "tr/2-19/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Шкала частоты (1/2): скажите про воду и чай с наречиями her zaman и sık sık:",
+          "prompt_kk": "Жиілік шкаласы (1/2): her zaman және sık sık үстеулерімен су және шай туралы айтыңыз:",
           "target_text": "Ben her zaman su içiyorum. Ben sık sık çay içiyorum.",
           "translation_ru": "Я всегда пью воду. Я часто пью чай.",
+          "translation_kk": "Мен әрқашан су ішемін. Мен жиі шай ішемін.",
           "explain_ru": "Her zaman — всегда, sık sık — часто.",
+          "explain_kk": "Her zaman — әрқашан, sık sık — жиі.",
           "audio": "tr/2-19/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Шкала частоты (2/2): скажите про кофе и молоко с наречиями bazen и hiç:",
+          "prompt_kk": "Жиілік шкаласы (2/2): bazen және hiç үстеулерімен кофе және сүт туралы айтыңыз:",
           "target_text": "Ben bazen kahve içiyorum. Ben hiç süt içmiyorum.",
           "translation_ru": "Я иногда пью кофе. Я никогда не пью молоко.",
+          "translation_kk": "Мен кейде кофе ішемін. Мен ешқашан сүт ішпеймін.",
           "explain_ru": "С наречием hiç («никогда / совсем») глагол обязательно стоит в отрицательной форме: içmiyorum.",
+          "explain_kk": "hiç («ешқашан / мүлде») үстеуімен етістік міндетті түрде болымсыз түрде тұрады: içmiyorum.",
           "audio": "tr/2-19/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите про количество: «Я хочу много воды, немного сыра и мало сахара»:",
+          "prompt_kk": "Мөлшер туралы айтыңыз: «Мен көп су, біраз ірімшік және аз қант қалаймын»:",
           "target_text": "Çok su, biraz peynir ve az şeker istiyorum.",
           "translation_ru": "Я хочу много воды, немного сыра и мало сахара.",
+          "translation_kk": "Мен көп су, біраз ірімшік және аз қант қалаймын.",
           "explain_ru": "Çok (много/очень), biraz (немного), az (мало).",
+          "explain_kk": "Çok (көп/өте), biraz (біраз/аздап), az (аз).",
           "audio": "tr/2-19/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я сразу прихожу! Автобус ещё не приходит»:",
+          "prompt_kk": "«Мен бірден келемін! Автобус әлі келген жоқ» деп айтыңыз:",
           "target_text": "Hemen geliyorum! Otobüs henüz gelmiyor.",
           "translation_ru": "Я сразу иду! Автобус ещё не приходит.",
+          "translation_kk": "Мен бірден келемін! Автобус әлі келмей жатыр.",
           "explain_ru": "Hemen — сразу/немедленно; henüz («ещё не») используется с отрицанием.",
+          "explain_kk": "Hemen — бірден/дереу; henüz («әлі ... емес») болымсыздықпен қолданылады.",
           "audio": "tr/2-19/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я уже устал, больше не пью кофе»:",
+          "prompt_kk": "«Мен енді өте шаршадым, бұдан былай кофе ішпеймін» деп айтыңыз:",
           "target_text": "Artık çok yorgunum, artık kahve içmiyorum.",
           "translation_ru": "Я уже очень устал, больше не пью кофе.",
+          "translation_kk": "Мен енді өте шаршадым, бұдан былай кофе ішпеймін.",
           "explain_ru": "Artık в утверждении значит «уже / отныне», а с отрицанием — «больше не».",
+          "explain_kk": "Artık болымды сөйлемде «енді», ал болымсыздықпен «бұдан былай ... емес» дегенді білдіреді.",
           "audio": "tr/2-19/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я обычно читаю дома, но сегодня снова иду в библиотеку»:",
+          "prompt_kk": "«Мен әдетте үйде оқимын, бірақ бүгін тағы кітапханаға барамын» деп айтыңыз:",
           "target_text": "Ben genellikle evde okuyorum ama bugün yine kütüphaneye gidiyorum.",
           "translation_ru": "Я обычно читаю дома, но сегодня снова иду в библиотеку.",
+          "translation_kk": "Мен әдетте үйде оқимын, бірақ бүгін тағы кітапханаға барамын.",
           "explain_ru": "Genellikle — обычно, yine — снова/опять.",
+          "explain_kk": "Genellikle — әдетте, yine — тағы, қайтадан.",
           "audio": "tr/2-19/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Урок ещё не начинается, мы немного ждём»:",
+          "prompt_kk": "«Сабақ әлі басталған жоқ, біз біраз күтеміз» деп айтыңыз:",
           "target_text": "Ders henüz başlamıyor, biraz bekliyoruz.",
           "translation_ru": "Урок ещё не начинается, мы немного ждём.",
+          "translation_kk": "Сабақ әлі басталмай жатыр, біраз күтеміз.",
           "explain_ru": "Henüz başlamıyor — ещё не начинается.",
+          "explain_kk": "Henüz başlamıyor — әлі басталмай жатыр.",
           "audio": "tr/2-19/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы часто ходим в парк, а иногда едим рыбу в ресторане»:",
+          "prompt_kk": "«Біз жиі саябаққа барамыз, ал кейде мейрамханада балық жейміз» деп айтыңыз:",
           "target_text": "Biz sık sık parka gidiyoruz, bazen restoranda balık yiyoruz.",
           "translation_ru": "Мы часто ходим в парк, иногда едим рыбу в ресторане.",
+          "translation_kk": "Біз жиі саябаққа барамыз, кейде мейрамханада балық жейміз.",
           "explain_ru": "Sık sık (часто) и bazen (иногда) обычно стоят перед глагольной группой.",
+          "explain_kk": "Sık sık (жиі) және bazen (кейде) әдетте етістік тобының алдында тұрады.",
           "audio": "tr/2-19/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Привычки Али: прослушайте скрипт и выберите, что он делает всегда и чего никогда не делает:",
+          "prompt_kk": "Әлидің әдеттері: аудионы тыңдап, оның әрқашан не істейтінін және ешқашан не істемейтінін таңдаңыз:",
           "transcript": "Ben her zaman erken kalkıyorum. Bazen geç yatıyorum. Hiç kahve içmiyorum.",
           "options": [
             "всегда рано встаёт; никогда не пьёт кофе",
@@ -180,8 +218,15 @@
             "всегда пьёт кофе; никогда не встаёт рано",
             "иногда рано встаёт; всегда пьёт молоко"
           ],
+          "options_kk": [
+            "әрқашан ерте тұрады; ешқашан кофе ішпейді",
+            "әрқашан кеш жатады; ешқашан шай ішпейді",
+            "әрқашан кофе ішеді; ешқашан ерте тұрмайды",
+            "кейде ерте тұрады; әрқашан сүт ішеді"
+          ],
           "correct_index": 0,
           "explain_ru": "Her zaman erken kalkıyorum (всегда рано встаю), hiç kahve içmiyorum (никогда не пью кофе).",
+          "explain_kk": "Her zaman erken kalkıyorum (әрқашан ерте тұрамын), hiç kahve içmiyorum (ешқашан кофе ішпеймін).",
           "audio": "tr/2-19/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите наречие «обычно»:",
+          "prompt_kk": "«Әдетте» үстеуін тыңдап, түрікше жазыңыз:",
           "transcript": "genellikle",
-          "accepted": ["genellikle"],
+          "accepted": [
+            "genellikle"
+          ],
           "explain_ru": "Genellikle — обычно.",
+          "explain_kk": "Genellikle — әдетте.",
           "audio": "tr/2-19/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите наречие «сразу»:",
+          "prompt_kk": "«Бірден» үстеуін тыңдап, түрікше жазыңыз:",
           "transcript": "hemen",
-          "accepted": ["hemen"],
+          "accepted": [
+            "hemen"
+          ],
           "explain_ru": "Hemen — сразу, немедленно.",
+          "explain_kk": "Hemen — бірден, дереу.",
           "audio": "tr/2-19/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сказано о поездке и времени?",
+          "prompt_kk": "Сапар мен уақыт туралы не айтылған?",
           "transcript": "Tren henüz gelmiyor, bu yüzden biraz bekliyoruz. Ama hemen biniyoruz.",
           "options": [
             "поезд ещё не пришёл, немного ждут, но сразу сядут",
@@ -216,8 +270,15 @@
             "поезд приходит всегда вовремя",
             "они никогда не ездят на поезде"
           ],
+          "options_kk": [
+            "пойыз әлі келмеді, біраз күтеді, бірақ бірден мінеді",
+            "пойыз кетіп қалды, олар автобуспен барады",
+            "пойыз әрқашан уақытында келеді",
+            "олар ешқашан пойызбен жүрмейді"
+          ],
           "correct_index": 0,
           "explain_ru": "Henüz gelmiyor (ещё не приходит), biraz bekliyoruz (немного ждём), hemen (сразу).",
+          "explain_kk": "Henüz gelmiyor (әлі келмей жатыр), biraz bekliyoruz (біраз күтеміз), hemen (бірден).",
           "audio": "tr/2-19/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите наречие «уже / больше (не)»:",
+          "prompt_kk": "«Енді / бұдан былай» үстеуін тыңдап, түрікше жазыңыз:",
           "transcript": "artık",
-          "accepted": ["artık"],
+          "accepted": [
+            "artık"
+          ],
           "explain_ru": "Artık — уже / больше (с отрицанием).",
+          "explain_kk": "Artık — енді / бұдан былай (болымсыздықпен).",
           "audio": "tr/2-19/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите наречие «ещё (не)»:",
+          "prompt_kk": "«Әлі (емес)» үстеуін тыңдап, түрікше жазыңыз:",
           "transcript": "henüz",
-          "accepted": ["henüz"],
+          "accepted": [
+            "henüz"
+          ],
           "explain_ru": "Henüz — ещё (не).",
+          "explain_kk": "Henüz — әлі (емес).",
           "audio": "tr/2-19/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Как изменилась привычка Айше (eskiden — раньше)?",
+          "prompt_kk": "Айшенің әдеті қалай өзгерді (eskiden — бұрын)?",
           "transcript": "Ayşe artık çok az şeker alıyor. Eskiden çok şeker alıyordu ama artık almıyor.",
           "options": [
             "теперь она берёт очень мало сахара (больше не берёт много)",
@@ -252,8 +322,15 @@
             "она снова купила сахар",
             "она никогда не пьёт чай"
           ],
+          "options_kk": [
+            "енді ол өте аз қант алады (бұдан былай көп алмайды)",
+            "ол әрқашан көп қант алады",
+            "ол тағы қант сатып алды",
+            "ол ешқашан шай ішпейді"
+          ],
           "correct_index": 0,
           "explain_ru": "Artık çok az şeker alıyor — Теперь/уже она берёт очень мало сахара.",
+          "explain_kk": "Artık çok az şeker alıyor — Енді ол өте аз қант алады.",
           "audio": "tr/2-19/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите наречие «снова»:",
+          "prompt_kk": "«Тағы / қайтадан» үстеуін тыңдап, түрікше жазыңыз:",
           "transcript": "yine",
-          "accepted": ["yine"],
+          "accepted": [
+            "yine"
+          ],
           "explain_ru": "Yine — снова, опять.",
+          "explain_kk": "Yine — тағы, қайтадан.",
           "audio": "tr/2-19/ls-08.mp3"
         }
       ]
@@ -275,9 +356,21 @@
           "type": "order_items",
           "origin": "source",
           "prompt_ru": "Шкала: расставьте наречия частоты от самого частого к самому редкому:",
-          "items_shuffled": ["bazen", "her zaman", "hiç", "sık sık"],
-          "correct_order": ["her zaman", "sık sık", "bazen", "hiç"],
+          "prompt_kk": "Шкала: жиілік үстеулерін ең жиісінен ең сирегіне қарай ретімен қойыңыз:",
+          "items_shuffled": [
+            "bazen",
+            "her zaman",
+            "hiç",
+            "sık sık"
+          ],
+          "correct_order": [
+            "her zaman",
+            "sık sık",
+            "bazen",
+            "hiç"
+          ],
           "explain_ru": "Her zaman (всегда) → sık sık (часто) → bazen (иногда) → hiç (никогда).",
+          "explain_kk": "Her zaman (әрқашан) → sık sık (жиі) → bazen (кейде) → hiç (ешқашан).",
           "audio": null
         },
         {
@@ -285,13 +378,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините наречия меры и частоты с переводом:",
+          "prompt_kk": "Мөлшер мен жиілік үстеулерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "çok", "right": "очень/много" },
-            { "left": "az", "right": "мало" },
-            { "left": "biraz", "right": "немного" },
-            { "left": "genellikle", "right": "обычно" }
+            {
+              "left": "çok",
+              "right": "очень/много"
+            },
+            {
+              "left": "az",
+              "right": "мало"
+            },
+            {
+              "left": "biraz",
+              "right": "немного"
+            },
+            {
+              "left": "genellikle",
+              "right": "обычно"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "çok",
+              "right": "өте / көп"
+            },
+            {
+              "left": "az",
+              "right": "аз"
+            },
+            {
+              "left": "biraz",
+              "right": "аздап, біраз"
+            },
+            {
+              "left": "genellikle",
+              "right": "әдетте"
+            }
           ],
           "explain_ru": "Çok — очень/много, az — мало, biraz — немного, genellikle — обычно.",
+          "explain_kk": "Çok — өте/көп, az — аз, biraz — біраз, genellikle — әдетте.",
           "audio": null
         },
         {
@@ -299,13 +424,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините наречия времени с переводом:",
+          "prompt_kk": "Мезгіл үстеулерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "hemen", "right": "сразу" },
-            { "left": "yine", "right": "снова" },
-            { "left": "artık", "right": "уже/больше" },
-            { "left": "henüz", "right": "ещё (не)" }
+            {
+              "left": "hemen",
+              "right": "сразу"
+            },
+            {
+              "left": "yine",
+              "right": "снова"
+            },
+            {
+              "left": "artık",
+              "right": "уже/больше"
+            },
+            {
+              "left": "henüz",
+              "right": "ещё (не)"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hemen",
+              "right": "бірден, дереу"
+            },
+            {
+              "left": "yine",
+              "right": "тағы, қайтадан"
+            },
+            {
+              "left": "artık",
+              "right": "енді / бұдан былай"
+            },
+            {
+              "left": "henüz",
+              "right": "әлі (емес)"
+            }
           ],
           "explain_ru": "Hemen — сразу, yine — снова, artık — уже/больше, henüz — ещё (не).",
+          "explain_kk": "Hemen — бірден, yine — тағы, artık — енді, henüz — әлі (емес).",
           "audio": null
         },
         {
@@ -313,13 +470,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините наречия частоты с переводом:",
+          "prompt_kk": "Жиілік үстеулерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "her zaman", "right": "всегда" },
-            { "left": "sık sık", "right": "часто" },
-            { "left": "bazen", "right": "иногда" },
-            { "left": "hiç", "right": "никогда/совсем" }
+            {
+              "left": "her zaman",
+              "right": "всегда"
+            },
+            {
+              "left": "sık sık",
+              "right": "часто"
+            },
+            {
+              "left": "bazen",
+              "right": "иногда"
+            },
+            {
+              "left": "hiç",
+              "right": "никогда/совсем"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "her zaman",
+              "right": "әрқашан, әрдайым"
+            },
+            {
+              "left": "sık sık",
+              "right": "жиі"
+            },
+            {
+              "left": "bazen",
+              "right": "кейде"
+            },
+            {
+              "left": "hiç",
+              "right": "ешқашан / мүлде"
+            }
           ],
           "explain_ru": "Her zaman, sık sık, bazen, hiç.",
+          "explain_kk": "Her zaman, sık sık, bazen, hiç.",
           "audio": null
         },
         {
@@ -327,9 +516,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки наречие «немного»:",
+          "prompt_kk": "«Біраз / аздап» үстеуін түрікше жазыңыз:",
           "source_text": "немного",
-          "accepted": ["biraz"],
+          "source_text_kk": "біраз",
+          "accepted": [
+            "biraz"
+          ],
           "explain_ru": "Biraz — немного (пишется слитно: bir + az).",
+          "explain_kk": "Biraz — біраз (бірге жазылады: bir + az).",
           "audio": null
         },
         {
@@ -337,9 +531,14 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки наречие «часто» (два слова):",
+          "prompt_kk": "«Жиі» үстеуін түрікше жазыңыз (екі сөз):",
           "source_text": "часто",
-          "accepted": ["sık sık"],
+          "source_text_kk": "жиі",
+          "accepted": [
+            "sık sık"
+          ],
           "explain_ru": "Sık sık — часто.",
+          "explain_kk": "Sık sık — жиі.",
           "audio": null
         },
         {
@@ -347,10 +546,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Я никогда не пью кофе»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Мен ешқашан кофе ішпеймін»",
           "source_text": "Я никогда не пью кофе.",
-          "bank": ["kahve", "ben", "içmiyorum", "hiç"],
-          "accepted": ["Ben hiç kahve içmiyorum"],
+          "source_text_kk": "Мен ешқашан кофе ішпеймін.",
+          "bank": [
+            "kahve",
+            "ben",
+            "içmiyorum",
+            "hiç"
+          ],
+          "accepted": [
+            "Ben hiç kahve içmiyorum"
+          ],
           "explain_ru": "Ben hiç kahve içmiyorum — Я никогда (совсем) не пью кофе.",
+          "explain_kk": "Ben hiç kahve içmiyorum — Мен ешқашан (мүлде) кофе ішпеймін.",
           "audio": null
         },
         {
@@ -358,9 +567,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: со словом «hiç» глагол в отрицательном смысле обязан стоять в отрицательной форме («Я никогда не пью молоко»):",
+          "prompt_kk": "Қатені түзетіңіз: «hiç» сөзімен болымсыз мағынада етістік міндетті түрде болымсыз түрде тұрады («Мен ешқашан сүт ішпеймін»):",
           "buggy_text": "Ben hiç süt içiyorum.",
-          "accepted": ["Ben hiç süt içmiyorum."],
+          "accepted": [
+            "Ben hiç süt içmiyorum."
+          ],
           "explain_ru": "После hiç («никогда/совсем») необходимо отрицание -mı/-mi/-mu/-mü: içmiyorum.",
+          "explain_kk": "hiç («ешқашан/мүлде») сөзінен кейін -mı/-mi/-mu/-mü болымсыздық жұрнағы қажет: içmiyorum.",
           "audio": null
         }
       ]
@@ -372,21 +585,38 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "По дороге: прочитайте текст (otobüsle — на автобусе) и ответьте на вопрос:",
+          "prompt_kk": "Жолда: мәтінді оқып (otobüsle — автобуспен), сұраққа жауап беріңіз:",
           "passage": "Ali genellikle otobüsle işe gidiyor. Bazen yürüyor. Bugün yine geç kalıyor.",
           "questions": [
             {
               "question_ru": "Как Али обычно ездит на работу?",
+              "question_kk": "Әли әдетте жұмысқа немен барады?",
               "options": [
                 "на автобусе (otobüsle)",
                 "пешком (yürüyor)",
                 "на поезде (trenle)",
                 "на машине (arabayla)"
               ],
+              "options_kk": [
+                "автобуспен (otobüsle)",
+                "жаяу (yürüyor)",
+                "пойызбен (trenle)",
+                "көлікпен (arabayla)"
+              ],
               "correct_index": 0,
-              "accepted": ["на автобусе", "автобусом", "otobüsle"]
+              "accepted": [
+                "на автобусе",
+                "автобусом",
+                "otobüsle"
+              ],
+              "accepted_kk": [
+                "автобуспен",
+                "otobüsle"
+              ]
             }
           ],
           "explain_ru": "Ali genellikle otobüsle işe gidiyor — Али обычно ездит на работу на автобусе.",
+          "explain_kk": "Ali genellikle otobüsle işe gidiyor — Әли әдетте жұмысқа автобуспен барады.",
           "audio": null
         },
         {
@@ -394,6 +624,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Henüz bilmiyorum»?",
+          "prompt_kk": "«Henüz bilmiyorum» нені білдіреді?",
           "question_text": "Henüz bilmiyorum.",
           "options": [
             "Я ещё не знаю.",
@@ -401,8 +632,15 @@
             "Я сразу знаю.",
             "Я снова знаю."
           ],
+          "options_kk": [
+            "Мен әлі білмеймін.",
+            "Мен енді білемін.",
+            "Мен бірден білемін.",
+            "Мен тағы білемін."
+          ],
           "correct_index": 0,
           "explain_ru": "Henüz — ещё (не), bilmiyorum — не знаю.",
+          "explain_kk": "Henüz — әлі (емес), bilmiyorum — білмеймін.",
           "audio": null
         },
         {
@@ -410,11 +648,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните наречие «уже / больше (не)»:",
+          "prompt_kk": "«Енді / бұдан былай» үстеуін есте сақтаңыз:",
           "target_text": "artık",
           "translation_ru": "уже / больше (с отрицанием)",
+          "translation_kk": "енді / бұдан былай (болымсыздықпен)",
           "example_text": "Artık geç, eve gidiyorum.",
           "example_ru": "Уже поздно, я иду домой.",
+          "example_kk": "Енді кеш болды, үйге барамын.",
           "explain_ru": "Artık подчёркивает перемену состояния: раньше было иначе, а теперь — так.",
+          "explain_kk": "Artık жағдайдың өзгергенін көрсетеді: бұрын басқаша еді, ал енді — осылай.",
           "audio": "tr/2-19/w10.mp3"
         },
         {
@@ -422,10 +664,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «hemen»:",
+          "prompt_kk": "«hemen» сөзінің аудармасын таңдаңыз:",
           "question_text": "hemen",
-          "options": ["сразу", "иногда", "обычно", "мало"],
+          "options": [
+            "сразу",
+            "иногда",
+            "обычно",
+            "мало"
+          ],
+          "options_kk": [
+            "бірден, дереу",
+            "кейде",
+            "әдетте",
+            "аз"
+          ],
           "correct_index": 0,
           "explain_ru": "Hemen — сразу, сию минуту.",
+          "explain_kk": "Hemen — бірден, дереу.",
           "audio": "tr/2-19/w08.mp3"
         },
         {
@@ -433,10 +688,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой антоним у слова «çok» (много)?",
+          "prompt_kk": "«çok» (көп) сөзінің антонимі қандай?",
           "question_text": "çok ↔ ?",
-          "options": ["az", "yine", "hemen", "artık"],
+          "options": [
+            "az",
+            "yine",
+            "hemen",
+            "artık"
+          ],
           "correct_index": 0,
           "explain_ru": "Çok (много) ↔ az (мало).",
+          "explain_kk": "Çok (көп) ↔ az (аз).",
           "audio": null
         },
         {
@@ -444,21 +706,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку о распорядке дня:",
+          "prompt_kk": "Күн тәртібі туралы жазбаны оқыңыз:",
           "passage": "Ben her zaman sabah yedi buçukta kalkıyorum. Genellikle evde kahvaltı yapıyorum, bazen sokakta biraz yürüyorum. Akşam sık sık kitap okuyorum ama artık geç yatmıyorum.",
           "questions": [
             {
               "question_ru": "Чего рассказчик больше не делает?",
+              "question_kk": "Әңгімелеуші бұдан былай не істемейді?",
               "options": [
                 "больше не ложится поздно (artık geç yatmıyorum)",
                 "больше не завтракает дома",
                 "больше не читает книги",
                 "больше не встаёт в 7:30"
               ],
+              "options_kk": [
+                "бұдан былай кеш жатпайды (artık geç yatmıyorum)",
+                "бұдан былай үйде таңғы ас ішпейді",
+                "бұдан былай кітап оқымайды",
+                "бұдан былай 7:30-да тұрмайды"
+              ],
               "correct_index": 0,
-              "accepted": ["не ложится поздно", "поздно ложиться", "artık geç yatmıyorum"]
+              "accepted": [
+                "не ложится поздно",
+                "поздно ложиться",
+                "artık geç yatmıyorum"
+              ],
+              "accepted_kk": [
+                "кеш жатпайды",
+                "artık geç yatmıyorum"
+              ]
             }
           ],
           "explain_ru": "Artık geç yatmıyorum — Я больше не ложусь поздно.",
+          "explain_kk": "Artık geç yatmıyorum — Мен бұдан былай кеш жатпаймын.",
           "audio": null
         },
         {
@@ -466,9 +745,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не наречие количества):",
-          "items": ["çok", "az", "biraz", "hemen"],
+          "prompt_kk": "Артық сөзді табыңыз (мөлшер үстеуі емес):",
+          "items": [
+            "çok",
+            "az",
+            "biraz",
+            "hemen"
+          ],
           "odd_index": 3,
           "explain_ru": "Hemen («сразу») — наречие времени, остальные три обозначают количество/меру.",
+          "explain_kk": "Hemen («бірден») — мезгіл үстеуі, қалған үшеуі мөлшерді білдіреді.",
           "audio": null
         },
         {
@@ -476,6 +762,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Bugün yine geç kalıyor»?",
+          "prompt_kk": "«Bugün yine geç kalıyor» нені білдіреді?",
           "question_text": "Bugün yine geç kalıyor.",
           "options": [
             "Сегодня он/она снова опаздывает.",
@@ -483,8 +770,15 @@
             "Сегодня он/она никогда не опаздывает.",
             "Сегодня он/она сразу уходит."
           ],
+          "options_kk": [
+            "Бүгін ол тағы кешігіп жатыр.",
+            "Бүгін ол ерте келеді.",
+            "Бүгін ол ешқашан кешікпейді.",
+            "Бүгін ол бірден кетеді."
+          ],
           "correct_index": 0,
           "explain_ru": "Yine — снова, geç kalmak — опаздывать.",
+          "explain_kk": "Yine — тағы, geç kalmak — кешігу.",
           "audio": null
         }
       ]

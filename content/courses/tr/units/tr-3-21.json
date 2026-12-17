@@ -5,6 +5,7 @@
   "order": 21,
   "slug": "3-21-nature",
   "title_ru": "Природа",
+  "title_kk": "Табиғат",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-3-21-w01",
       "text": "doğa",
       "ru": "природа",
+      "kk": "табиғат",
       "audio": "tr/3-21/w01.mp3"
     },
     {
       "id": "tr-3-21-w02",
       "text": "dağ",
       "ru": "гора",
+      "kk": "тау",
       "audio": "tr/3-21/w02.mp3"
     },
     {
       "id": "tr-3-21-w03",
       "text": "deniz",
       "ru": "море",
+      "kk": "теңіз",
       "audio": "tr/3-21/w03.mp3"
     },
     {
       "id": "tr-3-21-w04",
       "text": "göl",
       "ru": "озеро",
+      "kk": "көл",
       "audio": "tr/3-21/w04.mp3"
     },
     {
       "id": "tr-3-21-w05",
       "text": "nehir",
       "ru": "река",
+      "kk": "өзен",
       "audio": "tr/3-21/w05.mp3"
     },
     {
       "id": "tr-3-21-w06",
       "text": "orman",
       "ru": "лес",
+      "kk": "орман",
       "audio": "tr/3-21/w06.mp3"
     },
     {
       "id": "tr-3-21-w07",
       "text": "ada",
       "ru": "остров",
+      "kk": "арал",
       "audio": "tr/3-21/w07.mp3"
     },
     {
       "id": "tr-3-21-w08",
       "text": "çöl",
       "ru": "пустыня",
+      "kk": "шөл",
       "audio": "tr/3-21/w08.mp3"
     },
     {
       "id": "tr-3-21-w09",
       "text": "çimen",
       "ru": "трава",
+      "kk": "шөп",
       "audio": "tr/3-21/w09.mp3"
     },
     {
       "id": "tr-3-21-w10",
       "text": "taş",
       "ru": "камень",
+      "kk": "тас",
       "audio": "tr/3-21/w10.mp3"
     },
     {
       "id": "tr-3-21-w11",
       "text": "kum",
       "ru": "песок",
+      "kk": "құм",
       "audio": "tr/3-21/w11.mp3"
     },
     {
       "id": "tr-3-21-w12",
       "text": "hava",
       "ru": "погода, воздух",
+      "kk": "ауа райы, ауа",
       "audio": "tr/3-21/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Экскурсия по природе (1/2): назовите вслух объекты природы по эмодзи ⛰ 🌊 🏞 🌲 🏝 🏜:",
+          "prompt_kk": "Табиғатқа экскурсия (1/2): ⛰ 🌊 🏞 🌲 🏝 🏜 эмодзилері бойынша табиғат нысандарын дауыстап атаңыз:",
           "target_text": "dağ, deniz, göl, orman, ada, çöl",
           "translation_ru": "гора, море, озеро, лес, остров, пустыня",
+          "translation_kk": "тау, теңіз, көл, орман, арал, шөл",
           "explain_ru": "Обратите внимание на мягкое ğ в слове dağ (удлиняет гласную a) и на ö в göl и çöl.",
+          "explain_kk": "Dağ сөзіндегі ğ дыбысы a дауыстысын созып айтылатынына және göl, çöl сөздеріндегі ö (ө) дыбысына назар аударыңыз.",
           "audio": "tr/3-21/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Экскурсия по природе (2/2): скажите вслух три предложения о горах, море и лесе:",
+          "prompt_kk": "Табиғатқа экскурсия (2/2): тау, теңіз және орман туралы үш сөйлемді дауыстап айтыңыз:",
           "target_text": "Dağda hava soğuk. Denizde yüzüyorum. Ormanda yürüyorum.",
           "translation_ru": "В горах воздух холодный. Я плаваю в море. Я гуляю в лесу.",
+          "translation_kk": "Тауда ауа суық. Теңізде жүзіп жүрмін. Орманда серуендеп жүрмін.",
           "explain_ru": "Местный падеж -da/-de: dağda (в горах), denizde (в море), ormanda (в лесу).",
+          "explain_kk": "Жатыс септігі -da/-de: dağda (тауда), denizde (теңізде), ormanda (орманда).",
           "audio": "tr/3-21/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Опишите реку и зелёную траву на берегу:",
+          "prompt_kk": "Өзенді және жағасындағы жасыл шөпті сипаттаңыз:",
           "target_text": "Nehir çok uzun. Nehir kenarında yeşil çimen var.",
           "translation_ru": "Река очень длинная. На берегу (kenarında — у края) реки есть зелёная трава.",
+          "translation_kk": "Өзен өте ұзын. Өзен жағасында (kenarında — шетінде) жасыл шөп бар.",
           "explain_ru": "Nehir — река, çimen — трава.",
+          "explain_kk": "Nehir — өзен, çimen — шөп.",
           "audio": "tr/3-21/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Расскажите о песке и камнях на пляже:",
+          "prompt_kk": "Жағажайдағы құм мен тастар туралы айтыңыз:",
           "target_text": "Plajda sıcak kum ve küçük taşlar var.",
           "translation_ru": "На пляже есть тёплый песок и маленькие камни.",
+          "translation_kk": "Жағажайда жылы құм және кішкентай тастар бар.",
           "explain_ru": "Kum — песок, taş — камень (taşlar — камни).",
+          "explain_kk": "Kum — құм, taş — тас (taşlar — тастар).",
           "audio": "tr/3-21/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что в пустыне жарко, а на острове свежий воздух:",
+          "prompt_kk": "Шөлде күн өте ыстық екенін, ал аралда таза ауа бар екенін айтыңыз:",
           "target_text": "Çölde hava çok sıcak ama adada temiz hava var.",
           "translation_ru": "В пустыне погода очень жаркая, а на острове свежий воздух.",
+          "translation_kk": "Шөлде ауа райы өте ыстық, бірақ аралда таза ауа бар.",
           "explain_ru": "Çöl — пустыня, ada — остров, temiz hava — свежий воздух.",
+          "explain_kk": "Çöl — шөл, ada — арал, temiz hava — таза ауа.",
           "audio": "tr/3-21/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Полюбуйтесь природой возле озера:",
+          "prompt_kk": "Көл жағасындағы табиғатқа сүйсініңіз:",
           "target_text": "Burada doğa çok güzel. Gölün suyu temiz.",
           "translation_ru": "Здесь природа очень красивая. Вода в озере чистая.",
+          "translation_kk": "Мұнда табиғат өте әдемі. Көлдің суы таза.",
           "explain_ru": "Doğa — природа (ğ удлиняет гласную o), göl — озеро.",
+          "explain_kk": "Doğa — табиғат (ğ дыбысы o дауыстысын созады), göl — көл.",
           "audio": "tr/3-21/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите, что вы любите отдыхать в лесу и в горах:",
+          "prompt_kk": "Орманда және тауда демалғанды жақсы көретініңізді айтыңыз:",
           "target_text": "Ormanda ve dağda dinlenmeyi seviyorum.",
           "translation_ru": "Я люблю отдыхать в лесу и в горах.",
+          "translation_kk": "Мен орманда және тауда демалғанды жақсы көремін.",
           "explain_ru": "Orman — лес, dağ — гора, dinlenmek — отдыхать.",
+          "explain_kk": "Orman — орман, dağ — тау, dinlenmek — демалу.",
           "audio": "tr/3-21/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Чётко произнесите шесть слов природы в начальной форме:",
+          "prompt_kk": "Табиғатқа қатысты алты сөзді анық айтыңыз:",
           "target_text": "doğa, nehir, çimen, taş, kum, hava",
           "translation_ru": "природа, река, трава, камень, песок, погода (воздух)",
+          "translation_kk": "табиғат, өзен, шөп, тас, құм, ауа райы (ауа)",
           "explain_ru": "Потренируйте мягкое ğ в doğa и звук ş в taş.",
+          "explain_kk": "Doğa сөзіндегі ğ дыбысы мен taş сөзіндегі ş (ш) дыбысын жаттықтырыңыз.",
           "audio": "tr/3-21/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Где что? Прослушайте запись и ответьте: где река и что рядом с озером?",
+          "prompt_kk": "Не қайда? Жазбаны тыңдап жауап беріңіз: өзен қайда және көлдің жанында не бар?",
           "transcript": "Nehir ormanın içinde. Gölün yanında küçük bir ada var.",
           "options": [
             "река в лесу; рядом с озером маленький остров",
@@ -180,8 +218,15 @@
             "река у моря; рядом с озером большой камень",
             "река в городе; рядом с озером парк"
           ],
+          "options_kk": [
+            "өзен орман ішінде; көлдің жанында кішкентай арал бар",
+            "өзен шөлде; көлдің жанында биік тау бар",
+            "өзен теңіз жағасында; көлдің жанында үлкен тас бар",
+            "өзен қалада; көлдің жанында саябақ бар"
+          ],
           "correct_index": 0,
           "explain_ru": "Nehir ormanın içinde (река в лесу). Gölün yanında küçük bir ada var (рядом с озером есть маленький остров).",
+          "explain_kk": "Nehir ormanın içinde (өзен орманның ішінде). Gölün yanında küçük bir ada var (көлдің жанында кішкентай арал бар).",
           "audio": "tr/3-21/ls-01.mp3"
         },
         {
@@ -189,9 +234,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «природа»:",
+          "prompt_kk": "Тыңдап, «табиғат» сөзін түрікше жазыңыз:",
           "transcript": "doğa",
           "accepted": ["doğa"],
           "explain_ru": "Doğa — природа (пишется с ğ).",
+          "explain_kk": "Doğa — табиғат (ğ әрпімен жазылады).",
           "audio": "tr/3-21/ls-02.mp3"
         },
         {
@@ -199,9 +246,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «пустыня»:",
+          "prompt_kk": "Тыңдап, «шөл» сөзін түрікше жазыңыз:",
           "transcript": "çöl",
           "accepted": ["çöl"],
           "explain_ru": "Çöl — пустыня (с буквами ç и ö).",
+          "explain_kk": "Çöl — шөл (ç және ö әріптерімен жазылады).",
           "audio": "tr/3-21/ls-03.mp3"
         },
         {
@@ -209,6 +258,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Куда семья поехала на выходные?",
+          "prompt_kk": "Отбасы демалыс күндері қайда барды?",
           "transcript": "Hafta sonu denize gitmedik. Dağa çıktık ve ormanda yürüdük.",
           "options": [
             "в горы и в лес (на море не поехали)",
@@ -216,8 +266,15 @@
             "в пустыню и к реке",
             "к озеру и на пляж"
           ],
+          "options_kk": [
+            "тауға және орманға (теңізге бармады)",
+            "теңізге және аралға",
+            "шөлге және өзенге",
+            "көлге және жағажайға"
+          ],
           "correct_index": 0,
           "explain_ru": "Denize gitmedik (на море не поехали), dağa çıktık (поднялись в горы), ormanda yürüdük (гуляли в лесу).",
+          "explain_kk": "Denize gitmedik (теңізге бармадық), dağa çıktık (тауға шықтық), ormanda yürüdük (орманда серуендедік).",
           "audio": "tr/3-21/ls-04.mp3"
         },
         {
@@ -225,9 +282,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «трава»:",
+          "prompt_kk": "Тыңдап, «шөп» сөзін түрікше жазыңыз:",
           "transcript": "çimen",
           "accepted": ["çimen"],
           "explain_ru": "Çimen — трава.",
+          "explain_kk": "Çimen — шөп.",
           "audio": "tr/3-21/ls-05.mp3"
         },
         {
@@ -235,9 +294,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «река»:",
+          "prompt_kk": "Тыңдап, «өзен» сөзін түрікше жазыңыз:",
           "transcript": "nehir",
           "accepted": ["nehir"],
           "explain_ru": "Nehir — река.",
+          "explain_kk": "Nehir — өзен.",
           "audio": "tr/3-21/ls-06.mp3"
         },
         {
@@ -245,6 +306,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что есть на этом острове?",
+          "prompt_kk": "Бұл аралда не бар?",
           "transcript": "Bu adada kum yok, sadece büyük taşlar ve temiz hava var.",
           "options": [
             "большие камни и свежий воздух (песка нет)",
@@ -252,8 +314,15 @@
             "большое озеро и зелёная трава",
             "густой лес и холодная пустыня"
           ],
+          "options_kk": [
+            "үлкен тастар мен таза ауа (құм жоқ)",
+            "жылы құм мен ұзын өзен",
+            "үлкен көл мен жасыл шөп",
+            "қалың орман мен суық шөл"
+          ],
           "correct_index": 0,
           "explain_ru": "Kum yok (песка нет), büyük taşlar (большие камни) ve temiz hava (и свежий воздух).",
+          "explain_kk": "Kum yok (құм жоқ), büyük taşlar (үлкен тастар) ve temiz hava (және таза ауа).",
           "audio": "tr/3-21/ls-07.mp3"
         },
         {
@@ -261,9 +330,11 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите фразу «В горах холодно»:",
+          "prompt_kk": "Тыңдап, «Тауда ауа суық» сөйлемін түрікше жазыңыз:",
           "transcript": "Dağda hava soğuk.",
           "accepted": ["Dağda hava soğuk."],
           "explain_ru": "Dağda — в горах, hava — воздух/погода, soğuk — холодный.",
+          "explain_kk": "Dağda — тауда, hava — ауа/ауа райы, soğuk — суық.",
           "audio": "tr/3-21/ls-08.mp3"
         }
       ]
@@ -275,9 +346,11 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Найди лишнее: в каком из этих мест нет воды?",
+          "prompt_kk": "Артығын тап: бұл жерлердің қайсысында су жоқ?",
           "items": ["deniz", "göl", "nehir", "çöl"],
           "odd_index": 3,
           "explain_ru": "Çöl — пустыня (нет воды), а deniz (море), göl (озеро) и nehir (река) — водоёмы.",
+          "explain_kk": "Çöl — шөл (су жоқ), ал deniz (теңіз), göl (көл) және nehir (өзен) — су айдындары.",
           "audio": null
         },
         {
@@ -285,12 +358,19 @@
           "type": "match_pairs",
           "origin": "source",
           "prompt_ru": "Соедините слова с русским переводом:",
+          "prompt_kk": "Сөздерді қазақша аудармасымен сәйкестендіріңіз:",
           "pairs": [
             { "left": "kum", "right": "песок" },
             { "left": "taş", "right": "камень" },
             { "left": "çimen", "right": "трава" }
           ],
+          "pairs_kk": [
+            { "left": "kum", "right": "құм" },
+            { "left": "taş", "right": "тас" },
+            { "left": "çimen", "right": "шөп" }
+          ],
           "explain_ru": "Kum — песок, taş — камень, çimen — трава.",
+          "explain_kk": "Kum — құм, taş — тас, çimen — шөп.",
           "audio": null
         },
         {
@@ -298,10 +378,13 @@
           "type": "build_sentence",
           "origin": "source",
           "prompt_ru": "Кубики: соберите предложение «Здесь природа очень красивая»:",
+          "prompt_kk": "Сөздерден құрастыр: «Мұнда табиғат өте әдемі» сөйлемін құрастырыңыз:",
           "source_text": "Здесь природа очень красивая.",
+          "source_text_kk": "Мұнда табиғат өте әдемі.",
           "bank": ["güzel", "doğa", "çok", "burada"],
           "accepted": ["Burada doğa çok güzel"],
           "explain_ru": "Burada (здесь) doğa (природа) çok güzel (очень красивая).",
+          "explain_kk": "Burada (мұнда) doğa (табиғат) çok güzel (өте әдемі).",
           "audio": null
         },
         {
@@ -309,13 +392,21 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините ещё четыре слова о природе с переводом:",
+          "prompt_kk": "Табиғат туралы тағы төрт сөзді қазақша аудармасымен сәйкестендіріңіз:",
           "pairs": [
             { "left": "dağ", "right": "гора" },
             { "left": "orman", "right": "лес" },
             { "left": "ada", "right": "остров" },
             { "left": "hava", "right": "погода, воздух" }
           ],
+          "pairs_kk": [
+            { "left": "dağ", "right": "тау" },
+            { "left": "orman", "right": "орман" },
+            { "left": "ada", "right": "арал" },
+            { "left": "hava", "right": "ауа райы, ауа" }
+          ],
           "explain_ru": "Dağ — гора, orman — лес, ada — остров, hava — погода, воздух.",
+          "explain_kk": "Dağ — тау, orman — орман, ada — арал, hava — ауа райы, ауа.",
           "audio": null
         },
         {
@@ -323,9 +414,12 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Напишите по-турецки: «Я плаваю в море»",
+          "prompt_kk": "Түрікше жазыңыз: «Мен теңізде жүзіп жүрмін»",
           "source_text": "Я плаваю в море.",
+          "source_text_kk": "Мен теңізде жүзіп жүрмін.",
           "accepted": ["Denizde yüzüyorum", "Ben denizde yüzüyorum"],
           "explain_ru": "Deniz + -de = denizde (в море); yüzüyorum — я плаваю.",
+          "explain_kk": "Deniz + -de = denizde (теңізде); yüzüyorum — жүзіп жүрмін.",
           "audio": null
         },
         {
@@ -333,10 +427,13 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение «Мы гуляем в лесу»:",
+          "prompt_kk": "«Біз орманда серуендеп жүрміз» сөйлемін құрастырыңыз:",
           "source_text": "Мы гуляем в лесу.",
+          "source_text_kk": "Біз орманда серуендеп жүрміз.",
           "bank": ["yürüyoruz", "ormanda", "biz"],
           "accepted": ["Biz ormanda yürüyoruz"],
           "explain_ru": "Biz ormanda yürüyoruz — Мы гуляем в лесу.",
+          "explain_kk": "Biz ormanda yürüyoruz — Біз орманда серуендеп жүрміз.",
           "audio": null
         },
         {
@@ -344,9 +441,11 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: проверьте гармонию гласных в местном падеже («В озере чистая вода»):",
+          "prompt_kk": "Қатені түзет: жатыс септігіндегі үндестік заңын тексеріңіз («Көлде таза су бар»):",
           "buggy_text": "Gölda temiz su var.",
           "accepted": ["Gölde temiz su var."],
           "explain_ru": "В слове göl гласная переднего ряда ö, поэтому местный падеж — -de: Gölde temiz su var.",
+          "explain_kk": "Göl сөзіндегі ö — жіңішке дауысты, сондықтан үндестік заңы бойынша жатыс септігі -de болады: Gölde temiz su var.",
           "audio": null
         },
         {
@@ -354,9 +453,12 @@
           "type": "type_answer",
           "origin": "derived",
           "prompt_ru": "Переведите на турецкий: «На острове есть маленький лес»",
+          "prompt_kk": "Түрікшеге аударыңыз: «Аралда кішкентай орман бар»",
           "source_text": "На острове есть маленький лес.",
+          "source_text_kk": "Аралда кішкентай орман бар.",
           "accepted": ["Adada küçük bir orman var", "Adada küçük orman var"],
           "explain_ru": "Ada + -da = adada (на острове), küçük bir orman (маленький лес), var (есть).",
+          "explain_kk": "Ada + -da = adada (аралда), küçük bir orman (кішкентай орман), var (бар).",
           "audio": null
         }
       ]
@@ -368,21 +470,31 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Поход. Прочитайте рассказ и ответьте на вопрос:",
+          "prompt_kk": "Жорық. Әңгімені оқып, сұраққа жауап беріңіз:",
           "passage": "Hafta sonu ormanda yürüdük. Gölde yüzdük. Çimenin üstünde dinlendik. Doğa çok güzeldi.",
           "questions": [
             {
               "question_ru": "Где отдыхали участники похода?",
+              "question_kk": "Жорыққа қатысушылар қайда демалды?",
               "options": [
                 "на траве (çimenin üstünde)",
                 "в пустыне (çölde)",
                 "на песке у моря (kumda)",
                 "на камне (taşın üstünde)"
               ],
+              "options_kk": [
+                "шөптің үстінде (çimenin üstünde)",
+                "шөлде (çölde)",
+                "теңіз жағасындағы құмда (kumda)",
+                "тастың үстінде (taşın üstünde)"
+              ],
               "correct_index": 0,
-              "accepted": ["на траве", "çimenin üstünde"]
+              "accepted": ["на траве", "çimenin üstünde"],
+              "accepted_kk": ["шөптің үстінде", "шөпте", "çimenin üstünde"]
             }
           ],
           "explain_ru": "Çimenin üstünde dinlendik — Мы отдыхали на траве.",
+          "explain_kk": "Çimenin üstünde dinlendik — Біз шөптің үстінде демалдық.",
           "audio": null
         },
         {
@@ -390,11 +502,16 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «nehir» (река) и его чередование при добавлении гласной:",
+          "prompt_kk": "«nehir» (өзен) сөзін және дауысты жалғанғандағы өзгерісін есте сақтаңыз:",
           "target_text": "nehir",
           "translation_ru": "река",
+          "translation_kk": "өзен",
           "example_text": "Nehir ormanın içinde akıyor (течёт).",
+          "example_text_kk": "Nehir ormanın içinde akıyor (ағады).",
           "example_ru": "Река течёт в лесу.",
+          "example_kk": "Өзен орманның ішінде ағады.",
           "explain_ru": "При добавлении аффикса, начинающегося на гласную, беглая i выпадает: nehir → nehri (реку), nehrin (реки).",
+          "explain_kk": "Дауысты дыбыстан басталатын жалғау жалғанғанда, түбірдегі i түсіп қалады (қазақша «орын → орны» сияқты): nehir → nehri (өзенді), nehrin (өзеннің).",
           "audio": "tr/3-21/w05.mp3"
         },
         {
@@ -402,10 +519,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите перевод слова «ada»:",
+          "prompt_kk": "«ada» сөзінің қазақша аудармасын таңдаңыз:",
           "question_text": "ada",
           "options": ["остров", "гора", "пустыня", "камень"],
+          "options_kk": ["арал", "тау", "шөл", "тас"],
           "correct_index": 0,
           "explain_ru": "Ada — остров.",
+          "explain_kk": "Ada — арал.",
           "audio": "tr/3-21/w07.mp3"
         },
         {
@@ -413,10 +533,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово означает «камень»?",
+          "prompt_kk": "«Тас» дегенді қай сөз білдіреді?",
           "question_text": "камень",
+          "question_text_kk": "тас",
           "options": ["taş", "kum", "çimen", "dağ"],
           "correct_index": 0,
           "explain_ru": "Taş — камень, kum — песок, çimen — трава, dağ — гора.",
+          "explain_kk": "Taş — тас, kum — құм, çimen — шөп, dağ — тау.",
           "audio": null
         },
         {
@@ -424,21 +547,32 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте открытку из путешествия и ответьте на вопрос:",
+          "prompt_kk": "Саяхаттан келген ашықхатты оқып, сұраққа жауап беріңіз:",
           "passage": "Merhaba! Şu anda küçük bir adadayız. Deniz çok temiz. Plajda sıcak kum var ama büyük taş yok. Akşamları hava serin (прохладный) oluyor.",
+          "passage_kk": "Merhaba! Şu anda küçük bir adadayız. Deniz çok temiz. Plajda sıcak kum var ama büyük taş yok. Akşamları hava serin (салқын) oluyor.",
           "questions": [
             {
               "question_ru": "Чего НЕТ на пляже этого острова?",
+              "question_kk": "Бұл аралдың жағажайында не ЖОҚ?",
               "options": [
                 "больших камней (büyük taş yok)",
                 "тёплого песка (sıcak kum)",
                 "чистого моря (temiz deniz)",
                 "прохладного воздуха вечером"
               ],
+              "options_kk": [
+                "үлкен тастар (büyük taş yok)",
+                "жылы құм (sıcak kum)",
+                "таза теңіз (temiz deniz)",
+                "кешкі салқын ауа"
+              ],
               "correct_index": 0,
-              "accepted": ["больших камней", "камней", "büyük taş"]
+              "accepted": ["больших камней", "камней", "büyük taş"],
+              "accepted_kk": ["үлкен тастар", "тастар", "büyük taş"]
             }
           ],
           "explain_ru": "Plajda sıcak kum var ama büyük taş yok — На пляже есть тёплый песок, но нет больших камней.",
+          "explain_kk": "Plajda sıcak kum var ama büyük taş yok — Жағажайда жылы құм бар, бірақ үлкен тастар жоқ.",
           "audio": null
         },
         {
@@ -446,10 +580,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как правильно сказать «на море / в море»?",
+          "prompt_kk": "«Теңізде» деп қалай дұрыс айтады?",
           "question_text": "deniz + местный падеж",
+          "question_text_kk": "deniz + жатыс септігі",
           "options": ["denizde", "denizda", "denizte", "denizta"],
           "correct_index": 0,
           "explain_ru": "Последняя гласная i — переднего ряда, z — звонкая согласная, поэтому deniz + -de → denizde.",
+          "explain_kk": "Соңғы дауысты i — жіңішке, z — ұяң дауыссыз, сондықтан deniz + -de → denizde.",
           "audio": null
         },
         {
@@ -457,10 +594,13 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает слово «hava» в предложении «Dağda hava çok temiz»?",
+          "prompt_kk": "«Dağda hava çok temiz» сөйлеміндегі «hava» сөзі нені білдіреді?",
           "question_text": "Dağda hava çok temiz.",
           "options": ["воздух", "трава", "гора", "озеро"],
+          "options_kk": ["ауа", "шөп", "тау", "көл"],
           "correct_index": 0,
           "explain_ru": "Hava означает и «погода», и «воздух». Temiz hava — свежий, чистый воздух.",
+          "explain_kk": "Hava «ауа райы» да, «ауа» да дегенді білдіреді. Temiz hava — таза ауа.",
           "audio": null
         },
         {
@@ -468,6 +608,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое предложение правильно описывает пустыню?",
+          "prompt_kk": "Қай сөйлем шөлді дұрыс сипаттайды?",
           "question_text": "çöl",
           "options": [
             "Çölde çok kum var ve hava sıcak.",
@@ -477,6 +618,7 @@
           ],
           "correct_index": 0,
           "explain_ru": "Çölde çok kum var ve hava sıcak — В пустыне много песка и жаркая погода.",
+          "explain_kk": "Çölde çok kum var ve hava sıcak — Шөлде құм көп және ауа райы ыстық.",
           "audio": null
         }
       ]

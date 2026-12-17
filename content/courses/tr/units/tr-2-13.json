@@ -5,6 +5,7 @@
   "order": 13,
   "slug": "2-13-locations-and-positions",
   "title_ru": "Где что находится?",
+  "title_kk": "Не қайда орналасқан?",
   "character": "zeynep",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-13-w01",
       "text": "üst",
       "ru": "верх",
+      "kk": "үсті, жоғарғы жақ",
       "audio": "tr/2-13/w01.mp3"
     },
     {
       "id": "tr-2-13-w02",
       "text": "alt",
       "ru": "низ",
+      "kk": "асты, төменгі жақ",
       "audio": "tr/2-13/w02.mp3"
     },
     {
       "id": "tr-2-13-w03",
       "text": "ön",
       "ru": "перед",
+      "kk": "алды",
       "audio": "tr/2-13/w03.mp3"
     },
     {
       "id": "tr-2-13-w04",
       "text": "arka",
       "ru": "зад",
+      "kk": "арты",
       "audio": "tr/2-13/w04.mp3"
     },
     {
       "id": "tr-2-13-w05",
       "text": "yan",
       "ru": "бок/рядом",
+      "kk": "жаны, қасы",
       "audio": "tr/2-13/w05.mp3"
     },
     {
       "id": "tr-2-13-w06",
       "text": "iç",
       "ru": "внутри",
+      "kk": "іші",
       "audio": "tr/2-13/w06.mp3"
     },
     {
       "id": "tr-2-13-w07",
       "text": "dış",
       "ru": "снаружи",
+      "kk": "сырты",
       "audio": "tr/2-13/w07.mp3"
     },
     {
       "id": "tr-2-13-w08",
       "text": "orta",
       "ru": "середина",
+      "kk": "ортасы",
       "audio": "tr/2-13/w08.mp3"
     },
     {
       "id": "tr-2-13-w09",
       "text": "karşı",
       "ru": "напротив",
+      "kk": "қарсысы, қарсы бет",
       "audio": "tr/2-13/w09.mp3"
     },
     {
       "id": "tr-2-13-w10",
       "text": "sağ",
       "ru": "право",
+      "kk": "оң жақ",
       "audio": "tr/2-13/w10.mp3"
     },
     {
       "id": "tr-2-13-w11",
       "text": "sol",
       "ru": "лево",
+      "kk": "сол жақ",
       "audio": "tr/2-13/w11.mp3"
     },
     {
       "id": "tr-2-13-w12",
       "text": "köşe",
       "ru": "угол",
+      "kk": "бұрыш",
       "audio": "tr/2-13/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Опиши комнату (1/2): назовите расположение книги, сумки (çanta) и лампы (lamba):",
+          "prompt_kk": "Бөлмені сипаттаңыз (1/2): кітап, сөмке (çanta) және шамның (lamba) қайда тұрғанын айтыңыз:",
           "target_text": "Kitap masanın üstünde. Çanta sandalyenin yanında. Lamba köşede.",
           "translation_ru": "Книга на столе. Сумка рядом со стулом. Лампа в углу.",
+          "translation_kk": "Кітап үстелдің үстінде. Сөмке орындықтың жанында. Шам бұрышта.",
           "explain_ru": "В турецком пространственные отношения строятся через изафет: masa-nın üst-ü-nde (на верху стола), sandalye-nin yan-ı-nda (рядом со стулом).",
+          "explain_kk": "Түрік тілінде орын-мекен қатынасы дәл қазақшадағыдай ілік + тәуелдік + жатыс септігі арқылы жасалады: masa-nın üst-ü-nde (үстелдің үстінде), sandalye-nin yan-ı-nda (орындықтың жанында).",
           "audio": "tr/2-13/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Опиши комнату (2/2): потренируйте формы altında, önünde, arkasında:",
+          "prompt_kk": "Бөлмені сипаттаңыз (2/2): altında, önünde, arkasında тұлғаларын жаттықтырыңыз:",
           "target_text": "Kedi masanın altında. Araba evin önünde. Park bankanın arkasında.",
           "translation_ru": "Кошка под столом. Машина перед домом. Парк за банком.",
+          "translation_kk": "Мысық үстелдің астында. Көлік үйдің алдында. Саябақ банктің артында.",
           "explain_ru": "Alt (низ) → altında (под), ön (перед) → önünde (перед), arka (зад) → arkasında (за).",
+          "explain_kk": "Alt (асты) → altında (астында), ön (алды) → önünde (алдында), arka (арты) → arkasında (артында).",
           "audio": "tr/2-13/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Ключ внутри сумки, а собака снаружи дома»:",
+          "prompt_kk": "«Кілт сөмкенің ішінде, ал ит үйдің сыртында» деп айтыңыз:",
           "target_text": "Anahtar çantanın içinde, köpek evin dışında.",
           "translation_ru": "Ключ внутри сумки, собака снаружи дома.",
+          "translation_kk": "Кілт сөмкенің ішінде, ит үйдің сыртында.",
           "explain_ru": "İç (внутри) → içinde; dış (снаружи) → dışında.",
+          "explain_kk": "İç (іші) → içinde (ішінде); dış (сырты) → dışında (сыртында).",
           "audio": "tr/2-13/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Дерево в середине парка, а отель напротив вокзала»:",
+          "prompt_kk": "«Ағаш саябақтың ортасында, ал қонақүй вокзалдың қарсысында» деп айтыңыз:",
           "target_text": "Ağaç parkın ortasında. Otel istasyonun karşısında.",
           "translation_ru": "Дерево в середине парка. Отель напротив вокзала.",
+          "translation_kk": "Ағаш саябақтың ортасында. Қонақүй вокзалдың қарсысында.",
           "explain_ru": "Orta (середина) → ortasında; karşı (напротив) → karşısında.",
+          "explain_kk": "Orta (орта) → ortasında (ортасында); karşı (қарсы) → karşısında (қарсысында).",
           "audio": "tr/2-13/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Магазин справа, а аптека/библиотека слева» (библиотека — kütüphane):",
+          "prompt_kk": "«Дүкен оң жақта, ал кітапхана (kütüphane) сол жақта» деп айтыңыз:",
           "target_text": "Market sağda, kütüphane solda.",
           "translation_ru": "Магазин справа, библиотека слева.",
+          "translation_kk": "Дүкен оң жақта, кітапхана сол жақта.",
           "explain_ru": "Sağ (право) → sağda (справа); sol (лево) → solda (слева).",
+          "explain_kk": "Sağ (оң) → sağda (оң жақта); sol (сол) → solda (сол жақта).",
           "audio": "tr/2-13/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Ресторан на углу, справа от музея»:",
+          "prompt_kk": "«Мейрамхана бұрышта, мұражайдың оң жағында» деп айтыңыз:",
           "target_text": "Restoran köşede, müzenin sağında.",
           "translation_ru": "Ресторан на углу, справа от музея.",
+          "translation_kk": "Мейрамхана бұрышта, мұражайдың оң жағында.",
           "explain_ru": "Köşe → köşede (на углу); müzenin sağında — справа от музея.",
+          "explain_kk": "Köşe → köşede (бұрышта); müzenin sağında — мұражайдың оң жағында.",
           "audio": "tr/2-13/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Назовите вслух пары противоположностей: верх — низ, перед — зад, право — лево:",
+          "prompt_kk": "Антоним жұптарды дауыстап айтыңыз: үсті — асты, алды — арты, оң — сол:",
           "target_text": "üst ve alt, ön ve arka, sağ ve sol",
           "translation_ru": "верх и низ, перед и зад, право и лево",
+          "translation_kk": "үсті мен асты, алды мен арты, оң мен сол",
           "explain_ru": "Эти короткие слова служат основой для большинства пространственных предлогов в турецком.",
+          "explain_kk": "Бұл қысқа сөздер түрік тіліндегі көптеген көмекші есімдердің негізі болып табылады (қазақша «үсті, асты, алды, арты» сияқты).",
           "audio": "tr/2-13/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Телефон слева от тетради, а ручка внутри комнаты»:",
+          "prompt_kk": "«Телефон дәптердің сол жағында, ал қалам бөлменің ішінде» деп айтыңыз:",
           "target_text": "Telefon defterin solunda, kalem odanın içinde.",
           "translation_ru": "Телефон слева от тетради, ручка внутри комнаты.",
+          "translation_kk": "Телефон дәптердің сол жағында, қалам бөлменің ішінде.",
           "explain_ru": "Solunda (слева от), içinde (внутри).",
+          "explain_kk": "Solunda (сол жағында), içinde (ішінде).",
           "audio": "tr/2-13/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Где кто? Прослушайте аудио и ответьте: где кошка и где птица?",
+          "prompt_kk": "Кім қайда? Аудионы тыңдап, мысық пен құстың қайда екенін табыңыз:",
           "transcript": "Kedi masanın altında. Köpek kapının önünde. Kuş ağaçta.",
           "options": [
             "кошка под столом, птица на дереве",
@@ -180,8 +218,15 @@
             "кошка за дверью, птица под деревом",
             "кошка в углу, птица в комнате"
           ],
+          "options_kk": [
+            "мысық үстелдің астында, құс ағашта",
+            "мысық үстелдің үстінде, құс есіктің алдында",
+            "мысық есіктің артында, құс ағаштың астында",
+            "мысық бұрышта, құс бөлмеде"
+          ],
           "correct_index": 0,
           "explain_ru": "Kedi masanın altında (под столом), kuş ağaçta (на дереве).",
+          "explain_kk": "Kedi masanın altında (үстелдің астында), kuş ağaçta (ағашта).",
           "audio": "tr/2-13/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «угол»:",
+          "prompt_kk": "«Бұрыш» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "köşe",
-          "accepted": ["köşe"],
+          "accepted": [
+            "köşe"
+          ],
           "explain_ru": "Köşe — угол (köşede — в углу / на углу).",
+          "explain_kk": "Köşe — бұрыш (köşede — бұрышта).",
           "audio": "tr/2-13/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «напротив»:",
+          "prompt_kk": "«Қарсы» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "karşı",
-          "accepted": ["karşı"],
+          "accepted": [
+            "karşı"
+          ],
           "explain_ru": "Karşı — напротив (karşısında — напротив чего-то).",
+          "explain_kk": "Karşı — қарсы (karşısında — қарсысында).",
           "audio": "tr/2-13/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где находятся очки и кошелёк?",
+          "prompt_kk": "Көзілдірік пен әмиян қайда жатыр?",
           "transcript": "Gözlük masanın üstünde. Cüzdan çantanın içinde.",
           "options": [
             "очки на столе, кошелёк внутри сумки",
@@ -216,8 +270,15 @@
             "очки за стулом, кошелёк на столе",
             "очки в углу, кошелёк снаружи"
           ],
+          "options_kk": [
+            "көзілдірік үстелдің үстінде, әмиян сөмкенің ішінде",
+            "көзілдірік үстелдің астында, әмиян сөмкенің жанында",
+            "көзілдірік орындықтың артында, әмиян үстелдің үстінде",
+            "көзілдірік бұрышта, әмиян сыртта"
+          ],
           "correct_index": 0,
           "explain_ru": "Masanın üstünde (на столе), çantanın içinde (внутри сумки).",
+          "explain_kk": "Masanın üstünde (үстелдің үстінде), çantanın içinde (сөмкенің ішінде).",
           "audio": "tr/2-13/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «середина»:",
+          "prompt_kk": "«Орта» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "orta",
-          "accepted": ["orta"],
+          "accepted": [
+            "orta"
+          ],
           "explain_ru": "Orta — середина (ortasında — посередине).",
+          "explain_kk": "Orta — орта (ortasında — ортасында).",
           "audio": "tr/2-13/ls-05.mp3"
         },
         {
@@ -235,6 +300,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где находятся банк и отель?",
+          "prompt_kk": "Банк пен қонақүй қайда орналасқан?",
           "transcript": "Banka sağda, otel solda. Otobüs istasyonun önünde.",
           "options": [
             "банк справа, отель слева, автобус перед вокзалом",
@@ -242,8 +308,15 @@
             "банк напротив отеля, автобус внутри парка",
             "банк в углу, отель напротив школы"
           ],
+          "options_kk": [
+            "банк оң жақта, қонақүй сол жақта, автобус вокзалдың алдында",
+            "банк сол жақта, қонақүй оң жақта, автобус вокзалдың артында",
+            "банк қонақүйдің қарсысында, автобус саябақтың ішінде",
+            "банк бұрышта, қонақүй мектептің қарсысында"
+          ],
           "correct_index": 0,
           "explain_ru": "Sağda (справа), solda (слева), istasyonun önünde (перед вокзалом).",
+          "explain_kk": "Sağda (оң жақта), solda (сол жақта), istasyonun önünde (вокзалдың алдында).",
           "audio": "tr/2-13/ls-06.mp3"
         },
         {
@@ -251,9 +324,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки слово «снаружи»:",
+          "prompt_kk": "«Сырт» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "dış",
-          "accepted": ["dış"],
+          "accepted": [
+            "dış"
+          ],
           "explain_ru": "Dış — внешняя сторона / снаружи (dışında — вне/снаружи).",
+          "explain_kk": "Dış — сыртқы жақ / сырт (dışında — сыртында).",
           "audio": "tr/2-13/ls-07.mp3"
         },
         {
@@ -261,6 +338,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Где стоят дети?",
+          "prompt_kk": "Балалар қайда тұр?",
           "transcript": "Çocuklar okulun dışında, büyük ağacın yanında.",
           "options": [
             "снаружи школы, рядом с большим деревом",
@@ -268,8 +346,15 @@
             "посередине парка, напротив банка",
             "за домом, слева от машины"
           ],
+          "options_kk": [
+            "мектептің сыртында, үлкен ағаштың жанында",
+            "мектептің ішінде, есіктің алдында",
+            "саябақтың ортасында, банктің қарсысында",
+            "үйдің артында, көліктің сол жағында"
+          ],
           "correct_index": 0,
           "explain_ru": "Okulun dışında (снаружи школы), ağacın yanında (рядом с деревом).",
+          "explain_kk": "Okulun dışında (мектептің сыртында), ağacın yanında (ағаштың жанында).",
           "audio": "tr/2-13/ls-08.mp3"
         }
       ]
@@ -281,9 +366,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите изафет: «Kitap masa___ üst___» («на столе»):",
+          "prompt_kk": "Тәуелдік тіркесті толықтырыңыз: «Kitap masa___ üst___» («үстелдің үстінде»):",
           "source_text": "Kitap masa___ üst___",
-          "accepted": ["masanın üstünde", "Kitap masanın üstünde"],
+          "accepted": [
+            "masanın üstünde",
+            "Kitap masanın üstünde"
+          ],
           "explain_ru": "Masa + nın (родительный падеж) + üst + ü + nde (принадлежность + местный падеж) → masanın üstünde.",
+          "explain_kk": "Masa + nın (ілік септігі) + üst + ü + nde (тәуелдік + жатыс септігі) → masanın üstünde.",
           "audio": null
         },
         {
@@ -291,9 +381,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите изафет: «Araba ev___ ön___» («перед домом»):",
+          "prompt_kk": "Тәуелдік тіркесті толықтырыңыз: «Araba ev___ ön___» («үйдің алдында»):",
           "source_text": "Araba ev___ ön___",
-          "accepted": ["evin önünde", "Araba evin önünde"],
+          "accepted": [
+            "evin önünde",
+            "Araba evin önünde"
+          ],
           "explain_ru": "Ev + in + ön + ü + nde → evin önünde.",
+          "explain_kk": "Ev + in + ön + ü + nde → evin önünde.",
           "audio": null
         },
         {
@@ -301,9 +396,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Допишите изафет: «Çanta sandalye___ alt___» («под стулом»):",
+          "prompt_kk": "Тәуелдік тіркесті толықтырыңыз: «Çanta sandalye___ alt___» («орындықтың астында»):",
           "source_text": "Çanta sandalye___ alt___",
-          "accepted": ["sandalyenin altında", "Çanta sandalyenin altında"],
+          "accepted": [
+            "sandalyenin altında",
+            "Çanta sandalyenin altında"
+          ],
           "explain_ru": "Sandalye + nin + alt + ı + nda → sandalyenin altında.",
+          "explain_kk": "Sandalye + nin + alt + ı + nda → sandalyenin altında.",
           "audio": null
         },
         {
@@ -311,13 +411,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова расположения с переводом (часть 1):",
+          "prompt_kk": "Орын-мекен сөздерін аудармасымен сәйкестендіріңіз (1-бөлім):",
           "pairs": [
-            { "left": "üst", "right": "верх" },
-            { "left": "alt", "right": "низ" },
-            { "left": "ön", "right": "перед" },
-            { "left": "arka", "right": "зад" }
+            {
+              "left": "üst",
+              "right": "верх"
+            },
+            {
+              "left": "alt",
+              "right": "низ"
+            },
+            {
+              "left": "ön",
+              "right": "перед"
+            },
+            {
+              "left": "arka",
+              "right": "зад"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "üst",
+              "right": "үсті, жоғарғы жақ"
+            },
+            {
+              "left": "alt",
+              "right": "асты, төменгі жақ"
+            },
+            {
+              "left": "ön",
+              "right": "алды"
+            },
+            {
+              "left": "arka",
+              "right": "арты"
+            }
           ],
           "explain_ru": "Üst — верх, alt — низ, ön — перед, arka — зад.",
+          "explain_kk": "Üst — үсті, alt — асты, ön — алды, arka — арты.",
           "audio": null
         },
         {
@@ -325,13 +457,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова расположения с переводом (часть 2):",
+          "prompt_kk": "Орын-мекен сөздерін аудармасымен сәйкестендіріңіз (2-бөлім):",
           "pairs": [
-            { "left": "yan", "right": "бок/рядом" },
-            { "left": "iç", "right": "внутри" },
-            { "left": "dış", "right": "снаружи" },
-            { "left": "orta", "right": "середина" }
+            {
+              "left": "yan",
+              "right": "бок/рядом"
+            },
+            {
+              "left": "iç",
+              "right": "внутри"
+            },
+            {
+              "left": "dış",
+              "right": "снаружи"
+            },
+            {
+              "left": "orta",
+              "right": "середина"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yan",
+              "right": "жаны, қасы"
+            },
+            {
+              "left": "iç",
+              "right": "іші"
+            },
+            {
+              "left": "dış",
+              "right": "сырты"
+            },
+            {
+              "left": "orta",
+              "right": "ортасы"
+            }
           ],
           "explain_ru": "Yan — бок/рядом, iç — внутри, dış — снаружи, orta — середина.",
+          "explain_kk": "Yan — жаны/қасы, iç — іші, dış — сырты, orta — ортасы.",
           "audio": null
         },
         {
@@ -339,13 +503,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините направления и ориентиры с переводом:",
+          "prompt_kk": "Бағыттар мен бағдарларды аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "karşı", "right": "напротив" },
-            { "left": "sağ", "right": "право" },
-            { "left": "sol", "right": "лево" },
-            { "left": "köşe", "right": "угол" }
+            {
+              "left": "karşı",
+              "right": "напротив"
+            },
+            {
+              "left": "sağ",
+              "right": "право"
+            },
+            {
+              "left": "sol",
+              "right": "лево"
+            },
+            {
+              "left": "köşe",
+              "right": "угол"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "karşı",
+              "right": "қарсысы, қарсы бет"
+            },
+            {
+              "left": "sağ",
+              "right": "оң жақ"
+            },
+            {
+              "left": "sol",
+              "right": "сол жақ"
+            },
+            {
+              "left": "köşe",
+              "right": "бұрыш"
+            }
           ],
           "explain_ru": "Karşı — напротив, sağ — право, sol — лево, köşe — угол.",
+          "explain_kk": "Karşı — қарсы, sağ — оң, sol — сол, köşe — бұрыш.",
           "audio": null
         },
         {
@@ -353,10 +549,19 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Магазин напротив школы»",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Дүкен мектептің қарсысында»",
           "source_text": "Магазин напротив школы.",
-          "bank": ["karşısında", "market", "okulun"],
-          "accepted": ["Market okulun karşısında"],
+          "source_text_kk": "Дүкен мектептің қарсысында.",
+          "bank": [
+            "karşısında",
+            "market",
+            "okulun"
+          ],
+          "accepted": [
+            "Market okulun karşısında"
+          ],
           "explain_ru": "Market okulun karşısında — Магазин напротив школы.",
+          "explain_kk": "Market okulun karşısında — Дүкен мектептің қарсысында.",
           "audio": null
         },
         {
@@ -364,9 +569,13 @@
           "type": "fix_bug",
           "origin": "derived",
           "prompt_ru": "Исправь баг: вставьте буферную букву «n» перед местным падежом («Кошка под столом»):",
+          "prompt_kk": "Қатені түзетіңіз: жатыс септігінің алдына «n» дәнекер әрпін қойыңыз («Мысық үстелдің астында»):",
           "buggy_text": "Kedi masanın altıda.",
-          "accepted": ["Kedi masanın altında."],
+          "accepted": [
+            "Kedi masanın altında."
+          ],
           "explain_ru": "После аффикса принадлежности 3-го лица (-ı/-i/-u/-ü) перед падежом всегда ставится буферная n: altında.",
+          "explain_kk": "3-жақ тәуелдік жалғауынан (-ı/-i/-u/-ü) кейін септік жалғауының алдында әрдайым n дәнекер дыбысы қойылады (қазақша «астында» сияқты): altında.",
           "audio": null
         }
       ]
@@ -378,22 +587,62 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Карта улицы: прочитайте описание и ответьте на вопросы:",
+          "prompt_kk": "Көше картасы: сипаттаманы оқып, сұрақтарға жауап беріңіз:",
           "passage": "Market okulun karşısında. Banka marketin yanında. Park bankanın arkasında.",
           "questions": [
             {
               "question_ru": "Что находится напротив школы?",
-              "options": ["магазин (market)", "банк (banka)", "парк (park)", "отель (otel)"],
+              "question_kk": "Мектептің қарсысында не орналасқан?",
+              "options": [
+                "магазин (market)",
+                "банк (banka)",
+                "парк (park)",
+                "отель (otel)"
+              ],
+              "options_kk": [
+                "дүкен (market)",
+                "банк (banka)",
+                "саябақ (park)",
+                "қонақүй (otel)"
+              ],
               "correct_index": 0,
-              "accepted": ["магазин", "market"]
+              "accepted": [
+                "магазин",
+                "market"
+              ],
+              "accepted_kk": [
+                "дүкен",
+                "market"
+              ]
             },
             {
               "question_ru": "Что находится за банком?",
-              "options": ["парк (park)", "школа (okul)", "магазин (market)", "вокзал (istasyon)"],
+              "question_kk": "Банктің артында не орналасқан?",
+              "options": [
+                "парк (park)",
+                "школа (okul)",
+                "магазин (market)",
+                "вокзал (istasyon)"
+              ],
+              "options_kk": [
+                "саябақ (park)",
+                "мектеп (okul)",
+                "дүкен (market)",
+                "вокзал (istasyon)"
+              ],
               "correct_index": 0,
-              "accepted": ["парк", "park"]
+              "accepted": [
+                "парк",
+                "park"
+              ],
+              "accepted_kk": [
+                "саябақ",
+                "park"
+              ]
             }
           ],
           "explain_ru": "Market okulun karşısında (магазин напротив школы), park bankanın arkasında (парк за банком).",
+          "explain_kk": "Market okulun karşısında (дүкен мектептің қарсысында), park bankanın arkasında (саябақ банктің артында).",
           "audio": null
         },
         {
@@ -401,10 +650,23 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «odanın ortasında»?",
+          "prompt_kk": "«odanın ortasında» нені білдіреді?",
           "question_text": "odanın ortasında",
-          "options": ["посередине комнаты", "в углу комнаты", "снаружи комнаты", "напротив комнаты"],
+          "options": [
+            "посередине комнаты",
+            "в углу комнаты",
+            "снаружи комнаты",
+            "напротив комнаты"
+          ],
+          "options_kk": [
+            "бөлменің ортасында",
+            "бөлменің бұрышында",
+            "бөлменің сыртында",
+            "бөлменің қарсысында"
+          ],
           "correct_index": 0,
           "explain_ru": "Oda (комната) + orta (середина) → odanın ortasında.",
+          "explain_kk": "Oda (бөлме) + orta (орта) → odanın ortasında.",
           "audio": null
         },
         {
@@ -412,11 +674,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «напротив» в изафете:",
+          "prompt_kk": "«Қарсы» сөзін тәуелдік тіркесте есте сақтаңыз:",
           "target_text": "karşı",
           "translation_ru": "напротив",
+          "translation_kk": "қарсы, қарсысында",
           "example_text": "Otel parkın karşısında.",
           "example_ru": "Отель напротив парка.",
+          "example_kk": "Қонақүй саябақтың қарсысында.",
           "explain_ru": "После гласной ı в karşı добавляется буферная s: karşısında.",
+          "explain_kk": "karşı сөзіндегі ı дауыстысынан кейін s дәнекер дыбысы қосылады: karşısında.",
           "audio": "tr/2-13/w09.mp3"
         },
         {
@@ -424,10 +690,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой антоним у слова «iç» (внутри)?",
+          "prompt_kk": "«iç» (іші) сөзінің антонимі қандай?",
           "question_text": "iç ↔ ?",
-          "options": ["dış", "yan", "üst", "sol"],
+          "options": [
+            "dış",
+            "yan",
+            "üst",
+            "sol"
+          ],
           "correct_index": 0,
           "explain_ru": "İç (внутри) ↔ dış (снаружи).",
+          "explain_kk": "İç (іші) ↔ dış (сырты).",
           "audio": null
         },
         {
@@ -435,6 +708,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает «Sandalye masanın sağında»?",
+          "prompt_kk": "«Sandalye masanın sağında» нені білдіреді?",
           "question_text": "Sandalye masanın sağında.",
           "options": [
             "Стул справа от стола.",
@@ -442,8 +716,15 @@
             "Стул под столом.",
             "Стул на столе."
           ],
+          "options_kk": [
+            "Орындық үстелдің оң жағында.",
+            "Орындық үстелдің сол жағында.",
+            "Орындық үстелдің астында.",
+            "Орындық үстелдің үстінде."
+          ],
           "correct_index": 0,
           "explain_ru": "Sağ — право; masanın sağında — справа от стола.",
+          "explain_kk": "Sağ — оң; masanın sağında — үстелдің оң жағында.",
           "audio": null
         },
         {
@@ -451,21 +732,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте описание комнаты:",
+          "prompt_kk": "Бөлменің сипаттамасын оқыңыз:",
           "passage": "Odanın ortasında büyük bir masa (стол) var. Masanın üstünde sıcak çay var. Köşede yeni bir sandalye var. Sandalyenin solunda benim çantam var.",
+          "passage_kk": "Odanın ortasında büyük bir masa (үстел) var. Masanın üstünde sıcak çay var. Köşede yeni bir sandalye var. Sandalyenin solunda benim çantam var.",
           "questions": [
             {
               "question_ru": "Где стоит новая табуретка/стул (yeni bir sandalye)?",
+              "question_kk": "Жаңа орындық (yeni bir sandalye) қайда тұр?",
               "options": [
                 "в углу (köşede)",
                 "посередине комнаты (odanın ortasında)",
                 "на столе (masanın üstünde)",
                 "снаружи комнаты (odanın dışında)"
               ],
+              "options_kk": [
+                "бұрышта (köşede)",
+                "бөлменің ортасында (odanın ortasında)",
+                "үстелдің үстінде (masanın üstünde)",
+                "бөлменің сыртында (odanın dışında)"
+              ],
               "correct_index": 0,
-              "accepted": ["в углу", "köşede"]
+              "accepted": [
+                "в углу",
+                "köşede"
+              ],
+              "accepted_kk": [
+                "бұрышта",
+                "köşede"
+              ]
             }
           ],
           "explain_ru": "Köşede yeni bir sandalye var — В углу стоит новый стул.",
+          "explain_kk": "Köşede yeni bir sandalye var — Бұрышта жаңа орындық тұр.",
           "audio": null
         },
         {
@@ -473,9 +771,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не обозначает пространственное положение):",
-          "items": ["üst", "alt", "yan", "tren"],
+          "prompt_kk": "Артық сөзді табыңыз (кеңістіктегі орынды білдірмейді):",
+          "items": [
+            "üst",
+            "alt",
+            "yan",
+            "tren"
+          ],
           "odd_index": 3,
           "explain_ru": "Tren — поезд, остальные слова указывают положение в пространстве.",
+          "explain_kk": "Tren — пойыз, қалған сөздер кеңістіктегі орналасуды білдіреді.",
           "audio": null
         },
         {
@@ -483,10 +788,18 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как сказать «за домом»?",
+          "prompt_kk": "«Үйдің артында» деп қалай айтады?",
           "question_text": "за домом",
-          "options": ["evin arkasında", "evin önünde", "evin içinde", "evin üstünde"],
+          "question_text_kk": "үйдің артында",
+          "options": [
+            "evin arkasında",
+            "evin önünde",
+            "evin içinde",
+            "evin üstünde"
+          ],
           "correct_index": 0,
           "explain_ru": "Arka (зад) → evin arkasında (за домом).",
+          "explain_kk": "Arka (арт) → evin arkasında (үйдің артында).",
           "audio": null
         }
       ]

@@ -5,6 +5,7 @@
   "order": 24,
   "slug": "2-24-people",
   "title_ru": "Люди",
+  "title_kk": "Адамдар",
   "character": "kemal",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-24-w01",
       "text": "insan",
       "ru": "человек",
+      "kk": "адам",
       "audio": "tr/2-24/w01.mp3"
     },
     {
       "id": "tr-2-24-w02",
       "text": "kişi",
       "ru": "персона",
+      "kk": "кісі, тұлға",
       "audio": "tr/2-24/w02.mp3"
     },
     {
       "id": "tr-2-24-w03",
       "text": "komşu",
       "ru": "сосед",
+      "kk": "көрші",
       "audio": "tr/2-24/w03.mp3"
     },
     {
       "id": "tr-2-24-w04",
       "text": "misafir",
       "ru": "гость",
+      "kk": "қонақ",
       "audio": "tr/2-24/w04.mp3"
     },
     {
       "id": "tr-2-24-w05",
       "text": "yabancı",
       "ru": "иностранец",
+      "kk": "шетелдік, бөтен",
       "audio": "tr/2-24/w05.mp3"
     },
     {
       "id": "tr-2-24-w06",
       "text": "müşteri",
       "ru": "клиент",
+      "kk": "клиент, тұтынушы",
       "audio": "tr/2-24/w06.mp3"
     },
     {
       "id": "tr-2-24-w07",
       "text": "patron",
       "ru": "босс",
+      "kk": "бастық, босс",
       "audio": "tr/2-24/w07.mp3"
     },
     {
       "id": "tr-2-24-w08",
       "text": "bebek",
       "ru": "младенец",
+      "kk": "сәби, нәресте",
       "audio": "tr/2-24/w08.mp3"
     },
     {
       "id": "tr-2-24-w09",
       "text": "hasta",
       "ru": "больной",
+      "kk": "науқас, ауру",
       "audio": "tr/2-24/w09.mp3"
     },
     {
       "id": "tr-2-24-w10",
       "text": "turist",
       "ru": "турист",
+      "kk": "турист",
       "audio": "tr/2-24/w10.mp3"
     },
     {
       "id": "tr-2-24-w11",
       "text": "tanıdık",
       "ru": "знакомый",
+      "kk": "таныс",
       "audio": "tr/2-24/w11.mp3"
     },
     {
       "id": "tr-2-24-w12",
       "text": "kalabalık",
       "ru": "толпа",
+      "kk": "тобыр, қалың жұрт",
       "audio": "tr/2-24/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Кто рядом? Опишите вслух троих людей (meşgul — занят):",
+          "prompt_kk": "Жаныңда кім бар? Үш адамды дауыстап сипаттаңыз (meşgul — бос емес):",
           "target_text": "Komşum nazik. Patronum meşgul. Bu bebek çok komik.",
           "translation_ru": "Мой сосед вежливый. Мой босс занят. Этот младенец очень смешной.",
+          "translation_kk": "Көршім сыпайы. Бастығым бос емес. Бұл сәби өте күлкілі.",
           "explain_ru": "Komşu — сосед, patron — босс, bebek — младенец.",
+          "explain_kk": "Komşu — көрші, patron — бастық, bebek — сәби.",
           "audio": "tr/2-24/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Здесь много людей, на улице большая толпа»:",
+          "prompt_kk": "«Мұнда адам көп, көшеде қалың тобыр бар» деп айтыңыз:",
           "target_text": "Burada çok insan var, sokakta büyük bir kalabalık var.",
           "translation_ru": "Здесь много людей, на улице большая толпа.",
+          "translation_kk": "Мұнда көп адам бар, көшеде үлкен тобыр бар.",
           "explain_ru": "İnsan — человек, kalabalık — толпа (а также «многолюдный»).",
+          "explain_kk": "İnsan — адам, kalabalık — тобыр (сондай-ақ «адам көп»).",
           "audio": "tr/2-24/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Спросите в ресторане: «Сколько персон? — Нас три человека»:",
+          "prompt_kk": "Мейрамханада сұраңыз: «Неше кісі? — Біз үш кісіміз»:",
           "target_text": "Kaç kişi? Biz üç kişiyiz.",
           "translation_ru": "Сколько персон (человек)? Нас трое.",
+          "translation_kk": "Неше кісі? Біз үш кісіміз.",
           "explain_ru": "При счёте людей в турецком обычно используется слово kişi (персона/человек): üç kişi.",
+          "explain_kk": "Адам санағанда түрікше kişi (кісі) сөзі қолданылады (дәл қазақша «үш кісі» сияқты): üç kişi.",
           "audio": "tr/2-24/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Он не иностранец, он наш знакомый»:",
+          "prompt_kk": "«Ол шетелдік емес, ол біздің танысымыз» деп айтыңыз:",
           "target_text": "O yabancı değil, o bizim tanıdığımız.",
           "translation_ru": "Он не иностранец, он наш знакомый.",
+          "translation_kk": "Ол шетелдік емес, ол біздің танысымыз.",
           "explain_ru": "Yabancı — иностранец/чужой, tanıdık — знакомый (перед гласной k → ğ: tanıdığımız).",
+          "explain_kk": "Yabancı — шетелдік/бөтен, tanıdık — таныс (дауысты алдында k → ğ ұяңданады: tanıdığımız).",
           "audio": "tr/2-24/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В магазине много клиентов и туристов»:",
+          "prompt_kk": "«Дүкенде клиенттер мен туристер көп» деп айтыңыз:",
           "target_text": "Markette çok müşteri ve turist var.",
           "translation_ru": "В магазине много клиентов и туристов.",
+          "translation_kk": "Дүкенде клиент пен турист көп.",
           "explain_ru": "После çok («много») существительные müşteri и turist обычно стоят в единственном числе.",
+          "explain_kk": "çok («көп») сөзінен кейін зат есімдер әдетте жекеше түрде тұрады (қазақша «көп адам» сияқты).",
           "audio": "tr/2-24/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «В больнице медсестра помогает больному»:",
+          "prompt_kk": "«Ауруханада медбике науқасқа көмектеседі» деп айтыңыз:",
           "target_text": "Hastanede hemşire hastaya yardım ediyor.",
           "translation_ru": "В больнице медсестра помогает больному.",
+          "translation_kk": "Ауруханада медбике науқасқа көмектесіп жатыр.",
           "explain_ru": "Hasta — больной (и прилагательное, и существительное); hastaya — больному.",
+          "explain_kk": "Hasta — науқас/ауру; hastaya — науқасқа.",
           "audio": "tr/2-24/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Вечером к нам приходят гости»:",
+          "prompt_kk": "«Кешке бізге қонақ келеді» деп айтыңыз:",
           "target_text": "Akşam bize misafir geliyor.",
           "translation_ru": "Вечером к нам приходит гость (приходят гости).",
+          "translation_kk": "Кешке бізге қонақ келеді.",
           "explain_ru": "Misafir — гость.",
+          "explain_kk": "Misafir — қонақ.",
           "audio": "tr/2-24/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Этот человек — мой знакомый, он работает с моим боссом»:",
+          "prompt_kk": "«Бұл адам — менің танысым, ол менің бастығыммен бірге жұмыс істейді» деп айтыңыз:",
           "target_text": "Bu insan benim tanıdığım, patronumla çalışıyor.",
           "translation_ru": "Этот человек — мой знакомый, он работает с моим боссом.",
+          "translation_kk": "Бұл адам — менің танысым, бастығыммен жұмыс істейді.",
           "explain_ru": "Tanıdık — знакомый, patron — босс.",
+          "explain_kk": "Tanıdık — таныс, patron — бастық.",
           "audio": "tr/2-24/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Дома гости: прослушайте скрипт и ответьте, кто спит:",
+          "prompt_kk": "Үйде қонақ бар: аудионы тыңдап, кімнің ұйықтап жатқанын табыңыз:",
           "transcript": "Bugün evde misafirler var. Komşular geliyor. Bebek uyuyor.",
           "options": [
             "младенец (bebek)",
@@ -180,8 +218,15 @@
             "гости (misafirler)",
             "босс (patron)"
           ],
+          "options_kk": [
+            "сәби (bebek)",
+            "көршілер (komşular)",
+            "қонақтар (misafirler)",
+            "бастық (patron)"
+          ],
           "correct_index": 0,
           "explain_ru": "Bebek uyuyor — Младенец спит.",
+          "explain_kk": "Bebek uyuyor — Сәби ұйықтап жатыр.",
           "audio": "tr/2-24/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «клиент» по-турецки:",
+          "prompt_kk": "«Клиент» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "müşteri",
-          "accepted": ["müşteri"],
+          "accepted": [
+            "müşteri"
+          ],
           "explain_ru": "Müşteri — клиент, покупатель.",
+          "explain_kk": "Müşteri — клиент, тұтынушы.",
           "audio": "tr/2-24/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «иностранец» по-турецки:",
+          "prompt_kk": "«Шетелдік» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "yabancı",
-          "accepted": ["yabancı"],
+          "accepted": [
+            "yabancı"
+          ],
           "explain_ru": "Yabancı — иностранец (также «незнакомый, чужой»).",
+          "explain_kk": "Yabancı — шетелдік (сондай-ақ «бөтен, бейтаныс»).",
           "audio": "tr/2-24/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Сколько человек пришло в ресторан?",
+          "prompt_kk": "Мейрамханаға неше кісі келді?",
           "transcript": "Restoranda beş kişi var. Hepsi müşteri.",
           "options": [
             "пять человек, все — клиенты",
@@ -216,8 +270,15 @@
             "пять туристов в парке",
             "один больной в больнице"
           ],
+          "options_kk": [
+            "бес кісі, бәрі — клиенттер",
+            "үш кісі, бәрі — көршілер",
+            "саябақтағы бес турист",
+            "ауруханадағы бір науқас"
+          ],
           "correct_index": 0,
           "explain_ru": "Beş kişi — пять человек (персон), hepsi müşteri — все клиенты.",
+          "explain_kk": "Beş kişi — бес кісі, hepsi müşteri — бәрі клиент.",
           "audio": "tr/2-24/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «знакомый» по-турецки:",
+          "prompt_kk": "«Таныс» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "tanıdık",
-          "accepted": ["tanıdık"],
+          "accepted": [
+            "tanıdık"
+          ],
           "explain_ru": "Tanıdık — знакомый.",
+          "explain_kk": "Tanıdık — таныс.",
           "audio": "tr/2-24/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «толпа» по-турецки:",
+          "prompt_kk": "«Тобыр / қалың жұрт» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "kalabalık",
-          "accepted": ["kalabalık"],
+          "accepted": [
+            "kalabalık"
+          ],
           "explain_ru": "Kalabalık — толпа.",
+          "explain_kk": "Kalabalık — тобыр, қалың жұрт.",
           "audio": "tr/2-24/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Кто разговаривает с туристом?",
+          "prompt_kk": "Туриспен кім сөйлесіп жатыр?",
           "transcript": "Bir turist müzeyi arıyor. Komşum ona yardım ediyor.",
           "options": [
             "Сосед помогает туристу найти музей",
@@ -252,8 +322,15 @@
             "Младенец спит в отеле",
             "Гость едет в аэропорт"
           ],
+          "options_kk": [
+            "Көршім туриске мұражайды табуға көмектесіп жатыр",
+            "Бастық банктен клиентті іздеп жүр",
+            "Сәби қонақүйде ұйықтап жатыр",
+            "Қонақ әуежайға бара жатыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Bir turist müzeyi arıyor (турист ищет музей). Komşum ona yardım ediyor (мой сосед ему помогает).",
+          "explain_kk": "Bir turist müzeyi arıyor (турист мұражайды іздеп жүр). Komşum ona yardım ediyor (көршім оған көмектесіп жатыр).",
           "audio": "tr/2-24/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «босс» по-турецки:",
+          "prompt_kk": "«Бастық / босс» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "patron",
-          "accepted": ["patron"],
+          "accepted": [
+            "patron"
+          ],
           "explain_ru": "Patron — босс, начальник.",
+          "explain_kk": "Patron — бастық, басшы.",
           "audio": "tr/2-24/ls-08.mp3"
         }
       ]
@@ -275,9 +356,16 @@
           "type": "odd_one_out",
           "origin": "source",
           "prompt_ru": "Лишнее слово: выберите слово, которое не обозначает одного человека:",
-          "items": ["komşu", "misafir", "müşteri", "kalabalık"],
+          "prompt_kk": "Артық сөз: бір адамды білдірмейтін сөзді таңдаңыз:",
+          "items": [
+            "komşu",
+            "misafir",
+            "müşteri",
+            "kalabalık"
+          ],
           "odd_index": 3,
           "explain_ru": "Kalabalık — толпа (не отдельный человек), остальные три слова — сосед, гость, клиент.",
+          "explain_kk": "Kalabalık — тобыр (жеке адам емес), қалған үшеуі — көрші, қонақ, клиент.",
           "audio": null
         },
         {
@@ -285,9 +373,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Множественное число (1/3): образуйте форму от «turist»:",
+          "prompt_kk": "Көпше түр (1/3): «turist» сөзінің көпше түрін жасаңыз:",
           "source_text": "turist → ?",
-          "accepted": ["turistler"],
+          "accepted": [
+            "turistler"
+          ],
           "explain_ru": "Последняя гласная i мягкая → -ler: turistler.",
+          "explain_kk": "Соңғы дауысты i жіңішке → -ler: turistler.",
           "audio": null
         },
         {
@@ -295,9 +387,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Множественное число (2/3): образуйте форму от «hasta»:",
+          "prompt_kk": "Көпше түр (2/3): «hasta» сөзінің көпше түрін жасаңыз:",
           "source_text": "hasta → ?",
-          "accepted": ["hastalar"],
+          "accepted": [
+            "hastalar"
+          ],
           "explain_ru": "Последняя гласная a твёрдая → -lar: hastalar.",
+          "explain_kk": "Соңғы дауысты a жуан → -lar: hastalar.",
           "audio": null
         },
         {
@@ -305,9 +401,13 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Множественное число (3/3): образуйте форму от «insan»:",
+          "prompt_kk": "Көпше түр (3/3): «insan» сөзінің көпше түрін жасаңыз:",
           "source_text": "insan → ?",
-          "accepted": ["insanlar"],
+          "accepted": [
+            "insanlar"
+          ],
           "explain_ru": "Последняя гласная a твёрдая → -lar: insanlar.",
+          "explain_kk": "Соңғы дауысты a жуан → -lar: insanlar.",
           "audio": null
         },
         {
@@ -315,13 +415,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом (часть 1):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (1-бөлім):",
           "pairs": [
-            { "left": "insan", "right": "человек" },
-            { "left": "kişi", "right": "персона" },
-            { "left": "komşu", "right": "сосед" },
-            { "left": "misafir", "right": "гость" }
+            {
+              "left": "insan",
+              "right": "человек"
+            },
+            {
+              "left": "kişi",
+              "right": "персона"
+            },
+            {
+              "left": "komşu",
+              "right": "сосед"
+            },
+            {
+              "left": "misafir",
+              "right": "гость"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "insan",
+              "right": "адам"
+            },
+            {
+              "left": "kişi",
+              "right": "кісі, тұлға"
+            },
+            {
+              "left": "komşu",
+              "right": "көрші"
+            },
+            {
+              "left": "misafir",
+              "right": "қонақ"
+            }
           ],
           "explain_ru": "İnsan — человек, kişi — персона, komşu — сосед, misafir — гость.",
+          "explain_kk": "İnsan — адам, kişi — кісі, komşu — көрші, misafir — қонақ.",
           "audio": null
         },
         {
@@ -329,13 +461,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом (часть 2):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (2-бөлім):",
           "pairs": [
-            { "left": "yabancı", "right": "иностранец" },
-            { "left": "müşteri", "right": "клиент" },
-            { "left": "patron", "right": "босс" },
-            { "left": "bebek", "right": "младенец" }
+            {
+              "left": "yabancı",
+              "right": "иностранец"
+            },
+            {
+              "left": "müşteri",
+              "right": "клиент"
+            },
+            {
+              "left": "patron",
+              "right": "босс"
+            },
+            {
+              "left": "bebek",
+              "right": "младенец"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yabancı",
+              "right": "шетелдік, бөтен"
+            },
+            {
+              "left": "müşteri",
+              "right": "клиент, тұтынушы"
+            },
+            {
+              "left": "patron",
+              "right": "бастық, босс"
+            },
+            {
+              "left": "bebek",
+              "right": "сәби, нәресте"
+            }
           ],
           "explain_ru": "Yabancı — иностранец, müşteri — клиент, patron — босс, bebek — младенец.",
+          "explain_kk": "Yabancı — шетелдік, müşteri — клиент, patron — бастық, bebek — сәби.",
           "audio": null
         },
         {
@@ -343,13 +507,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините слова с переводом (часть 3):",
+          "prompt_kk": "Сөздерді аудармасымен сәйкестендіріңіз (3-бөлім):",
           "pairs": [
-            { "left": "hasta", "right": "больной" },
-            { "left": "turist", "right": "турист" },
-            { "left": "tanıdık", "right": "знакомый" },
-            { "left": "kalabalık", "right": "толпа" }
+            {
+              "left": "hasta",
+              "right": "больной"
+            },
+            {
+              "left": "turist",
+              "right": "турист"
+            },
+            {
+              "left": "tanıdık",
+              "right": "знакомый"
+            },
+            {
+              "left": "kalabalık",
+              "right": "толпа"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "hasta",
+              "right": "науқас, ауру"
+            },
+            {
+              "left": "turist",
+              "right": "турист"
+            },
+            {
+              "left": "tanıdık",
+              "right": "таныс"
+            },
+            {
+              "left": "kalabalık",
+              "right": "тобыр, қалың жұрт"
+            }
           ],
           "explain_ru": "Hasta — больной, turist — турист, tanıdık — знакомый, kalabalık — толпа.",
+          "explain_kk": "Hasta — науқас, turist — турист, tanıdık — таныс, kalabalık — тобыр.",
           "audio": null
         },
         {
@@ -357,10 +553,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Этот младенец очень смешной»:",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Бұл сәби өте күлкілі»:",
           "source_text": "Этот младенец очень смешной.",
-          "bank": ["komik", "bu", "çok", "bebek"],
-          "accepted": ["Bu bebek çok komik"],
+          "source_text_kk": "Бұл сәби өте күлкілі.",
+          "bank": [
+            "komik",
+            "bu",
+            "çok",
+            "bebek"
+          ],
+          "accepted": [
+            "Bu bebek çok komik"
+          ],
           "explain_ru": "Bu bebek — этот младенец, çok komik — очень смешной.",
+          "explain_kk": "Bu bebek — бұл сәби, çok komik — өте күлкілі.",
           "audio": null
         }
       ]
@@ -372,21 +578,39 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Улица: прочитайте текст и ответьте на вопрос (fotoğraf çekiyor — фотографируют, soruyor — спрашивает):",
+          "prompt_kk": "Көше: мәтінді оқып, сұраққа жауап беріңіз (fotoğraf çekiyor — суретке түсіріп жатыр, soruyor — сұрап жатыр):",
           "passage": "Sokakta çok kalabalık var. Turistler fotoğraf çekiyor. Bir yabancı yol soruyor.",
           "questions": [
             {
               "question_ru": "Что спрашивает иностранец (bir yabancı)?",
+              "question_kk": "Шетелдік (bir yabancı) не сұрап жатыр?",
               "options": [
                 "дорогу (yol)",
                 "цену",
                 "время",
                 "билет"
               ],
+              "options_kk": [
+                "жолды (yol)",
+                "бағаны",
+                "уақытты",
+                "билетті"
+              ],
               "correct_index": 0,
-              "accepted": ["дорогу", "дорога", "yol"]
+              "accepted": [
+                "дорогу",
+                "дорога",
+                "yol"
+              ],
+              "accepted_kk": [
+                "жолды",
+                "жол",
+                "yol"
+              ]
             }
           ],
           "explain_ru": "Bir yabancı yol soruyor — Один иностранец спрашивает дорогу.",
+          "explain_kk": "Bir yabancı yol soruyor — Бір шетелдік жол сұрап жатыр.",
           "audio": null
         },
         {
@@ -394,10 +618,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какое слово означает «персона / человек (при счёте)»?",
+          "prompt_kk": "«Кісі / адам (санағанда)» дегенді қай сөз білдіреді?",
           "question_text": "İki ___ için masa lütfen.",
-          "options": ["kişi", "kalabalık", "patron", "hasta"],
+          "options": [
+            "kişi",
+            "kalabalık",
+            "patron",
+            "hasta"
+          ],
           "correct_index": 0,
           "explain_ru": "İki kişi için — на двоих (на две персоны).",
+          "explain_kk": "İki kişi için — екі кісіге (екі адамға).",
           "audio": "tr/2-24/w02.mp3"
         },
         {
@@ -405,10 +636,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите антоним по смыслу к слову «tanıdık» (знакомый):",
+          "prompt_kk": "«tanıdık» (таныс) сөзінің мағыналық антонимін таңдаңыз:",
           "question_text": "tanıdık ↔ ?",
-          "options": ["yabancı", "komşu", "misafir", "bebek"],
+          "options": [
+            "yabancı",
+            "komşu",
+            "misafir",
+            "bebek"
+          ],
           "correct_index": 0,
           "explain_ru": "Tanıdık (знакомый) противопоставляется слову yabancı (чужой, незнакомый, иностранец).",
+          "explain_kk": "Tanıdık (таныс) сөзіне yabancı (бөтен, бейтаныс, шетелдік) қарсы қойылады.",
           "audio": null
         },
         {
@@ -416,21 +654,39 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте записку с работы и ответьте на вопрос:",
+          "prompt_kk": "Жұмыстан келген жазбаны оқып, сұраққа жауап беріңіз:",
           "passage": "Bugün patron ofiste değil çünkü hasta. Müşteriler bekliyor. Bir tanıdık bize yardım ediyor.",
           "questions": [
             {
               "question_ru": "Почему босса нет в офисе?",
+              "question_kk": "Бастық бүгін неге кеңседе жоқ?",
               "options": [
                 "потому что он болен (hasta)",
                 "потому что он в отпуске",
                 "потому что у него гости",
                 "потому что он спит"
               ],
+              "options_kk": [
+                "себебі ол ауырып қалды (hasta)",
+                "себебі ол демалыста",
+                "себебі оның қонақтары бар",
+                "себебі ол ұйықтап жатыр"
+              ],
               "correct_index": 0,
-              "accepted": ["болен", "он болен", "hasta"]
+              "accepted": [
+                "болен",
+                "он болен",
+                "hasta"
+              ],
+              "accepted_kk": [
+                "ауырып қалды",
+                "науқас",
+                "hasta"
+              ]
             }
           ],
           "explain_ru": "Bugün patron ofiste değil çünkü hasta — Сегодня босса нет в офисе, потому что он болен.",
+          "explain_kk": "Bugün patron ofiste değil çünkü hasta — Бүгін бастық кеңседе жоқ, себебі ол ауырып қалды.",
           "audio": null
         },
         {
@@ -438,11 +694,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «misafir» (гость):",
+          "prompt_kk": "«misafir» (қонақ) сөзін есте сақтаңыз:",
           "target_text": "misafir",
           "translation_ru": "гость",
+          "translation_kk": "қонақ",
           "example_text": "Evimizde misafirler var.",
           "example_ru": "У нас дома гости.",
+          "example_kk": "Біздің үйде қонақтар бар.",
           "explain_ru": "Misafir — гость (в турецкой культуре очень частое и тёплое слово).",
+          "explain_kk": "Misafir — қонақ (түрік мәдениетінде өте жиі әрі жылы қолданылатын сөз).",
           "audio": "tr/2-24/w04.mp3"
         },
         {
@@ -450,6 +710,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Что означает предложение «Komşumuz çok nazik bir insan»?",
+          "prompt_kk": "«Komşumuz çok nazik bir insan» сөйлемі нені білдіреді?",
           "question_text": "Komşumuz çok nazik bir insan.",
           "options": [
             "Наш сосед — очень вежливый человек.",
@@ -457,8 +718,15 @@
             "Этот гость — больной человек.",
             "На улице большая толпа."
           ],
+          "options_kk": [
+            "Біздің көршіміз — өте сыпайы адам.",
+            "Біздің бастығымыз — қатал турист.",
+            "Бұл қонақ — науқас адам.",
+            "Көшеде үлкен тобыр бар."
+          ],
           "correct_index": 0,
           "explain_ru": "Komşumuz — наш сосед, çok nazik bir insan — очень вежливый человек.",
+          "explain_kk": "Komşumuz — біздің көршіміз, çok nazik bir insan — өте сыпайы адам.",
           "audio": null
         },
         {
@@ -466,10 +734,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Выберите правильную форму множественного числа от «bebek»:",
+          "prompt_kk": "«bebek» сөзінің дұрыс көпше түрін таңдаңыз:",
           "question_text": "bebek → ?",
-          "options": ["bebekler", "bebeklar", "bebeğler", "bebeklerimlar"],
+          "options": [
+            "bebekler",
+            "bebeklar",
+            "bebeğler",
+            "bebeklerimlar"
+          ],
           "correct_index": 0,
           "explain_ru": "В слове bebek последняя гласная e (мягкая), поэтому -ler: bebekler (перед согласным l буква k не озвончается).",
+          "explain_kk": "bebek сөзіндегі соңғы дауысты — жіңішке e, сондықтан -ler: bebekler (l дауыссызының алдында k ұяңданбайды).",
           "audio": null
         },
         {
@@ -477,10 +752,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Кто приходит в ресторан или магазин за покупкой?",
+          "prompt_kk": "Мейрамханаға немесе дүкенге сауда жасауға кім келеді?",
           "question_text": "Restorana kim geliyor?",
-          "options": ["müşteri", "bebek", "kalabalık", "hasta"],
+          "options": [
+            "müşteri",
+            "bebek",
+            "kalabalık",
+            "hasta"
+          ],
           "correct_index": 0,
           "explain_ru": "Müşteri — клиент, посетитель.",
+          "explain_kk": "Müşteri — клиент, келуші.",
           "audio": null
         }
       ]

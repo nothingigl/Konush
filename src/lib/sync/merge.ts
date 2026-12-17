@@ -93,6 +93,7 @@ export function mergeProfile(
   if (isNewerOrEqual(local.updatedAt, remote.updatedAt)) {
     return {
       ...local,
+      uiLang: local.uiLang === 'kk' ? 'kk' : 'ru',
       userId: remote.userId ?? local.userId,
       email: remote.email ?? local.email,
     };
@@ -100,6 +101,7 @@ export function mergeProfile(
   return {
     ...remote,
     id: 'current',
+    uiLang: remote.uiLang === 'kk' ? 'kk' : 'ru',
     theme: local.theme ?? remote.theme ?? 'system',
     speechRate: local.speechRate ?? remote.speechRate ?? 1.0,
     fontScale: local.fontScale ?? remote.fontScale ?? 'normal',

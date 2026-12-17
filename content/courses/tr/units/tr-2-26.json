@@ -5,6 +5,7 @@
   "order": 26,
   "slug": "2-26-weather-right-now",
   "title_ru": "Что происходит прямо сейчас",
+  "title_kk": "Дәл қазір не болып жатыр?",
   "character": "emre",
   "boss": false,
   "words": [
@@ -12,72 +13,84 @@
       "id": "tr-2-26-w01",
       "text": "şu anda",
       "ru": "прямо сейчас",
+      "kk": "дәл қазір",
       "audio": "tr/2-26/w01.mp3"
     },
     {
       "id": "tr-2-26-w02",
       "text": "yağmur",
       "ru": "дождь",
+      "kk": "жаңбыр",
       "audio": "tr/2-26/w02.mp3"
     },
     {
       "id": "tr-2-26-w03",
       "text": "kar",
       "ru": "снег",
+      "kk": "қар",
       "audio": "tr/2-26/w03.mp3"
     },
     {
       "id": "tr-2-26-w04",
       "text": "rüzgâr",
       "ru": "ветер",
+      "kk": "жел",
       "audio": "tr/2-26/w04.mp3"
     },
     {
       "id": "tr-2-26-w05",
       "text": "güneş",
       "ru": "солнце",
+      "kk": "күн",
       "audio": "tr/2-26/w05.mp3"
     },
     {
       "id": "tr-2-26-w06",
       "text": "bulut",
       "ru": "облако",
+      "kk": "бұлт",
       "audio": "tr/2-26/w06.mp3"
     },
     {
       "id": "tr-2-26-w07",
       "text": "yağmak",
       "ru": "идти (дождь, снег)",
+      "kk": "жауу (жаңбыр, қар)",
       "audio": "tr/2-26/w07.mp3"
     },
     {
       "id": "tr-2-26-w08",
       "text": "esmek",
       "ru": "дуть",
+      "kk": "есу, соғу (жел)",
       "audio": "tr/2-26/w08.mp3"
     },
     {
       "id": "tr-2-26-w09",
       "text": "parlamak",
       "ru": "сиять",
+      "kk": "жарқырау",
       "audio": "tr/2-26/w09.mp3"
     },
     {
       "id": "tr-2-26-w10",
       "text": "uyanmak",
       "ru": "просыпаться",
+      "kk": "ояну",
       "audio": "tr/2-26/w10.mp3"
     },
     {
       "id": "tr-2-26-w11",
       "text": "hazırlanmak",
       "ru": "готовиться",
+      "kk": "дайындалу",
       "audio": "tr/2-26/w11.mp3"
     },
     {
       "id": "tr-2-26-w12",
       "text": "pişirmek",
       "ru": "готовить (варить)",
+      "kk": "пісіру (тамақ)",
       "audio": "tr/2-26/w12.mp3"
     }
   ],
@@ -89,9 +102,12 @@
           "type": "speak_repeat",
           "origin": "source",
           "prompt_ru": "Прогноз из окна: опишите погоду прямо сейчас:",
+          "prompt_kk": "Терезеден ауа райы: дәл қазіргі ауа райын сипаттаңыз:",
           "target_text": "Şu anda yağmur yağıyor. Rüzgâr esiyor. Güneş parlıyor.",
           "translation_ru": "Прямо сейчас идёт дождь. Дует ветер. Сияет солнце.",
+          "translation_kk": "Дәл қазір жаңбыр жауып тұр. Жел соғып тұр. Күн жарқырап тұр.",
           "explain_ru": "Обратите внимание на глаголы: yağmak → yağıyor, esmek → esiyor, parlamak → parlıyor.",
+          "explain_kk": "Етістіктерге назар аударыңыз: yağmak → yağıyor (жауып тұр), esmek → esiyor (есіп/соғып тұр), parlamak → parlıyor (жарқырап тұр).",
           "audio": "tr/2-26/sp-01.mp3"
         },
         {
@@ -99,9 +115,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Прямо сейчас идёт снег, но облака уходят»:",
+          "prompt_kk": "«Дәл қазір қар жауып тұр, бірақ бұлттар кетіп жатыр» деп айтыңыз:",
           "target_text": "Şu anda kar yağıyor ama bulutlar gidiyor.",
           "translation_ru": "Прямо сейчас идёт снег, но облака уходят.",
+          "translation_kk": "Дәл қазір қар жауып тұр, бірақ бұлттар кетіп жатыр.",
           "explain_ru": "Kar — снег, bulut — облако (bulutlar — облака), от глагола yağmak.",
+          "explain_kk": "Kar — қар, bulut — бұлт (bulutlar — бұлттар), yağmak етістігінен.",
           "audio": "tr/2-26/sp-02.mp3"
         },
         {
@@ -109,9 +128,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Я просыпаюсь и готовлюсь к школе»:",
+          "prompt_kk": "«Мен оянып жатырмын және мектепке дайындалып жатырмын» деп айтыңыз:",
           "target_text": "Ben uyanıyorum ve okula hazırlanıyorum.",
           "translation_ru": "Я просыпаюсь и готовлюсь к школе.",
+          "translation_kk": "Мен оянып жатырмын және мектепке дайындалып жатырмын.",
           "explain_ru": "От глаголов uyanmak (просыпаться) и hazırlanmak (готовиться).",
+          "explain_kk": "uyanmak (ояну) және hazırlanmak (дайындалу) етістіктерінен.",
           "audio": "tr/2-26/sp-03.mp3"
         },
         {
@@ -119,9 +141,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Моя мама сейчас готовит суп и рис»:",
+          "prompt_kk": "«Менің анам қазір сорпа мен күріш пісіріп жатыр» деп айтыңыз:",
           "target_text": "Annem şu anda çorba ve pilav pişiriyor.",
           "translation_ru": "Моя мама прямо сейчас готовит суп и рис.",
+          "translation_kk": "Менің анам дәл қазір сорпа мен палау/күріш пісіріп жатыр.",
           "explain_ru": "От глагола pişirmek (готовить, варить): pişiriyor.",
+          "explain_kk": "pişirmek (пісіру) етістігінен: pişiriyor.",
           "audio": "tr/2-26/sp-04.mp3"
         },
         {
@@ -129,9 +154,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Дует холодный ветер, на небе чёрные облака» (gökyüzünde — на небе):",
+          "prompt_kk": "«Суық жел соғып тұр, аспанда қара бұлттар бар» (gökyüzünde — аспанда) деп айтыңыз:",
           "target_text": "Soğuk rüzgâr esiyor, gökyüzünde siyah bulutlar var.",
           "translation_ru": "Дует холодный ветер, на небе чёрные облака.",
+          "translation_kk": "Суық жел соғып тұр, аспанда қара бұлттар бар.",
           "explain_ru": "Rüzgâr — ветер (от глагола esmek — дуть), bulut — облако.",
+          "explain_kk": "Rüzgâr — жел (esmek — есу/соғу етістігімен), bulut — бұлт.",
           "audio": "tr/2-26/sp-05.mp3"
         },
         {
@@ -139,9 +167,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Утром солнце сияет, и дети просыпаются рано»:",
+          "prompt_kk": "«Таңертең күн жарқырап тұрады, ал балалар ерте оянады» деп айтыңыз:",
           "target_text": "Sabah güneş parlıyor ve çocuklar erken uyanıyor.",
           "translation_ru": "Утром солнце сияет, и дети просыпаются рано.",
+          "translation_kk": "Таңертең күн жарқырайды және балалар ерте оянады.",
           "explain_ru": "От глаголов parlamak (сиять) и uyanmak (просыпаться).",
+          "explain_kk": "parlamak (жарқырау) және uyanmak (ояну) етістіктерінен.",
           "audio": "tr/2-26/sp-06.mp3"
         },
         {
@@ -149,9 +180,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Мы готовимся к поездке и варим вкусный ужин» (akşam yemeği — ужин):",
+          "prompt_kk": "«Біз сапарға дайындалып жатырмыз және дәмді кешкі ас пісіріп жатырмыз» (akşam yemeği — кешкі ас) деп айтыңыз:",
           "target_text": "Geziye hazırlanıyoruz ve lezzetli akşam yemeği pişiriyoruz.",
           "translation_ru": "Мы готовимся к поездке и готовим вкусный ужин.",
+          "translation_kk": "Біз сапарға дайындалып жатырмыз және дәмді кешкі ас пісіріп жатырмыз.",
           "explain_ru": "Hazırlanmak → hazırlanıyoruz, pişirmek → pişiriyoruz.",
+          "explain_kk": "Hazırlanmak → hazırlanıyoruz, pişirmek → pişiriyoruz.",
           "audio": "tr/2-26/sp-07.mp3"
         },
         {
@@ -159,9 +193,12 @@
           "type": "speak_repeat",
           "origin": "derived",
           "prompt_ru": "Скажите: «Идёт дождь, поэтому я надеваю пальто»:",
+          "prompt_kk": "«Жаңбыр жауып тұр, сондықтан мен пальто киемін» деп айтыңыз:",
           "target_text": "Yağmur yağıyor, bu yüzden mont giyiyorum.",
           "translation_ru": "Идёт дождь, поэтому я надеваю пальто.",
+          "translation_kk": "Жаңбыр жауып тұр, сондықтан пальто киемін.",
           "explain_ru": "Yağmur yağıyor — идёт дождь (yağmak), bu yüzden — поэтому.",
+          "explain_kk": "Yağmur yağıyor — жаңбыр жауып тұр (yağmak), bu yüzden — сондықтан.",
           "audio": "tr/2-26/sp-08.mp3"
         }
       ]
@@ -173,6 +210,7 @@
           "type": "listen_choose",
           "origin": "source",
           "prompt_ru": "Погода: прослушайте скрипт и ответьте, что может случиться:",
+          "prompt_kk": "Ауа райы: аудионы тыңдап, не болуы мүмкін екенін табыңыз:",
           "transcript": "Şu anda hava güzel. Güneş parlıyor ama bulutlar geliyor. Yağmur yağabilir.",
           "options": [
             "может пойти дождь (yağmur yağabilir)",
@@ -180,8 +218,15 @@
             "скоро ночь",
             "дует сильный ветер"
           ],
+          "options_kk": [
+            "жаңбыр жаууы мүмкін (yağmur yağabilir)",
+            "қар жаууы мүмкін (kar)",
+            "жақында түн болады",
+            "қатты жел соғып тұр"
+          ],
           "correct_index": 0,
           "explain_ru": "Yağmur yağabilir — Может пойти дождь (форма возможности от глагола yağmak).",
+          "explain_kk": "Yağmur yağabilir — Жаңбыр жаууы мүмкін (yağmak етістігінің мүмкіндік тұлғасы).",
           "audio": "tr/2-26/ls-01.mp3"
         },
         {
@@ -189,9 +234,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите по-турецки «прямо сейчас»:",
+          "prompt_kk": "«Дәл қазір» тіркесін тыңдап, түрікше жазыңыз:",
           "transcript": "şu anda",
-          "accepted": ["şu anda"],
+          "accepted": [
+            "şu anda"
+          ],
           "explain_ru": "Şu anda — прямо сейчас, в данный момент.",
+          "explain_kk": "Şu anda — дәл қазір, осы сәтте.",
           "audio": "tr/2-26/ls-02.mp3"
         },
         {
@@ -199,9 +248,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «облако» по-турецки:",
+          "prompt_kk": "«Бұлт» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "bulut",
-          "accepted": ["bulut"],
+          "accepted": [
+            "bulut"
+          ],
           "explain_ru": "Bulut — облако.",
+          "explain_kk": "Bulut — бұлт.",
           "audio": "tr/2-26/ls-03.mp3"
         },
         {
@@ -209,6 +262,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Что сейчас делают Али и Айше?",
+          "prompt_kk": "Әли мен Айше қазір не істеп жатыр?",
           "transcript": "Ali şu anda uyanıyor. Ayşe kahvaltı pişiriyor ve işe hazırlanıyor.",
           "options": [
             "Али просыпается; Айше готовит завтрак и собирается на работу",
@@ -216,8 +270,15 @@
             "Али готовит суп; Айше едет на поезде",
             "Оба смотрят на снег"
           ],
+          "options_kk": [
+            "Әли оянып жатыр; Айше таңғы ас пісіріп, жұмысқа дайындалып жатыр",
+            "Әли жаңбыр астында серуендеп жүр; Айше ұйықтап жатыр",
+            "Әли сорпа пісіріп жатыр; Айше пойызбен кетіп барады",
+            "Екеуі қарға қарап отыр"
+          ],
           "correct_index": 0,
           "explain_ru": "Uyanmak (просыпаться), pişirmek (готовить еду), hazırlanmak (готовиться/собираться).",
+          "explain_kk": "Uyanmak (ояну), pişirmek (тамақ пісіру), hazırlanmak (дайындалу/жиналу).",
           "audio": "tr/2-26/ls-04.mp3"
         },
         {
@@ -225,9 +286,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «готовить (варить)» по-турецки:",
+          "prompt_kk": "«Пісіру (тамақ)» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "pişirmek",
-          "accepted": ["pişirmek"],
+          "accepted": [
+            "pişirmek"
+          ],
           "explain_ru": "Pişirmek — готовить, варить (пищу).",
+          "explain_kk": "Pişirmek — пісіру (тамақ).",
           "audio": "tr/2-26/ls-05.mp3"
         },
         {
@@ -235,9 +300,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите инфинитив «готовиться» по-турецки:",
+          "prompt_kk": "«Дайындалу» тұйық етістігін тыңдап, түрікше жазыңыз:",
           "transcript": "hazırlanmak",
-          "accepted": ["hazırlanmak"],
+          "accepted": [
+            "hazırlanmak"
+          ],
           "explain_ru": "Hazırlanmak — готовиться, собираться.",
+          "explain_kk": "Hazırlanmak — дайындалу, жиналу.",
           "audio": "tr/2-26/ls-06.mp3"
         },
         {
@@ -245,6 +314,7 @@
           "type": "listen_choose",
           "origin": "derived",
           "prompt_ru": "Какая погода сейчас на улице?",
+          "prompt_kk": "Қазір далада ауа райы қандай?",
           "transcript": "Dışarıda kar yağıyor ve soğuk rüzgâr esiyor.",
           "options": [
             "Идёт снег и дует холодный ветер",
@@ -252,8 +322,15 @@
             "Идёт тёплый дождь",
             "На небе нет ни одного облака"
           ],
+          "options_kk": [
+            "Қар жауып тұр және суық жел соғып тұр",
+            "Күн жарқырап тұр және ыстық",
+            "Жылы жаңбыр жауып тұр",
+            "Аспанда бірде-бір бұлт жоқ"
+          ],
           "correct_index": 0,
           "explain_ru": "Kar yağıyor — идёт снег, soğuk rüzgâr esiyor — дует холодный ветер.",
+          "explain_kk": "Kar yağıyor — қар жауып тұр, soğuk rüzgâr esiyor — суық жел соғып тұр.",
           "audio": "tr/2-26/ls-07.mp3"
         },
         {
@@ -261,9 +338,13 @@
           "type": "listen_type",
           "origin": "derived",
           "prompt_ru": "Прослушайте и запишите слово «солнце» по-турецки:",
+          "prompt_kk": "«Күн» сөзін тыңдап, түрікше жазыңыз:",
           "transcript": "güneş",
-          "accepted": ["güneş"],
+          "accepted": [
+            "güneş"
+          ],
           "explain_ru": "Güneş — солнце.",
+          "explain_kk": "Güneş — күн.",
           "audio": "tr/2-26/ls-08.mp3"
         }
       ]
@@ -275,9 +356,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Эмодзи → фраза (1/4) ☀️: напишите по-турецки «Солнце сияет.»:",
+          "prompt_kk": "Эмодзи → сөйлем (1/4) ☀️: «Күн жарқырап тұр.» деп түрікше жазыңыз:",
           "source_text": "☀️ Солнце сияет.",
-          "accepted": ["Güneş parlıyor."],
+          "source_text_kk": "☀️ Күн жарқырап тұр.",
+          "accepted": [
+            "Güneş parlıyor."
+          ],
           "explain_ru": "Parlamak → parlıyor (конечная a сужается до ı перед -yor): Güneş parlıyor.",
+          "explain_kk": "Parlamak → parlıyor (-yor алдында соңғы a дыбысы ı болып тарылады): Güneş parlıyor.",
           "audio": null
         },
         {
@@ -285,9 +371,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Эмодзи → фраза (2/4) 🌧: напишите по-турецки «Идёт дождь.»:",
+          "prompt_kk": "Эмодзи → сөйлем (2/4) 🌧: «Жаңбыр жауып тұр.» деп түрікше жазыңыз:",
           "source_text": "🌧 Идёт дождь.",
-          "accepted": ["Yağmur yağıyor."],
+          "source_text_kk": "🌧 Жаңбыр жауып тұр.",
+          "accepted": [
+            "Yağmur yağıyor."
+          ],
           "explain_ru": "Yağmur (дождь) + yağıyor (от yağmak): Yağmur yağıyor.",
+          "explain_kk": "Yağmur (жаңбыр) + yağıyor (yağmak етістігінен): Yağmur yağıyor.",
           "audio": null
         },
         {
@@ -295,9 +386,14 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Эмодзи → фраза (3/4) ❄️: напишите по-турецки «Идёт снег.»:",
+          "prompt_kk": "Эмодзи → сөйлем (3/4) ❄️: «Қар жауып тұр.» деп түрікше жазыңыз:",
           "source_text": "❄️ Идёт снег.",
-          "accepted": ["Kar yağıyor."],
+          "source_text_kk": "❄️ Қар жауып тұр.",
+          "accepted": [
+            "Kar yağıyor."
+          ],
           "explain_ru": "Kar (снег) + yağıyor (от yağmak): Kar yağıyor.",
+          "explain_kk": "Kar (қар) + yağıyor (yağmak етістігінен): Kar yağıyor.",
           "audio": null
         },
         {
@@ -305,9 +401,15 @@
           "type": "type_answer",
           "origin": "source",
           "prompt_ru": "Эмодзи → фраза (4/4) 💨: напишите по-турецки «Дует ветер.»:",
+          "prompt_kk": "Эмодзи → сөйлем (4/4) 💨: «Жел соғып тұр.» деп түрікше жазыңыз:",
           "source_text": "💨 Дует ветер.",
-          "accepted": ["Rüzgâr esiyor.", "Rüzgar esiyor."],
+          "source_text_kk": "💨 Жел соғып тұр.",
+          "accepted": [
+            "Rüzgâr esiyor.",
+            "Rüzgar esiyor."
+          ],
           "explain_ru": "Rüzgâr (ветер) + esiyor (от esmek): Rüzgâr esiyor.",
+          "explain_kk": "Rüzgâr (жел) + esiyor (esmek етістігінен): Rüzgâr esiyor.",
           "audio": null
         },
         {
@@ -315,13 +417,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините погодные слова с переводом:",
+          "prompt_kk": "Ауа райы сөздерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "yağmur", "right": "дождь" },
-            { "left": "kar", "right": "снег" },
-            { "left": "rüzgâr", "right": "ветер" },
-            { "left": "bulut", "right": "облако" }
+            {
+              "left": "yağmur",
+              "right": "дождь"
+            },
+            {
+              "left": "kar",
+              "right": "снег"
+            },
+            {
+              "left": "rüzgâr",
+              "right": "ветер"
+            },
+            {
+              "left": "bulut",
+              "right": "облако"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yağmur",
+              "right": "жаңбыр"
+            },
+            {
+              "left": "kar",
+              "right": "қар"
+            },
+            {
+              "left": "rüzgâr",
+              "right": "жел"
+            },
+            {
+              "left": "bulut",
+              "right": "бұлт"
+            }
           ],
           "explain_ru": "Yağmur — дождь, kar — снег, rüzgâr — ветер, bulut — облако.",
+          "explain_kk": "Yağmur — жаңбыр, kar — қар, rüzgâr — жел, bulut — бұлт.",
           "audio": null
         },
         {
@@ -329,13 +463,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы погоды с переводом:",
+          "prompt_kk": "Ауа райы етістіктерін аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "yağmak", "right": "идти (дождь, снег)" },
-            { "left": "esmek", "right": "дуть" },
-            { "left": "parlamak", "right": "сиять" },
-            { "left": "güneş", "right": "солнце" }
+            {
+              "left": "yağmak",
+              "right": "идти (дождь, снег)"
+            },
+            {
+              "left": "esmek",
+              "right": "дуть"
+            },
+            {
+              "left": "parlamak",
+              "right": "сиять"
+            },
+            {
+              "left": "güneş",
+              "right": "солнце"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "yağmak",
+              "right": "жауу (жаңбыр, қар)"
+            },
+            {
+              "left": "esmek",
+              "right": "есу, соғу (жел)"
+            },
+            {
+              "left": "parlamak",
+              "right": "жарқырау"
+            },
+            {
+              "left": "güneş",
+              "right": "күн"
+            }
           ],
           "explain_ru": "Yağmak — идти (об осадках), esmek — дуть, parlamak — сиять.",
+          "explain_kk": "Yağmak — жауу, esmek — есу/соғу, parlamak — жарқырау.",
           "audio": null
         },
         {
@@ -343,13 +509,45 @@
           "type": "match_pairs",
           "origin": "derived",
           "prompt_ru": "Соедините глаголы и выражение с переводом:",
+          "prompt_kk": "Етістіктер мен тіркесті аудармасымен сәйкестендіріңіз:",
           "pairs": [
-            { "left": "şu anda", "right": "прямо сейчас" },
-            { "left": "uyanmak", "right": "просыпаться" },
-            { "left": "hazırlanmak", "right": "готовиться" },
-            { "left": "pişirmek", "right": "готовить (варить)" }
+            {
+              "left": "şu anda",
+              "right": "прямо сейчас"
+            },
+            {
+              "left": "uyanmak",
+              "right": "просыпаться"
+            },
+            {
+              "left": "hazırlanmak",
+              "right": "готовиться"
+            },
+            {
+              "left": "pişirmek",
+              "right": "готовить (варить)"
+            }
+          ],
+          "pairs_kk": [
+            {
+              "left": "şu anda",
+              "right": "дәл қазір"
+            },
+            {
+              "left": "uyanmak",
+              "right": "ояну"
+            },
+            {
+              "left": "hazırlanmak",
+              "right": "дайындалу"
+            },
+            {
+              "left": "pişirmek",
+              "right": "пісіру (тамақ)"
+            }
           ],
           "explain_ru": "Şu anda — прямо сейчас, uyanmak — просыпаться, hazırlanmak — готовиться, pişirmek — готовить (еду).",
+          "explain_kk": "Şu anda — дәл қазір, uyanmak — ояну, hazırlanmak — дайындалу, pişirmek — пісіру.",
           "audio": null
         },
         {
@@ -357,10 +555,20 @@
           "type": "build_sentence",
           "origin": "derived",
           "prompt_ru": "Соберите предложение: «Прямо сейчас идёт дождь»:",
+          "prompt_kk": "Сөйлем құрастырыңыз: «Дәл қазір жаңбыр жауып тұр»:",
           "source_text": "Прямо сейчас идёт дождь.",
-          "bank": ["yağıyor", "anda", "yağmur", "şu"],
-          "accepted": ["Şu anda yağmur yağıyor"],
+          "source_text_kk": "Дәл қазір жаңбыр жауып тұр.",
+          "bank": [
+            "yağıyor",
+            "anda",
+            "yağmur",
+            "şu"
+          ],
+          "accepted": [
+            "Şu anda yağmur yağıyor"
+          ],
           "explain_ru": "Şu anda — прямо сейчас, yağmur yağıyor — идёт дождь.",
+          "explain_kk": "Şu anda — дәл қазір, yağmur yağıyor — жаңбыр жауып тұр.",
           "audio": null
         }
       ]
@@ -372,21 +580,37 @@
           "type": "read_comprehension",
           "origin": "source",
           "prompt_ru": "Зимнее утро: прочитайте текст и ответьте на вопрос (dışarıda — на улице/снаружи, mutfakta — на кухне):",
+          "prompt_kk": "Қысқы таң: мәтінді оқып, сұраққа жауап беріңіз (dışarıda — далада/сыртта, mutfakta — асүйде):",
           "passage": "Ayşe uyanıyor. Dışarıda kar yağıyor. Mutfakta yumurta pişiriyor.",
           "questions": [
             {
               "question_ru": "Что идёт на улице (dışarıda)?",
+              "question_kk": "Далада (dışarıda) не жауып тұр?",
               "options": [
                 "снег (kar)",
                 "дождь (yağmur)",
                 "ветер (rüzgâr)",
                 "солнце (güneş)"
               ],
+              "options_kk": [
+                "қар (kar)",
+                "жаңбыр (yağmur)",
+                "жел (rüzgâr)",
+                "күн (güneş)"
+              ],
               "correct_index": 0,
-              "accepted": ["снег", "kar"]
+              "accepted": [
+                "снег",
+                "kar"
+              ],
+              "accepted_kk": [
+                "қар",
+                "kar"
+              ]
             }
           ],
           "explain_ru": "Dışarıda kar yağıyor — На улице идёт снег.",
+          "explain_kk": "Dışarıda kar yağıyor — Далада қар жауып тұр.",
           "audio": null
         },
         {
@@ -394,10 +618,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Какой глагол используется с дождём и снегом (yağmur / kar)?",
+          "prompt_kk": "Жаңбыр мен қармен (yağmur / kar) қай етістік қолданылады?",
           "question_text": "Yağmur ___. / Kar ___.",
-          "options": ["yağıyor (yağmak)", "esiyor (esmek)", "parlıyor (parlamak)", "pişiriyor (pişirmek)"],
+          "options": [
+            "yağıyor (yağmak)",
+            "esiyor (esmek)",
+            "parlıyor (parlamak)",
+            "pişiriyor (pişirmek)"
+          ],
           "correct_index": 0,
           "explain_ru": "Для осадков (дождь, снег) в турецком используется глагол yağmak: yağmur yağıyor, kar yağıyor.",
+          "explain_kk": "Жауын-шашын (жаңбыр, қар) үшін түрікше yağmak («жауу») етістігі қолданылады: yağmur yağıyor, kar yağıyor.",
           "audio": null
         },
         {
@@ -405,6 +636,7 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Чем отличается «hazırlanmak» от «pişirmek»?",
+          "prompt_kk": "«hazırlanmak» пен «pişirmek» етістіктерінің айырмашылығы неде?",
           "question_text": "hazırlanmak / pişirmek",
           "options": [
             "hazırlanmak — готовиться (собираться), pişirmek — готовить/варить еду",
@@ -412,8 +644,15 @@
             "оба глагола означают «дуть»",
             "hazırlanmak — варить суп, pişirmek — идти пешком"
           ],
+          "options_kk": [
+            "hazırlanmak — дайындалу (жиналу), pişirmek — тамақ пісіру",
+            "hazırlanmak — ұйықтау, pişirmek — ояну",
+            "екі етістік те «соғу» дегенді білдіреді",
+            "hazırlanmak — сорпа пісіру, pişirmek — жаяу жүру"
+          ],
           "correct_index": 0,
           "explain_ru": "Hazırlanmak — готовиться самому (к уроку, к поездке); pişirmek — готовить (варить/жарить) пищу.",
+          "explain_kk": "Hazırlanmak — өзі дайындалу (сабаққа, сапарға); pişirmek — тамақ пісіру.",
           "audio": null
         },
         {
@@ -421,21 +660,38 @@
           "type": "read_comprehension",
           "origin": "derived",
           "prompt_ru": "Прочитайте утреннее сообщение и ответьте на вопрос:",
+          "prompt_kk": "Таңғы хабарламаны оқып, сұраққа жауап беріңіз:",
           "passage": "Şu anda saat yedi. Çocuklar henüz uyanıyor. Babam çay ve yumurta pişiriyor, annem işe hazırlanıyor. Dışarıda güneş parlıyor ama biraz rüzgâr esiyor.",
           "questions": [
             {
               "question_ru": "Кто готовится к работе (işe hazırlanıyor)?",
+              "question_kk": "Жұмысқа кім дайындалып жатыр (işe hazırlanıyor)?",
               "options": [
                 "мама (annem)",
                 "папа (babam)",
                 "дети (çocuklar)",
                 "никто"
               ],
+              "options_kk": [
+                "анам (annem)",
+                "әкем (babam)",
+                "балалар (çocuklar)",
+                "ешкім"
+              ],
               "correct_index": 0,
-              "accepted": ["мама", "annem"]
+              "accepted": [
+                "мама",
+                "annem"
+              ],
+              "accepted_kk": [
+                "анам",
+                "анасы",
+                "annem"
+              ]
             }
           ],
           "explain_ru": "Annem işe hazırlanıyor — Моя мама готовится (собирается) на работу.",
+          "explain_kk": "Annem işe hazırlanıyor — Менің анам жұмысқа дайындалып жатыр.",
           "audio": null
         },
         {
@@ -443,11 +699,15 @@
           "type": "word_card",
           "origin": "derived",
           "prompt_ru": "Запомните слово «rüzgâr» (ветер) и глагол «esmek» (дуть):",
+          "prompt_kk": "«rüzgâr» (жел) сөзі мен «esmek» (есу/соғу) етістігін есте сақтаңыз:",
           "target_text": "rüzgâr",
           "translation_ru": "ветер",
+          "translation_kk": "жел",
           "example_text": "Bugün soğuk rüzgâr esiyor.",
           "example_ru": "Сегодня дует холодный ветер.",
+          "example_kk": "Бүгін суық жел соғып тұр.",
           "explain_ru": "С крышечкой над â буква g читается мягко: rüzgâr. Ветер в турецком «дует» — esmek → esiyor.",
+          "explain_kk": "â белгісі g әрпінің жіңішке оқылатынын білдіреді: rüzgâr. Жел «еседі» — esmek → esiyor.",
           "audio": "tr/2-26/w04.mp3"
         },
         {
@@ -455,10 +715,17 @@
           "type": "multiple_choice",
           "origin": "derived",
           "prompt_ru": "Как образуется форма настоящего времени от глагола «parlamak» (сиять)?",
+          "prompt_kk": "«parlamak» (жарқырау) етістігінің нақ осы шақ түрі қалай жасалады?",
           "question_text": "parlamak → ?",
-          "options": ["parlıyor", "parlayor", "parluyor", "parliyor"],
+          "options": [
+            "parlıyor",
+            "parlayor",
+            "parluyor",
+            "parliyor"
+          ],
           "correct_index": 0,
           "explain_ru": "Перед -yor конечная широкая гласная основы a сужается до ı: parla- → parlıyor.",
+          "explain_kk": "-yor алдында түбірдің соңғы кең a дауыстысы ı болып тарылады: parla- → parlıyor.",
           "audio": null
         },
         {
@@ -466,9 +733,16 @@
           "type": "odd_one_out",
           "origin": "derived",
           "prompt_ru": "Найдите лишнее (не погодное явление):",
-          "items": ["yağmur", "kar", "bulut", "uyanmak"],
+          "prompt_kk": "Артық сөзді табыңыз (ауа райы құбылысы емес):",
+          "items": [
+            "yağmur",
+            "kar",
+            "bulut",
+            "uyanmak"
+          ],
           "odd_index": 3,
           "explain_ru": "Uyanmak — просыпаться (глагол), а yağmur (дождь), kar (снег) и bulut (облако) — существительные о погоде.",
+          "explain_kk": "Uyanmak — ояну (етістік), ал yağmur (жаңбыр), kar (қар) және bulut (бұлт) — ауа райына қатысты зат есімдер.",
           "audio": null
         },
         {
@@ -476,9 +750,19 @@
           "type": "order_items",
           "origin": "derived",
           "prompt_ru": "Расставьте утренние действия по порядку («просыпаться → готовить еду → готовиться к выходу»):",
-          "items_shuffled": ["hazırlanmak", "pişirmek", "uyanmak"],
-          "correct_order": ["uyanmak", "pişirmek", "hazırlanmak"],
+          "prompt_kk": "Таңғы әрекеттерді ретімен қойыңыз («ояну → тамақ пісіру → шығуға дайындалу»):",
+          "items_shuffled": [
+            "hazırlanmak",
+            "pişirmek",
+            "uyanmak"
+          ],
+          "correct_order": [
+            "uyanmak",
+            "pişirmek",
+            "hazırlanmak"
+          ],
           "explain_ru": "Сначала просыпаемся (uyanmak), потом готовим завтрак (pişirmek), затем собираемся/готовимся к выходу (hazırlanmak).",
+          "explain_kk": "Алдымен оянамыз (uyanmak), сосын таңғы ас пісіреміз (pişirmek), одан кейін шығуға дайындаламыз (hazırlanmak).",
           "audio": null
         }
       ]
