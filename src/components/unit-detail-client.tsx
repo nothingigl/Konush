@@ -248,13 +248,14 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
       <header className="surface-card rounded-3xl p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
+            <div className="h-16 w-16 shrink-0 overflow-hidden rounded-[20px] border-2 border-[var(--bg-surface)] bg-[var(--bg-elevated)] shadow-md">
               <Image
                 src={persona.avatar}
                 alt={getCharacterName(persona, lang)}
-                width={60}
-                height={60}
-                className="rounded-full"
+                width={64}
+                height={64}
+                className="h-full w-full object-cover"
+                priority
               />
             </div>
             <div>
@@ -335,7 +336,7 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
             </button>
           </div>
 
-          <div className="mt-4 grid gap-2.5 sm:grid-cols-2 md:grid-cols-3">
+          <div className="mt-4 grid grid-cols-2 gap-2.5 md:grid-cols-3">
             {unit.words.map((word) => {
               const wordKey = `word:${word.id}`;
               const isLoading = audioState.status === 'loading' && audioState.key === wordKey;
@@ -358,17 +359,22 @@ export function UnitDetailClient({ unit }: { unit: Unit }) {
                       key: wordKey,
                     })
                   }
-                  className={`btn-3d flex min-h-14 items-center justify-between rounded-2xl border border-b-3 px-3.5 py-2.5 text-left transition ${
+                  className={`btn-3d flex min-h-14 items-center justify-between gap-2 rounded-2xl border border-b-3 px-3 py-2.5 text-left transition ${
                     isPlaying
                       ? 'border-[var(--accent-primary)] bg-[var(--accent-primary-soft)]'
                       : 'border-[var(--border-default)] bg-[var(--bg-subtle)] hover:border-[var(--accent-primary)]/60 hover:bg-[var(--bg-elevated)]'
                   }`}
                 >
-                  <div>
-                    <div lang={unit.course} className="font-extrabold text-[var(--text-primary)]">
+                  <div className="min-w-0">
+                    <div
+                      lang={unit.course}
+                      className="truncate text-sm font-extrabold text-[var(--text-primary)]"
+                    >
                       {word.text}
                     </div>
-                    <div className="text-xs text-[var(--text-secondary)]">{translation}</div>
+                    <div className="truncate text-[11px] text-[var(--text-secondary)]">
+                      {translation}
+                    </div>
                   </div>
                   {isLoading ? (
                     <Loader2

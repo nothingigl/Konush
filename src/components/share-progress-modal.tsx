@@ -248,13 +248,13 @@ export function ShareProgressModal({
             </div>
 
             <div className="mt-4 flex items-center gap-3.5">
-              <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-surface)] p-1">
+              <div className="h-14 w-14 shrink-0 overflow-hidden rounded-[18px] border-2 border-[var(--bg-surface)] bg-[var(--bg-elevated)] shadow-sm">
                 <Image
                   src={persona.avatar}
                   alt={getCharacterName(persona, lang)}
-                  width={52}
-                  height={52}
-                  className="rounded-full"
+                  width={56}
+                  height={56}
+                  className="h-full w-full object-cover"
                 />
               </div>
               <div className="min-w-0">

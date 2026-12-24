@@ -79,13 +79,13 @@ const SECTION_THEMES: SectionTheme[] = [
     mascot: 'zeynep',
   },
   {
-    bannerBg: 'bg-[#3A5A6E] dark:bg-[#2A4252]',
-    bannerBorder: 'border-[#294252] dark:border-[#3D5E73]',
+    bannerBg: 'bg-[#2563EB] dark:bg-[#1E4FBC]',
+    bannerBorder: 'border-[#1E3A8A] dark:border-[#3B82F6]',
     badgeBg: 'bg-[#FFFDF9]/18 text-[#FFFDF9]',
     nodeActive:
-      'border-[#294252] bg-[#3A5A6E] text-[#FFFDF9] dark:border-[#496F87] dark:bg-[#5B8AA6] dark:text-[#14191F]',
-    ring: 'ring-[#3A5A6E]/25 dark:ring-[#5B8AA6]/30',
-    mascot: 'emre',
+      'border-[#1E3A8A] bg-[#2563EB] text-[#FFFDF9] dark:border-[#2456BA] dark:bg-[#5B93F7] dark:text-[#14191F]',
+    ring: 'ring-[#2563EB]/25 dark:ring-[#5B93F7]/30',
+    mascot: 'zeynep',
   },
 ];
 
@@ -198,29 +198,6 @@ const UnitPathNode = React.memo(function UnitPathNode({
       className="relative flex flex-col items-center"
       style={{ transform: `translateX(${offsetX}px)` }}
     >
-      {/* Connecting path segment to next node */}
-      {hasNext && (
-        <svg
-          aria-hidden="true"
-          width="140"
-          height="56"
-          viewBox="-70 0 140 56"
-          className="pointer-events-none absolute top-[68px] -z-10 overflow-visible"
-        >
-          <path
-            d={`M 0 0 C 0 28, ${nextOffsetX - offsetX} 28, ${nextOffsetX - offsetX} 56`}
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="4"
-            strokeLinecap="round"
-            strokeDasharray={isCompleted ? undefined : '6 7'}
-            className={
-              isCompleted ? 'text-[var(--accent-olive)]/75' : 'text-[var(--border-strong)]'
-            }
-          />
-        </svg>
-      )}
-
       {/* Floating START badge on recommended unit */}
       {isRecommended && (
         <div className="animate-float mb-2.5 inline-flex items-center gap-1 rounded-xl border border-b-2 border-[var(--accent-primary)]/35 bg-[var(--bg-surface)] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-[var(--accent-primary)] shadow-xs">
@@ -229,44 +206,70 @@ const UnitPathNode = React.memo(function UnitPathNode({
         </div>
       )}
 
-      {/* Mascot cheering alongside the path */}
-      {showMascotHere && (
-        <div
-          className={`pointer-events-none absolute top-1 hidden sm:block ${
-            offsetX >= 0 ? '-left-28' : '-right-28'
-          }`}
-        >
-          <div className="rounded-full border border-[var(--border-default)] bg-[var(--bg-surface)] p-1.5 shadow-sm">
-            <Image
-              src={mascot.avatar}
-              alt={getCharacterName(mascot, lang)}
-              width={52}
-              height={52}
-              className="rounded-full"
+      {/* Circle + anchored connector SVG + cheering mascot */}
+      <div className="relative flex items-center justify-center">
+        {/* Connecting path segment anchored precisely to the circle center */}
+        {hasNext && (
+          <svg
+            aria-hidden="true"
+            width="140"
+            height="86"
+            viewBox="-70 0 140 86"
+            className="pointer-events-none absolute top-[62px] -z-10 overflow-visible"
+          >
+            <path
+              d={`M 0 0 C 0 43, ${nextOffsetX - offsetX} 43, ${nextOffsetX - offsetX} 86`}
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="4.5"
+              strokeLinecap="round"
+              strokeDasharray={isCompleted ? undefined : '7 8'}
+              className={
+                isCompleted ? 'text-[var(--accent-olive)]/75' : 'text-[var(--border-strong)]'
+              }
             />
-          </div>
-        </div>
-      )}
+          </svg>
+        )}
 
-      {/* Chunky 3D Circular Unit Node */}
-      {unit.boss && isBossLocked ? (
-        <button
-          type="button"
-          onClick={() => onLockedBossClick?.(unit)}
-          aria-label={
-            lang === 'kk'
-              ? `${unitTitle} — бөлім сабақтарынан кейін ашылады`
-              : `${unitTitle} — откроется после прохождения уроков секции`
-          }
-          className={nodeCircleClass}
-        >
-          {nodeInner}
-        </button>
-      ) : (
-        <Link href={`/${courseId}/units/${unit.slug}`} className={nodeCircleClass}>
-          {nodeInner}
-        </Link>
-      )}
+        {/* Matte-clay character cheerleader visible even on narrow phones */}
+        {showMascotHere && (
+          <div
+            className={`pointer-events-none absolute top-1 z-0 ${
+              offsetX >= 0 ? '-left-[74px] sm:-left-28' : '-right-[74px] sm:-right-28'
+            }`}
+          >
+            <div className="animate-float h-13 w-13 overflow-hidden rounded-[18px] border-2 border-[var(--bg-surface)] bg-[var(--bg-elevated)] shadow-md sm:h-15 sm:w-15">
+              <Image
+                src={mascot.avatar}
+                alt={getCharacterName(mascot, lang)}
+                width={60}
+                height={60}
+                className="h-full w-full object-cover"
+              />
+            </div>
+          </div>
+        )}
+
+        {/* Chunky 3D Circular Unit Node */}
+        {unit.boss && isBossLocked ? (
+          <button
+            type="button"
+            onClick={() => onLockedBossClick?.(unit)}
+            aria-label={
+              lang === 'kk'
+                ? `${unitTitle} — бөлім сабақтарынан кейін ашылады`
+                : `${unitTitle} — откроется после прохождения уроков секции`
+            }
+            className={nodeCircleClass}
+          >
+            {nodeInner}
+          </button>
+        ) : (
+          <Link href={`/${courseId}/units/${unit.slug}`} className={nodeCircleClass}>
+            {nodeInner}
+          </Link>
+        )}
+      </div>
 
       {/* Crisp Short Title Below Node */}
       <span
@@ -359,7 +362,8 @@ export function CoursePathClient({
   const sectionsWithUnits = useMemo(
     () =>
       course.sections.map((sec, secIdx) => {
-        const theme = SECTION_THEMES[secIdx % SECTION_THEMES.length]!;
+        const themeOffset = course.id === 'en' ? 3 : 0;
+        const theme = SECTION_THEMES[(secIdx + themeOffset) % SECTION_THEMES.length]!;
         const mascot = getCharacterPersona(theme.mascot, course.id);
         const sectionUnits = sec.unit_ids
           .map((id) => unitById.get(id))

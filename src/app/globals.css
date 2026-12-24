@@ -98,6 +98,26 @@
   --accent-danger-text: #f4a6a6;
 }
 
+/* Course-reactive accent palette for English (Royal Cobalt + Marigold) */
+[data-course='en'] {
+  --accent-primary: #2563eb;
+  --accent-primary-hover: #1d4ed8;
+  --accent-primary-lip: #1e3a8a;
+  --accent-primary-soft: rgba(37, 99, 235, 0.11);
+  --accent-primary-text: #1e40af;
+  --accent-on-primary: #fffdf9;
+}
+
+.dark [data-course='en'],
+[data-course='en'].dark {
+  --accent-primary: #5b93f7;
+  --accent-primary-hover: #70a3fa;
+  --accent-primary-lip: #2456ba;
+  --accent-primary-soft: rgba(91, 147, 247, 0.16);
+  --accent-primary-text: #a5c6fc;
+  --accent-on-primary: #14191f;
+}
+
 /* Accessible font scaling (100% / 112.5% / 125%) */
 html[data-font-scale='normal'] {
   font-size: 100%;
@@ -118,6 +138,17 @@ body {
   overscroll-behavior-y: none;
   overflow-x: clip;
   -webkit-tap-highlight-color: transparent;
+}
+
+/* Tactile ceramic stipple backdrop for warm studio depth */
+.ceramic-canvas {
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(ellipse 85% 42% at 50% 0%, var(--accent-primary-soft), transparent 72%),
+    radial-gradient(var(--border-default) 0.8px, transparent 0.8px);
+  background-size:
+    100% 100%,
+    22px 22px;
 }
 
 button,
@@ -394,6 +425,58 @@ h3,
   padding-bottom: max(0.875rem, env(safe-area-inset-bottom));
 }
 
+@keyframes spark-burst {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--sx), var(--sy)) scale(1) rotate(var(--sr));
+  }
+}
+
+@keyframes sheen-sweep {
+  0%,
+  65% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(130%);
+  }
+}
+
+.spark-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  pointer-events: none;
+  animation: spark-burst 640ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.25) 48%,
+    transparent 66%
+  );
+  transform: translateX(-120%);
+  animation: sheen-sweep 4.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -402,5 +485,9 @@ h3,
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .btn-sheen::after {
+    display: none;
   }
 }

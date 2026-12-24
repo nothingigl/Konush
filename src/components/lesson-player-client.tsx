@@ -28,6 +28,13 @@ import {
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  triggerAlmostFeedback,
+  triggerCelebrateFeedback,
+  triggerErrorFeedback,
+  triggerSuccessFeedback,
+  triggerTapFeedback,
+} from '@/lib/audio/feedback';
 import type { SpeakingEvaluation } from '@/lib/audio/speaking-evaluator';
 import {
   playReferenceAudio,
@@ -472,6 +479,14 @@ export function LessonPlayerClient({
           )
         : null;
 
+    if (status === 'correct') {
+      triggerSuccessFeedback();
+    } else if (status === 'almost_correct') {
+      triggerAlmostFeedback();
+    } else {
+      triggerErrorFeedback();
+    }
+
     setFeedback({
       status,
       title,
@@ -481,6 +496,7 @@ export function LessonPlayerClient({
   };
 
   const handleNext = async () => {
+    triggerTapFeedback();
     const nextIdx = currentIndex + 1;
     if (nextIdx < exercises.length) {
       const nextExercise = exercises[nextIdx];
@@ -501,6 +517,7 @@ export function LessonPlayerClient({
     }
 
     stopReferenceAudio();
+    triggerCelebrateFeedback();
 
     const total = exercises.length;
     const scorePercent = total > 0 ? Math.round((correctCount / total) * 100) : 100;
@@ -698,7 +715,23 @@ export function LessonPlayerClient({
               const hasExercises = unit.skills[item.key].exercises.length > 0;
               const SkillIcon = item.icon;
               const label = getSkillLabel(item.key, lang);
-              const itemClass = `relative flex min-h-10 items-center justify-center gap-1 rounded-xl px-1.5 py-1.5 text-[11px] font-extrabold transition sm:gap-1.5 sm:px-2 sm:text-xs ${
+              const shortLabel =
+                lang === 'kk'
+                  ? item.key === 'writing'
+                    ? 'Жазу'
+                    : item.key === 'listening'
+                      ? 'Тыңдау'
+                      : item.key === 'speaking'
+                        ? 'Сөйлеу'
+                        : 'Оқу'
+                  : item.key === 'writing'
+                    ? 'Письмо'
+                    : item.key === 'listening'
+                      ? 'Слух'
+                      : item.key === 'speaking'
+                        ? 'Речь'
+                        : 'Чтение';
+              const itemClass = `relative flex min-h-10 items-center justify-center gap-1 rounded-xl px-1 py-1.5 text-[11px] font-extrabold transition sm:gap-1.5 sm:px-2 sm:text-xs ${
                 active
                   ? 'bg-[var(--accent-primary)] text-[var(--accent-on-primary)] shadow-xs'
                   : done
@@ -711,7 +744,8 @@ export function LessonPlayerClient({
               const inner = (
                 <>
                   <SkillIcon className="h-3.5 w-3.5 shrink-0" strokeWidth={2.3} />
-                  <span className="truncate">{label}</span>
+                  <span className="sm:hidden">{shortLabel}</span>
+                  <span className="hidden truncate sm:inline">{label}</span>
                   {done && !active && (
                     <Check
                       className="h-3 w-3 shrink-0 text-[var(--accent-olive)]"
@@ -795,17 +829,26 @@ export function LessonPlayerClient({
         <section className="flex-1 space-y-5 px-4 py-5 sm:px-6 sm:py-6">
           {/* Cohesive Mentor Speech Bubble */}
           <div className="flex items-center gap-3.5">
-            <div className="shrink-0 rounded-2xl border border-[#E6DDD0] bg-[#FAF6F0] p-1 shadow-xs dark:border-[#36414D] dark:bg-[#242D37]">
+            <div
+              className={`h-13 w-13 shrink-0 overflow-hidden rounded-[18px] border-2 bg-[var(--bg-elevated)] shadow-sm transition-all duration-200 ${
+                feedback?.status === 'correct'
+                  ? 'scale-105 border-[var(--accent-olive)]'
+                  : feedback?.status === 'incorrect'
+                    ? 'border-[var(--accent-danger)]'
+                    : 'border-[var(--bg-surface)]'
+              }`}
+            >
               <Image
                 src={persona.avatar}
                 alt={personaName}
-                width={46}
-                height={46}
-                className="rounded-xl"
+                width={52}
+                height={52}
+                className="h-full w-full object-cover"
+                priority
               />
             </div>
             <div className="relative flex-1 rounded-2xl border border-[#E6DDD0] bg-[#FAF6F0]/80 px-4 py-3 dark:border-[#2D3640] dark:bg-[#14191F]/70">
-              <div className="text-[11px] font-bold text-[#0D7C7B] dark:text-[#4DD0CE]">
+              <div className="text-[11px] font-bold text-[var(--accent-primary)]">
                 {personaName}
               </div>
               <h1 className="mt-0.5 font-display text-base font-extrabold leading-snug text-[#1E242B] sm:text-lg dark:text-[#F1ECE4]">
@@ -1579,7 +1622,7 @@ export function LessonPlayerClient({
           {feedback && (
             <div
               role="status"
-              className={`flex items-start gap-3 ${
+              className={`relative flex items-start gap-3 ${
                 feedback.status === 'incorrect'
                   ? 'animate-shake text-[#9E2F2F] dark:text-[#F4A6A6]'
                   : feedback.status === 'almost_correct'
@@ -1587,6 +1630,35 @@ export function LessonPlayerClient({
                     : 'animate-pop text-[#1D6342] dark:text-[#8EE0B9]'
               }`}
             >
+              {feedback.status === 'correct' && (
+                <div
+                  key={`${currentIndex}-${combo}`}
+                  aria-hidden="true"
+                  className="pointer-events-none absolute left-4 top-2"
+                >
+                  {[
+                    { sx: '-44px', sy: '-32px', sr: '25deg', bg: 'var(--accent-primary)' },
+                    { sx: '52px', sy: '-28px', sr: '-30deg', bg: 'var(--accent-terracotta)' },
+                    { sx: '-24px', sy: '-48px', sr: '50deg', bg: '#f59e0b' },
+                    { sx: '28px', sy: '-46px', sr: '-45deg', bg: 'var(--accent-olive)' },
+                    { sx: '-60px', sy: '-6px', sr: '35deg', bg: 'var(--accent-olive)' },
+                    { sx: '68px', sy: '-8px', sr: '-35deg', bg: '#f59e0b' },
+                  ].map((sp, i) => (
+                    <span
+                      key={i}
+                      className="spark-dot"
+                      style={
+                        {
+                          '--sx': sp.sx,
+                          '--sy': sp.sy,
+                          '--sr': sp.sr,
+                          backgroundColor: sp.bg,
+                        } as React.CSSProperties
+                      }
+                    />
+                  ))}
+                </div>
+              )}
               <span className="mt-0.5 shrink-0">
                 {feedback.status === 'correct' ? (
                   <CheckCircle2
@@ -1624,7 +1696,7 @@ export function LessonPlayerClient({
               onClick={handleCheckAnswer}
               className={`btn-3d w-full rounded-2xl border-b-4 py-3.5 text-base font-extrabold tracking-wide transition ${
                 canCheck
-                  ? 'border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]'
+                  ? 'btn-sheen border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]'
                   : 'cursor-not-allowed border-[#DDD2C3] bg-[#EDE6DA] text-[#9A9287] dark:border-[#242D37] dark:bg-[#242D37] dark:text-[#66707B]'
               }`}
             >

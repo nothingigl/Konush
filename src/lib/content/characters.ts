@@ -109,7 +109,7 @@ export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
     role_kk: 'Ыстамбұлдық бариста және гид',
     greeting_tr: 'Merhaba! Hadi birlikte pratik yapalım!',
     greeting_en: 'Hello! Let us practice together!',
-    avatar: '/characters/elif.svg',
+    avatar: '/characters/elif.webp',
     badgeClass:
       'border-rose-200 bg-rose-50 text-rose-900 dark:border-rose-900 dark:bg-rose-950/60 dark:text-rose-200',
   },
@@ -121,7 +121,7 @@ export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
     role_kk: 'Оқытушы және саяхатшы',
     greeting_tr: 'Adım adım ilerleyelim!',
     greeting_en: 'Step by step, we will master this!',
-    avatar: '/characters/kemal.svg',
+    avatar: '/characters/kemal.webp',
     badgeClass:
       'border-sky-200 bg-sky-50 text-sky-900 dark:border-sky-900 dark:bg-sky-950/60 dark:text-sky-200',
   },
@@ -133,7 +133,7 @@ export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
     role_kk: 'Журналист және кино сүйер жан',
     greeting_tr: 'Harika bir ders bizi bekliyor!',
     greeting_en: 'A great lesson is waiting for us!',
-    avatar: '/characters/zeynep.svg',
+    avatar: '/characters/zeynep.webp',
     badgeClass:
       'border-violet-200 bg-violet-50 text-violet-900 dark:border-violet-900 dark:bg-violet-950/60 dark:text-violet-200',
   },
@@ -145,7 +145,7 @@ export const CHARACTERS_MAP: Record<string, CharacterPersona> = {
     role_kk: 'Спортшы және бас аспаз',
     greeting_tr: 'Hazır mısın? Başlayalım!',
     greeting_en: 'Are you ready? Let us begin!',
-    avatar: '/characters/emre.svg',
+    avatar: '/characters/emre.webp',
     badgeClass:
       'border-emerald-200 bg-emerald-50 text-emerald-900 dark:border-emerald-900 dark:bg-emerald-950/60 dark:text-emerald-200',
   },

@@ -159,7 +159,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const activeCourseLabel = activeCourse === 'tr' ? m.app.courses.trShort : m.app.courses.enShort;
 
   return (
-    <div className="flex min-h-dvh flex-col bg-[var(--bg-primary)] text-[var(--text-primary)]">
+    <div
+      data-course={activeCourse}
+      className="ceramic-canvas flex min-h-dvh flex-col text-[var(--text-primary)]"
+    >
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-xl focus:bg-[var(--accent-primary)] focus:px-4 focus:py-2 focus:text-xs focus:font-extrabold focus:text-[var(--accent-on-primary)]"

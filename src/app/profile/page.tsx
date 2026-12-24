@@ -169,13 +169,14 @@ export default function ProfilePage() {
       <section className="surface-card rounded-3xl p-4 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-4">
-            <div className="rounded-full border-2 border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
+            <div className="h-17 w-17 shrink-0 overflow-hidden rounded-[22px] border-2 border-[var(--bg-surface)] bg-[var(--bg-elevated)] shadow-md">
               <Image
                 src={persona.avatar}
                 alt={getCharacterName(persona, lang)}
-                width={64}
-                height={64}
-                className="rounded-full"
+                width={68}
+                height={68}
+                className="h-full w-full object-cover"
+                priority
               />
             </div>
             <div>
@@ -201,50 +202,57 @@ export default function ProfilePage() {
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={() => setShareOpen(true)}
-              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] px-3.5 py-2 text-xs font-extrabold text-[var(--accent-primary-text)] hover:opacity-90"
-            >
-              <Share2 className="h-3.5 w-3.5" strokeWidth={2.3} />
-              <span>{pick('Поделиться прогрессом', 'Прогреспен бөлісу')}</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleSyncClick}
-              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
-            >
-              <RefreshCw className="h-3.5 w-3.5 text-[var(--accent-primary)]" strokeWidth={2.2} />
-              <span>
-                {profile.userId
-                  ? `${pick('Синхронизировать', 'Синхрондау')} (${syncStatus.pendingCount})`
-                  : pick('Синхронизировать', 'Синхрондау')}
-              </span>
-            </button>
-            <Link
-              href="/settings"
-              className="btn-3d inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
-            >
-              <Settings className="h-3.5 w-3.5 text-[var(--text-secondary)]" strokeWidth={2.2} />
-              <span>{pick('Настройки', 'Баптаулар')}</span>
-            </Link>
+          <div className="grid w-full grid-cols-[1fr_1fr_auto] gap-2 sm:flex sm:w-auto sm:flex-wrap">
             {profile.userId ? (
               <button
                 type="button"
                 onClick={() => void signOut()}
-                className="btn-3d min-h-11 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
+                className="btn-3d col-span-3 inline-flex min-h-11 items-center justify-center rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)] sm:col-span-1"
               >
                 {pick('Выйти', 'Шығу')}
               </button>
             ) : (
               <Link
                 href="/auth"
-                className="btn-3d inline-flex min-h-11 items-center rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)]"
+                className="btn-3d btn-sheen col-span-3 inline-flex min-h-11 items-center justify-center rounded-xl border-b-3 border-[var(--accent-primary-lip)] bg-[var(--accent-primary)] px-4 py-2 text-xs font-extrabold text-[var(--accent-on-primary)] hover:bg-[var(--accent-primary-hover)] sm:col-span-1"
               >
                 {pick('Войти / Облако', 'Кіру / Бұлт')}
               </Link>
             )}
+            <button
+              type="button"
+              onClick={() => setShareOpen(true)}
+              className="btn-3d inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-b-2 border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] px-3 py-2 text-xs font-extrabold text-[var(--accent-primary-text)] hover:opacity-90"
+            >
+              <Share2 className="h-3.5 w-3.5 shrink-0" strokeWidth={2.3} />
+              <span>{pick('Поделиться', 'Бөлісу')}</span>
+            </button>
+            <button
+              type="button"
+              onClick={handleSyncClick}
+              className="btn-3d inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3 py-2 text-xs font-bold text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
+            >
+              <RefreshCw
+                className="h-3.5 w-3.5 shrink-0 text-[var(--accent-primary)]"
+                strokeWidth={2.2}
+              />
+              <span>
+                {profile.userId
+                  ? `${pick('Синхр.', 'Синхр.')} (${syncStatus.pendingCount})`
+                  : pick('Синхр.', 'Синхр.')}
+              </span>
+            </button>
+            <Link
+              href="/settings"
+              aria-label={pick('Настройки', 'Баптаулар')}
+              title={pick('Настройки', 'Баптаулар')}
+              className="btn-3d inline-flex h-11 w-11 items-center justify-center rounded-xl border border-b-2 border-[var(--border-strong)] bg-[var(--bg-subtle)] text-[var(--text-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)] sm:w-auto sm:gap-1.5 sm:px-3.5"
+            >
+              <Settings className="h-4 w-4 shrink-0" strokeWidth={2.2} />
+              <span className="hidden text-xs font-bold sm:inline">
+                {pick('Настройки', 'Баптаулар')}
+              </span>
+            </Link>
           </div>
         </div>
 
@@ -505,7 +513,15 @@ export default function ProfilePage() {
                     : 'border-[#E6DDD0] bg-[#FAF6F0] text-[#1E242B] hover:border-[#D5C7B4] dark:border-[#2D3640] dark:bg-[#242D37] dark:text-[#E5E0D8]'
                 }`}
               >
-                <Image src={c.avatar} alt={cName} width={28} height={28} className="rounded-full" />
+                <span className="h-8 w-8 shrink-0 overflow-hidden rounded-xl">
+                  <Image
+                    src={c.avatar}
+                    alt={cName}
+                    width={32}
+                    height={32}
+                    className="h-full w-full object-cover"
+                  />
+                </span>
                 <span>{cName}</span>
               </button>
             );

@@ -164,17 +164,19 @@ export default function WelcomePage() {
                     onClick={() => setAvatar(char.id)}
                     className={`flex min-h-11 flex-col items-center rounded-2xl border p-3 text-center transition ${
                       avatar === char.id
-                        ? 'border-sky-600 bg-sky-50 dark:border-sky-400 dark:bg-sky-950/50'
-                        : 'border-slate-200 dark:border-slate-800'
+                        ? 'border-[var(--accent-primary)] bg-[var(--accent-primary-soft)] text-[var(--accent-primary-text)]'
+                        : 'border-[var(--border-default)] bg-[var(--bg-subtle)] text-[var(--text-primary)]'
                     }`}
                   >
-                    <Image
-                      src={char.avatar}
-                      alt={charName}
-                      width={48}
-                      height={48}
-                      className="rounded-full"
-                    />
+                    <div className="h-14 w-14 overflow-hidden rounded-[18px] shadow-xs">
+                      <Image
+                        src={char.avatar}
+                        alt={charName}
+                        width={56}
+                        height={56}
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
                     <span className="mt-1.5 text-xs font-bold">{charName}</span>
                   </button>
                 );

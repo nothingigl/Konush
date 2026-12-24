@@ -267,13 +267,14 @@ export function GuestOnboarding() {
           </div>
 
           <div className="mt-5 flex items-center gap-3.5">
-            <div className="shrink-0 rounded-2xl border border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
+            <div className="h-15 w-15 shrink-0 overflow-hidden rounded-[20px] border-2 border-[var(--bg-surface)] bg-[#FCE7DD] shadow-md">
               <Image
                 src={elif.avatar}
                 alt={elifName}
-                width={52}
-                height={52}
-                className="rounded-xl"
+                width={60}
+                height={60}
+                className="h-full w-full object-cover"
+                priority
               />
             </div>
             <div>
@@ -445,13 +446,13 @@ export function GuestOnboarding() {
 
         <section className="space-y-5 p-5 sm:p-6">
           <div className="flex items-center gap-3">
-            <div className="shrink-0 rounded-2xl border border-[var(--border-default)] bg-[var(--bg-subtle)] p-1">
+            <div className="h-12 w-12 shrink-0 overflow-hidden rounded-[16px] border-2 border-[var(--bg-surface)] bg-[#FCE7DD] shadow-sm">
               <Image
                 src={elif.avatar}
                 alt={elifName}
-                width={44}
-                height={44}
-                className="rounded-xl"
+                width={48}
+                height={48}
+                className="h-full w-full object-cover"
               />
             </div>
             <div className="surface-subtle flex-1 rounded-2xl px-4 py-2.5">
